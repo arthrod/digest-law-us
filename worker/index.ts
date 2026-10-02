@@ -19,6 +19,7 @@ import { negotiateMarkdown, prefersMarkdown, varyOnAccept } from "./markdown";
 import type { MarkdownAi, MarkdownCache } from "./markdown";
 import { handleMcp, loadCatalog, withAgentLinks } from "./mcp";
 import type { RateLimit } from "./mcp";
+import { applyPagePolicy } from "./source-policy";
 
 interface SendEmailMessage {
   from: { email: string; name?: string };
@@ -641,10 +642,10 @@ async function dispatch(
       bindingName
     ];
     if (shard) {
-      return await shard.fetch(request);
+      return await applyPagePolicy(pathname, await shard.fetch(request));
     }
   }
-  return await env.ASSETS.fetch(request);
+  return await applyPagePolicy(pathname, await env.ASSETS.fetch(request));
 }
 
 /** `caches.default` in workerd; absent in tests and other runtimes. */
