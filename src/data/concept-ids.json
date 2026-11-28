@@ -281,6 +281,35 @@
       "pathNotation": "BANKING_LAW.BANKING_AND_DEPOSITORY_INSTITUTIONS.SHADOW_BANKING"
     },
     {
+      "id": "37f51748b64e40e7ac5df920b23b670a",
+      "keys": [
+        "banking-law/banking-and-financial-institutions"
+      ],
+      "label": "Banking and Financial Institutions",
+      "minted": "2026-11-28",
+      "uuid": "37f51748-b64e-40e7-ac5d-f920b23b670a"
+    },
+    {
+      "id": "24e8fd48281a4aadb1dca3f331e1c864",
+      "keys": [
+        "banking-law/banking-and-financial-institutions/resolution-and-failure-management"
+      ],
+      "label": "Resolution and Failure Management",
+      "minted": "2026-11-28",
+      "uuid": "24e8fd48-281a-4aad-b1dc-a3f331e1c864"
+    },
+    {
+      "id": "072bd533ead04c308454994d5d0dae19",
+      "keys": [
+        "banking-law/banking-and-financial-institutions/resolution-and-failure-management/orderly-liquidation-and-bail-in"
+      ],
+      "label": "ORDERLY LIQUIDATION AND BAIL-IN",
+      "minted": "2026-11-28",
+      "uuid": "072bd533-ead0-4c30-8454-994d5d0dae19",
+      "corpusIssueId": "e000c8cc-907f-5cab-9382-c1ad628d9f21",
+      "pathNotation": "BANKING_LAW.BANKING_AND_FINANCIAL_INSTITUTIONS.RESOLUTION_AND_FAILURE_MANAGEMENT.ORDERLY_LIQUIDATION_AND_BAIL_IN"
+    },
+    {
       "id": "12f3708b863641339c34de1bd5c51f6f",
       "keys": [
         "banking-law/banking-institutions-and-supervision"
@@ -5919,6 +5948,26 @@
       "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.BANKRUPTCY_ESTATE.HANDLING_OF_CLAIMS.ULTRA_VIRES_CLAIMS"
     },
     {
+      "id": "bd0616b1c8144d368b60c7aff1abf47f",
+      "keys": [
+        "bankruptcy-insolvency-and-restructuring-law/bankruptcy-estate/legal-relationships-of-the-bankruptcy-estate"
+      ],
+      "label": "Legal Relationships of the Bankruptcy Estate",
+      "minted": "2026-11-28",
+      "uuid": "bd0616b1-c814-4d36-8b60-c7aff1abf47f"
+    },
+    {
+      "id": "465aa24135054bdc981ce7267fac55a2",
+      "keys": [
+        "bankruptcy-insolvency-and-restructuring-law/bankruptcy-estate/legal-relationships-of-the-bankruptcy-estate/bankrupt-as-landlord"
+      ],
+      "label": "BANKRUPT AS LANDLORD",
+      "minted": "2026-11-28",
+      "uuid": "465aa241-3505-4bdc-981c-e7267fac55a2",
+      "corpusIssueId": "779d5253-94cc-5c9c-8bf6-cef8953dca91",
+      "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.BANKRUPTCY_ESTATE.LEGAL_RELATIONSHIPS_OF_THE_BANKRUPTCY_ESTATE.BANKRUPT_AS_LANDLORD"
+    },
+    {
       "id": "bce62512c7004718b3aae88057326731",
       "keys": [
         "bankruptcy-insolvency-and-restructuring-law/bankruptcy-estate/possession-and-control-of-property"
@@ -10631,6 +10680,26 @@
       "uuid": "2c18ca7e-5d59-4d0b-bb95-696d8fa940f4",
       "corpusIssueId": "55bfe7be-3bc9-58fe-b599-8c979569c23e",
       "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.DEBTS_AND_CLAIMS.PROVABLE_DEBTS.DEBTS_OF_THE_BANKRUPT"
+    },
+    {
+      "id": "ed25781fe26a4648b4b85b906e50554d",
+      "keys": [
+        "bankruptcy-insolvency-and-restructuring-law/debts-and-claims/provable-debts/objections-to-claims"
+      ],
+      "label": "Objections to Claims",
+      "minted": "2026-11-28",
+      "uuid": "ed25781f-e26a-4648-b4b8-5b906e50554d"
+    },
+    {
+      "id": "620cb72f52d84fd982cffa760bde9fc7",
+      "keys": [
+        "bankruptcy-insolvency-and-restructuring-law/debts-and-claims/provable-debts/objections-to-claims/specificity-requirements-for-objections"
+      ],
+      "label": "SPECIFICITY REQUIREMENTS FOR OBJECTIONS",
+      "minted": "2026-11-28",
+      "uuid": "620cb72f-52d8-4fd9-82cf-fa760bde9fc7",
+      "corpusIssueId": "077ecb5f-20e6-5a22-a228-e899a04d3b4c",
+      "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.DEBTS_AND_CLAIMS.PROVABLE_DEBTS.OBJECTIONS_TO_CLAIMS.SPECIFICITY_REQUIREMENTS_FOR_OBJECTIONS"
     },
     {
       "id": "c2a60401903942e5b0db5b7bef0b917a",
@@ -16724,6 +16793,17 @@
       "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.PROVISIONAL_REMEDIES_IN_BANKRUPTCY.LIMITATIONS_ON_COERCION_OF_THIRD_PARTIES.PROHIBITION_ON_COMPELLING_THIRD_PARTY_ACCEPTANCE"
     },
     {
+      "id": "1ae2518c8215473b8e52ad34fcf55af6",
+      "keys": [
+        "bankruptcy-insolvency-and-restructuring-law/provisional-remedies/acts-committed-before-bankruptcy-not-within-statute"
+      ],
+      "label": "ACTS COMMITTED BEFORE BANKRUPTCY NOT WITHIN STATUTE",
+      "minted": "2026-11-28",
+      "uuid": "1ae2518c-8215-473b-8e52-ad34fcf55af6",
+      "corpusIssueId": "aa33f17a-ee37-55e3-a652-b8808fd3577b",
+      "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.PROVISIONAL_REMEDIES.ACTS_COMMITTED_BEFORE_BANKRUPTCY_NOT_WITHIN_STATUTE"
+    },
+    {
       "id": "b8242e87a76d4f67b228eb5619039d9f",
       "keys": [
         "bankruptcy-insolvency-and-restructuring-law/provisional-remedies/adverse-claimant-determination"
@@ -16813,6 +16893,26 @@
       "uuid": "ff1ea7ca-6a06-4167-b3fe-79d91e6d4d90",
       "corpusIssueId": "13eea57c-881b-5df6-81b3-3045e8e843ce",
       "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.PROVISIONAL_REMEDIES.AMENDMENT_OF_SCHEDULES.ADDITION_OF_OMITTED_CREDITORS_BY_AMENDMENT"
+    },
+    {
+      "id": "46cbbfeb324145de9b1d01d8af91ffe2",
+      "keys": [
+        "bankruptcy-insolvency-and-restructuring-law/provisional-remedies/appearance"
+      ],
+      "label": "Appearance",
+      "minted": "2026-11-28",
+      "uuid": "46cbbfeb-3241-45de-9b1d-01d8af91ffe2"
+    },
+    {
+      "id": "6427714c68ae47e9844500b42d2b1dda",
+      "keys": [
+        "bankruptcy-insolvency-and-restructuring-law/provisional-remedies/appearance/appearance-by-attorney"
+      ],
+      "label": "APPEARANCE BY ATTORNEY",
+      "minted": "2026-11-28",
+      "uuid": "6427714c-68ae-47e9-8445-00b42d2b1dda",
+      "corpusIssueId": "ac9c7548-d793-5396-960e-492b89034bdb",
+      "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.PROVISIONAL_REMEDIES.APPEARANCE.APPEARANCE_BY_ATTORNEY"
     },
     {
       "id": "8c81212a143e4d81b3557b5ec83277ba",
@@ -22300,6 +22400,26 @@
       "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.VOLUNTARY_BANKRUPTCY.TREATMENT_OF_INTEREST_ON_CLAIMS"
     },
     {
+      "id": "fc2b49a424be4e04acdcbbbef1d42628",
+      "keys": [
+        "bankruptcy-insolvency-and-restructuring-law/voluntary-bankruptcy/trustee-powers-and-duties"
+      ],
+      "label": "Trustee Powers and Duties",
+      "minted": "2026-11-28",
+      "uuid": "fc2b49a4-24be-4e04-acdc-bbbef1d42628"
+    },
+    {
+      "id": "ab250431c1794fb887dc811ab86bd56a",
+      "keys": [
+        "bankruptcy-insolvency-and-restructuring-law/voluntary-bankruptcy/trustee-powers-and-duties/subrogation-and-lien-preservation"
+      ],
+      "label": "SUBROGATION AND LIEN PRESERVATION",
+      "minted": "2026-11-28",
+      "uuid": "ab250431-c179-4fb8-87dc-811ab86bd56a",
+      "corpusIssueId": "06bb9560-ee0a-5021-88fd-5879b5470f47",
+      "pathNotation": "BANKRUPTCY_INSOLVENCY_AND_RESTRUCTURING_LAW.VOLUNTARY_BANKRUPTCY.TRUSTEE_POWERS_AND_DUTIES.SUBROGATION_AND_LIEN_PRESERVATION"
+    },
+    {
       "id": "16c1717c4127438b9f0ced923feb8b17",
       "keys": [
         "bankruptcy-insolvency-and-restructuring-law/voluntary-bankruptcy/venue-and-domicile-requirements"
@@ -26335,6 +26455,35 @@
       "pathNotation": "COMMERCIAL_AND_TRADE_LAW.BUSINESS_TRANSACTIONS_LAW.BUYER_REMEDIES.REJECTION_OF_GOODS.TIMING_AND_NOTICE_OF_REJECTION"
     },
     {
+      "id": "fbc336fe85404522a583af219105f0eb",
+      "keys": [
+        "commercial-and-trade-law/business-transactions-law/buyer-s-and-lessee-s-remedies-and-performance"
+      ],
+      "label": "Buyer S and Lessee S Remedies and Performance",
+      "minted": "2026-11-28",
+      "uuid": "fbc336fe-8540-4522-a583-af219105f0eb"
+    },
+    {
+      "id": "0a2abd4c0c234355b5be614797302e30",
+      "keys": [
+        "commercial-and-trade-law/business-transactions-law/buyer-s-and-lessee-s-remedies-and-performance/acceptance-of-goods"
+      ],
+      "label": "Acceptance of Goods",
+      "minted": "2026-11-28",
+      "uuid": "0a2abd4c-0c23-4355-b5be-614797302e30"
+    },
+    {
+      "id": "fd77424a14ee49b18b503c475e582f04",
+      "keys": [
+        "commercial-and-trade-law/business-transactions-law/buyer-s-and-lessee-s-remedies-and-performance/acceptance-of-goods/revocation-of-acceptance"
+      ],
+      "label": "REVOCATION OF ACCEPTANCE",
+      "minted": "2026-11-28",
+      "uuid": "fd77424a-14ee-49b1-8b50-3c475e582f04",
+      "corpusIssueId": "1a8a56f3-e549-5a23-bf54-fdcc86775372",
+      "pathNotation": "COMMERCIAL_AND_TRADE_LAW.BUSINESS_TRANSACTIONS_LAW.BUYER_S_AND_LESSEE_S_REMEDIES_AND_PERFORMANCE.ACCEPTANCE_OF_GOODS.REVOCATION_OF_ACCEPTANCE"
+    },
+    {
       "id": "68fe35f82eac40b584b49ed3567317f4",
       "keys": [
         "commercial-and-trade-law/business-transactions-law/buyer-s-breach"
@@ -27314,6 +27463,26 @@
       "uuid": "b8404d82-e289-4866-bb84-955db81d7865",
       "corpusIssueId": "59627831-fb74-557b-b691-2921c7f142a2",
       "pathNotation": "COMMERCIAL_AND_TRADE_LAW.BUSINESS_TRANSACTIONS_LAW.EXECUTION_SALES.PURCHASES_AT_EXECUTION_SALES.VALIDITY_AND_EFFECT_OF_WRITTEN_AGREEMENTS_IN_EXECUTION_SALES"
+    },
+    {
+      "id": "2d4fc27dbc8a4147b17098ad52ea51dd",
+      "keys": [
+        "commercial-and-trade-law/business-transactions-law/executory-sales"
+      ],
+      "label": "Executory Sales",
+      "minted": "2026-11-28",
+      "uuid": "2d4fc27d-bc8a-4147-b170-98ad52ea51dd"
+    },
+    {
+      "id": "0ebc1c4c519b4040a6c5757c6ca42a9f",
+      "keys": [
+        "commercial-and-trade-law/business-transactions-law/executory-sales/sale-of-goods-to-arrive"
+      ],
+      "label": "SALE OF GOODS TO ARRIVE",
+      "minted": "2026-11-28",
+      "uuid": "0ebc1c4c-519b-4040-a6c5-757c6ca42a9f",
+      "corpusIssueId": "6d58223f-f3a1-500a-a140-6c8159ff3679",
+      "pathNotation": "COMMERCIAL_AND_TRADE_LAW.BUSINESS_TRANSACTIONS_LAW.EXECUTORY_SALES.SALE_OF_GOODS_TO_ARRIVE"
     },
     {
       "id": "544b3776d4394ed2ae4fbe4b6d028c49",
@@ -31369,6 +31538,26 @@
       "pathNotation": "COMMERCIAL_AND_TRADE_LAW.BUSINESS_TRANSACTIONS_LAW.WARRANTIES_IN_SALES.PARTNERSHIP_TRANSACTIONS_INVOLVING_WARRANTIES"
     },
     {
+      "id": "1399e3d7fc9a4b7cad5804c2dc5a9758",
+      "keys": [
+        "commercial-and-trade-law/business-transactions-law/warranties-in-sales/waiver-of-warranty"
+      ],
+      "label": "Waiver of Warranty",
+      "minted": "2026-11-28",
+      "uuid": "1399e3d7-fc9a-4b7c-ad58-04c2dc5a9758"
+    },
+    {
+      "id": "c286273ecf5c4e4c9766d60d752edc31",
+      "keys": [
+        "commercial-and-trade-law/business-transactions-law/warranties-in-sales/waiver-of-warranty/inferred-waiver-from-conduct"
+      ],
+      "label": "INFERRED WAIVER FROM CONDUCT",
+      "minted": "2026-11-28",
+      "uuid": "c286273e-cf5c-4e4c-9766-d60d752edc31",
+      "corpusIssueId": "72bae952-2699-5627-be96-6206f499d3dc",
+      "pathNotation": "COMMERCIAL_AND_TRADE_LAW.BUSINESS_TRANSACTIONS_LAW.WARRANTIES_IN_SALES.WAIVER_OF_WARRANTY.INFERRED_WAIVER_FROM_CONDUCT"
+    },
+    {
       "id": "be2b9ba1910f4789aa92fd354dfe5502",
       "uuid": "be2b9ba1-910f-4789-aa92-fd354dfe5502",
       "keys": [
@@ -33095,6 +33284,26 @@
       "label": "Commerce Power",
       "minted": "2026-11-17",
       "uuid": "23665325-2739-4e56-92dc-0a5de2b24750"
+    },
+    {
+      "id": "74c9a147a1c44ec8a9ba6045e176ece8",
+      "keys": [
+        "constitutional-and-civil-rights-law/commerce-power-over-navigable-waters-and-shipping"
+      ],
+      "label": "Commerce Power Over Navigable Waters and Shipping",
+      "minted": "2026-11-28",
+      "uuid": "74c9a147-a1c4-4ec8-a9ba-6045e176ece8"
+    },
+    {
+      "id": "67139af1345b4ac78f3eb67c4e889adc",
+      "keys": [
+        "constitutional-and-civil-rights-law/commerce-power-over-navigable-waters-and-shipping/waters-subject-to-regulation-by-congress"
+      ],
+      "label": "WATERS SUBJECT TO REGULATION BY CONGRESS",
+      "minted": "2026-11-28",
+      "uuid": "67139af1-345b-4ac7-8f3e-b67c4e889adc",
+      "corpusIssueId": "ca190d6d-17ab-5a9a-8d94-cf8cd4412a23",
+      "pathNotation": "CONSTITUTIONAL_AND_CIVIL_RIGHTS_LAW.COMMERCE_POWER_OVER_NAVIGABLE_WATERS_AND_SHIPPING.WATERS_SUBJECT_TO_REGULATION_BY_CONGRESS"
     },
     {
       "id": "22c4d2ce83814b28a4f66cd737a75825",
@@ -37238,6 +37447,17 @@
       "uuid": "85fbfa7b-3f0f-4eea-8bc1-06f7bfcf10f9",
       "corpusIssueId": "22bfd6ea-36ab-51db-86c3-9a69fcfe6bb5",
       "pathNotation": "CONSTITUTIONAL_AND_CIVIL_RIGHTS_LAW.FEDERAL_CONSTITUTION.AMENDMENT_PROCESS_AND_PROCEDURES"
+    },
+    {
+      "id": "f8029e66a8fb421fb23efb76691ed092",
+      "keys": [
+        "constitutional-and-civil-rights-law/federal-constitution/eminent-domain"
+      ],
+      "label": "EMINENT DOMAIN",
+      "minted": "2026-11-28",
+      "uuid": "f8029e66-a8fb-421f-b23e-fb76691ed092",
+      "corpusIssueId": "b4808546-f319-5021-903e-b5dd2beb8e34",
+      "pathNotation": "CONSTITUTIONAL_AND_CIVIL_RIGHTS_LAW.FEDERAL_CONSTITUTION.EMINENT_DOMAIN"
     },
     {
       "id": "fe9ee5e133df4adb95c342a3946c5f20",
@@ -42179,6 +42399,26 @@
       "uuid": "4cace9e4-9e7a-4de2-b3af-57700c50e023"
     },
     {
+      "id": "36a9c6fc4d2e4effac3eca13373f7e7c",
+      "keys": [
+        "constitutional-and-civil-rights-law/political-rights-law/election-administration/canvassing-and-certification"
+      ],
+      "label": "Canvassing and Certification",
+      "minted": "2026-11-28",
+      "uuid": "36a9c6fc-4d2e-4eff-ac3e-ca13373f7e7c"
+    },
+    {
+      "id": "f7f3c20b024a4d678602d60692929aff",
+      "keys": [
+        "constitutional-and-civil-rights-law/political-rights-law/election-administration/canvassing-and-certification/duties-and-limitations-of-canvassing-boards"
+      ],
+      "label": "DUTIES AND LIMITATIONS OF CANVASSING BOARDS",
+      "minted": "2026-11-28",
+      "uuid": "f7f3c20b-024a-4d67-8602-d60692929aff",
+      "corpusIssueId": "b758c7f8-993a-57b1-9d2a-73ca73c3eb33",
+      "pathNotation": "CONSTITUTIONAL_AND_CIVIL_RIGHTS_LAW.POLITICAL_RIGHTS_LAW.ELECTION_ADMINISTRATION.CANVASSING_AND_CERTIFICATION.DUTIES_AND_LIMITATIONS_OF_CANVASSING_BOARDS"
+    },
+    {
       "id": "34101e4e4e3e45ac9608d4bf4fabb524",
       "keys": [
         "constitutional-and-civil-rights-law/political-rights-law/election-administration/misconduct-and-dishonesty-by-election-officers"
@@ -42874,6 +43114,26 @@
       ],
       "minted": "2026-07-31",
       "label": "Regional Human Rights Systems"
+    },
+    {
+      "id": "3a74d5f00f5c42feba922225c62c2ba1",
+      "keys": [
+        "constitutional-and-civil-rights-law/regional-human-rights-systems/african-human-rights-system"
+      ],
+      "label": "African Human Rights System",
+      "minted": "2026-11-28",
+      "uuid": "3a74d5f0-0f5c-42fe-ba92-2225c62c2ba1"
+    },
+    {
+      "id": "10e3bf9c92474b13b98edad762f84f07",
+      "keys": [
+        "constitutional-and-civil-rights-law/regional-human-rights-systems/african-human-rights-system/african-charter-on-human-and-peoples-rights-1981"
+      ],
+      "label": "AFRICAN CHARTER ON HUMAN AND PEOPLES' RIGHTS (1981)",
+      "minted": "2026-11-28",
+      "uuid": "10e3bf9c-9247-4b13-b98e-dad762f84f07",
+      "corpusIssueId": "ef3fe6c9-efcc-5c76-859c-2edc884cb52e",
+      "pathNotation": "CONSTITUTIONAL_AND_CIVIL_RIGHTS_LAW.REGIONAL_HUMAN_RIGHTS_SYSTEMS.AFRICAN_HUMAN_RIGHTS_SYSTEM.AFRICAN_CHARTER_ON_HUMAN_AND_PEOPLES_RIGHTS_1981"
     },
     {
       "id": "301255d2260f464b970135a8a4e0d308",
@@ -54307,6 +54567,26 @@
       "pathNotation": "CONTRACT_LAW.DISCHARGE_OF_CONTRACTUAL_OBLIGATIONS.METHODS_OF_DISCHARGE.TENDER"
     },
     {
+      "id": "e075969d53a94dc49cb23aaad85f3f8d",
+      "keys": [
+        "contract-law/discharge-of-contractual-obligations/methods-of-discharge/tender-of-performance"
+      ],
+      "label": "Tender of Performance",
+      "minted": "2026-11-28",
+      "uuid": "e075969d-53a9-4dc4-9cb2-3aaad85f3f8d"
+    },
+    {
+      "id": "aba0b0bb639f45c58de5541533b1ce8f",
+      "keys": [
+        "contract-law/discharge-of-contractual-obligations/methods-of-discharge/tender-of-performance/effect-of-tender-in-discharging-obligations"
+      ],
+      "label": "EFFECT OF TENDER IN DISCHARGING OBLIGATIONS",
+      "minted": "2026-11-28",
+      "uuid": "aba0b0bb-639f-45c5-8de5-541533b1ce8f",
+      "corpusIssueId": "ce48a1db-fa26-5a20-b914-d03c5612f92b",
+      "pathNotation": "CONTRACT_LAW.DISCHARGE_OF_CONTRACTUAL_OBLIGATIONS.METHODS_OF_DISCHARGE.TENDER_OF_PERFORMANCE.EFFECT_OF_TENDER_IN_DISCHARGING_OBLIGATIONS"
+    },
+    {
       "id": "eff4e87d7ca0414b937f053a3269e3ac",
       "keys": [
         "contract-law/discharge-of-contractual-obligations/release-and-accord-and-satisfaction"
@@ -61914,6 +62194,26 @@
       "pathNotation": "CONTRACT_LAW.FORMATION_AND_ENFORCEABILITY.MISTAKE.MISTAKE_AS_TO_PRICE"
     },
     {
+      "id": "e8624186f86d4cdcaed264a07810579f",
+      "keys": [
+        "contract-law/formation-and-enforceability/mistake/mistake-in-inducement"
+      ],
+      "label": "Mistake in Inducement",
+      "minted": "2026-11-28",
+      "uuid": "e8624186-f86d-4cdc-aed2-64a07810579f"
+    },
+    {
+      "id": "4d83f3567ec84db4a23d405ae3af3d8a",
+      "keys": [
+        "contract-law/formation-and-enforceability/mistake/mistake-in-inducement/effect-on-contract-voidability"
+      ],
+      "label": "EFFECT ON CONTRACT VOIDABILITY",
+      "minted": "2026-11-28",
+      "uuid": "4d83f356-7ec8-4db4-a23d-405ae3af3d8a",
+      "corpusIssueId": "0ee09e9c-47dd-5768-adbf-cc7eaaecc2af",
+      "pathNotation": "CONTRACT_LAW.FORMATION_AND_ENFORCEABILITY.MISTAKE.MISTAKE_IN_INDUCEMENT.EFFECT_ON_CONTRACT_VOIDABILITY"
+    },
+    {
       "id": "b336e59ae19b4a798c7e2f6bbb1edd9f",
       "keys": [
         "contract-law/formation-and-enforceability/mistake/mistake-in-transmission"
@@ -64616,6 +64916,17 @@
       "label": "Void and Voidable Contracts",
       "minted": "2026-10-19",
       "uuid": "a4761f33-46a3-4853-b0ba-695cea31aa1c"
+    },
+    {
+      "id": "009d002f9840426caf1dac12e4ae9605",
+      "keys": [
+        "contract-law/formation-and-enforceability/void-and-voidable-contracts/ratification-and-avoidance-of-voidable-contracts"
+      ],
+      "label": "RATIFICATION AND AVOIDANCE OF VOIDABLE CONTRACTS",
+      "minted": "2026-11-28",
+      "uuid": "009d002f-9840-426c-af1d-ac12e4ae9605",
+      "corpusIssueId": "168578f5-ef19-5e55-8ae9-2fd31aa4c890",
+      "pathNotation": "CONTRACT_LAW.FORMATION_AND_ENFORCEABILITY.VOID_AND_VOIDABLE_CONTRACTS.RATIFICATION_AND_AVOIDANCE_OF_VOIDABLE_CONTRACTS"
     },
     {
       "id": "387c89ba47f846eabfedc7fa4231511a",
@@ -76302,6 +76613,35 @@
       "pathNotation": "CONTRACT_LAW.SETTLEMENTS_RELEASES_AND_COMPROMISES.VALIDITY_AND_ENFORCEABILITY_OF_COMPROMISES.COMPROMISES_OF_DOUBTFUL_RIGHTS"
     },
     {
+      "id": "8798acf1c62b4f10a134c68e0875045d",
+      "keys": [
+        "contract-law/special-applications-of-contract-law"
+      ],
+      "label": "Special Applications of Contract Law",
+      "minted": "2026-11-28",
+      "uuid": "8798acf1-c62b-4f10-a134-c68e0875045d"
+    },
+    {
+      "id": "7f1c61d3d9c049d3a75c50fc872f46a2",
+      "keys": [
+        "contract-law/special-applications-of-contract-law/government-contracts-and-sovereign-obligations"
+      ],
+      "label": "Government Contracts and Sovereign Obligations",
+      "minted": "2026-11-28",
+      "uuid": "7f1c61d3-d9c0-49d3-a75c-50fc872f46a2"
+    },
+    {
+      "id": "08a12104acfd4d858d5800e1bbb95473",
+      "keys": [
+        "contract-law/special-applications-of-contract-law/government-contracts-and-sovereign-obligations/enforceability-of-debts-owing-to-sovereignty"
+      ],
+      "label": "ENFORCEABILITY OF DEBTS OWING TO SOVEREIGNTY",
+      "minted": "2026-11-28",
+      "uuid": "08a12104-acfd-4d85-8d58-00e1bbb95473",
+      "corpusIssueId": "7f611ad4-404e-5776-af96-d3b551c10ad1",
+      "pathNotation": "CONTRACT_LAW.SPECIAL_APPLICATIONS_OF_CONTRACT_LAW.GOVERNMENT_CONTRACTS_AND_SOVEREIGN_OBLIGATIONS.ENFORCEABILITY_OF_DEBTS_OWING_TO_SOVEREIGNTY"
+    },
+    {
       "id": "d8923418b2a14651a5b4c4b5a5e68f62",
       "keys": [
         "contract-law/special-contracts"
@@ -76719,6 +77059,26 @@
       "uuid": "bae66fb2-7770-4c6e-b06e-a33717774d4d",
       "corpusIssueId": "d14365e9-6f18-5086-ab27-6ffc201426ac",
       "pathNotation": "CONTRACT_LAW.SPECIAL_TYPES_OF_CONTRACTS.LEASING_AND_LICENSING_AGREEMENTS.DISTINCTION_BETWEEN_LEASE_AND_LICENSE.SUBTENANT_RIGHTS_AND_OBLIGATIONS"
+    },
+    {
+      "id": "b70b007100a04dff9d67a2cc719b885e",
+      "keys": [
+        "contract-law/special-types-of-contracts/marriage-contracts"
+      ],
+      "label": "Marriage Contracts",
+      "minted": "2026-11-28",
+      "uuid": "b70b0071-00a0-4dff-9d67-a2cc719b885e"
+    },
+    {
+      "id": "1559ded93cb249ebaeb5bacb4f6975d5",
+      "keys": [
+        "contract-law/special-types-of-contracts/marriage-contracts/enforceability-of-promises-to-marry"
+      ],
+      "label": "ENFORCEABILITY OF PROMISES TO MARRY",
+      "minted": "2026-11-28",
+      "uuid": "1559ded9-3cb2-49eb-aeb5-bacb4f6975d5",
+      "corpusIssueId": "4977d132-589b-5892-8bad-cfc414caa45a",
+      "pathNotation": "CONTRACT_LAW.SPECIAL_TYPES_OF_CONTRACTS.MARRIAGE_CONTRACTS.ENFORCEABILITY_OF_PROMISES_TO_MARRY"
     },
     {
       "id": "a8c19621e42d4063a450c9ec41cb189d",
@@ -78097,6 +78457,26 @@
       "uuid": "1c55c9d2-d376-42ae-8df2-eb63e8a2dc63",
       "corpusIssueId": "51216452-dcbc-5b5e-94ba-cb5c43ccb1a4",
       "pathNotation": "CONTRACT_LAW.SURETYSHIP_AND_GUARANTY.RIGHTS_AND_OBLIGATIONS_OF_SURETIES.GENERAL_RULES"
+    },
+    {
+      "id": "3d11c59f1d074737b7752d1d6ce31513",
+      "keys": [
+        "contract-law/suretyship-and-guaranty/scope-of-surety-liability"
+      ],
+      "label": "Scope of Surety Liability",
+      "minted": "2026-11-28",
+      "uuid": "3d11c59f-1d07-4737-b775-2d1d6ce31513"
+    },
+    {
+      "id": "3a3fe7e0fc02488386818f7f2c8312b6",
+      "keys": [
+        "contract-law/suretyship-and-guaranty/scope-of-surety-liability/limitation-by-penalty-of-bond"
+      ],
+      "label": "LIMITATION BY PENALTY OF BOND",
+      "minted": "2026-11-28",
+      "uuid": "3a3fe7e0-fc02-4883-8681-8f7f2c8312b6",
+      "corpusIssueId": "391bfff5-bcd0-570e-8e8b-38124b838799",
+      "pathNotation": "CONTRACT_LAW.SURETYSHIP_AND_GUARANTY.SCOPE_OF_SURETY_LIABILITY.LIMITATION_BY_PENALTY_OF_BOND"
     },
     {
       "id": "c6d79d6dcc2d41538afb05370947fa4e",
@@ -79588,6 +79968,26 @@
       "uuid": "33701156-26ad-4271-b0c5-3c0fff6725c7",
       "corpusIssueId": "166adc00-0483-5e87-be77-f36dbfd47b77",
       "pathNotation": "CONTRACT_LAW.TYPES_OF_CONTRACTS.PROMISE_TO_MARRY.BREACH_OF_PROMISE.PRESUMPTION_OF_ACTUAL_MARRIAGE"
+    },
+    {
+      "id": "896f0dcf3b504cbd9dc247422b19265d",
+      "keys": [
+        "contract-law/types-of-contracts/real-property-contracts"
+      ],
+      "label": "Real Property Contracts",
+      "minted": "2026-11-28",
+      "uuid": "896f0dcf-3b50-4cbd-9dc2-47422b19265d"
+    },
+    {
+      "id": "126a6e9194cf457e8a7785d7e9e5c7af",
+      "keys": [
+        "contract-law/types-of-contracts/real-property-contracts/covenants-to-convey"
+      ],
+      "label": "COVENANTS TO CONVEY",
+      "minted": "2026-11-28",
+      "uuid": "126a6e91-94cf-457e-8a77-85d7e9e5c7af",
+      "corpusIssueId": "7d1c36ed-2803-5f75-969b-2fd4ea0fd810",
+      "pathNotation": "CONTRACT_LAW.TYPES_OF_CONTRACTS.REAL_PROPERTY_CONTRACTS.COVENANTS_TO_CONVEY"
     },
     {
       "id": "34ff7229591a4144aff6d8680cf6dbe2",
@@ -106451,6 +106851,26 @@
       "pathNotation": "CORPORATE_LAW.BUSINESS_ORGANIZATIONS_LAW.PARTNERSHIPS.ACCOUNTING_AND_SETTLEMENT.APPORTIONMENT_OF_LOSSES"
     },
     {
+      "id": "50fed208e9db4f76912cbf00b9cdfaa8",
+      "keys": [
+        "corporate-law/business-organizations-law/partnerships/assets-and-liabilities"
+      ],
+      "label": "Assets and Liabilities",
+      "minted": "2026-11-28",
+      "uuid": "50fed208-e9db-4f76-912c-bf00b9cdfaa8"
+    },
+    {
+      "id": "1e58156d8da145eb8947bc674d7bd52c",
+      "keys": [
+        "corporate-law/business-organizations-law/partnerships/assets-and-liabilities/application-of-partnership-assets-by-court"
+      ],
+      "label": "APPLICATION OF PARTNERSHIP ASSETS BY COURT",
+      "minted": "2026-11-28",
+      "uuid": "1e58156d-8da1-45eb-8947-bc674d7bd52c",
+      "corpusIssueId": "ad589aaa-59ed-5edf-9f76-e9a79a870c02",
+      "pathNotation": "CORPORATE_LAW.BUSINESS_ORGANIZATIONS_LAW.PARTNERSHIPS.ASSETS_AND_LIABILITIES.APPLICATION_OF_PARTNERSHIP_ASSETS_BY_COURT"
+    },
+    {
       "id": "c539c2b2a2194dc2ae6d16d6b4e1b5f1",
       "keys": [
         "corporate-law/business-organizations-law/partnerships/authoritative-treatises-and-commentaries-on-partnership-law"
@@ -108618,6 +109038,26 @@
       "pathNotation": "CORPORATE_LAW.BUSINESS_ORGANIZATIONS_LAW.PARTNERSHIPS.LIABILITY_OF_PARTNERS.LIABILITY_IN_SECRET_PARTNERSHIPS"
     },
     {
+      "id": "12c5f4c3b9d64ba586ad560e661015b1",
+      "keys": [
+        "corporate-law/business-organizations-law/partnerships/liability-of-partners/liability-to-third-persons"
+      ],
+      "label": "Liability to Third Persons",
+      "minted": "2026-11-28",
+      "uuid": "12c5f4c3-b9d6-4ba5-86ad-560e661015b1"
+    },
+    {
+      "id": "c079b8f2c5ae493c9329d3a2b6c63c3b",
+      "keys": [
+        "corporate-law/business-organizations-law/partnerships/liability-of-partners/liability-to-third-persons/unknown-partners"
+      ],
+      "label": "UNKNOWN PARTNERS",
+      "minted": "2026-11-28",
+      "uuid": "c079b8f2-c5ae-493c-9329-d3a2b6c63c3b",
+      "corpusIssueId": "6ab0b8b9-d021-5186-8b70-21c55e6d939a",
+      "pathNotation": "CORPORATE_LAW.BUSINESS_ORGANIZATIONS_LAW.PARTNERSHIPS.LIABILITY_OF_PARTNERS.LIABILITY_TO_THIRD_PERSONS.UNKNOWN_PARTNERS"
+    },
+    {
       "id": "1d18e7235d3d460d97d50855722c3ce9",
       "keys": [
         "corporate-law/business-organizations-law/partnerships/liability-of-partners/nominal-or-ostensible-partners"
@@ -110466,6 +110906,17 @@
       "uuid": "1fa7c084-bd33-48e6-8c1d-4c9b9d36426a"
     },
     {
+      "id": "7669f4d50d9248a68860b661e304da43",
+      "keys": [
+        "corporate-law/business-organizations-law/partnerships/partnership-authority-and-powers/particular-powers-of-partners-before-dissolution"
+      ],
+      "label": "PARTICULAR POWERS OF PARTNERS BEFORE DISSOLUTION",
+      "minted": "2026-11-28",
+      "uuid": "7669f4d5-0d92-48a6-8860-b661e304da43",
+      "corpusIssueId": "6bc9bc3d-ab3d-5138-8280-c61c45af5194",
+      "pathNotation": "CORPORATE_LAW.BUSINESS_ORGANIZATIONS_LAW.PARTNERSHIPS.PARTNERSHIP_AUTHORITY_AND_POWERS.PARTICULAR_POWERS_OF_PARTNERS_BEFORE_DISSOLUTION"
+    },
+    {
       "id": "5db9743828e84838bc2b9c65ed2ea075",
       "keys": [
         "corporate-law/business-organizations-law/partnerships/partnership-authority-and-powers/power-to-borrow-and-pay"
@@ -111175,6 +111626,17 @@
       "pathNotation": "CORPORATE_LAW.BUSINESS_ORGANIZATIONS_LAW.PARTNERSHIPS.PARTNERSHIP_PROPERTY.PARTNERSHIP_INTERESTS_IN_STOCK"
     },
     {
+      "id": "08ab52582c2e4897aeb3d8f1f6c60298",
+      "keys": [
+        "corporate-law/business-organizations-law/partnerships/partnership-property/possession-and-control-of-partnership-property"
+      ],
+      "label": "POSSESSION AND CONTROL OF PARTNERSHIP PROPERTY",
+      "minted": "2026-11-28",
+      "uuid": "08ab5258-2c2e-4897-aeb3-d8f1f6c60298",
+      "corpusIssueId": "57a39edf-7a80-5546-b63d-7118eeac965e",
+      "pathNotation": "CORPORATE_LAW.BUSINESS_ORGANIZATIONS_LAW.PARTNERSHIPS.PARTNERSHIP_PROPERTY.POSSESSION_AND_CONTROL_OF_PARTNERSHIP_PROPERTY"
+    },
+    {
       "id": "f9e8f02b153d48b282137846502a09d2",
       "keys": [
         "corporate-law/business-organizations-law/partnerships/partnership-property/use-and-improvement-of-partnership-property"
@@ -111677,6 +112139,35 @@
       "uuid": "b640a108-89c2-4779-b7f5-36a640bce683",
       "corpusIssueId": "2bb68d20-e313-5385-86d6-16c87a98efe4",
       "pathNotation": "CORPORATE_LAW.BUSINESS_ORGANIZATIONS_LAW.PARTNERSHIPS.UNDISCLOSED_PARTNERS.LIABILITY_AND_ENFORCEMENT.SUING_UNDISCLOSED_PARTNERS"
+    },
+    {
+      "id": "747fe0802ce24933a7055933ab5ddb06",
+      "keys": [
+        "corporate-law/business-organizations-law/pass-through-entities"
+      ],
+      "label": "Pass Through Entities",
+      "minted": "2026-11-28",
+      "uuid": "747fe080-2ce2-4933-a705-5933ab5ddb06"
+    },
+    {
+      "id": "d0ce791f994d4b2e9c172022e60ccc61",
+      "keys": [
+        "corporate-law/business-organizations-law/pass-through-entities/s-corporations"
+      ],
+      "label": "S Corporations",
+      "minted": "2026-11-28",
+      "uuid": "d0ce791f-994d-4b2e-9c17-2022e60ccc61"
+    },
+    {
+      "id": "97b22a807b624e3db134f38fa36d5e7b",
+      "keys": [
+        "corporate-law/business-organizations-law/pass-through-entities/s-corporations/eligibility-and-qualification-requirements"
+      ],
+      "label": "ELIGIBILITY AND QUALIFICATION REQUIREMENTS",
+      "minted": "2026-11-28",
+      "uuid": "97b22a80-7b62-4e3d-b134-f38fa36d5e7b",
+      "corpusIssueId": "fca47571-43fa-5875-81ab-40e7dddeedca",
+      "pathNotation": "CORPORATE_LAW.BUSINESS_ORGANIZATIONS_LAW.PASS_THROUGH_ENTITIES.S_CORPORATIONS.ELIGIBILITY_AND_QUALIFICATION_REQUIREMENTS"
     },
     {
       "id": "2498a54aa8e44b8c80ae235612482c60",
@@ -122781,6 +123272,26 @@
       "pathNotation": "CORPORATE_LAW.CORPORATE_GOVERNANCE_LAW.SHAREHOLDER_MEETINGS.ELECTIONS_OF_DIRECTORS_AND_OFFICERS"
     },
     {
+      "id": "edd70181e7e94d3980b6b972447deca8",
+      "keys": [
+        "corporate-law/corporate-governance-law/shareholder-meetings/formal-defects-and-irregularities"
+      ],
+      "label": "Formal Defects and Irregularities",
+      "minted": "2026-11-28",
+      "uuid": "edd70181-e7e9-4d39-80b6-b972447deca8"
+    },
+    {
+      "id": "9d2cc4f84cbc4282880ccff5c5ee84ff",
+      "keys": [
+        "corporate-law/corporate-governance-law/shareholder-meetings/formal-defects-and-irregularities/fatal-formal-errors"
+      ],
+      "label": "FATAL FORMAL ERRORS",
+      "minted": "2026-11-28",
+      "uuid": "9d2cc4f8-4cbc-4282-880c-cff5c5ee84ff",
+      "corpusIssueId": "8444a270-193e-5d84-80fc-1beebdb37761",
+      "pathNotation": "CORPORATE_LAW.CORPORATE_GOVERNANCE_LAW.SHAREHOLDER_MEETINGS.FORMAL_DEFECTS_AND_IRREGULARITIES.FATAL_FORMAL_ERRORS"
+    },
+    {
       "id": "8ea865ed964c47b5b79827553639e65a",
       "keys": [
         "corporate-law/corporate-governance-law/shareholder-meetings/judicial-power-to-compel-shareholder-meetings"
@@ -125706,6 +126217,17 @@
       "pathNotation": "CORPORATE_LAW.CORPORATE_GOVERNANCE_LAW.TRANSFER_AND_TRANSMISSION_OF_SHARES.SALES_OF_SHARES_BY_EXECUTORS"
     },
     {
+      "id": "02cac1ff069a44a291f7b1a0bb9774a1",
+      "keys": [
+        "corporate-law/corporate-governance-law/transfer-and-transmission-of-shares/seal-requirement"
+      ],
+      "label": "SEAL REQUIREMENT",
+      "minted": "2026-11-28",
+      "uuid": "02cac1ff-069a-44a2-91f7-b1a0bb9774a1",
+      "corpusIssueId": "16b1abd9-70c6-5969-b93f-4953218bc1f8",
+      "pathNotation": "CORPORATE_LAW.CORPORATE_GOVERNANCE_LAW.TRANSFER_AND_TRANSMISSION_OF_SHARES.SEAL_REQUIREMENT"
+    },
+    {
       "id": "b339c2d7d4f043a682e5da088aa10e19",
       "keys": [
         "corporate-law/corporate-governance-law/transfer-and-transmission-of-shares/transfer-to-the-corporation-itself"
@@ -126548,6 +127070,26 @@
       "uuid": "e58d12a1-6792-4831-86fa-22cfa327ae36",
       "corpusIssueId": "71cfa9c6-9ed1-5ee1-b24a-e4f39ab163b5",
       "pathNotation": "CORPORATE_LAW.CORPORATE_POWERS_AND_CAPACITY.DISPUTE_RESOLUTION.ARBITRATION.POWER_TO_SUBMIT_CONTROVERSIES_TO_ARBITRATION"
+    },
+    {
+      "id": "ad8971b77927433cafd3e010d5b82e72",
+      "keys": [
+        "corporate-law/corporate-powers-and-capacity/financing-authority"
+      ],
+      "label": "Financing Authority",
+      "minted": "2026-11-28",
+      "uuid": "ad8971b7-7927-433c-afd3-e010d5b82e72"
+    },
+    {
+      "id": "0ae6a909fee04855a4b77c19e4c59555",
+      "keys": [
+        "corporate-law/corporate-powers-and-capacity/financing-authority/power-to-borrow-money-or-declare-stock-dividend"
+      ],
+      "label": "POWER TO BORROW MONEY OR DECLARE STOCK DIVIDEND",
+      "minted": "2026-11-28",
+      "uuid": "0ae6a909-fee0-4855-a4b7-7c19e4c59555",
+      "corpusIssueId": "d559de12-f751-5506-9f0a-7fd0b5a0c183",
+      "pathNotation": "CORPORATE_LAW.CORPORATE_POWERS_AND_CAPACITY.FINANCING_AUTHORITY.POWER_TO_BORROW_MONEY_OR_DECLARE_STOCK_DIVIDEND"
     },
     {
       "id": "45f35a26a1e442dc8bf9a9c63f656bed",
@@ -128763,6 +129305,26 @@
       "pathNotation": "CORPORATE_LAW.FOREIGN_CORPORATIONS.JURISDICTION_AND_VENUE_OVER_FOREIGN_CORPORATIONS.ACTIONS_AGAINST_FOREIGN_CORPORATIONS_FOR_MIGRATION_OR_WITHDRAWAL_FROM_JURISDICTION"
     },
     {
+      "id": "c6a4ac187cd24cd980087f7256a00e01",
+      "keys": [
+        "corporate-law/foreign-corporations/jurisdiction-over-foreign-corporations"
+      ],
+      "label": "Jurisdiction Over Foreign Corporations",
+      "minted": "2026-11-28",
+      "uuid": "c6a4ac18-7cd2-4cd9-8008-7f7256a00e01"
+    },
+    {
+      "id": "b64f0c6313874af7890d2130a7ef8a82",
+      "keys": [
+        "corporate-law/foreign-corporations/jurisdiction-over-foreign-corporations/situs-of-contracts-for-jurisdictional-purposes"
+      ],
+      "label": "SITUS OF CONTRACTS FOR JURISDICTIONAL PURPOSES",
+      "minted": "2026-11-28",
+      "uuid": "b64f0c63-1387-4af7-890d-2130a7ef8a82",
+      "corpusIssueId": "20ef3fde-3f8a-579e-aca5-2988000b8a22",
+      "pathNotation": "CORPORATE_LAW.FOREIGN_CORPORATIONS.JURISDICTION_OVER_FOREIGN_CORPORATIONS.SITUS_OF_CONTRACTS_FOR_JURISDICTIONAL_PURPOSES"
+    },
+    {
       "id": "91fd54d2fb2e4c5a98aee90477a78d74",
       "keys": [
         "corporate-law/foreign-corporations/retaliatory-statutes"
@@ -129296,6 +129858,26 @@
       "uuid": "e00ce730-51da-4a0a-951f-7ef076798792",
       "corpusIssueId": "dfbc1e9d-3b3d-5385-8a6a-cf386f1f02d9",
       "pathNotation": "CORPORATE_LAW.FORMATION_AND_INCORPORATION.FRAUDULENT_OR_ILLEGAL_INCORPORATION"
+    },
+    {
+      "id": "dc83c7c2eee74abebec196bf1ee64e4d",
+      "keys": [
+        "corporate-law/formation-and-incorporation/incorporation-documents-and-procedures"
+      ],
+      "label": "Incorporation Documents and Procedures",
+      "minted": "2026-11-28",
+      "uuid": "dc83c7c2-eee7-4abe-bec1-96bf1ee64e4d"
+    },
+    {
+      "id": "a0872f79d1f044c0a721fd86ce4efa4c",
+      "keys": [
+        "corporate-law/formation-and-incorporation/incorporation-documents-and-procedures/acceptance-of-charter-or-certificate"
+      ],
+      "label": "ACCEPTANCE OF CHARTER OR CERTIFICATE",
+      "minted": "2026-11-28",
+      "uuid": "a0872f79-d1f0-44c0-a721-fd86ce4efa4c",
+      "corpusIssueId": "06ecced9-1148-5d18-a613-01a662b0b59f",
+      "pathNotation": "CORPORATE_LAW.FORMATION_AND_INCORPORATION.INCORPORATION_DOCUMENTS_AND_PROCEDURES.ACCEPTANCE_OF_CHARTER_OR_CERTIFICATE"
     },
     {
       "id": "31d447c91f524173b11e7b78505d67f9",
@@ -161478,6 +162060,26 @@
       "pathNotation": "CRIMINAL_LAW.SUBVERSIVE_AND_SEDITIOUS_OFFENSES.SEDITIOUS_CONSPIRACY"
     },
     {
+      "id": "8acd571c30eb41b1be982047dc82c824",
+      "keys": [
+        "criminal-law/sufficiency-and-allegations"
+      ],
+      "label": "Sufficiency and Allegations",
+      "minted": "2026-11-28",
+      "uuid": "8acd571c-30eb-41b1-be98-2047dc82c824"
+    },
+    {
+      "id": "8faa522f46224c6995cd5cfde248aa51",
+      "keys": [
+        "criminal-law/sufficiency-and-allegations/variance-between-indictment-and-recited-statute"
+      ],
+      "label": "VARIANCE BETWEEN INDICTMENT AND RECITED STATUTE",
+      "minted": "2026-11-28",
+      "uuid": "8faa522f-4622-4c69-95cd-5cfde248aa51",
+      "corpusIssueId": "2b02854a-e40e-5cbc-a05f-3f1283bd2fb5",
+      "pathNotation": "CRIMINAL_LAW.SUFFICIENCY_AND_ALLEGATIONS.VARIANCE_BETWEEN_INDICTMENT_AND_RECITED_STATUTE"
+    },
+    {
       "id": "f2abf6a45b4c40e7ab110454b34fd0c0",
       "keys": [
         "criminal-law/terrorism-related-offenses"
@@ -178259,6 +178861,17 @@
       "label": "Judicial Confessions",
       "minted": "2026-10-02",
       "uuid": "12c3bad0-3d6d-4d96-8d52-b72e89760bcd"
+    },
+    {
+      "id": "d3933ec4224640ca9d820566d6bd5b5c",
+      "keys": [
+        "evidence-law/admissions-and-confessions/judicial-confessions/effect-as-judgment"
+      ],
+      "label": "EFFECT AS JUDGMENT",
+      "minted": "2026-11-28",
+      "uuid": "d3933ec4-2246-40ca-9d82-0566d6bd5b5c",
+      "corpusIssueId": "f5486759-0fd9-5abb-8d43-5b131e80cc3b",
+      "pathNotation": "EVIDENCE_LAW.ADMISSIONS_AND_CONFESSIONS.JUDICIAL_CONFESSIONS.EFFECT_AS_JUDGMENT"
     },
     {
       "id": "92ee674c7b9043f38a1f763c2ae27ec3",
@@ -195343,6 +195956,26 @@
       "uuid": "c8514c58-e416-4a2b-ab8e-f85fe9c46fdc"
     },
     {
+      "id": "dcf74f09219a4d12b4e5f37e661edbb0",
+      "keys": [
+        "evidence-law/proof-of-facts/proof-of-interest"
+      ],
+      "label": "Proof of Interest",
+      "minted": "2026-11-28",
+      "uuid": "dcf74f09-219a-4d12-b4e5-f37e661edbb0"
+    },
+    {
+      "id": "2da5131050f94c6cbaafaa13d78e6240",
+      "keys": [
+        "evidence-law/proof-of-facts/proof-of-interest/mode-of-proving-interest"
+      ],
+      "label": "MODE OF PROVING INTEREST",
+      "minted": "2026-11-28",
+      "uuid": "2da51310-50f9-4c6c-baaf-aa13d78e6240",
+      "corpusIssueId": "5c280b2b-54b7-59ff-866c-97216ab59606",
+      "pathNotation": "EVIDENCE_LAW.PROOF_OF_FACTS.PROOF_OF_INTEREST.MODE_OF_PROVING_INTEREST"
+    },
+    {
       "id": "521c48173e1c4e4d81218e2bf7a53584",
       "keys": [
         "evidence-law/proof-of-facts/proof-of-marriage"
@@ -204621,6 +205254,26 @@
       "pathNotation": "EVIDENCE_LAW.WITNESSES.IMPEACHMENT_OF_WITNESSES.CHARACTER_EVIDENCE_FOR_IMPEACHMENT.WITNESS_MORAL_CHARACTER"
     },
     {
+      "id": "b0efdce067b4424f855f9f6dca3826aa",
+      "keys": [
+        "evidence-law/witnesses/impeachment-of-witnesses/character-evidence-for-truthfulness"
+      ],
+      "label": "Character Evidence for Truthfulness",
+      "minted": "2026-11-28",
+      "uuid": "b0efdce0-67b4-424f-855f-9f6dca3826aa"
+    },
+    {
+      "id": "933a7d4eabae4e46b454aff9702274fc",
+      "keys": [
+        "evidence-law/witnesses/impeachment-of-witnesses/character-evidence-for-truthfulness/bad-moral-character-as-impeachment"
+      ],
+      "label": "BAD MORAL CHARACTER AS IMPEACHMENT",
+      "minted": "2026-11-28",
+      "uuid": "933a7d4e-abae-4e46-b454-aff9702274fc",
+      "corpusIssueId": "c6462a65-47ef-5f1e-8025-8d0d253f3743",
+      "pathNotation": "EVIDENCE_LAW.WITNESSES.IMPEACHMENT_OF_WITNESSES.CHARACTER_EVIDENCE_FOR_TRUTHFULNESS.BAD_MORAL_CHARACTER_AS_IMPEACHMENT"
+    },
+    {
       "id": "edde736f4e974ecca70e7a9d9653cd27",
       "keys": [
         "evidence-law/witnesses/impeachment-of-witnesses/character-evidence-to-discredit-witness"
@@ -211532,6 +212185,26 @@
       "pathNotation": "FINANCE_AND_LENDING_LAW.COMMERCIAL_FINANCE_LAW.COMMERCIAL_GUARANTIES.FORMATION_AND_VALIDITY.CONCEALMENT_OF_MATERIAL_FACTS"
     },
     {
+      "id": "fd288a639b094d3e80361f6dfed978ba",
+      "keys": [
+        "finance-and-lending-law/commercial-finance-law/commercial-guaranties/indemnity-bonds"
+      ],
+      "label": "Indemnity Bonds",
+      "minted": "2026-11-28",
+      "uuid": "fd288a63-9b09-4d3e-8036-1f6dfed978ba"
+    },
+    {
+      "id": "837868e9f10a4d8ab673880644eef6a0",
+      "keys": [
+        "finance-and-lending-law/commercial-finance-law/commercial-guaranties/indemnity-bonds/general-indemnity-bonds"
+      ],
+      "label": "GENERAL INDEMNITY BONDS",
+      "minted": "2026-11-28",
+      "uuid": "837868e9-f10a-4d8a-b673-880644eef6a0",
+      "corpusIssueId": "b34f1f40-72c7-5603-867c-bb37c44541d0",
+      "pathNotation": "FINANCE_AND_LENDING_LAW.COMMERCIAL_FINANCE_LAW.COMMERCIAL_GUARANTIES.INDEMNITY_BONDS.GENERAL_INDEMNITY_BONDS"
+    },
+    {
       "id": "797d9b088fd449799f80e80152fecfd4",
       "keys": [
         "finance-and-lending-law/commercial-finance-law/commercial-guaranties/indorsement-as-guaranty"
@@ -218388,6 +219061,35 @@
       "uuid": "7bef68e1-3b4f-4b11-be83-8f1295f802ea",
       "corpusIssueId": "2aaaf58e-0ee0-5c05-9bef-560454623d18",
       "pathNotation": "FINANCE_AND_LENDING_LAW.COMMERCIAL_FINANCE_LAW.JUDICIAL_BONDS.REPLEVIN_BONDS.BREACH_OF_REPLEVIN_BOND"
+    },
+    {
+      "id": "166d71793b184409920155f3f61a8700",
+      "keys": [
+        "finance-and-lending-law/commercial-finance-law/judicial-decisions-and-case-law-on-liens"
+      ],
+      "label": "Judicial Decisions and Case Law on Liens",
+      "minted": "2026-11-28",
+      "uuid": "166d7179-3b18-4409-9201-55f3f61a8700"
+    },
+    {
+      "id": "041f17a4a52f4709bc772c504bbd2332",
+      "keys": [
+        "finance-and-lending-law/commercial-finance-law/judicial-decisions-and-case-law-on-liens/statutory-and-common-law-liens"
+      ],
+      "label": "Statutory and Common Law Liens",
+      "minted": "2026-11-28",
+      "uuid": "041f17a4-a52f-4709-bc77-2c504bbd2332"
+    },
+    {
+      "id": "11f2c8fcef3644ae8e3058360795d996",
+      "keys": [
+        "finance-and-lending-law/commercial-finance-law/judicial-decisions-and-case-law-on-liens/statutory-and-common-law-liens/case-specific-lien-disputes"
+      ],
+      "label": "CASE-SPECIFIC LIEN DISPUTES",
+      "minted": "2026-11-28",
+      "uuid": "11f2c8fc-ef36-44ae-8e30-58360795d996",
+      "corpusIssueId": "dcbfeead-613c-505d-9d63-1a2d34384075",
+      "pathNotation": "FINANCE_AND_LENDING_LAW.COMMERCIAL_FINANCE_LAW.JUDICIAL_DECISIONS_AND_CASE_LAW_ON_LIENS.STATUTORY_AND_COMMON_LAW_LIENS.CASE_SPECIFIC_LIEN_DISPUTES"
     },
     {
       "id": "5b104b0ffd704d479facae0c095b0538",
@@ -248402,6 +249104,35 @@
       "pathNotation": "INSURANCE_LAW.MARINE_INSURANCE.TIME_POLICY.TRADING_VOYAGE.NATURE_OF_CONTRACT"
     },
     {
+      "id": "9a9402cc9b1b4713b7d763c5c37a3453",
+      "keys": [
+        "insurance-law/marine-insurance/types-of-loss"
+      ],
+      "label": "Types of Loss",
+      "minted": "2026-11-28",
+      "uuid": "9a9402cc-9b1b-4713-b7d7-63c5c37a3453"
+    },
+    {
+      "id": "5c550c3db32a4b43a1c580a6124624be",
+      "keys": [
+        "insurance-law/marine-insurance/types-of-loss/constructive-total-loss"
+      ],
+      "label": "Constructive Total Loss",
+      "minted": "2026-11-28",
+      "uuid": "5c550c3d-b32a-4b43-a1c5-80a6124624be"
+    },
+    {
+      "id": "700f4dc9a7c74511b12e5abf22baca97",
+      "keys": [
+        "insurance-law/marine-insurance/types-of-loss/constructive-total-loss/abandonment-of-ship-and-freight"
+      ],
+      "label": "ABANDONMENT OF SHIP AND FREIGHT",
+      "minted": "2026-11-28",
+      "uuid": "700f4dc9-a7c7-4511-b12e-5abf22baca97",
+      "corpusIssueId": "3b08da0c-6e55-59e0-81d0-baccbeedffe0",
+      "pathNotation": "INSURANCE_LAW.MARINE_INSURANCE.TYPES_OF_LOSS.CONSTRUCTIVE_TOTAL_LOSS.ABANDONMENT_OF_SHIP_AND_FREIGHT"
+    },
+    {
       "id": "e4c0783ffa844389b23d98eaccfb0735",
       "keys": [
         "insurance-law/marine-insurance/underwriting-and-risk-assessment"
@@ -257929,6 +258660,26 @@
       "pathNotation": "INTERNATIONAL_AND_COMPARATIVE_LAW.DOCTRINAL_FRAMEWORKS_AND_GENERAL_PRINCIPLES"
     },
     {
+      "id": "ea4c4aa5f0a4429f825748b077ecdc37",
+      "keys": [
+        "international-and-comparative-law/doctrinal-theories-and-schools"
+      ],
+      "label": "Doctrinal Theories and Schools",
+      "minted": "2026-11-28",
+      "uuid": "ea4c4aa5-f0a4-429f-8257-48b077ecdc37"
+    },
+    {
+      "id": "6f85f2156f4d46d5871ce5e8c6ef4804",
+      "keys": [
+        "international-and-comparative-law/doctrinal-theories-and-schools/zitelmann-s-doctrine"
+      ],
+      "label": "ZITELMANN'S DOCTRINE",
+      "minted": "2026-11-28",
+      "uuid": "6f85f215-6f4d-46d5-871c-e5e8c6ef4804",
+      "corpusIssueId": "2caa3b54-9386-5bcf-b339-091c14f7b1c8",
+      "pathNotation": "INTERNATIONAL_AND_COMPARATIVE_LAW.DOCTRINAL_THEORIES_AND_SCHOOLS.ZITELMANN_S_DOCTRINE"
+    },
+    {
       "id": "d551984605444b86ae374d65db2e1b50",
       "uuid": "d5519846-0544-4b86-ae37-4d65db2e1b50",
       "keys": [
@@ -265083,6 +265834,44 @@
       "pathNotation": "INTERNATIONAL_AND_COMPARATIVE_LAW.THEORIES_AND_DOCTRINES.HISTORICAL_AND_JURIST_PERSPECTIVES"
     },
     {
+      "id": "f3d8c6766490442cbdcbb671e0373cc3",
+      "keys": [
+        "international-and-comparative-law/tort-and-injury-conflicts"
+      ],
+      "label": "Tort and Injury Conflicts",
+      "minted": "2026-11-28",
+      "uuid": "f3d8c676-6490-442c-bdcb-b671e0373cc3"
+    },
+    {
+      "id": "bb87b792123342ef9711dbb6eacc15fb",
+      "keys": [
+        "international-and-comparative-law/tort-and-injury-conflicts/workers-compensation"
+      ],
+      "label": "Workers Compensation",
+      "minted": "2026-11-28",
+      "uuid": "bb87b792-1233-42ef-9711-dbb6eacc15fb"
+    },
+    {
+      "id": "8afd7f87651b4caaa815ca7d53123571",
+      "keys": [
+        "international-and-comparative-law/tort-and-injury-conflicts/workers-compensation/extraterritorial-application-of-compensation-acts"
+      ],
+      "label": "Extraterritorial Application of Compensation Acts",
+      "minted": "2026-11-28",
+      "uuid": "8afd7f87-651b-4caa-a815-ca7d53123571"
+    },
+    {
+      "id": "710ba8e7e14a4d44b331123ab5ee8fd3",
+      "keys": [
+        "international-and-comparative-law/tort-and-injury-conflicts/workers-compensation/extraterritorial-application-of-compensation-acts/injury-state-recovery-despite-foreign-employment-contract"
+      ],
+      "label": "INJURY-STATE RECOVERY DESPITE FOREIGN EMPLOYMENT CONTRACT",
+      "minted": "2026-11-28",
+      "uuid": "710ba8e7-e14a-4d44-b331-123ab5ee8fd3",
+      "corpusIssueId": "9516488b-246a-51b6-9a22-97b10c7242a0",
+      "pathNotation": "INTERNATIONAL_AND_COMPARATIVE_LAW.TORT_AND_INJURY_CONFLICTS.WORKERS_COMPENSATION.EXTRATERRITORIAL_APPLICATION_OF_COMPENSATION_ACTS.INJURY_STATE_RECOVERY_DESPITE_FOREIGN_EMPLOYMENT_CONTRACT"
+    },
+    {
       "id": "516b848f5e23422892c7827b58f2951a",
       "keys": [
         "international-and-comparative-law/tort-claims"
@@ -266224,6 +267013,15 @@
       "pathNotation": "IP_LAW.COPYRIGHT_LAW.COPYRIGHT_VALIDITY.PRESUMPTIONS_AND_EVIDENCE_OF_VALIDITY"
     },
     {
+      "id": "5cfcf5ec885f4967933be6c8561378e0",
+      "keys": [
+        "ip-law/copyright-law/copyrightability"
+      ],
+      "label": "Copyrightability",
+      "minted": "2026-11-28",
+      "uuid": "5cfcf5ec-885f-4967-933b-e6c8561378e0"
+    },
+    {
       "id": "3a20f01161e24415983075fd560e675c",
       "uuid": "3a20f011-61e2-4415-9830-75fd560e675c",
       "keys": [
@@ -266271,6 +267069,17 @@
       "uuid": "485dac7d-38db-4e11-97ef-55455d298bc2",
       "corpusIssueId": "c0174779-3942-5322-a928-9a51fa1e9ca3",
       "pathNotation": "IP_LAW.COPYRIGHT_LAW.COPYRIGHTABILITY_LIMITATIONS.IDEA_EXPRESSION_DICHOTOMY_AND_ABSTRACTION_TEST.CASE_NICHOLS_V_UNIVERSAL_PICTURES_CORP"
+    },
+    {
+      "id": "ebe94c02337c4fe9b64be58bdf5eab56",
+      "keys": [
+        "ip-law/copyright-law/copyrightability/subject-matter-eligibility"
+      ],
+      "label": "SUBJECT MATTER ELIGIBILITY",
+      "minted": "2026-11-28",
+      "uuid": "ebe94c02-337c-4fe9-b64b-e58bdf5eab56",
+      "corpusIssueId": "840bd952-5a73-5367-82ec-891272c307c0",
+      "pathNotation": "IP_LAW.COPYRIGHT_LAW.COPYRIGHTABILITY.SUBJECT_MATTER_ELIGIBILITY"
     },
     {
       "id": "413347af881d422c823ab2bbf6e37296",
@@ -277600,6 +278409,17 @@
       "uuid": "b1de1a5f-0fcc-4585-8915-1bb824055c0f",
       "corpusIssueId": "19fbd7a3-1932-5a07-9381-066525c19d76",
       "pathNotation": "JURISPRUDENCE_AND_LEGAL_METHOD.CASE_CITATIONS_AND_REFERENCES.STATE_COURT_REPORTS.MAINE_SUPREME_JUDICIAL_COURT"
+    },
+    {
+      "id": "72b7173c2c954fe6aa2126c19783ba6d",
+      "keys": [
+        "jurisprudence-and-legal-method/case-citations-and-references/state-court-reports/north-carolina-supreme-court"
+      ],
+      "label": "NORTH CAROLINA SUPREME COURT",
+      "minted": "2026-11-28",
+      "uuid": "72b7173c-2c95-4fe6-aa21-26c19783ba6d",
+      "corpusIssueId": "fb51a50c-7471-54f9-ab29-7b5d6632848b",
+      "pathNotation": "JURISPRUDENCE_AND_LEGAL_METHOD.CASE_CITATIONS_AND_REFERENCES.STATE_COURT_REPORTS.NORTH_CAROLINA_SUPREME_COURT"
     },
     {
       "id": "c971def9e448422c89e0f550cc602a90",
@@ -296013,6 +296833,26 @@
       "pathNotation": "LAW_OF_OBLIGATIONS.AUTHORITY_OF_AGENT.FORM_AND_VALIDITY_OF_AGENT_S_CONTRACTS"
     },
     {
+      "id": "8dec56827b6f4f6f8ec3f9b081e3f251",
+      "keys": [
+        "law-of-obligations/authority-of-agent/formal-requirements-for-authority"
+      ],
+      "label": "Formal Requirements for Authority",
+      "minted": "2026-11-28",
+      "uuid": "8dec5682-7b6f-4f6f-8ec3-f9b081e3f251"
+    },
+    {
+      "id": "d49b04064fd447ef8cffcbb668399531",
+      "keys": [
+        "law-of-obligations/authority-of-agent/formal-requirements-for-authority/authority-to-execute-sealed-instruments"
+      ],
+      "label": "AUTHORITY TO EXECUTE SEALED INSTRUMENTS",
+      "minted": "2026-11-28",
+      "uuid": "d49b0406-4fd4-47ef-8cff-cbb668399531",
+      "corpusIssueId": "7eaf2b1d-3fb3-5364-967a-4a90cda31c70",
+      "pathNotation": "LAW_OF_OBLIGATIONS.AUTHORITY_OF_AGENT.FORMAL_REQUIREMENTS_FOR_AUTHORITY.AUTHORITY_TO_EXECUTE_SEALED_INSTRUMENTS"
+    },
+    {
       "id": "b9e04ea896294c028b60a8d82d130f75",
       "keys": [
         "law-of-obligations/authority-of-agent/general-agents-authority"
@@ -299224,6 +300064,26 @@
       "minted": "2026-10-17",
       "uuid": "814efd2f-cba0-4f7e-b8e6-71b2186c75ca",
       "pathNotation": "LAW_OF_OBLIGATIONS.DUTIES_AND_LIABILITIES.DUTIES_AND_LIABILITIES_OF_AGENT_TO_THIRD_PERSONS.LIABILITY_FOR_SUB_AGENTS"
+    },
+    {
+      "id": "bef081c57a8141f28f126bee80b22d17",
+      "keys": [
+        "law-of-obligations/duties-and-liabilities/duties-and-liabilities-of-principal-to-third-parties"
+      ],
+      "label": "Duties and Liabilities of Principal to Third Parties",
+      "minted": "2026-11-28",
+      "uuid": "bef081c5-7a81-41f2-8f12-6bee80b22d17"
+    },
+    {
+      "id": "19cb73c603a6431a8fa0200f8743e4ef",
+      "keys": [
+        "law-of-obligations/duties-and-liabilities/duties-and-liabilities-of-principal-to-third-parties/distinction-of-cases"
+      ],
+      "label": "DISTINCTION OF CASES",
+      "minted": "2026-11-28",
+      "uuid": "19cb73c6-03a6-431a-8fa0-200f8743e4ef",
+      "corpusIssueId": "6985c61d-62fa-5188-8bc6-0ad09f624af4",
+      "pathNotation": "LAW_OF_OBLIGATIONS.DUTIES_AND_LIABILITIES.DUTIES_AND_LIABILITIES_OF_PRINCIPAL_TO_THIRD_PARTIES.DISTINCTION_OF_CASES"
     },
     {
       "id": "0dcdc98d9a3848a8ad21f6d3e40f9f10",
@@ -303817,6 +304677,17 @@
       "uuid": "d4aa27d2-ce87-4e1e-b76b-df685c51289d",
       "corpusIssueId": "ee61b980-565e-51ae-b7a8-ed3b97602b4d",
       "pathNotation": "LAW_OF_OBLIGATIONS.PRINCIPAL_S_LIABILITY_TO_THIRD_PARTIES.ACTS_EXPRESSLY_DIRECTED_BY_PRINCIPAL"
+    },
+    {
+      "id": "1190a8eda26b41f5af646815f904c5b8",
+      "keys": [
+        "law-of-obligations/principal-s-liability-to-third-parties/agent-s-statements-as-incident-to-authorized-act"
+      ],
+      "label": "AGENT'S STATEMENTS AS INCIDENT TO AUTHORIZED ACT",
+      "minted": "2026-11-28",
+      "uuid": "1190a8ed-a26b-41f5-af64-6815f904c5b8",
+      "corpusIssueId": "7815e3a4-7196-5367-8f95-a8f1fdb16563",
+      "pathNotation": "LAW_OF_OBLIGATIONS.PRINCIPAL_S_LIABILITY_TO_THIRD_PARTIES.AGENT_S_STATEMENTS_AS_INCIDENT_TO_AUTHORIZED_ACT"
     },
     {
       "id": "a55b24b9bf15438d97a50c33621eec86",
@@ -312067,6 +312938,17 @@
       "label": "Fraudulent Inducement",
       "minted": "2026-11-18",
       "uuid": "5413a8b3-4da3-4ffd-9f2b-67a72671090c"
+    },
+    {
+      "id": "d2f6d7f0b27e4bd0ba584fed61af9f5d",
+      "keys": [
+        "law-of-wrongdoing/fraud-and-economic-torts-law/fraudulent-inducement/fraud-inducing-marriage"
+      ],
+      "label": "FRAUD INDUCING MARRIAGE",
+      "minted": "2026-11-28",
+      "uuid": "d2f6d7f0-b27e-4bd0-ba58-4fed61af9f5d",
+      "corpusIssueId": "64089666-2c97-5b49-b076-a0ec943d27f5",
+      "pathNotation": "LAW_OF_WRONGDOING.FRAUD_AND_ECONOMIC_TORTS_LAW.FRAUDULENT_INDUCEMENT.FRAUD_INDUCING_MARRIAGE"
     },
     {
       "id": "ef24a0c90d3c437b9c17591338967653",
@@ -320986,6 +321868,26 @@
       "pathNotation": "LAW_OF_WRONGDOING.NEGLIGENCE_AND_MALPRACTICE_LAW.DUTY_OF_CARE.SPECIAL_RELATIONSHIPS_AND_SETTINGS.MEDICAL_AND_HEALTHCARE_CONTEXTS.MISHANDLING_OF_BODILY_PARTS_OR_TISSUE.EXHIBITION_OF_AMPUTATED_OR_REMOVED_BODY_PARTS"
     },
     {
+      "id": "b8d1d80823474ff784e2c7a7d357e818",
+      "keys": [
+        "law-of-wrongdoing/negligence-and-malpractice-law/duty-of-care/special-relationships-and-settings/telegraph-companies"
+      ],
+      "label": "Telegraph Companies",
+      "minted": "2026-11-28",
+      "uuid": "b8d1d808-2347-4ff7-84e2-c7a7d357e818"
+    },
+    {
+      "id": "3086c7ce5b3c47e9be3aee7eff10a518",
+      "keys": [
+        "law-of-wrongdoing/negligence-and-malpractice-law/duty-of-care/special-relationships-and-settings/telegraph-companies/failure-to-deliver-telegraphic-message"
+      ],
+      "label": "FAILURE TO DELIVER TELEGRAPHIC MESSAGE",
+      "minted": "2026-11-28",
+      "uuid": "3086c7ce-5b3c-47e9-be3a-ee7eff10a518",
+      "corpusIssueId": "68e46b47-b284-535a-ac5b-da226828425f",
+      "pathNotation": "LAW_OF_WRONGDOING.NEGLIGENCE_AND_MALPRACTICE_LAW.DUTY_OF_CARE.SPECIAL_RELATIONSHIPS_AND_SETTINGS.TELEGRAPH_COMPANIES.FAILURE_TO_DELIVER_TELEGRAPHIC_MESSAGE"
+    },
+    {
       "id": "41944ca12a9a4bfa9bb27acb6ae46703",
       "keys": [
         "law-of-wrongdoing/negligence-and-malpractice-law/duty-of-care/special-relationships-and-status"
@@ -329326,6 +330228,17 @@
       "label": "Vessels and Ships",
       "minted": "2026-10-02",
       "uuid": "8e3d45e5-cd1f-4634-94cf-8d1f2a68319a"
+    },
+    {
+      "id": "1148c16292db4ad5b0d30b1aa0188e10",
+      "keys": [
+        "law-of-wrongdoing/personal-property-law/chattels/vessels-and-ships/peculiar-chattel-characterization"
+      ],
+      "label": "PECULIAR CHATTEL CHARACTERIZATION",
+      "minted": "2026-11-28",
+      "uuid": "1148c162-92db-4ad5-b0d3-0b1aa0188e10",
+      "corpusIssueId": "a1b1cde6-7abf-5aa3-bb95-58af828affa3",
+      "pathNotation": "LAW_OF_WRONGDOING.PERSONAL_PROPERTY_LAW.CHATTELS.VESSELS_AND_SHIPS.PECULIAR_CHATTEL_CHARACTERIZATION"
     },
     {
       "id": "5a579188b28d4907951004afd816b55a",
@@ -342667,6 +343580,35 @@
       "pathNotation": "LEGAL_PROFESSION_AND_ACCESS_TO_JUSTICE.PROFESSIONAL_CONDUCT_AND_ETHICS.CHAMPERTY_AND_MAINTENANCE.PURCHASE_OF_LAWSUIT_BY_ATTORNEY"
     },
     {
+      "id": "b72bea5f42064a8d8d81613413d89382",
+      "keys": [
+        "legal-profession-and-access-to-justice/professional-conduct-and-ethics/fees-and-compensation"
+      ],
+      "label": "Fees and Compensation",
+      "minted": "2026-11-28",
+      "uuid": "b72bea5f-4206-4a8d-8d81-613413d89382"
+    },
+    {
+      "id": "ccb6c6e3ede446e8b0fc28c950f5ea39",
+      "keys": [
+        "legal-profession-and-access-to-justice/professional-conduct-and-ethics/fees-and-compensation/unlawful-or-excessive-fees"
+      ],
+      "label": "Unlawful or Excessive Fees",
+      "minted": "2026-11-28",
+      "uuid": "ccb6c6e3-ede4-46e8-b0fc-28c950f5ea39"
+    },
+    {
+      "id": "8aef651e550b4ad19f86a78bd516b258",
+      "keys": [
+        "legal-profession-and-access-to-justice/professional-conduct-and-ethics/fees-and-compensation/unlawful-or-excessive-fees/recovery-of-penalties-for-taking-unlawful-fees"
+      ],
+      "label": "RECOVERY OF PENALTIES FOR TAKING UNLAWFUL FEES",
+      "minted": "2026-11-28",
+      "uuid": "8aef651e-550b-4ad1-9f86-a78bd516b258",
+      "corpusIssueId": "3f63fa67-86a9-56c3-b034-c49b127b4e9d",
+      "pathNotation": "LEGAL_PROFESSION_AND_ACCESS_TO_JUSTICE.PROFESSIONAL_CONDUCT_AND_ETHICS.FEES_AND_COMPENSATION.UNLAWFUL_OR_EXCESSIVE_FEES.RECOVERY_OF_PENALTIES_FOR_TAKING_UNLAWFUL_FEES"
+    },
+    {
       "id": "10823576a8ad4313ba5fff8f00846d10",
       "keys": [
         "legal-profession-and-access-to-justice/professional-responsibility-and-ethics"
@@ -348742,6 +349684,26 @@
       "pathNotation": "MUNICIPAL_LAW.MUNICIPAL_ORDINANCES.ORDAINING_OR_ENACTING_CLAUSES_IN_MUNICIPAL_ORDINANCES"
     },
     {
+      "id": "e15645e0d20e47a0894c8353d76902db",
+      "keys": [
+        "municipal-law/municipal-ordinances/ordinance-classification-by-subject-matter"
+      ],
+      "label": "Ordinance Classification by Subject Matter",
+      "minted": "2026-11-28",
+      "uuid": "e15645e0-d20e-47a0-894c-8353d76902db"
+    },
+    {
+      "id": "c2abcbc198ed4093ad6ac4d8c22f12a8",
+      "keys": [
+        "municipal-law/municipal-ordinances/ordinance-classification-by-subject-matter/discrimination-as-to-non-residents"
+      ],
+      "label": "DISCRIMINATION AS TO NON-RESIDENTS",
+      "minted": "2026-11-28",
+      "uuid": "c2abcbc1-98ed-4093-ad6a-c4d8c22f12a8",
+      "corpusIssueId": "6f59fbf2-980b-54c3-b0a3-002452d90ee4",
+      "pathNotation": "MUNICIPAL_LAW.MUNICIPAL_ORDINANCES.ORDINANCE_CLASSIFICATION_BY_SUBJECT_MATTER.DISCRIMINATION_AS_TO_NON_RESIDENTS"
+    },
+    {
       "id": "9dbb342e52804a78868d6a0a4daa531e",
       "keys": [
         "municipal-law/municipal-ordinances/ordinances-as-contracts"
@@ -349922,6 +350884,35 @@
       "uuid": "ca483559-9e99-4d95-9e61-e13e3add575f",
       "corpusIssueId": "94e7f177-f4f4-57ee-9d53-ead2396056cb",
       "pathNotation": "MUNICIPAL_LAW.STATE_CONTROL_OF_MUNICIPAL_TAX_PROCEEDS"
+    },
+    {
+      "id": "e720b7fa4f65451dba0d55007fa7789b",
+      "keys": [
+        "municipal-law/state-officers-and-officials"
+      ],
+      "label": "State Officers and Officials",
+      "minted": "2026-11-28",
+      "uuid": "e720b7fa-4f65-451d-ba0d-55007fa7789b"
+    },
+    {
+      "id": "dec789673d134b5b95dcf11ada473f5f",
+      "keys": [
+        "municipal-law/state-officers-and-officials/attorney-general"
+      ],
+      "label": "Attorney General",
+      "minted": "2026-11-28",
+      "uuid": "dec78967-3d13-4b5b-95dc-f11ada473f5f"
+    },
+    {
+      "id": "d77a447158c246328f197c7a947d8e08",
+      "keys": [
+        "municipal-law/state-officers-and-officials/attorney-general/historical-differences-in-the-role"
+      ],
+      "label": "HISTORICAL DIFFERENCES IN THE ROLE",
+      "minted": "2026-11-28",
+      "uuid": "d77a4471-58c2-4632-8f19-7c7a947d8e08",
+      "corpusIssueId": "ee7a24c1-082b-5501-92c7-a95e8b0b1a8d",
+      "pathNotation": "MUNICIPAL_LAW.STATE_OFFICERS_AND_OFFICIALS.ATTORNEY_GENERAL.HISTORICAL_DIFFERENCES_IN_THE_ROLE"
     },
     {
       "id": "e147f0f235ac47fa8a02703d68b23f8f",
@@ -356857,6 +357848,17 @@
       "uuid": "9792d701-c3c1-42e5-9aca-caa9bf0e0368"
     },
     {
+      "id": "79f9d659113f4c2fb311b07617ecc807",
+      "keys": [
+        "personal-and-family-law/marriage-law/divorce-and-dissolution/grounds-for-divorce/desertion/definition-of-desertion"
+      ],
+      "label": "DEFINITION OF DESERTION",
+      "minted": "2026-11-28",
+      "uuid": "79f9d659-113f-4c2f-b311-b07617ecc807",
+      "corpusIssueId": "c03c823d-a1a0-553e-9963-ffcdc4ed2149",
+      "pathNotation": "PERSONAL_AND_FAMILY_LAW.MARRIAGE_LAW.DIVORCE_AND_DISSOLUTION.GROUNDS_FOR_DIVORCE.DESERTION.DEFINITION_OF_DESERTION"
+    },
+    {
       "id": "66f3f11fad124f629a131a725c157c03",
       "keys": [
         "personal-and-family-law/marriage-law/divorce-and-dissolution/grounds-for-divorce/desertion/divorce-granted-to-husband"
@@ -356959,6 +357961,35 @@
       "uuid": "7f9df219-d636-4b64-960e-6f1c9e014019",
       "corpusIssueId": "700772fa-8e22-5989-b6f6-34900beb1cae",
       "pathNotation": "PERSONAL_AND_FAMILY_LAW.MARRIAGE_LAW.DIVORCE_AND_DISSOLUTION.PROCEDURE_AND_DECREE.DELAY_BEFORE_FINAL_DECREE"
+    },
+    {
+      "id": "c3f7a2d807134e57a663427780b98b9d",
+      "keys": [
+        "personal-and-family-law/marriage-law/divorce-and-dissolution/procedure-and-pleading"
+      ],
+      "label": "Procedure and Pleading",
+      "minted": "2026-11-28",
+      "uuid": "c3f7a2d8-0713-4e57-a663-427780b98b9d"
+    },
+    {
+      "id": "ac684bc240c04dfba5775badd575f0a5",
+      "keys": [
+        "personal-and-family-law/marriage-law/divorce-and-dissolution/procedure-and-pleading/dismissal-of-libel"
+      ],
+      "label": "Dismissal of Libel",
+      "minted": "2026-11-28",
+      "uuid": "ac684bc2-40c0-4dfb-a577-5badd575f0a5"
+    },
+    {
+      "id": "163b5e44b8594e3eb6370d1b1212f9b2",
+      "keys": [
+        "personal-and-family-law/marriage-law/divorce-and-dissolution/procedure-and-pleading/dismissal-of-libel/effect-of-dismissal"
+      ],
+      "label": "EFFECT OF DISMISSAL",
+      "minted": "2026-11-28",
+      "uuid": "163b5e44-b859-4e3e-b637-0d1b1212f9b2",
+      "corpusIssueId": "e1466890-4b64-5efb-b230-9640fda9852a",
+      "pathNotation": "PERSONAL_AND_FAMILY_LAW.MARRIAGE_LAW.DIVORCE_AND_DISSOLUTION.PROCEDURE_AND_PLEADING.DISMISSAL_OF_LIBEL.EFFECT_OF_DISMISSAL"
     },
     {
       "id": "fde99fa2912c4a78b6adf155418555ec",
@@ -362646,6 +363677,26 @@
       "pathNotation": "PERSONAL_AND_FAMILY_LAW.MARRIAGE_LAW.MARRIAGE_FORMATION_AND_VALIDITY.IMPEDIMENTS_TO_MARRIAGE.PRIOR_MARRIAGE_AND_BIGAMY.PRESUMPTION_OF_DEATH_AND_SEVEN_YEAR_ABSENCE"
     },
     {
+      "id": "1127602cbe494910987fd02e9e3be7c3",
+      "keys": [
+        "personal-and-family-law/marriage-law/marriage-of-minors"
+      ],
+      "label": "Marriage of Minors",
+      "minted": "2026-11-28",
+      "uuid": "1127602c-be49-4910-987f-d02e9e3be7c3"
+    },
+    {
+      "id": "613e0ff3fd4240e5a5075200944e7f96",
+      "keys": [
+        "personal-and-family-law/marriage-law/marriage-of-minors/parental-consent-to-marriage"
+      ],
+      "label": "PARENTAL CONSENT TO MARRIAGE",
+      "minted": "2026-11-28",
+      "uuid": "613e0ff3-fd42-40e5-a507-5200944e7f96",
+      "corpusIssueId": "88529724-f550-5cee-8149-f3763f59cece",
+      "pathNotation": "PERSONAL_AND_FAMILY_LAW.MARRIAGE_LAW.MARRIAGE_OF_MINORS.PARENTAL_CONSENT_TO_MARRIAGE"
+    },
+    {
       "id": "130a8ca8341d43858badf68a669fb7b5",
       "keys": [
         "personal-and-family-law/marriage-law/marriage-regulation"
@@ -364311,6 +365362,26 @@
       "uuid": "4897c3a9-44e9-4993-a2f5-da7e309c7a7c",
       "corpusIssueId": "81c6d88c-1848-5935-a431-55bade6f8646",
       "pathNotation": "PERSONAL_AND_FAMILY_LAW.MARRIAGE_LAW.PROPERTY_RIGHTS_BETWEEN_SPOUSES.SEPARATE_ESTATE_OF_MARRIED_WOMEN.SOURCES_OF_WIFE_S_SEPARATE_PROPERTY"
+    },
+    {
+      "id": "7fc17efdfcf54e19ac56122a41f0fa20",
+      "keys": [
+        "personal-and-family-law/marriage-law/property-rights-between-spouses/separate-property-and-earnings"
+      ],
+      "label": "Separate Property and Earnings",
+      "minted": "2026-11-28",
+      "uuid": "7fc17efd-fcf5-4e19-ac56-122a41f0fa20"
+    },
+    {
+      "id": "62be99b205f54e818a28f6e1f55f70d8",
+      "keys": [
+        "personal-and-family-law/marriage-law/property-rights-between-spouses/separate-property-and-earnings/cotenancy-and-property-holdings"
+      ],
+      "label": "COTENANCY AND PROPERTY HOLDINGS",
+      "minted": "2026-11-28",
+      "uuid": "62be99b2-05f5-4e81-8a28-f6e1f55f70d8",
+      "corpusIssueId": "90e36ce4-1470-505a-a5f2-c163752ef058",
+      "pathNotation": "PERSONAL_AND_FAMILY_LAW.MARRIAGE_LAW.PROPERTY_RIGHTS_BETWEEN_SPOUSES.SEPARATE_PROPERTY_AND_EARNINGS.COTENANCY_AND_PROPERTY_HOLDINGS"
     },
     {
       "id": "ac7967614ed84d7e9f3eb6ea6b737384",
@@ -367221,6 +368292,17 @@
       "uuid": "d407aa2a-abc3-4011-993c-a4974e7a70e5",
       "corpusIssueId": "bb71b22c-71c4-522e-aadf-612743479028",
       "pathNotation": "PERSONAL_AND_FAMILY_LAW.PARENT_AND_CHILD.PARENTAL_RIGHTS_AND_DUTIES.RIGHT_TO_CHILD_S_SERVICES.LOSS_OF_RIGHT_TO_CHILD_S_SERVICES"
+    },
+    {
+      "id": "73ece51bab3f4eb599e71eaa0ab69d02",
+      "keys": [
+        "personal-and-family-law/parent-and-child/parental-rights-and-duties/right-to-child-s-services/mother-s-right"
+      ],
+      "label": "MOTHER'S RIGHT",
+      "minted": "2026-11-28",
+      "uuid": "73ece51b-ab3f-4eb5-99e7-1eaa0ab69d02",
+      "corpusIssueId": "199c79f4-a2bb-529d-b09c-65f30e188ee5",
+      "pathNotation": "PERSONAL_AND_FAMILY_LAW.PARENT_AND_CHILD.PARENTAL_RIGHTS_AND_DUTIES.RIGHT_TO_CHILD_S_SERVICES.MOTHER_S_RIGHT"
     },
     {
       "id": "8d619b74621e402a9c6946cfb0542b92",
@@ -374445,6 +375527,26 @@
       "uuid": "768169ba-d5a7-4c93-9eca-db13b81c0ece",
       "corpusIssueId": "ba94ea77-453c-5327-b633-11cd491fd99f",
       "pathNotation": "PERSONAL_AND_FAMILY_LAW.TRUSTS_AND_ESTATE_PLANNING_LAW.CREATION_AND_VALIDITY_OF_TRUSTS.APPOINTMENT_AND_SUCCESSION_OF_TRUSTEES.FAILURE_OF_NAMED_TRUSTEE_AND_EQUITABLE_APPOINTMENT"
+    },
+    {
+      "id": "7b568fdcc0e143419936d70276a738ca",
+      "keys": [
+        "personal-and-family-law/trusts-and-estate-planning-law/creation-and-validity-of-trusts/capacity-of-trustee"
+      ],
+      "label": "Capacity of Trustee",
+      "minted": "2026-11-28",
+      "uuid": "7b568fdc-c0e1-4341-9936-d70276a738ca"
+    },
+    {
+      "id": "e6b093fab0c9443684945b4205478c26",
+      "keys": [
+        "personal-and-family-law/trusts-and-estate-planning-law/creation-and-validity-of-trusts/capacity-of-trustee/general-capacity-to-hold-property-as-trustee"
+      ],
+      "label": "GENERAL CAPACITY TO HOLD PROPERTY AS TRUSTEE",
+      "minted": "2026-11-28",
+      "uuid": "e6b093fa-b0c9-4436-8494-5b4205478c26",
+      "corpusIssueId": "79cdec60-c847-5e9f-b269-9a29d888b1ee",
+      "pathNotation": "PERSONAL_AND_FAMILY_LAW.TRUSTS_AND_ESTATE_PLANNING_LAW.CREATION_AND_VALIDITY_OF_TRUSTS.CAPACITY_OF_TRUSTEE.GENERAL_CAPACITY_TO_HOLD_PROPERTY_AS_TRUSTEE"
     },
     {
       "id": "b401be8457be4044b90991fc5ece9cf9",
@@ -388619,6 +389721,26 @@
       "pathNotation": "PROCEDURAL_LAW.ASSIGNMENT_OF_CHOSES_IN_ACTION.ASSIGNMENT_AT_COMMON_LAW"
     },
     {
+      "id": "e2cd9576f92a4bf5be7bab2aad5a19a9",
+      "keys": [
+        "procedural-law/assignment-of-contractual-rights"
+      ],
+      "label": "Assignment of Contractual Rights",
+      "minted": "2026-11-28",
+      "uuid": "e2cd9576-f92a-4bf5-be7b-ab2aad5a19a9"
+    },
+    {
+      "id": "0a0ea5a59d5545c9897a60af8c0b7db3",
+      "keys": [
+        "procedural-law/assignment-of-contractual-rights/assignment-of-life-insurance-policies"
+      ],
+      "label": "ASSIGNMENT OF LIFE INSURANCE POLICIES",
+      "minted": "2026-11-28",
+      "uuid": "0a0ea5a5-9d55-45c9-897a-60af8c0b7db3",
+      "corpusIssueId": "a896fa74-bb40-52d7-81b5-d7e703f30a2d",
+      "pathNotation": "PROCEDURAL_LAW.ASSIGNMENT_OF_CONTRACTUAL_RIGHTS.ASSIGNMENT_OF_LIFE_INSURANCE_POLICIES"
+    },
+    {
       "id": "cc238581b65146ffacb8a909f948ef8d",
       "keys": [
         "procedural-law/attacks-on-pleadings"
@@ -392535,6 +393657,17 @@
       "uuid": "201f5566-70c6-4bba-9eeb-d2abfa4972c4",
       "corpusIssueId": "f4a66ba8-06d3-5c32-874d-5bdebe7bef88",
       "pathNotation": "PROCEDURAL_LAW.DEFENSES_TO_JUDGMENTS.DEFENSES_COGNIZABLE_AT_LAW_AND_IN_EQUITY"
+    },
+    {
+      "id": "fa64e45f811644978f56532166edc94c",
+      "keys": [
+        "procedural-law/defenses-to-judgments/fraud-as-defense-to-judgment"
+      ],
+      "label": "FRAUD AS DEFENSE TO JUDGMENT",
+      "minted": "2026-11-28",
+      "uuid": "fa64e45f-8116-4497-8f56-532166edc94c",
+      "corpusIssueId": "c243865e-797c-5d45-a51c-caba4adbaf76",
+      "pathNotation": "PROCEDURAL_LAW.DEFENSES_TO_JUDGMENTS.FRAUD_AS_DEFENSE_TO_JUDGMENT"
     },
     {
       "id": "4a79295b5997469dbd063233050590dd",
@@ -398378,8 +399511,18 @@
       ],
       "label": "Issuance of Execution",
       "minted": "2026-11-03",
-      "uuid": "13817eb6-c9df-4823-9828-1479e490f06a",
-      "retired": "2026-11-03"
+      "uuid": "13817eb6-c9df-4823-9828-1479e490f06a"
+    },
+    {
+      "id": "f52ec1ee0bab4ed69e3c18bda27591ba",
+      "keys": [
+        "procedural-law/executions-in-civil-cases/issuance-of-execution/eligibility-to-sue-out-execution"
+      ],
+      "label": "ELIGIBILITY TO SUE OUT EXECUTION",
+      "minted": "2026-11-28",
+      "uuid": "f52ec1ee-0bab-4ed6-9e3c-18bda27591ba",
+      "corpusIssueId": "35cd0c10-1c08-5186-94ed-1a3e23ad3795",
+      "pathNotation": "PROCEDURAL_LAW.EXECUTIONS_IN_CIVIL_CASES.ISSUANCE_OF_EXECUTION.ELIGIBILITY_TO_SUE_OUT_EXECUTION"
     },
     {
       "id": "cb0e92bf6c1041e0afb12c204ec7a053",
@@ -401280,6 +402423,26 @@
       "uuid": "5cfeab5f-29a6-4bf4-8659-c9486c70f8c1",
       "corpusIssueId": "33f2dcad-b823-5ee1-b1ba-fff1d3aef6d8",
       "pathNotation": "PROCEDURAL_LAW.JOINDER_OF_PLAINTIFFS.JOINT_OWNERS_OF_PERSONAL_PROPERTY.ACTIONS_BY_JOINT_OWNERS_OF_CHATTELS"
+    },
+    {
+      "id": "eec0806a1e4b4cb6925217daf8b6fd14",
+      "keys": [
+        "procedural-law/joinder-of-plaintiffs/misjoinder"
+      ],
+      "label": "Misjoinder",
+      "minted": "2026-11-28",
+      "uuid": "eec0806a-1e4b-4cb6-9252-17daf8b6fd14"
+    },
+    {
+      "id": "58e03042670c45468ee7d31376c6f035",
+      "keys": [
+        "procedural-law/joinder-of-plaintiffs/misjoinder/fatal-misjoinder-as-to-all-plaintiffs-in-legal-actions"
+      ],
+      "label": "FATAL MISJOINDER AS TO ALL PLAINTIFFS IN LEGAL ACTIONS",
+      "minted": "2026-11-28",
+      "uuid": "58e03042-670c-4546-8ee7-d31376c6f035",
+      "corpusIssueId": "b38a2609-d439-5045-8392-613e7270af91",
+      "pathNotation": "PROCEDURAL_LAW.JOINDER_OF_PLAINTIFFS.MISJOINDER.FATAL_MISJOINDER_AS_TO_ALL_PLAINTIFFS_IN_LEGAL_ACTIONS"
     },
     {
       "id": "f306aed7746a4b6f97a89e37be709d1c",
@@ -405371,6 +406534,17 @@
       "pathNotation": "PROCEDURAL_LAW.LEVY_ON_REAL_PROPERTY.PRIORITY_OF_WRITS_AND_LEVIES.FIRST_WRIT_DELIVERED_MUST_BE_FIRST_LEVIED"
     },
     {
+      "id": "bf79d49643d84a2197bd656a00fbd5ee",
+      "keys": [
+        "procedural-law/liability-for-costs"
+      ],
+      "label": "LIABILITY FOR COSTS",
+      "minted": "2026-11-28",
+      "uuid": "bf79d496-43d8-4a21-97bd-656a00fbd5ee",
+      "corpusIssueId": "3ae87734-45ad-51b6-b66e-36d7ed99d111",
+      "pathNotation": "PROCEDURAL_LAW.LIABILITY_FOR_COSTS"
+    },
+    {
       "id": "22a10f4fb5584194bcbcc84a41a84767",
       "keys": [
         "procedural-law/lien-and-enforcement-of-judgments"
@@ -407181,6 +408355,26 @@
       "uuid": "58cfc725-0a3b-499a-84e5-55970d4d6401",
       "corpusIssueId": "4e3a51eb-e0b8-51fa-b6c6-aaa3ed59591b",
       "pathNotation": "PROCEDURAL_LAW.PARTIES_TO_ACTIONS.PLAINTIFFS.PLAINTIFFS_IN_ACTIONS_TO_PROTECT_SEPARATE_PROPERTY"
+    },
+    {
+      "id": "ec20470b7a4c4b7187439e0bfa29d01c",
+      "keys": [
+        "procedural-law/parties-to-actions/proper-parties"
+      ],
+      "label": "Proper Parties",
+      "minted": "2026-11-28",
+      "uuid": "ec20470b-7a4c-4b71-8743-9e0bfa29d01c"
+    },
+    {
+      "id": "ef7e398fb9454faf86e7e3d593b33140",
+      "keys": [
+        "procedural-law/parties-to-actions/proper-parties/name-in-which-action-should-be-brought"
+      ],
+      "label": "NAME IN WHICH ACTION SHOULD BE BROUGHT",
+      "minted": "2026-11-28",
+      "uuid": "ef7e398f-b945-4faf-86e7-e3d593b33140",
+      "corpusIssueId": "61ed7aac-8fac-5828-9858-247b435d7483",
+      "pathNotation": "PROCEDURAL_LAW.PARTIES_TO_ACTIONS.PROPER_PARTIES.NAME_IN_WHICH_ACTION_SHOULD_BE_BROUGHT"
     },
     {
       "id": "a86b7368ea78416e8ccdc77126a03e4e",
@@ -410655,6 +411849,17 @@
       "uuid": "8dc0e757-40ff-490e-9aa3-8c3481dfa90b",
       "corpusIssueId": "693804de-fc8c-5d81-b5f5-2a4da32d0d79",
       "pathNotation": "PROCEDURAL_LAW.PLEADINGS.JOINDER_OF_CLAIMS.JOINDER_OF_CONTRACTUAL_CAUSES_OF_ACTION"
+    },
+    {
+      "id": "233ee37808314c76a31ccfe15fd3f0c3",
+      "keys": [
+        "procedural-law/pleadings/joinder-of-claims/joinder-of-good-and-bad-counts"
+      ],
+      "label": "JOINDER OF GOOD AND BAD COUNTS",
+      "minted": "2026-11-28",
+      "uuid": "233ee378-0831-4c76-a31c-cfe15fd3f0c3",
+      "corpusIssueId": "3049a86f-65e2-5f37-8d4f-91a3cdd8ee5a",
+      "pathNotation": "PROCEDURAL_LAW.PLEADINGS.JOINDER_OF_CLAIMS.JOINDER_OF_GOOD_AND_BAD_COUNTS"
     },
     {
       "id": "7f147b11487246f19bdca367d4442a2e",
@@ -415639,6 +416844,26 @@
       "pathNotation": "PROCEDURAL_LAW.SCOPE_AND_STANDARDS_OF_REVIEW.FINDINGS_OF_FACT.FINALITY_OF_TRIAL_COURT_FACTUAL_DETERMINATIONS"
     },
     {
+      "id": "5f2fb049680640f0877edc707a4eff87",
+      "keys": [
+        "procedural-law/scope-and-standards-of-review/harmless-error-and-prejudice"
+      ],
+      "label": "Harmless Error and Prejudice",
+      "minted": "2026-11-28",
+      "uuid": "5f2fb049-6806-40f0-877e-dc707a4eff87"
+    },
+    {
+      "id": "da8a384f8da647c090d347be971e1898",
+      "keys": [
+        "procedural-law/scope-and-standards-of-review/harmless-error-and-prejudice/alternative-defenses-as-curative"
+      ],
+      "label": "ALTERNATIVE DEFENSES AS CURATIVE",
+      "minted": "2026-11-28",
+      "uuid": "da8a384f-8da6-47c0-90d3-47be971e1898",
+      "corpusIssueId": "f4c08251-3c5d-5f31-9594-e1ade5c8389d",
+      "pathNotation": "PROCEDURAL_LAW.SCOPE_AND_STANDARDS_OF_REVIEW.HARMLESS_ERROR_AND_PREJUDICE.ALTERNATIVE_DEFENSES_AS_CURATIVE"
+    },
+    {
       "id": "e798b4a0042246a780fcfd4de1091c5c",
       "keys": [
         "procedural-law/scope-and-standards-of-review/issues-reviewable"
@@ -417304,6 +418529,26 @@
       "uuid": "bba71784-9096-4db0-b90b-8e23fb437226",
       "corpusIssueId": "f445e2fd-ec12-5eb2-ab65-8494510c98dd",
       "pathNotation": "PROCEDURAL_LAW.SUBJECT_MATTER_JURISDICTION.DOMESTIC_RELATIONS_JURISDICTION.MATRIMONIAL_DOMICILE_AS_BASIS_OF_JURISDICTION"
+    },
+    {
+      "id": "6476e42f4f8f4b20939a6fafd11eb31b",
+      "keys": [
+        "procedural-law/subject-matter-jurisdiction/equity-jurisdiction"
+      ],
+      "label": "Equity Jurisdiction",
+      "minted": "2026-11-28",
+      "uuid": "6476e42f-4f8f-4b20-939a-6fafd11eb31b"
+    },
+    {
+      "id": "5c9c05c017ab4d93b5a5bb2a5c07e2c7",
+      "keys": [
+        "procedural-law/subject-matter-jurisdiction/equity-jurisdiction/local-jurisdiction-in-equity-distinguished-from-law"
+      ],
+      "label": "LOCAL JURISDICTION IN EQUITY DISTINGUISHED FROM LAW",
+      "minted": "2026-11-28",
+      "uuid": "5c9c05c0-17ab-4d93-b5a5-bb2a5c07e2c7",
+      "corpusIssueId": "61ae2b0f-ae1f-5930-ae6a-ae392743857d",
+      "pathNotation": "PROCEDURAL_LAW.SUBJECT_MATTER_JURISDICTION.EQUITY_JURISDICTION.LOCAL_JURISDICTION_IN_EQUITY_DISTINGUISHED_FROM_LAW"
     },
     {
       "id": "2edeedc17dde463e9d9158987d367ce6",
@@ -424909,6 +426154,26 @@
       "uuid": "10d675ed-5a05-4b3f-84cd-867347540e54",
       "corpusIssueId": "324d62d7-2cc6-540b-8a24-2800a6b565d2",
       "pathNotation": "PUBLIC_AND_ADMINISTRATIVE_LAW.DUTIES_AND_LIABILITIES_OF_PUBLIC_OFFICERS.MINISTERIAL_DUTIES.SCOPE_AND_EXTENT_OF_MINISTERIAL_FUNCTIONS"
+    },
+    {
+      "id": "2603a19aa9494b17b2f88a8e16c5cf00",
+      "keys": [
+        "public-and-administrative-law/duties-and-liabilities-of-public-officers/ministerial-officers"
+      ],
+      "label": "Ministerial Officers",
+      "minted": "2026-11-28",
+      "uuid": "2603a19a-a949-4b17-b2f8-8a8e16c5cf00"
+    },
+    {
+      "id": "39815ac248514539b83d7b763ca0e9e8",
+      "keys": [
+        "public-and-administrative-law/duties-and-liabilities-of-public-officers/ministerial-officers/failure-to-act-or-improper-action"
+      ],
+      "label": "FAILURE TO ACT OR IMPROPER ACTION",
+      "minted": "2026-11-28",
+      "uuid": "39815ac2-4851-4539-b83d-7b763ca0e9e8",
+      "corpusIssueId": "026ac896-9407-50b4-8c81-6f67dbbe5581",
+      "pathNotation": "PUBLIC_AND_ADMINISTRATIVE_LAW.DUTIES_AND_LIABILITIES_OF_PUBLIC_OFFICERS.MINISTERIAL_OFFICERS.FAILURE_TO_ACT_OR_IMPROPER_ACTION"
     },
     {
       "id": "0e6367fffaf24a1e9149b6dd7b261d13",
@@ -436994,6 +438259,26 @@
       "pathNotation": "REAL_ESTATE_LAW.DEEDS_AND_INSTRUMENTS_OF_CONVEYANCE.ATTESTATION_AND_WITNESSES.REQUIREMENTS_FOR_VALIDITY_OF_DEEDS.SPECIFIC_PROPERTY_AFFECTED_BY_SUIT"
     },
     {
+      "id": "c681e1a37215481a87c9fa4c66bd5adc",
+      "keys": [
+        "real-estate-law/deeds-and-instruments-of-conveyance/attesting-witnesses"
+      ],
+      "label": "Attesting Witnesses",
+      "minted": "2026-11-28",
+      "uuid": "c681e1a3-7215-481a-87c9-fa4c66bd5adc"
+    },
+    {
+      "id": "9a1b04ea775544f085631f5147651de0",
+      "keys": [
+        "real-estate-law/deeds-and-instruments-of-conveyance/attesting-witnesses/waiver-of-defects-in-attestation"
+      ],
+      "label": "WAIVER OF DEFECTS IN ATTESTATION",
+      "minted": "2026-11-28",
+      "uuid": "9a1b04ea-7755-44f0-8563-1f5147651de0",
+      "corpusIssueId": "2f998f4f-6d3f-5ee7-8c01-1dbf589e01e0",
+      "pathNotation": "REAL_ESTATE_LAW.DEEDS_AND_INSTRUMENTS_OF_CONVEYANCE.ATTESTING_WITNESSES.WAIVER_OF_DEFECTS_IN_ATTESTATION"
+    },
+    {
       "id": "979e256bf1054c759b2f2e5573c8b529",
       "keys": [
         "real-estate-law/deeds-and-instruments-of-conveyance/capacity-and-intent-of-grantor"
@@ -445625,6 +446910,26 @@
       "retired": "2026-10-20"
     },
     {
+      "id": "97d9a9b74c8c495a98e328ac3a163f8e",
+      "keys": [
+        "real-estate-law/estates-and-future-interests/contingent-remainders"
+      ],
+      "label": "Contingent Remainders",
+      "minted": "2026-11-28",
+      "uuid": "97d9a9b7-4c8c-495a-98e3-28ac3a163f8e"
+    },
+    {
+      "id": "392d21fb83ba4847ab742d12b750e22c",
+      "keys": [
+        "real-estate-law/estates-and-future-interests/contingent-remainders/trusts-to-preserve-contingent-remainders"
+      ],
+      "label": "TRUSTS TO PRESERVE CONTINGENT REMAINDERS",
+      "minted": "2026-11-28",
+      "uuid": "392d21fb-83ba-4847-ab74-2d12b750e22c",
+      "corpusIssueId": "03c4c508-b79a-5188-b01a-e2c3b977846b",
+      "pathNotation": "REAL_ESTATE_LAW.ESTATES_AND_FUTURE_INTERESTS.CONTINGENT_REMAINDERS.TRUSTS_TO_PRESERVE_CONTINGENT_REMAINDERS"
+    },
+    {
       "id": "f9688371e36a438db9b4b56d3f08324e",
       "keys": [
         "real-estate-law/estates-and-future-interests/creation-and-conveyance-of-estates"
@@ -452985,6 +454290,35 @@
       "pathNotation": "REAL_ESTATE_LAW.FORECLOSURE.FORECLOSURE_OF_RAILROAD_MORTGAGES.FORECLOSURE_OF_MORTGAGE_ON_RAILROAD_EXTENDING_INTO_ANOTHER_JURISDICTION"
     },
     {
+      "id": "481ab42cfd1046b2bb146ee197d8a685",
+      "keys": [
+        "real-estate-law/foreclosure/foreclosure-procedure"
+      ],
+      "label": "Foreclosure Procedure",
+      "minted": "2026-11-28",
+      "uuid": "481ab42c-fd10-46b2-bb14-6ee197d8a685"
+    },
+    {
+      "id": "ac9f449108f14b11912b42004363d933",
+      "keys": [
+        "real-estate-law/foreclosure/foreclosure-procedure/parties-to-foreclosure-suit"
+      ],
+      "label": "Parties to Foreclosure Suit",
+      "minted": "2026-11-28",
+      "uuid": "ac9f4491-08f1-4b11-912b-42004363d933"
+    },
+    {
+      "id": "a82f3fe5793b47f6a79b0c50b471c4bf",
+      "keys": [
+        "real-estate-law/foreclosure/foreclosure-procedure/parties-to-foreclosure-suit/ascertaining-necessary-parties"
+      ],
+      "label": "ASCERTAINING NECESSARY PARTIES",
+      "minted": "2026-11-28",
+      "uuid": "a82f3fe5-793b-47f6-a79b-0c50b471c4bf",
+      "corpusIssueId": "1015aa7a-d004-5e71-b477-94d9c77bf0e7",
+      "pathNotation": "REAL_ESTATE_LAW.FORECLOSURE.FORECLOSURE_PROCEDURE.PARTIES_TO_FORECLOSURE_SUIT.ASCERTAINING_NECESSARY_PARTIES"
+    },
+    {
       "id": "6d432018cf184458b325596a76260ace",
       "keys": [
         "real-estate-law/foreclosure/right-to-foreclose"
@@ -459387,6 +460721,26 @@
       "pathNotation": "REAL_ESTATE_LAW.LAND_USE_AND_ZONING_LAW.GOVERNMENT_TAKINGS_AND_EMINENT_DOMAIN.PROCEDURES_AND_DETERMINATIONS.FILED_PLANS_OF_CONSTRUCTION_OR_SPECIFIED_USE"
     },
     {
+      "id": "02d105a4c16644d2b7df12a76e9dada0",
+      "keys": [
+        "real-estate-law/land-use-and-zoning-law/government-takings-and-eminent-domain/public-use-and-private-property"
+      ],
+      "label": "Public Use and Private Property",
+      "minted": "2026-11-28",
+      "uuid": "02d105a4-c166-44d2-b7df-12a76e9dada0"
+    },
+    {
+      "id": "bacc3617da2a4f18ae8a752209aaa02f",
+      "keys": [
+        "real-estate-law/land-use-and-zoning-law/government-takings-and-eminent-domain/public-use-and-private-property/railroad-and-transportation-takings"
+      ],
+      "label": "RAILROAD AND TRANSPORTATION TAKINGS",
+      "minted": "2026-11-28",
+      "uuid": "bacc3617-da2a-4f18-ae8a-752209aaa02f",
+      "corpusIssueId": "a1dac73a-0652-5fc5-9d24-4101fbfa3582",
+      "pathNotation": "REAL_ESTATE_LAW.LAND_USE_AND_ZONING_LAW.GOVERNMENT_TAKINGS_AND_EMINENT_DOMAIN.PUBLIC_USE_AND_PRIVATE_PROPERTY.RAILROAD_AND_TRANSPORTATION_TAKINGS"
+    },
+    {
       "id": "280bb98d7cca4742b226a49888613871",
       "keys": [
         "real-estate-law/land-use-and-zoning-law/government-takings-and-eminent-domain/public-use-and-purpose"
@@ -464177,6 +465531,17 @@
       "pathNotation": "REAL_ESTATE_LAW.LANDLORD_TENANT_LAW.ESTATES_FOR_YEARS.RENT_AND_REVERSION_SEPARABILITY"
     },
     {
+      "id": "47984811734e4fd19abf328ab374a302",
+      "keys": [
+        "real-estate-law/landlord-tenant-law/estates-for-years/termination-of-tenancy-at-will-without-notice"
+      ],
+      "label": "TERMINATION OF TENANCY AT WILL WITHOUT NOTICE",
+      "minted": "2026-11-28",
+      "uuid": "47984811-734e-4fd1-9abf-328ab374a302",
+      "corpusIssueId": "1a5e6a81-162e-5a26-b0e5-0a417b135df1",
+      "pathNotation": "REAL_ESTATE_LAW.LANDLORD_TENANT_LAW.ESTATES_FOR_YEARS.TERMINATION_OF_TENANCY_AT_WILL_WITHOUT_NOTICE"
+    },
+    {
       "id": "4f88cdde351244ce83fb50b1e293d1af",
       "keys": [
         "real-estate-law/landlord-tenant-law/eviction"
@@ -468279,6 +469644,26 @@
       "pathNotation": "REAL_ESTATE_LAW.LANDLORD_TENANT_LAW.TENANCIES.PERIODIC_TENANCIES.YEAR_TO_YEAR_TENANCIES.NON_RECOGNITION_OF_YEAR_TO_YEAR_TENANCY"
     },
     {
+      "id": "8f0733bd236843fb964a4c6898a635f9",
+      "keys": [
+        "real-estate-law/landlord-tenant-law/tenancies/tenancy-at-sufferance"
+      ],
+      "label": "Tenancy at Sufferance",
+      "minted": "2026-11-28",
+      "uuid": "8f0733bd-2368-43fb-964a-4c6898a635f9"
+    },
+    {
+      "id": "57ed7b2960b94168bcd58444e0767357",
+      "keys": [
+        "real-estate-law/landlord-tenant-law/tenancies/tenancy-at-sufferance/notice-to-quit"
+      ],
+      "label": "NOTICE TO QUIT",
+      "minted": "2026-11-28",
+      "uuid": "57ed7b29-60b9-4168-bcd5-8444e0767357",
+      "corpusIssueId": "781b6533-7e98-5528-bad1-0df41cb366e7",
+      "pathNotation": "REAL_ESTATE_LAW.LANDLORD_TENANT_LAW.TENANCIES.TENANCY_AT_SUFFERANCE.NOTICE_TO_QUIT"
+    },
+    {
       "id": "44b50f5896424eaf9e694b98a168ddaa",
       "keys": [
         "real-estate-law/landlord-tenant-law/tenancy-agreements"
@@ -469727,6 +471112,17 @@
       "uuid": "b211cf81-03df-499a-9a7b-a4e0b7e92446",
       "corpusIssueId": "3f6bce1e-88d5-50ee-917e-60d504a4e24f",
       "pathNotation": "REAL_ESTATE_LAW.LIFE_ESTATES_AND_MARITAL_INTERESTS.CURTESY.CURTESY_INITIATE_AND_CONSUMMATE"
+    },
+    {
+      "id": "ff4f1300712148e9af7450ee022d86ad",
+      "keys": [
+        "real-estate-law/life-estates-and-remainders"
+      ],
+      "label": "LIFE ESTATES AND REMAINDERS",
+      "minted": "2026-11-28",
+      "uuid": "ff4f1300-7121-48e9-af74-50ee022d86ad",
+      "corpusIssueId": "fbdf8b46-9531-5d8c-b748-cf57e6e8e322",
+      "pathNotation": "REAL_ESTATE_LAW.LIFE_ESTATES_AND_REMAINDERS"
     },
     {
       "id": "bd175ca9f76d452f82d1ee73bc7b5f13",
@@ -472293,6 +473689,17 @@
       "uuid": "8bd83e4b-f7ec-497c-9328-beb3b2e6cc5e",
       "corpusIssueId": "0c9ce8f5-65f4-5a16-bced-494270d687ef",
       "pathNotation": "REAL_ESTATE_LAW.MORTGAGES_AND_SECURITY_INTERESTS.EQUITABLE_MORTGAGES.PAROL_EVIDENCE_TO_PROVE_ABSOLUTE_DEED_IS_A_MORTGAGE"
+    },
+    {
+      "id": "119192bbc2824d53836046c449267b0f",
+      "keys": [
+        "real-estate-law/mortgages-and-security-interests/equitable-mortgages/privity-of-estate"
+      ],
+      "label": "PRIVITY OF ESTATE",
+      "minted": "2026-11-28",
+      "uuid": "119192bb-c282-4d53-8360-46c449267b0f",
+      "corpusIssueId": "abf31221-91b3-5c3b-8a7a-9d19dddaf7e5",
+      "pathNotation": "REAL_ESTATE_LAW.MORTGAGES_AND_SECURITY_INTERESTS.EQUITABLE_MORTGAGES.PRIVITY_OF_ESTATE"
     },
     {
       "id": "17f4a5a8e5e54d1494962174ba8a040f",
@@ -475083,6 +476490,35 @@
       "pathNotation": "REAL_ESTATE_LAW.MORTGAGES.PAYMENT_AND_DISCHARGE.TENDER_OR_DEPOSIT_OF_MORTGAGE_DEBT.COSTS_INCURRED_BY_REFUSAL_OF_TENDER"
     },
     {
+      "id": "efac471f15734acb928e3b0de36e937a",
+      "keys": [
+        "real-estate-law/mortgages/priorities-and-notice"
+      ],
+      "label": "Priorities and Notice",
+      "minted": "2026-11-28",
+      "uuid": "efac471f-1573-4acb-928e-3b0de36e937a"
+    },
+    {
+      "id": "e11be6ead3524faab559dcdf55dc6f30",
+      "keys": [
+        "real-estate-law/mortgages/priorities-and-notice/what-constitutes-notice"
+      ],
+      "label": "What Constitutes Notice",
+      "minted": "2026-11-28",
+      "uuid": "e11be6ea-d352-4faa-b559-dcdf55dc6f30"
+    },
+    {
+      "id": "d213617c367f4910acfbb053c3a0000a",
+      "keys": [
+        "real-estate-law/mortgages/priorities-and-notice/what-constitutes-notice/actual-notice-as-essential"
+      ],
+      "label": "ACTUAL NOTICE AS ESSENTIAL",
+      "minted": "2026-11-28",
+      "uuid": "d213617c-367f-4910-acfb-b053c3a0000a",
+      "corpusIssueId": "f5d74961-7351-5fad-85a4-f4c764f36132",
+      "pathNotation": "REAL_ESTATE_LAW.MORTGAGES.PRIORITIES_AND_NOTICE.WHAT_CONSTITUTES_NOTICE.ACTUAL_NOTICE_AS_ESSENTIAL"
+    },
+    {
       "id": "04609df5bbd0400a9f27bd39a8fa2583",
       "keys": [
         "real-estate-law/mortgages/priority-and-notice"
@@ -476022,6 +477458,26 @@
       "label": "Mortgagor",
       "minted": "2026-10-02",
       "uuid": "691a1c2f-db7e-47ce-919b-0045a8e3d4ef"
+    },
+    {
+      "id": "7b7ee426662f4a58afe30fdb6afe0ae2",
+      "keys": [
+        "real-estate-law/mortgagor-s-rights-and-duties"
+      ],
+      "label": "Mortgagor S Rights and Duties",
+      "minted": "2026-11-28",
+      "uuid": "7b7ee426-662f-4a58-afe3-0fdb6afe0ae2"
+    },
+    {
+      "id": "596bafe18a124634965c5a5bacb67bdc",
+      "keys": [
+        "real-estate-law/mortgagor-s-rights-and-duties/authority-to-lease-mortgaged-property"
+      ],
+      "label": "AUTHORITY TO LEASE MORTGAGED PROPERTY",
+      "minted": "2026-11-28",
+      "uuid": "596bafe1-8a12-4634-965c-5a5bacb67bdc",
+      "corpusIssueId": "63837437-0f16-55c4-8869-e991614c05cf",
+      "pathNotation": "REAL_ESTATE_LAW.MORTGAGOR_S_RIGHTS_AND_DUTIES.AUTHORITY_TO_LEASE_MORTGAGED_PROPERTY"
     },
     {
       "id": "31e8c3d7b3c34ba28414c5004e3ca83e",
@@ -490425,6 +491881,17 @@
       "pathNotation": "REAL_ESTATE_LAW.TRANSFERS_OF_REAL_PROPERTY.DEEDS.DEEDS_UNDER_POWERS_OF_SALE.RIGHTS_AND_STATUS_OF_JUDGMENT_CREDITORS"
     },
     {
+      "id": "7f208622b4184b60b689d6778d45570c",
+      "keys": [
+        "real-estate-law/transfers-of-real-property/deeds/definition-and-nature-of-deeds"
+      ],
+      "label": "DEFINITION AND NATURE OF DEEDS",
+      "minted": "2026-11-28",
+      "uuid": "7f208622-b418-4b60-b689-d6778d45570c",
+      "corpusIssueId": "68ea6dbb-3f48-5309-a6b5-ad8166c13da1",
+      "pathNotation": "REAL_ESTATE_LAW.TRANSFERS_OF_REAL_PROPERTY.DEEDS.DEFINITION_AND_NATURE_OF_DEEDS"
+    },
+    {
       "id": "c7b369e7e45e4409acb382b3de895e1b",
       "keys": [
         "real-estate-law/transfers-of-real-property/deeds/delivery-and-effectiveness-of-deeds"
@@ -497538,6 +499005,26 @@
       "pathNotation": "REMEDIES_LAW.EQUITABLE_REMEDIES.INJUNCTIONS.CONDITIONS_FOR_INJUNCTIVE_RELIEF.NECESSITY_OF_TENDER.INJUNCTIONS_AFFECTING_JUDGMENTS"
     },
     {
+      "id": "ed06ad70d8054637b2e343969751e330",
+      "keys": [
+        "remedies-law/equitable-remedies/injunctions/considerations-in-granting-or-denying-injunctions"
+      ],
+      "label": "Considerations in Granting or Denying Injunctions",
+      "minted": "2026-11-28",
+      "uuid": "ed06ad70-d805-4637-b2e3-43969751e330"
+    },
+    {
+      "id": "f8316cc18eaa42b19f5bf2f8b6ace7de",
+      "keys": [
+        "remedies-law/equitable-remedies/injunctions/considerations-in-granting-or-denying-injunctions/insolvency-as-a-factor"
+      ],
+      "label": "INSOLVENCY AS A FACTOR",
+      "minted": "2026-11-28",
+      "uuid": "f8316cc1-8eaa-42b1-9f5b-f2f8b6ace7de",
+      "corpusIssueId": "10898a97-a578-5d18-a36d-b31bd6ec4e53",
+      "pathNotation": "REMEDIES_LAW.EQUITABLE_REMEDIES.INJUNCTIONS.CONSIDERATIONS_IN_GRANTING_OR_DENYING_INJUNCTIONS.INSOLVENCY_AS_A_FACTOR"
+    },
+    {
       "id": "bf011ba0bab9420f86e2477e8e80f74c",
       "keys": [
         "remedies-law/equitable-remedies/injunctions/continuance-of-injunction"
@@ -497788,6 +499275,17 @@
       "uuid": "c98331e6-a1a8-49bf-b5a4-2cf5202e7667",
       "corpusIssueId": "6110acac-9554-5bbe-9c44-7e4791f2b7ac",
       "pathNotation": "REMEDIES_LAW.EQUITABLE_REMEDIES.INJUNCTIONS.EFFECT_AND_ENFORCEMENT_OF_INJUNCTIONS.JUDGMENT_OR_DECREE"
+    },
+    {
+      "id": "d6d6ea0d1dc4490787c54b2a628d1177",
+      "keys": [
+        "remedies-law/equitable-remedies/injunctions/effect-of-defendant-s-consent-to-injunction"
+      ],
+      "label": "EFFECT OF DEFENDANT'S CONSENT TO INJUNCTION",
+      "minted": "2026-11-28",
+      "uuid": "d6d6ea0d-1dc4-4907-87c5-4b2a628d1177",
+      "corpusIssueId": "130fec7a-9226-569f-ae26-3cfcc801ec1c",
+      "pathNotation": "REMEDIES_LAW.EQUITABLE_REMEDIES.INJUNCTIONS.EFFECT_OF_DEFENDANT_S_CONSENT_TO_INJUNCTION"
     },
     {
       "id": "653b8e54036f4d86b922356773e91c3d",
@@ -498067,6 +499565,17 @@
       "uuid": "d279fb0c-6eed-4a12-852f-1a29c73249ef",
       "corpusIssueId": "3783e7dc-af92-505e-9872-a2c7dd0129b6",
       "pathNotation": "REMEDIES_LAW.EQUITABLE_REMEDIES.INJUNCTIONS.GROUNDS_FOR_ISSUANCE_OF_INJUNCTIONS.NEGLECT_TO_EXECUTE_DECREE_FOR_CONVEYANCE"
+    },
+    {
+      "id": "9306a8e1ce774e47b5f4e2fe37a16007",
+      "keys": [
+        "remedies-law/equitable-remedies/injunctions/grounds-for-issuance-of-injunctions/prevention-of-multiplicity-of-suits"
+      ],
+      "label": "PREVENTION OF MULTIPLICITY OF SUITS",
+      "minted": "2026-11-28",
+      "uuid": "9306a8e1-ce77-4e47-b5f4-e2fe37a16007",
+      "corpusIssueId": "5823f745-07bd-5bc5-bfb8-0a81665f233e",
+      "pathNotation": "REMEDIES_LAW.EQUITABLE_REMEDIES.INJUNCTIONS.GROUNDS_FOR_ISSUANCE_OF_INJUNCTIONS.PREVENTION_OF_MULTIPLICITY_OF_SUITS"
     },
     {
       "id": "6ec3ed1fbfc04438bf5932c7fb87f148",
@@ -499879,6 +501388,17 @@
       "uuid": "9972396c-8505-4c84-84b5-84929ce03874",
       "corpusIssueId": "8b7f959a-88de-569f-afc0-c4a31b290a86",
       "pathNotation": "REMEDIES_LAW.EQUITABLE_REMEDIES.RECEIVERS.RELATION_TO_OTHER_REMEDIES.DISTINCT_AND_INDEPENDENT_NATURE_OF_RECEIVERSHIP"
+    },
+    {
+      "id": "e1441afac0f74af7aa1382da89b8ebe9",
+      "keys": [
+        "remedies-law/equitable-remedies/receivers/suits-against-federal-receivers"
+      ],
+      "label": "SUITS AGAINST FEDERAL RECEIVERS",
+      "minted": "2026-11-28",
+      "uuid": "e1441afa-c0f7-4af7-aa13-82da89b8ebe9",
+      "corpusIssueId": "cffa5678-f776-57ab-a016-bca5d56b6368",
+      "pathNotation": "REMEDIES_LAW.EQUITABLE_REMEDIES.RECEIVERS.SUITS_AGAINST_FEDERAL_RECEIVERS"
     },
     {
       "id": "80a742d019034cacb0ea101f3e2aa519",
@@ -504071,6 +505591,17 @@
       "pathNotation": "REMEDIES_LAW.INJUNCTIONS.INJUNCTIONS_AFFECTING_REAL_PROPERTY.STATE_SPECIFIC_DOCTRINE.INDIANA"
     },
     {
+      "id": "8ae07c740bbb45bd8cd5c9f70922edfe",
+      "keys": [
+        "remedies-law/injunctions/injunctions-against-breach-of-contract"
+      ],
+      "label": "INJUNCTIONS AGAINST BREACH OF CONTRACT",
+      "minted": "2026-11-28",
+      "uuid": "8ae07c74-0bbb-45bd-8cd5-c9f70922edfe",
+      "corpusIssueId": "e97a10dd-989a-503d-9ecc-5da498c4adb7",
+      "pathNotation": "REMEDIES_LAW.INJUNCTIONS.INJUNCTIONS_AGAINST_BREACH_OF_CONTRACT"
+    },
+    {
       "id": "ef8cfb0fb2bb4a7585fc24651cc871c1",
       "keys": [
         "remedies-law/injunctions/injunctions-against-corporate-actors"
@@ -504849,6 +506380,26 @@
       "uuid": "d1edae2a-1887-4c17-b726-151b753d96cc",
       "corpusIssueId": "b833a8e1-58bb-5638-afef-6a05c68e2e03",
       "pathNotation": "REMEDIES_LAW.INJUNCTIONS.INJUNCTIONS_IN_MORTGAGE_AND_FORECLOSURE_CONTEXTS.PAYMENT_BY_MORTGAGOR_AS_GROUND_FOR_INJUNCTION"
+    },
+    {
+      "id": "04a66c2e7556478393e4e5e380f25466",
+      "keys": [
+        "remedies-law/injunctions/injunctions-in-partnership-disputes"
+      ],
+      "label": "Injunctions in Partnership Disputes",
+      "minted": "2026-11-28",
+      "uuid": "04a66c2e-7556-4783-93e4-e5e380f25466"
+    },
+    {
+      "id": "5e59a9d4663c46a290ab980e07f4dc91",
+      "keys": [
+        "remedies-law/injunctions/injunctions-in-partnership-disputes/injunction-against-commencing-legal-actions-between-partners"
+      ],
+      "label": "INJUNCTION AGAINST COMMENCING LEGAL ACTIONS BETWEEN PARTNERS",
+      "minted": "2026-11-28",
+      "uuid": "5e59a9d4-663c-46a2-90ab-980e07f4dc91",
+      "corpusIssueId": "7df359bb-763e-5a9e-81ea-b3b7545bf395",
+      "pathNotation": "REMEDIES_LAW.INJUNCTIONS.INJUNCTIONS_IN_PARTNERSHIP_DISPUTES.INJUNCTION_AGAINST_COMMENCING_LEGAL_ACTIONS_BETWEEN_PARTNERS"
     },
     {
       "id": "78796deb371f4b0195495438165ccc6b",
@@ -525437,6 +526988,15 @@
       "pathNotation": "TAX_AND_REVENUE_LAW.TAX_LAW.TAX_LIENS.FREEDOM_FROM_TAX_LIENS_IN_ASSET_SALES"
     },
     {
+      "id": "6733857bcb0d495abb7a1c160a5263bf",
+      "keys": [
+        "tax-and-revenue-law/tax-law/tax-practice"
+      ],
+      "label": "Tax Practice",
+      "minted": "2026-11-28",
+      "uuid": "6733857b-cb0d-495a-bb7a-1c160a5263bf"
+    },
+    {
       "id": "b385467b28e94b579fc2114fcf4bde80",
       "keys": [
         "tax-and-revenue-law/tax-law/tax-practice-ethics"
@@ -525455,6 +527015,17 @@
       "uuid": "7c523792-5d8d-46bd-98df-f20d0d3b3990",
       "corpusIssueId": "2d768e2d-fa68-5b4a-bede-ba32376d3c91",
       "pathNotation": "TAX_AND_REVENUE_LAW.TAX_LAW.TAX_PRACTICE_ETHICS.DUTY_TO_THE_TAX_SYSTEM"
+    },
+    {
+      "id": "62374fc65adf45b5bcc0837a41a7170c",
+      "keys": [
+        "tax-and-revenue-law/tax-law/tax-practice/regulatory-framework"
+      ],
+      "label": "REGULATORY FRAMEWORK",
+      "minted": "2026-11-28",
+      "uuid": "62374fc6-5adf-45b5-bcc0-837a41a7170c",
+      "corpusIssueId": "55b4467e-7e2d-5484-9d47-4422300e6c97",
+      "pathNotation": "TAX_AND_REVENUE_LAW.TAX_LAW.TAX_PRACTICE.REGULATORY_FRAMEWORK"
     },
     {
       "id": "22a63041d3e1484687914623ad323e92",
@@ -527013,6 +528584,17 @@
       "uuid": "27384652-b51e-432c-9129-35d3272bbc5f",
       "corpusIssueId": "70b17ef6-bead-5580-955a-908c6b7af81d",
       "pathNotation": "TRANSPORTATION_LAW.CARRIERS_OF_PASSENGERS.COMMON_CARRIER_STATUS.POSTMASTERS_AND_MAIL_CONTRACTORS"
+    },
+    {
+      "id": "2b4c988b5f054cd3baefa5f7a1a467ca",
+      "keys": [
+        "transportation-law/carriers-of-passengers/common-law-duties-and-liabilities"
+      ],
+      "label": "COMMON LAW DUTIES AND LIABILITIES",
+      "minted": "2026-11-28",
+      "uuid": "2b4c988b-5f05-4cd3-baef-a5f7a1a467ca",
+      "corpusIssueId": "eb2c85fd-c656-5f96-b75a-041a71af7a8e",
+      "pathNotation": "TRANSPORTATION_LAW.CARRIERS_OF_PASSENGERS.COMMON_LAW_DUTIES_AND_LIABILITIES"
     },
     {
       "id": "b97c82604d424284bb2ab515bd684d75",
