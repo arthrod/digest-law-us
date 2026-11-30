@@ -14,6 +14,7 @@ import type { RailRef } from "@/components/SkosRail.astro";
 import SkosRail from "@/components/SkosRail.astro";
 import Layout from "@/layouts/Layout.astro";
 import { channelFor, cleanProfile } from "@/lib/channels";
+import { buildDigestCitation } from "@/lib/cite";
 import { crumbsFor, getCorpus, resolveRef } from "@/lib/corpus";
 import { describeDigest, ledeOf, META_MAX } from "@/lib/describe";
 import { formatBytes, formatDate, humanize } from "@/lib/labels";
@@ -168,7 +169,15 @@ const altLine = fm.alt_labels.filter((l) => humanize(l) !== node.label),
  sourceUrls = sources
   .map((s) => s.data.resource)
   .filter((u) => /^https?:\/\//u.test(u)),
- title = `${node.label} — ${areaLabel} — American Legal Digest`;
+ title = `${node.label} — ${areaLabel} — American Legal Digest`,
+ // oxlint-disable-next-line eslint/sort-vars -- citation reads areaLabel declared above (TDZ)
+ citation = buildDigestCitation({
+  areaLabel,
+  created: fm.created,
+  label: node.label,
+  modified: fm.modified ?? fm.timestamp,
+  slugPath,
+ });
 ---
 
 <Layout
@@ -192,6 +201,9 @@ const altLine = fm.alt_labels.filter((l) => humanize(l) !== node.label),
         sourceUrls,
       })}
     />
+    {citation.metaTags.map((tag) => (
+      <meta content={tag.content} name={tag.name} />
+    ))}
   </Fragment>
   <SiteHeader />
   <main class="mx-auto w-full max-w-[1280px] flex-1 px-5 sm:px-10" id="main">
@@ -315,6 +327,7 @@ const altLine = fm.alt_labels.filter((l) => humanize(l) !== node.label),
         <div class="lg:sticky lg:top-6">
           <SkosRail
             {broader}
+            {citation}
             {mappings}
             {narrower}
             record={{ rows: recordRows, prose: recordProse }}

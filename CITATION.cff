@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "American Legal Digest — United States"
+message: "If you cite or build upon the American Legal Digest corpus, SKOS scheme, or site infrastructure, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "American Legal Digest"
+    website: "https://digest.law"
+  - family-names: "Rodrigues"
+    given-names: "Arthur S."
+    orcid: "https://github.com/arthrod"
+repository-code: "https://github.com/arthrod/digest-law-us"
+url: "https://digest.law"
+identifiers:
+  - type: url
+    value: "https://w3id.org/digest-law/us/"
+    description: "Permanent W3ID namespace for the American Legal Digest (United States)"
+license: CC-BY-4.0
+keywords:
+  - united-states-law
+  - legal-doctrine
+  - case-law
+  - statutes
+  - skos
+  - open-access
+  - mcp

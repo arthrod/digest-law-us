@@ -6,11 +6,13 @@
  * verbatim; the original may drift, our copy does not.
  */
 import { getEntry } from "astro:content";
+import type { CrumbItem } from "@/components/Crumbs.astro";
+import Crumbs from "@/components/Crumbs.astro";
 import SiteFooter from "@/components/SiteFooter.astro";
 import SiteHeader from "@/components/SiteHeader.astro";
 import Layout from "@/layouts/Layout.astro";
 import { channelFor } from "@/lib/channels";
-import { getCorpus } from "@/lib/corpus";
+import { crumbsFor, getCorpus } from "@/lib/corpus";
 import { formatBytes, formatDate } from "@/lib/labels";
 import { renderSourceChunk } from "@/lib/render-md";
 import { pageUrl, sourceJsonLd } from "@/lib/skos";
@@ -55,10 +57,25 @@ const { html } = await renderSourceChunk(meta.relFile, span),
  sha = (Array.isArray(filesRaw) ? filesRaw : []).find(
   (f: Record<string, unknown>) =>
     typeof f.path === "string" && f.path.endsWith(`/${meta.relFile}`)
-)?.sha256 as string | undefined,
+ )?.sha256 as string | undefined,
 
  channel = channelFor(meta.resource),
  sourceTitle = meta.description || meta.title,
+ strippedOrigin = meta.resource.replace(/^https?:\/\//u, ""),
+ originDisplay =
+  strippedOrigin.length > 48
+    ? `${strippedOrigin.slice(0, 48)}…`
+    : strippedOrigin,
+ crumbTrail = crumbsFor(corpus, slugPath),
+ crumbs: CrumbItem[] = [
+  { href: "/", label: "Digest" },
+  ...crumbTrail.slice(0, -1).map((c) => ({
+    href: c.published ? `/${c.slugPath}/` : undefined,
+    label: c.label,
+  })),
+  { href: `/${slugPath}/`, label: node.label },
+  { label: `Source ${position || 1}` },
+ ],
  title = `${sourceTitle} — retained source — American Legal Digest`,
  description = `Retained source for ${node.label}: ${sourceTitle}, preserved in full as fetched.`,
 
@@ -103,7 +120,8 @@ const { html } = await renderSourceChunk(meta.relFile, span),
 
   <main class="mx-auto w-full max-w-[1100px] flex-1 px-5 sm:px-9" id="main">
     <div class="pt-7 pb-10" data-pagefind-ignore>
-      <div class="mb-3.5 flex flex-wrap items-center gap-2.5">
+      <Crumbs items={crumbs} />
+      <div class="mt-4 mb-3.5 flex flex-wrap items-center gap-2.5">
         <span
           class="ald-meta border-ink rounded-[2px] border px-2 py-1 tracking-[0.08em]"
           >{channel}</span
@@ -128,7 +146,7 @@ const { html } = await renderSourceChunk(meta.relFile, span),
               class="decoration-cite-ext min-w-0 truncate underline underline-offset-3"
               rel="nofollow"
             >
-              Origin: {meta.resource.replace(/^https?:\/\//, "").slice(0, 48)}…
+              Origin: {originDisplay}
             </a>
           )}
         {meta.retained && (

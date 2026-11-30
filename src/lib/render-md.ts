@@ -13,13 +13,27 @@ import { CORPUS_DIR } from "@/corpus.config";
 
 import { parseFrontmatterLoose } from "./frontmatter";
 import { readCorpusFile } from "./read-corpus";
+import { remarkFixHeadingMarkers } from "./remark-fix-heading-markers";
+import { remarkStripFmEcho } from "./remark-strip-fm-echo";
 
 let processorPromise: Promise<MarkdownRenderer> | null = null;
 
 function getProcessor(): Promise<MarkdownRenderer> {
-  // Sources are prose, not code — skip syntax highlighting for speed.
-  processorPromise ??= createMarkdownProcessor({ syntaxHighlight: false });
+  // Sources are prose, not code — skip syntax highlighting for speed, while
+  // applying the same frontmatter-echo and stray-`## ##` heading cleanups as
+  // astro.config.ts.
+  processorPromise ??= createMarkdownProcessor({
+    remarkPlugins: [remarkStripFmEcho, remarkFixHeadingMarkers],
+    syntaxHighlight: false,
+  });
   return processorPromise;
+}
+
+/** Render a markdown string through the shared source/audit processor (exported for unit tests). */
+export async function renderMarkdownString(markdown: string): Promise<string> {
+  const processor = await getProcessor(),
+    result = await processor.render(markdown);
+  return result.code;
 }
 
 const CACHE_MAX = 8,

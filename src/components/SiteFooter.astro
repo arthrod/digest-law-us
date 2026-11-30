@@ -21,6 +21,12 @@
           <a class="hover:text-accent-lift block no-underline" href="/sitemap/"
             >Sitemap</a
           >
+          <a class="hover:text-accent-lift block no-underline" href="/rss.xml"
+            >RSS feed</a
+          >
+          <a class="hover:text-accent-lift block no-underline" href="/agents/"
+            >Agents &amp; MCP</a
+          >
         </div>
         <div>
           <div class="mb-1.5 text-white/65">Trust</div>
@@ -59,15 +65,23 @@
             href="/contact/?topic=reviewer"
             >↳ Become a reviewer</a
           >
+          <a class="hover:text-accent-lift block no-underline" href="/llms.txt"
+            >llms.txt</a
+          >
+          <a
+            class="hover:text-accent-lift block no-underline"
+            href="/openapi.json"
+            >OpenAPI 3.1</a
+          >
+          <a
+            class="hover:text-accent-lift block no-underline"
+            href="https://github.com/arthrod/digest-law-us"
+            >GitHub ↗</a
+          >
           <a
             class="hover:text-accent-lift block no-underline"
             href="https://w3id.org/digest-law/us/"
             >w3id.org ↗</a
-          >
-          <a
-            class="hover:text-accent-lift block no-underline"
-            href="https://w3id.org/legal-taxonomy/"
-            >Legal taxonomy ↗</a
           >
         </div>
       </div>
@@ -83,10 +97,11 @@
       Theme toggle. Phosphor "moon"/"sun" (regular), inlined rather than
       imported — the site ships no icon runtime, and these are the only two.
       The moon shows on light (what you get if you press it) and vice versa.
-      theme.ts drives this by id; it is the only #theme-btn on the page.
     -->
     <button
+      aria-label="Switch to dark theme"
       class="ald-meta mb-5 inline-flex items-center gap-2 text-white/75 hover:text-white"
+      data-theme-toggle
       id="theme-btn"
       type="button"
     >

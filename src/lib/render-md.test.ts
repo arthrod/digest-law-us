@@ -1,6 +1,10 @@
 import { describe, expect, test } from "bun:test";
 
-import { renderCorpusFile, renderSourceChunk } from "./render-md";
+import {
+  renderCorpusFile,
+  renderMarkdownString,
+  renderSourceChunk,
+} from "./render-md";
 
 const GONE = "no-such-bundle/sources/deleted-mid-build.md";
 
@@ -14,5 +18,14 @@ describe("render-md with a file deleted from the corpus", () => {
 
   test("a deleted audit file renders the notice", async () => {
     expect(await renderCorpusFile(GONE)).toContain("no longer in the corpus");
+  });
+
+  test("applies remarkFixHeadingMarkers and remarkStripFmEcho to source chunks", async () => {
+    const html = await renderMarkdownString(
+      "## ## Duplicated Marker\n\nBody text.\n"
+    );
+    expect(html).toContain("<h2");
+    expect(html).toContain("Duplicated Marker</h2>");
+    expect(html).not.toContain("## Duplicated");
   });
 });

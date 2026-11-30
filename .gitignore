@@ -61,3 +61,7 @@ node_modules/
 HANDOFF-build-deploy.md
 .frontmatter-excludes.json
 .corpus-duplicates.json
+
+# Python bytecode (mcp/digest_mcp.py, scripts/make-favicon.py)
+__pycache__/
+*.py[cod]

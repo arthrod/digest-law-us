@@ -1,6 +1,7 @@
 const DARK = "dark",
   LIGHT = "light",
-  THEME_KEY = "theme";
+  THEME_KEY = "theme",
+  TOGGLE_SELECTOR = "[data-theme-toggle], #theme-btn";
 
 // Light is the default. The OS preference is not consulted — dark is opt-in
 // through the toggle, and once chosen it is the reader's until they change it.
@@ -16,10 +17,15 @@ let themeValue: string =
 function reflect(): void {
   // documentElement is the same node as firstElementChild on an HTML
   // document, but typed HTMLElement (dataset exists) and never null.
-  const root = document.documentElement;
+  const actionLabel =
+      themeValue === DARK ? "Switch to light theme" : "Switch to dark theme",
+    root = document.documentElement;
   root.dataset.theme = themeValue;
   root.classList.toggle("dark", themeValue === DARK);
-  document.querySelector("#theme-btn")?.setAttribute("aria-label", themeValue);
+  for (const btn of document.querySelectorAll<HTMLElement>(TOGGLE_SELECTOR)) {
+    btn.setAttribute("aria-label", actionLabel);
+    btn.setAttribute("title", actionLabel);
+  }
 
   // Fill <meta name="theme-color"> with the computed background colour so
   // Android's browser chrome matches the page background.
@@ -35,12 +41,20 @@ function persist(): void {
   reflect();
 }
 
+function onToggleClick(): void {
+  themeValue = themeValue === LIGHT ? DARK : LIGHT;
+  persist();
+}
+
 function setup(): void {
   reflect();
-  document.querySelector("#theme-btn")?.addEventListener("click", () => {
-    themeValue = themeValue === LIGHT ? DARK : LIGHT;
-    persist();
-  });
+  for (const btn of document.querySelectorAll<HTMLElement>(TOGGLE_SELECTOR)) {
+    if (btn.dataset.themeBound === "1") {
+      continue;
+    }
+    btn.dataset.themeBound = "1";
+    btn.addEventListener("click", onToggleClick);
+  }
 }
 
 setup();

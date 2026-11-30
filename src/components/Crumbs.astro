@@ -18,7 +18,7 @@ const { items } = Astro.props,
 <nav aria-label="Breadcrumb" class="ald-meta text-ink-muted leading-relaxed">
   {items.map((item, i) => (
       <>
-        {i > 0 && <span class="opacity-50">{" / "}</span>}
+        {i > 0 && <span aria-hidden="true">{" / "}</span>}
         {item.href ? (
           <a href={item.href} class="hover:text-ink no-underline">
             {item.label}

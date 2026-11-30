@@ -1,0 +1,391 @@
+---
+/**
+ * Agents & MCP (/agents/) — onboarding page for AI coding agents, legal
+ * research assistants, MCP clients, and developers integrating digest.law.
+ *
+ * Every corpus/concept count is derived at build time from the committed
+ * concept registry and corpus collections — never typed in (AGENTS.md).
+ */
+
+import SiteFooter from "@/components/SiteFooter.astro";
+import SiteHeader from "@/components/SiteHeader.astro";
+import Layout from "@/layouts/Layout.astro";
+import { topLevelAreas } from "@/lib/agent-skills";
+import { allConcepts } from "@/lib/concept-ids";
+import { getCorpus } from "@/lib/corpus";
+import { toCatalog } from "@/lib/mcp-catalog";
+
+/* oxlint-disable eslint/sort-vars -- counts read earlier declarators and awaits (TDZ) */
+const corpus = await getCorpus(),
+ catalog = toCatalog(allConcepts()),
+ liveConcepts = catalog.concepts.filter((c) => !c.retired).length,
+ skillAreas = topLevelAreas(catalog.concepts),
+ fmt = (n: number) => n.toLocaleString("en-US"),
+
+ lede =
+  `${fmt(liveConcepts)} permanent legal concepts across ${skillAreas.length} areas ` +
+  "of United States law — exposed over a stateless, read-only Model Context Protocol " +
+  "server, Markdown content negotiation on every URL, W3C SKOS JSON-LD, and an " +
+  "anti-hallucination research skill. No API key, no login, no paywall.",
+
+ tiles = [
+  { label: "Live concepts in MCP catalog", value: fmt(liveConcepts) },
+  { label: "Top-level areas indexed", value: fmt(skillAreas.length) },
+  ...(corpus.stats.digests > 0
+    ? [
+        {
+          label: "Published digests (≥ 2 sources each)",
+          value: fmt(corpus.stats.digests),
+        },
+      ]
+    : []),
+  { label: "Authentication & cost", value: "None · CC BY 4.0" },
+ ],
+
+ tileClass = (i: number) => {
+  if (i === 0) {
+    return "pt-4.5 pr-5";
+  }
+  return i % 2 === 1
+    ? "border-hairline border-l px-5 pt-4.5"
+    : "sm:border-hairline pt-4.5 pr-5 sm:border-l sm:px-5";
+ },
+
+ mcpJsonSnippet = `{
+  "mcpServers": {
+    "digest-law": {
+      "type": "http",
+      "url": "https://digest.law/mcp"
+    }
+  }
+}`,
+
+ claudeSnippet = `/plugin marketplace add arthrod/digest-law-us
+/plugin install digest-law@digest-law`,
+
+ codexSnippet = `codex plugin marketplace add arthrod/digest-law-us
+codex plugin add digest-law@digest-law`,
+
+ skillSnippet = "npx skills add arthrod/digest-law-us",
+
+ curlMarkdownSnippet =
+  "curl -H 'Accept: text/markdown' https://digest.law/evidence-law/proof-of-writings/",
+
+ stdioSnippet = `{
+  "mcpServers": {
+    "digest-law": {
+      "command": "python3",
+      "args": ["/path/to/digest-law-us/mcp/digest_mcp.py"]
+    }
+  }
+}`,
+
+ prompts = [
+  "Research the federal best evidence rule on digest.law, verify FRE 1002 in the retained sources before quoting, and cite the permanent w3id.org IRI.",
+  "Compare promissory estoppel across US jurisdictions on digest.law, check the caselaw and statutory tables, and report the digest's revision date.",
+  "Look up qualified immunity on digest.law, inspect the build audit log for rejected sources, and summarize the governing Supreme Court framework.",
+ ],
+
+ endpoints = [
+  {
+    desc: "Stateless Streamable HTTP JSON-RPC 2.0 (`search_concepts`, `list_concepts`, `get_concept`; 60 req/min/IP).",
+    href: "/.well-known/mcp/server-card.json",
+    label: "POST https://digest.law/mcp",
+  },
+  {
+    desc: "Six-step US legal research and verification workflow (`Agent Skills Discovery v0.2.0`).",
+    href: "/.well-known/agent-skills/american-legal-digest/SKILL.md",
+    label: "/.well-known/agent-skills/american-legal-digest/SKILL.md",
+  },
+  {
+    desc: "Concise LLM overview of corpus structure, endpoints, and citation rules.",
+    href: "/llms.txt",
+    label: "/llms.txt",
+  },
+  {
+    desc: "OpenAPI 3.1.0 contract for `/mcp`, `/id/{id}`, `/id-map.json`, `/skos.jsonld`, `/provenance/*`, and `/rss.xml`.",
+    href: "/openapi.json",
+    label: "/openapi.json",
+  },
+  {
+    desc: "RFC 9727 linkset advertising machine-readable descriptions and documentation.",
+    href: "/.well-known/api-catalog",
+    label: "/.well-known/api-catalog",
+  },
+  {
+    desc: "Complete W3C SKOS ConceptScheme graph in JSON-LD.",
+    href: "/skos.jsonld",
+    label: "/skos.jsonld",
+  },
+ ],
+
+ description =
+  "Connect Claude Code, OpenAI Codex, Cursor, desktop MCP clients, or HTTP agents to the American Legal Digest — zero-auth Streamable HTTP MCP, Markdown content negotiation, SKOS, and permanent w3id.org IRIs.",
+ title = "Agents & MCP — American Legal Digest";
+/* oxlint-enable eslint/sort-vars */
+---
+
+<Layout {description} {title}>
+  <SiteHeader />
+  <main class="mx-auto w-full max-w-250 flex-1 px-5 sm:px-9" id="main">
+    <div class="pt-9 pb-12">
+      <div class="ald-meta text-ink-muted mb-4 text-[0.6875rem]">
+        Agents &amp; MCP
+      </div>
+      <h1
+        class="font-display max-w-[22ch] text-[1.75rem] leading-[1.08] tracking-[-0.03em] sm:text-[2.5rem]"
+      >
+        Source-grounded US legal doctrine for agents
+      </h1>
+      <p
+        class="font-prose text-ink/78 mt-4 max-w-[62ch] text-[1.09375rem] leading-[1.58] sm:text-[1.1875rem]"
+      >
+        {lede}
+      </p>
+
+      <dl
+        class="border-hairline mt-8 grid grid-cols-2 border-t sm:grid-cols-4"
+      >
+        {tiles.map((tile, i) => (
+            <div class={tileClass(i)}>
+              <dt class="ald-meta text-ink-muted text-[0.53125rem]">
+                {tile.label}
+              </dt>
+              <dd class="font-display text-ink mt-1.5 ml-0 text-[1.25rem] leading-tight tracking-[-0.02em]">
+                {tile.value}
+              </dd>
+            </div>
+          ))}
+      </dl>
+
+      <!-- 01 | Quick connect -->
+      <section class="mt-12">
+        <div class="ald-meta text-[0.6875rem]">01 | Connect in one step</div>
+        <div class="border-ink mt-3 grid gap-8 border-t pt-6 lg:grid-cols-2">
+          <div>
+            <h2 class="font-display text-[1.25rem] tracking-[-0.02em]">
+              Claude Code &amp; OpenAI Codex plugins
+            </h2>
+            <p class="font-ui text-ink-muted mt-2 text-[0.875rem] leading-relaxed">
+              Installs both the remote MCP connector (<code class="font-mono text-ink"
+                >https://digest.law/mcp</code
+              >) and the <code class="font-mono text-ink"
+                >american-legal-digest</code
+              > verification skill together.
+            </p>
+            <div class="mt-3">
+              <div class="ald-meta text-ink-muted mb-1 flex items-center justify-between text-[0.5625rem]">
+                <span>Claude Code</span>
+                <button
+                  class="hover:text-ink underline underline-offset-2"
+                  data-copy-text={claudeSnippet}
+                  type="button"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="bg-field border-hairline overflow-x-auto rounded-[2px] border p-3 font-mono text-[0.78125rem] leading-relaxed"><code>{claudeSnippet}</code></pre>
+            </div>
+            <div class="mt-3">
+              <div class="ald-meta text-ink-muted mb-1 flex items-center justify-between text-[0.5625rem]">
+                <span>OpenAI Codex CLI</span>
+                <button
+                  class="hover:text-ink underline underline-offset-2"
+                  data-copy-text={codexSnippet}
+                  type="button"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="bg-field border-hairline overflow-x-auto rounded-[2px] border p-3 font-mono text-[0.78125rem] leading-relaxed"><code>{codexSnippet}</code></pre>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="font-display text-[1.25rem] tracking-[-0.02em]">
+              Any MCP client &amp; standalone skill
+            </h2>
+            <p class="font-ui text-ink-muted mt-2 text-[0.875rem] leading-relaxed">
+              Cursor, Windsurf, VS Code, Zed, Claude Desktop, ChatGPT custom
+              connectors, or any Streamable HTTP MCP client — no token or OAuth
+              setup needed.
+            </p>
+            <div class="mt-3">
+              <div class="ald-meta text-ink-muted mb-1 flex items-center justify-between text-[0.5625rem]">
+                <span>.mcp.json / mcpServers</span>
+                <button
+                  class="hover:text-ink underline underline-offset-2"
+                  data-copy-text={mcpJsonSnippet}
+                  type="button"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="bg-field border-hairline overflow-x-auto rounded-[2px] border p-3 font-mono text-[0.78125rem] leading-relaxed"><code>{mcpJsonSnippet}</code></pre>
+            </div>
+            <div class="mt-3">
+              <div class="ald-meta text-ink-muted mb-1 flex items-center justify-between text-[0.5625rem]">
+                <span>Standalone research skill (npx skills)</span>
+                <button
+                  class="hover:text-ink underline underline-offset-2"
+                  data-copy-text={skillSnippet}
+                  type="button"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="bg-field border-hairline overflow-x-auto rounded-[2px] border p-3 font-mono text-[0.78125rem] leading-relaxed"><code>{skillSnippet}</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 | Markdown & Stdio -->
+      <section class="mt-12">
+        <div class="ald-meta text-[0.6875rem]">
+          02 | Read digests as Markdown &amp; stdio bridge
+        </div>
+        <div class="border-ink mt-3 grid gap-8 border-t pt-6 lg:grid-cols-2">
+          <div>
+            <h2 class="font-display text-[1.25rem] tracking-[-0.02em]">
+              Content negotiation (<code class="text-[1.0625rem]"
+                >Accept: text/markdown</code
+              >)
+            </h2>
+            <p class="font-ui text-ink-muted mt-2 text-[0.875rem] leading-relaxed">
+              Every digest, retained primary source (<code class="font-mono text-ink"
+                >…/sources/&#123;slug&#125;/</code
+              >), authority index, and build audit log answers{" "}
+              <code class="font-mono text-ink">Accept: text/markdown</code>{" "}
+              with YAML frontmatter, absolute links, and JSON-LD (<code
+                class="font-mono text-ink">x-markdown-tokens</code
+              > reports token count). Browser agents with WebMCP (<code
+                class="font-mono text-ink">document.modelContext</code
+              >) receive the three catalog tools automatically on every page.
+            </p>
+            <div class="mt-3">
+              <div class="ald-meta text-ink-muted mb-1 flex items-center justify-between text-[0.5625rem]">
+                <span>Fetch any page as Markdown</span>
+                <button
+                  class="hover:text-ink underline underline-offset-2"
+                  data-copy-text={curlMarkdownSnippet}
+                  type="button"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="bg-field border-hairline overflow-x-auto rounded-[2px] border p-3 font-mono text-[0.78125rem] leading-relaxed"><code>{curlMarkdownSnippet}</code></pre>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="font-display text-[1.25rem] tracking-[-0.02em]">
+              Stdio bridge (<code class="text-[1.0625rem]">python3</code> or
+              Docker)
+            </h2>
+            <p class="font-ui text-ink-muted mt-2 text-[0.875rem] leading-relaxed">
+              For desktop hosts that only launch local <code
+                class="font-mono text-ink">stdio</code
+              > subprocesses, <code class="font-mono text-ink"
+                >mcp/digest_mcp.py</code
+              > bridges JSON-RPC 2.0 over <code class="font-mono text-ink"
+                >stdin</code
+              >/<code class="font-mono text-ink">stdout</code> using only the
+              Python 3.10+ standard library (or{" "}
+              <code class="font-mono text-ink">mcp/Dockerfile</code>).
+            </p>
+            <div class="mt-3">
+              <div class="ald-meta text-ink-muted mb-1 flex items-center justify-between text-[0.5625rem]">
+                <span>Stdio subprocess config</span>
+                <button
+                  class="hover:text-ink underline underline-offset-2"
+                  data-copy-text={stdioSnippet}
+                  type="button"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="bg-field border-hairline overflow-x-auto rounded-[2px] border p-3 font-mono text-[0.78125rem] leading-relaxed"><code>{stdioSnippet}</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 | Verification prompts -->
+      <section class="mt-12">
+        <div class="ald-meta text-[0.6875rem]">
+          03 | Example verification prompts
+        </div>
+        <div class="border-ink mt-3 border-t pt-4">
+          {prompts.map((prompt) => (
+              <div class="border-hairline flex items-baseline gap-4 border-b py-3.5">
+                <p class="font-prose text-ink m-0 flex-1 text-[1rem] leading-relaxed">
+                  “{prompt}”
+                </p>
+                <button
+                  class="ald-meta border-hairline hover:border-ink flex-none rounded-[2px] border px-2.5 py-1 text-[0.59375rem]"
+                  data-copy-text={prompt}
+                  type="button"
+                >
+                  Copy
+                </button>
+              </div>
+            ))}
+        </div>
+      </section>
+
+      <!-- 04 | Discovery endpoints -->
+      <section class="mt-12">
+        <div class="ald-meta text-[0.6875rem]">
+          04 | Machine-readable discovery &amp; schemas
+        </div>
+        <div class="border-ink mt-3 border-t">
+          {endpoints.map((ep) => (
+              <div class="border-hairline flex flex-col gap-1 border-b py-3.5 sm:flex-row sm:items-baseline sm:gap-6">
+                <a
+                  class="font-mono text-ink decoration-cite-ext w-full shrink-0 text-[0.78125rem] underline underline-offset-3 sm:w-[340px]"
+                  href={ep.href}
+                >
+                  {ep.label}
+                </a>
+                <span class="font-ui text-ink-muted text-[0.84375rem] leading-relaxed">
+                  {ep.desc}
+                </span>
+              </div>
+            ))}
+        </div>
+      </section>
+    </div>
+  </main>
+  <SiteFooter />
+</Layout>
+
+<script>
+  function bindCopyButtons(): void {
+    for (const btn of document.querySelectorAll<HTMLButtonElement>(
+      "[data-copy-text]"
+    )) {
+      if (btn.dataset.copyBound === "1") {
+        continue;
+      }
+      btn.dataset.copyBound = "1";
+      const original = btn.textContent ?? "Copy";
+      btn.addEventListener("click", () => {
+        const text = btn.dataset.copyText ?? "";
+        navigator.clipboard
+          ?.writeText(text)
+          .then(() => {
+            btn.textContent = "Copied ✓";
+            setTimeout(() => {
+              btn.textContent = original;
+            }, 1500);
+          })
+          .catch(() => {
+            /* clipboard unavailable */
+          });
+      });
+    }
+  }
+  bindCopyButtons();
+  document.addEventListener("astro:page-load", bindCopyButtons);
+</script>

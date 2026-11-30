@@ -64,7 +64,7 @@ function glance(child: TreeNode): string {
             </span>
           </a>
         ) : (
-          <details open={open} class="border-hairline border-t">
+          <details open={open} class="ald-tree-group border-hairline border-t">
             <summary class="flex list-none items-baseline gap-3 py-3 [&::-webkit-details-marker]:hidden">
               <svg
                 width="10"
@@ -72,7 +72,7 @@ function glance(child: TreeNode): string {
                 viewBox="0 0 8 4"
                 fill="none"
                 aria-hidden="true"
-                class="flex-none self-center"
+                class="ald-tree-caret flex-none self-center"
               >
                 <rect
                   x="1.71"
@@ -133,3 +133,18 @@ function glance(child: TreeNode): string {
     <div class="border-hairline border-t"></div>
   </div>
 </div>
+
+<style>
+  .ald-tree-caret {
+    transform: rotate(-90deg);
+    transition: transform var(--ald-duration) var(--ald-ease);
+  }
+  .ald-tree-group[open] > summary .ald-tree-caret {
+    transform: rotate(0deg);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ald-tree-caret {
+      transition: none;
+    }
+  }
+</style>

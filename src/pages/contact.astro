@@ -282,17 +282,18 @@ const cellClass = (i: number) => {
         }
 
         // oxlint-disable-next-line eslint/one-var -- declared after the response.ok guard; hoisting would run before the throw
-        const sent = document.createElement("div");
+        const body = document.createElement("p"),
+          heading = document.createElement("div"),
+          sent = document.createElement("div"),
+          to = data.routedTo?.join(" and ") ?? "the committee";
         sent.className = "border-ink mt-3 border-t pt-6";
         sent.setAttribute("role", "status");
-        // oxlint-disable-next-line eslint/one-var -- declared after the response.ok guard; hoisting would run before the throw
-        const to = data.routedTo?.join(" and ") ?? "the committee";
-        sent.innerHTML = `
-          <div class="ald-meta text-[0.6875rem]">Received</div>
-          <p class="font-prose text-ink/80 mt-3 max-w-[52ch] text-[1.0625rem] leading-[1.62]">
-            Your message is with ${to}. If it is a correction and it holds up,
-            it ships as a commit you will be able to read.
-          </p>`;
+        heading.className = "ald-meta text-[0.6875rem]";
+        heading.textContent = "Received";
+        body.className =
+          "font-prose text-ink/80 mt-3 max-w-[52ch] text-[1.0625rem] leading-[1.62]";
+        body.textContent = `Your message is with ${to}. If it is a correction and it holds up, it ships as a commit you will be able to read.`;
+        sent.append(heading, body);
         form.replaceWith(sent);
       } catch (error) {
         submit.disabled = false;
