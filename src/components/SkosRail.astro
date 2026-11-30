@@ -264,19 +264,17 @@ const {
       }
       btn.dataset.copyBound = "1";
       const original = btn.textContent ?? "Copy";
-      btn.addEventListener("click", () => {
+      btn.addEventListener("click", async () => {
         const text = btn.dataset.railCopy ?? "";
-        navigator.clipboard
-          ?.writeText(text)
-          .then(() => {
-            btn.textContent = "Copied ✓";
-            setTimeout(() => {
-              btn.textContent = original;
-            }, 1500);
-          })
-          .catch(() => {
-            /* clipboard unavailable */
-          });
+        try {
+          await navigator.clipboard?.writeText(text);
+          btn.textContent = "Copied ✓";
+          setTimeout(() => {
+            btn.textContent = original;
+          }, 1500);
+        } catch {
+          /* clipboard unavailable */
+        }
       });
     }
   }
