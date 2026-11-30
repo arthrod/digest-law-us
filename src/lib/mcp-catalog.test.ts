@@ -351,6 +351,7 @@ describe("ranked multi-word search, pagination, facets, and SKOS synonyms (#424)
     expect(
       findConcept(JURY_FIXTURE, {
         id: "https://w3id.org/digest-law/concept/55555555-5555-5555-5555-555555555555",
+        route: "",
       })?.label
     ).toBe("Fraud");
 
