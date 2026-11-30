@@ -64,6 +64,7 @@ const run = corpus.runsByDir.get(node.dir),
       <Crumbs items={crumbs} />
       <h1
         class="font-display mt-4 text-[1.375rem] leading-[1.15] tracking-[-0.03em] sm:text-[1.875rem]"
+        data-pagefind-meta="title"
       >
         Build log — {node.label}
       </h1>
@@ -104,4 +105,7 @@ const run = corpus.runsByDir.get(node.dir),
     </div>
   </main>
   <SiteFooter />
+  <script>
+    import "@/scripts/reader-highlight";
+  </script>
 </Layout>

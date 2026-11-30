@@ -129,6 +129,9 @@ describe("websiteJsonLd", () => {
   test("the search page runs the q parameter the action fills", async () => {
     expect(SEARCH_URL_TEMPLATE).toBe(`${SITE}search/?q={search_term_string}`);
     expect(await source("../pages/search.astro")).toContain(
+      'import "@/scripts/search-page"'
+    );
+    expect(await source("../scripts/search-page.ts")).toContain(
       'query = params.get("q")'
     );
   });

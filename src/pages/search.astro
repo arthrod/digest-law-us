@@ -1,10 +1,11 @@
 ---
 /**
- * Search — Pagefind-backed, keyboard-first (/ or ⌘K from anywhere).
- * Island № 1, page-scoped. Filters (area, kind) ride on
- * data-pagefind-filter attributes; results load as fragments — first
- * results from the first fragment, never a monolithic index (constraint 2).
- * Without JS: browse via the area directory and /sitemap/.
+ * Search — Pagefind-backed full-text search paired with instant `/mcp` concept
+ * and permanent-IRI resolution, keyboard-first (`/`, `⌘K`, `↑`/`↓`, `↵ open`).
+ * Island № 1, page-scoped. Filters (`area`, `kind`) ride on
+ * `data-pagefind-filter` attributes; results load as fragments — first results
+ * from the first fragment, never a monolithic index (constraint 2).
+ * Without JS: browse via the area directory and `/sitemap/`.
  */
 import "@pagefind/default-ui/css/ui.css";
 import SiteFooter from "@/components/SiteFooter.astro";
@@ -12,7 +13,7 @@ import SiteHeader from "@/components/SiteHeader.astro";
 import Layout from "@/layouts/Layout.astro";
 
 const description =
-  "Search digests and audits across every area of United States law.",
+  "Search digests, retained authorities, build logs, and permanent concept IRIs across every area of United States law.",
  title = "Search — American Legal Digest";
 ---
 
@@ -26,15 +27,40 @@ const description =
         Search
       </h1>
       <div
-        class="ald-meta text-ink-muted mt-3 flex flex-wrap gap-x-3.5 gap-y-1"
+        class="ald-meta text-ink-muted mt-3 flex flex-wrap items-center gap-x-3.5 gap-y-1"
       >
+        <span>↑ ↓ select</span>
+        <span aria-hidden="true">·</span>
         <span>↵ open</span>
-        <span class="opacity-40">·</span>
+        <span aria-hidden="true">·</span>
         <span>/ or ⌘K from anywhere</span>
-        <span class="opacity-40">·</span>
+        <span aria-hidden="true">·</span>
         <span>filters: area · kind</span>
       </div>
-      <div class="mt-6" id="pagefind-search" transition:persist>
+
+      <details class="ald-search-tips mt-3">
+        <summary
+          class="ald-meta text-ink-muted hover:text-ink inline-flex cursor-pointer list-none items-center gap-1.5 text-[0.625rem]"
+        >
+          <span>Search operators &amp; concept IDs</span>
+          <span aria-hidden="true" class="ald-tips-caret">▾</span>
+        </summary>
+        <div
+          class="bg-panel border-hairline font-ui text-ink-muted mt-2 max-w-[68ch] rounded-[2px] border px-4 py-3 text-[0.8125rem] leading-relaxed"
+        >
+          Concept lookup supports <code class="font-mono text-ink">"exact phrases"</code>,
+          prefix <code class="font-mono text-ink">estopp*</code>, proximity{" "}
+          <code class="font-mono text-ink">rule NEAR3 duplicate</code>,{" "}
+          <code class="font-mono text-ink">OR</code>, and exclusions{" "}
+          <code class="font-mono text-ink">-maritime</code>. Paste any{" "}
+          <code class="font-mono text-ink">w3id.org/digest-law/concept/…</code>{" "}
+          IRI, UUID, or taxonomy URN to jump straight to that concept.
+        </div>
+      </details>
+
+      <div id="concept-matches-anchor"></div>
+
+      <div class="mt-5" id="pagefind-search" transition:persist>
         <noscript>
           <p class="font-ui text-ink-muted text-[0.90625rem] leading-relaxed">
             Search needs JavaScript. Without it, browse the
@@ -57,105 +83,37 @@ const description =
 </Layout>
 
 <script>
-  const resetSearchParam = (e: Event) => {
-    if ((e.target as HTMLInputElement)?.value.trim() === "") {
-      history.replaceState(history.state, "", window.location.pathname);
-    }
-  };
-
-  function initSearch() {
-    const onIdle = window.requestIdleCallback || ((cb) => setTimeout(cb, 1)),
-     pageFindSearch: HTMLElement | null =
-      document.querySelector("#pagefind-search"),
-     params = new URLSearchParams(window.location.search);
-    if (!pageFindSearch) {
-      return;
-    }
-
-    onIdle(async () => {
-      // Warm Pagefind's boot assets while the user types their first query —
-      // the UI defers all loading to the first keystroke. Fetch-only:
-      // options()/init() must stay with the UI or its config is dropped.
-      // @ts-expect-error — runtime URL resolved from the built site.
-      import(/* @vite-ignore */ "/pagefind/pagefind.js").catch(() => {
-        /* empty */
-      });
-      fetch("/pagefind/pagefind-entry.json")
-        .then((r) => r.json())
-        .then((entry) => {
-          for (const lang of Object.values(entry?.languages ?? {})) {
-            const { wasm, hash } = lang as { wasm?: string; hash?: string };
-            if (wasm) {
-              fetch(`/pagefind/wasm.${wasm}.pagefind`).catch(() => {
-                /* empty */
-              });
-            }
-            if (hash) {
-              fetch(`/pagefind/pagefind.${hash}.pf_meta`).catch(() => {
-                /* empty */
-              });
-            }
-          }
-        })
-        .catch(() => {
-          /* empty */
-        });
-
-      // @ts-expect-error — Missing types for @pagefind/default-ui package.
-      const { PagefindUI } = await import("@pagefind/default-ui");
-
-      if (import.meta.env.DEV) {
-        pageFindSearch.innerHTML = `
-                <div class="bg-panel border border-hairline rounded-[2px] p-4 mb-4 font-ui text-[0.875rem]">
-                  <strong>Dev mode:</strong> build once (<code>pnpm build</code>)
-                  to generate the Pagefind index.
-                </div>
-              `;
-      }
-
-      // oxlint-disable-next-line eslint/one-var -- must be constructed after the dev-mode innerHTML write above
-      const search = new PagefindUI({
-        bundlePath: "/pagefind/",
-        element: "#pagefind-search",
-        processTerm(term: string) {
-          params.set("q", term);
-          history.replaceState(history.state, "", `?${params.toString()}`);
-          return term;
-        },
-        showEmptyFilters: false,
-        showImages: false,
-        showSubResults: true,
-      }),
-
-       // oxlint-disable-next-line eslint/sort-vars -- read q only after PagefindUI is constructed (processTerm mutates params)
-       query = params.get("q");
-      if (query) {
-        search.triggerSearch(query);
-      }
-
-      // oxlint-disable-next-line eslint/one-var -- queries the UI after triggerSearch/focus; hoisting would reorder DOM reads
-      const searchInput = document.querySelector(
-        ".pagefind-ui__search-input"
-      ) as HTMLInputElement | null;
-      searchInput?.focus();
-      // oxlint-disable-next-line eslint/one-var -- queries the UI after triggerSearch/focus; hoisting would reorder DOM reads
-      const clearButton = document.querySelector(".pagefind-ui__search-clear");
-      searchInput?.addEventListener("input", resetSearchParam);
-      clearButton?.addEventListener("click", resetSearchParam);
-    });
-  }
-
-  document.addEventListener("astro:after-swap", () => {
-    const pagefindSearch = document.querySelector("#pagefind-search");
-    if (pagefindSearch && pagefindSearch.querySelector("form")) {
-      return;
-    }
-    initSearch();
-  });
-  initSearch();
+  import "@/scripts/search-page";
 </script>
 
 <style is:global>
+  .ald-search-tips > summary {
+    list-style: none;
+  }
+  .ald-search-tips > summary::-webkit-details-marker {
+    display: none;
+  }
+  .ald-tips-caret {
+    display: inline-block;
+    transition: transform var(--ald-duration) var(--ald-ease);
+  }
+  .ald-search-tips[open] > summary .ald-tips-caret {
+    transform: rotate(180deg);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ald-tips-caret {
+      transition: none;
+    }
+  }
+
+  #concept-matches [data-kb-selected="true"],
+  #pagefind-search .pagefind-ui__result[data-kb-selected="true"] {
+    background-color: var(--ald-field);
+    outline: 1px solid var(--ald-ink);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
   #pagefind-search {
     --pagefind-ui-font: var(--ald-font-ui);
     --pagefind-ui-text: var(--ald-ink);
@@ -171,6 +129,11 @@ const description =
       font-weight: 400;
       border: 1px solid var(--ald-ink);
       border-radius: 2px;
+    }
+
+    input::placeholder {
+      color: var(--ald-ink-muted);
+      opacity: 1;
     }
 
     input:focus-visible {
@@ -242,7 +205,7 @@ const description =
       font-family: var(--ald-font-ui);
       font-size: 0.84375rem;
       line-height: 1.55;
-      color: color-mix(in srgb, var(--ald-ink) 72%, transparent);
+      color: color-mix(in srgb, var(--ald-ink) 78%, transparent);
     }
   }
 </style>

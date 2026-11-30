@@ -52,6 +52,7 @@ const { tone = "light" } = Astro.props,
         Menu<span aria-hidden="true" class="ald-menu-caret opacity-50">▾</span>
       </summary>
       <nav
+        aria-label="Primary"
         class:list={[
           "font-ui absolute right-0 z-50 mt-2 flex min-w-[196px] flex-col rounded-[2px] border py-1.5 text-[0.84375rem]",
           dark
@@ -76,7 +77,7 @@ const { tone = "light" } = Astro.props,
     </details>
 
     <a class:list={chip} href="/search/"
-      >Search<span class="opacity-50">/</span></a
+      >Search<span aria-hidden="true">/</span></a
     >
   </div>
 </header>
@@ -106,17 +107,30 @@ const { tone = "light" } = Astro.props,
 <script>
   // Keyboard entry to search from anywhere: "/" or Cmd/Ctrl+K.
   function onKey(e: KeyboardEvent) {
-    const target = e.target as HTMLElement | null,
-     typing =
-      target &&
-      (target.tagName === "INPUT" ||
-        target.tagName === "TEXTAREA" ||
-        target.isContentEditable);
-    if (typing) {
+    const isCmdK = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k",
+      target = e.target as HTMLElement | null,
+      typing =
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.isContentEditable);
+    if (typing && !isCmdK) {
       return;
     }
-    if (e.key === "/" || ((e.metaKey || e.ctrlKey) && e.key === "k")) {
-      if (window.location.pathname === "/search/") {
+    if (e.key === "/" || isCmdK) {
+      const inlineInput = document.querySelector<HTMLInputElement>(
+        ".pagefind-ui__search-input, #search-fallback-input, #home-search"
+      );
+      if (inlineInput) {
+        e.preventDefault();
+        inlineInput.focus();
+        inlineInput.select();
+        return;
+      }
+      if (
+        window.location.pathname === "/search/" ||
+        window.location.pathname === "/search"
+      ) {
         return;
       }
       e.preventDefault();

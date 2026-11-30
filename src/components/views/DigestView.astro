@@ -199,6 +199,7 @@ const altLine = fm.alt_labels.filter((l) => humanize(l) !== node.label),
       <Crumbs items={crumbs} />
       <h1
         class="font-display mt-5 max-w-[26ch] text-[1.6875rem] leading-[1.08] tracking-[-0.03em] sm:text-[2.625rem]"
+        data-pagefind-meta="title"
       >
         {node.label}
       </h1>
@@ -218,7 +219,7 @@ const altLine = fm.alt_labels.filter((l) => humanize(l) !== node.label),
             {historicalLine.length > 0 && (
               <>
                 {altLine.length > 0 && " "}
-                <span class="opacity-70">— formerly:</span>{" "}
+                <span>— formerly:</span>{" "}
                 {historicalLine.map((l, i) => (
                   <>
                     {i > 0 && " · "}
@@ -256,6 +257,18 @@ const altLine = fm.alt_labels.filter((l) => humanize(l) !== node.label),
         <span class="hidden" data-pagefind-filter="area">{areaLabel}</span>
         <span class="hidden" data-pagefind-filter="kind">digest</span>
         <article class="ald-prose" data-pagefind-body>
+          {(altLine.length > 0 || historicalLine.length > 0 || fm.definition) && (
+              <div
+                aria-hidden="true"
+                class="sr-only"
+                data-pagefind-weight="5"
+              >
+                {node.label}
+                {altLine.length > 0 && ` — ${altLine.join(" · ")}`}
+                {historicalLine.length > 0 && ` — ${historicalLine.join(" · ")}`}
+                {fm.definition && ` — ${fm.definition}`}
+              </div>
+            )}
           <Content />
         </article>
 
@@ -314,4 +327,7 @@ const altLine = fm.alt_labels.filter((l) => humanize(l) !== node.label),
     </div>
   </main>
   <SiteFooter />
+  <script>
+    import "@/scripts/reader-highlight";
+  </script>
 </Layout>

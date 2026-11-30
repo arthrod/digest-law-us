@@ -34,7 +34,17 @@ const corpus = await getCorpus(),
   "the full text of at least two authorities, and publishes the log of every " +
   "search and rejection behind it.",
  doctrinalCounts = `${doctrinalAreas.length} areas · ${fmt(doctrinalTopics)} topics`,
- compositeCounts = `${compositeAreas.length} roots · ${fmt(compositeTopics)} cross-cutting topics`;
+ compositeCounts = `${compositeAreas.length} roots · ${fmt(compositeTopics)} cross-cutting topics`,
+ sampleNode =
+  corpus.nodeBySlugPath.get("evidence-law/proof-of-writings") ??
+  [...corpus.nodeBySlugPath.values()].find(
+    (n) =>
+      Boolean(n.digest) &&
+      n.ownSourceCount >= 2 &&
+      corpus.auditsByDir.has(n.dir) &&
+      corpus.runsByDir.has(n.dir)
+  ) ??
+  [...corpus.nodeBySlugPath.values()].find((n) => Boolean(n.digest));
 /* oxlint-enable eslint/sort-vars */
 ---
 
@@ -66,12 +76,61 @@ const corpus = await getCorpus(),
         >
           {lede}
         </p>
-        <a
-          class="ald-meta border-hairline bg-field text-ink-muted hover:border-ink/50 mt-8 flex h-[52px] w-full max-w-[640px] items-center rounded-[2px] border px-4.5 text-[0.6875rem] no-underline"
-          href="/search/"
+        <form
+          action="/search/"
+          class="border-hairline bg-field focus-within:border-ink mt-8 flex h-[52px] w-full max-w-[640px] items-center gap-2 rounded-[2px] border px-4"
+          method="get"
+          role="search"
         >
-          Search doctrine, cases, statutes — press / or ⌘K
-        </a>
+          <label class="sr-only" for="home-search">
+            Search doctrine, cases, statutes, or concept IRIs
+          </label>
+          <input
+            autocomplete="off"
+            class="font-ui text-ink placeholder:text-ink-muted h-full min-w-0 flex-1 bg-transparent text-[0.9375rem] focus:outline-none"
+            id="home-search"
+            name="q"
+            placeholder="Search doctrine, cases, statutes…"
+            spellcheck="false"
+            type="search"
+          >
+          <span
+            aria-hidden="true"
+            class="ald-meta text-ink-muted hidden text-[0.625rem] sm:inline"
+          >
+            / or ⌘K
+          </span>
+          <button
+            class="ald-meta border-hairline bg-surface text-ink hover:border-ink h-[34px] flex-none rounded-[2px] border px-3 text-[0.625rem]"
+            type="submit"
+          >
+            Search
+          </button>
+        </form>
+        <div
+          class="ald-meta text-ink-muted mt-3.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.625rem]"
+        >
+          {sampleNode && (
+              <>
+                <span>
+                  Exemplar digest:{" "}
+                  <a
+                    class="text-ink decoration-cite-ext underline underline-offset-3"
+                    href={`/${sampleNode.slugPath}/`}
+                  >
+                    {sampleNode.label}
+                  </a>
+                </span>
+                <span aria-hidden="true">·</span>
+              </>
+            )}
+          <a
+            class="decoration-cite-ext underline underline-offset-3"
+            href="/methodology/"
+          >
+            How digests are built
+          </a>
+        </div>
       </div>
     </div>
   </div>

@@ -123,6 +123,17 @@
   box-decoration-break: clone;
 }
 
+/* —— Post-search reader highlights ————————————— */
+mark.ald-search-hit {
+  scroll-margin-block: 5rem;
+  border-radius: var(--ald-radius);
+}
+
+mark.ald-search-hit[data-active="true"] {
+  outline: 1.5px solid var(--ald-accent);
+  outline-offset: 1px;
+}
+
 /* —— Print — lawyers print ————————————————— */
 @media print {
   .no-print {
@@ -131,6 +142,11 @@
   body {
     color: #000000 !important;
     background: #ffffff !important;
+  }
+  mark.ald-search-hit {
+    padding: 0;
+    background: transparent !important;
+    outline: none !important;
   }
   /* Links expand with their URL — printed copies carry their evidence */
   .ald-prose a[href^="http"]::after {
