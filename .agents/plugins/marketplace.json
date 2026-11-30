@@ -1,0 +1,20 @@
+{
+  "name": "digest-law",
+  "interface": {
+    "displayName": "American Legal Digest"
+  },
+  "plugins": [
+    {
+      "name": "digest-law",
+      "source": {
+        "source": "local",
+        "path": "./plugins/digest-law"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "NONE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -24,7 +24,10 @@ export const REQUIRED_ROOT_FILES: readonly string[] = [
   "mcp-catalog.json",
   ".well-known/api-catalog",
   ".well-known/agent-skills/index.json",
+  ".well-known/glama.json",
   ".well-known/mcp/server-card.json",
+  "llms.txt",
+  "openapi.json",
   // Every page links to these two (Layout.astro).
   "rss.xml",
   "webmcp.js",

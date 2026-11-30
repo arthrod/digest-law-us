@@ -1,0 +1,6 @@
+interface:
+  display_name: "American Legal Digest"
+  short_description: "Source-grounded US legal doctrine, retained authorities, and permanent citations"
+  default_prompt: "Use $american-legal-digest to research this US legal question, verify quotes in the retained sources, note federal or state splits, and cite permanent w3id.org IRIs."
+policy:
+  allow_implicit_invocation: true

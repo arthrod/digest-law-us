@@ -88,7 +88,7 @@ export function areasBlock(areas: readonly SkillArea[], site: string): string {
   const count = new Intl.NumberFormat("en-US"),
     lines = areas.map(
       (area) =>
-        `- [${area.label}](${site}/${area.route}/) — \`${area.route}\` — ${count.format(area.topics)} topics`
+        `- [${area.label}](${site}/${area.route}/) — \`${area.route}\` — ${count.format(area.topics)} ${area.topics === 1 ? "topic" : "topics"}`
     ),
     total = areas.reduce((sum, area) => sum + area.topics, 0);
   return [

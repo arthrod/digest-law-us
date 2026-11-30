@@ -12,6 +12,10 @@
         {
           "href": "https://digest.law/.well-known/agent-skills/american-legal-digest/SKILL.md",
           "type": "text/markdown"
+        },
+        {
+          "href": "https://digest.law/agents/",
+          "type": "text/html"
         }
       ]
     },
@@ -26,7 +30,16 @@
     },
     {
       "anchor": "https://digest.law/",
-      "service-doc": [{ "href": "https://digest.law/", "type": "text/html" }],
+      "service-desc": [
+        {
+          "href": "https://digest.law/openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        { "href": "https://digest.law/", "type": "text/html" },
+        { "href": "https://digest.law/llms.txt", "type": "text/plain" }
+      ],
       "describedby": [
         { "href": "https://digest.law/skos.jsonld", "type": "application/ld+json" }
       ],

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "law.digest/digest-law",
+  "title": "American Legal Digest",
+  "description": "Free, open-access (CC BY 4.0) United States legal doctrine: ranked concept search across every area of US law with SKOS synonyms, area facets, and permanent w3id.org IRIs.",
+  "version": "1.1.0",
+  "websiteUrl": "https://digest.law",
+  "repository": {
+    "url": "https://github.com/arthrod/digest-law-us",
+    "source": "github",
+    "id": "1316525822"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://digest.law/mcp"
+    }
+  ]
+}

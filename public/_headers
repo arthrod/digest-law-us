@@ -21,6 +21,14 @@
   Content-Type: application/linkset+json
   Cache-Control: public, max-age=86400
 
+# Agent & API discovery documents.
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600
+/openapi.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=3600
+
 # RSS: the .xml extension alone would be served as application/xml.
 /rss.xml
   Content-Type: application/rss+xml; charset=utf-8

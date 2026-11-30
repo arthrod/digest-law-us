@@ -4,7 +4,14 @@
 import { describe, expect, test } from "bun:test";
 import { createHash } from "node:crypto";
 
-import { skillEntry } from "./agent-skills";
+import {
+  AREAS_END,
+  AREAS_START,
+  areasBlock,
+  skillEntry,
+  topLevelAreas,
+  withAreas,
+} from "./agent-skills";
 
 function bytes(text: string): Uint8Array {
   return new TextEncoder().encode(text);
@@ -50,5 +57,46 @@ describe("skillEntry", () => {
     ["no description", "---\nname: demo\n---\n"],
   ])("refuses a SKILL.md with %s", (_label, text) => {
     expect(() => skillEntry("demo", bytes(text))).toThrow("demo/SKILL.md");
+  });
+});
+
+describe("areasBlock and topLevelAreas", () => {
+  test("inflects singular 1 topic vs plural topics and replaces markers", () => {
+    const areas = topLevelAreas([
+        {
+          label: "Ecclesiastical Law",
+          retired: false,
+          route: "ecclesiastical-law",
+        },
+        {
+          label: "Church Property",
+          retired: false,
+          route: "ecclesiastical-law/church-property",
+        },
+        { label: "Evidence Law", retired: false, route: "evidence-law" },
+        {
+          label: "Proof of Writings",
+          retired: false,
+          route: "evidence-law/proof-of-writings",
+        },
+        { label: "Hearsay", retired: false, route: "evidence-law/hearsay" },
+        {
+          label: "Retired Topic",
+          retired: true,
+          route: "evidence-law/retired-topic",
+        },
+      ]),
+      // oxlint-disable-next-line eslint/sort-vars -- block reads areas (TDZ)
+      block = areasBlock(areas, "https://digest.law"),
+      // oxlint-disable-next-line eslint/sort-vars -- merged reads block (TDZ)
+      merged = withAreas(
+        `before\n${AREAS_START}\nold\n${AREAS_END}\nafter`,
+        block
+      );
+    expect(block).toContain("— `ecclesiastical-law` — 1 topic");
+    expect(block).toContain("— `evidence-law` — 2 topics");
+    expect(merged).toContain(
+      "3 concepts (topics and the headings that group them) in 2 areas"
+    );
   });
 });

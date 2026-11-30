@@ -1,0 +1,30 @@
+# American Legal Digest
+
+> Open-access (`CC BY 4.0`), source-grounded digests of United States legal doctrine at https://digest.law — every digest holds the full preserved Markdown of at least two public legal authorities and publishes the verbatim search and rejection audit trail behind it. No login, no paywall, no API key.
+
+Each digest is a structured ten-section synthesis of a doctrinal concept (governing framework, leading authorities, current doctrine, federal/state splits, competing views, recent developments, practical significance) paired with its retained primary sources (`…/sources/{slug}/`), derived tables of caselaw (`…/caselaw/`) and statutory (`…/statutory/`) authorities, build audit log (`…/audit/`), and machine provenance manifest (`/provenance/{route}.json`).
+
+Send `Accept: text/markdown` to any page URL on `https://digest.law` to receive clean Markdown with YAML frontmatter, absolute links, and trailing JSON-LD (`60 req/min/IP`). Always verify verbatim statutory or judicial quotes in `…/sources/{slug}/` before quoting, state the digest's revision date, and cite the permanent `https://w3id.org/digest-law/concept/{id}` IRI. Digests map doctrine and authorities; they are not legal advice.
+
+## Agent & MCP Endpoints
+
+- [MCP Server (`POST https://digest.law/mcp`)](https://digest.law/.well-known/mcp/server-card.json): Stateless Streamable HTTP JSON-RPC 2.0 server (`search_concepts`, `list_concepts`, `get_concept`; `60 req/min/IP`; zero auth).
+- [Agent Research Skill (`SKILL.md`)](https://digest.law/.well-known/agent-skills/american-legal-digest/SKILL.md): Full US legal research and anti-hallucination verification workflow (`Agent Skills Discovery v0.2.0`).
+- [Agent Skills Index](https://digest.law/.well-known/agent-skills/index.json): SHA-256 verified skill manifest.
+- [OpenAPI 3.1 Specification](https://digest.law/openapi.json): Machine-readable HTTP contract for `/mcp`, `/id/{id}`, `/skos.jsonld`, `/id-map.json`, `/provenance/{route}.json`, and `/rss.xml`.
+- [API Catalog (RFC 9727)](https://digest.law/.well-known/api-catalog): Linkset index of machine-readable endpoints.
+- [Agents & MCP Guide](https://digest.law/agents/): Human and agent setup instructions for Claude Code, OpenAI Codex, `npx skills`, web connectors, and stdio Docker/Python.
+
+## Bulk Data, Identity, & Feeds
+
+- [Permanent Concept ID Map](https://digest.law/id-map.json): JSON map of every live, merged, and retired 32-hex concept ID to its route and permanent `w3id.org` IRI.
+- [SKOS Concept Scheme (`JSON-LD`)](https://digest.law/skos.jsonld): W3C SKOS taxonomy graph with `broader`, `narrower`, `related`, and external vocabulary alignments (EuroVoc, FOLIO, LIST, SALI/LMSS, West 1914).
+- [Recent Revisions Feed (`RSS 2.0`)](https://digest.law/rss.xml): 50 most recently generated or revised digests.
+- [Sitemap Index](https://digest.law/sitemap-index.xml): Complete index of published pages.
+
+## Editorial & Governance Documentation
+
+- [Methodology](https://digest.law/methodology/): Evidence floor, search channels, verification gates, documented absence, and corpus purges.
+- [Editorial Committee](https://digest.law/committee/): Reviewers, scope, and correction channels.
+- [Protocol](https://digest.law/protocol/): Open research and provenance specification.
+- [About](https://digest.law/about/): Live corpus figures, licensing (`CC BY 4.0`), and citation format.

@@ -1,0 +1,37 @@
+{
+  "name": "digest-law",
+  "version": "1.1.0",
+  "description": "Free, open-access United States legal research: ranked concept search across every doctrinal area, Markdown digests with full retained primary sources and search/rejection audit logs, and permanent w3id.org concept IRIs. No API key or login required.",
+  "author": {
+    "name": "American Legal Digest"
+  },
+  "homepage": "https://digest.law",
+  "keywords": [
+    "law",
+    "legal-research",
+    "united-states-law",
+    "caselaw",
+    "statutes",
+    "skos",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "American Legal Digest",
+    "shortDescription": "Source-grounded US legal doctrine and authorities.",
+    "longDescription": "Open-access (CC BY 4.0) United States legal research connector. Search tens of thousands of doctrinal concepts across every major field of US law, fetch full Markdown digests, verify verbatim quotes against retained public primary sources, inspect caselaw and statutory tables plus build audit logs, and cite permanent w3id.org concept IRIs — with zero login or API key.",
+    "developerName": "American Legal Digest",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "websiteURL": "https://digest.law",
+    "brandColor": "#00274c",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "Research the federal best evidence rule for proving writings on digest.law, verify FRE 1002 in the retained sources, and cite the permanent w3id.org IRI.",
+      "Compare promissory estoppel under Restatement (Second) of Contracts § 90 across US jurisdictions using digest.law and list the retained authorities.",
+      "Look up qualified immunity doctrine on digest.law, summarize the governing Supreme Court framework, and report the digest's revision date."
+    ]
+  }
+}

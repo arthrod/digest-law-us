@@ -1,23 +1,21 @@
 /**
  * 1. Writes the american-legal-digest SKILL.md from its hand-written template
  *    (src/skills/american-legal-digest/SKILL.template.md — edit THAT file,
- *    never the published copy) plus the "areas of law" block generated from
+ *    never the published copies) plus the "areas of law" block generated from
  *    the committed concept registry: every live top-level area, its route and
- *    its concept count (src/lib/agent-skills.ts). The registry,
- *    not dist/, is the input, so this runs BEFORE `astro build` and the build
- *    copies the fresh file into dist/ with the rest of public/.
- * 2. Rebuilds public/.well-known/agent-skills/index.json (Agent Skills
+ *    its concept count (src/lib/agent-skills.ts).
+ * 2. Mirrors SKILL.md + agents/openai.yaml + references/*.md identically into:
+ *      - public/.well-known/agent-skills/american-legal-digest/
+ *      - skills/american-legal-digest/ (npx skills add arthrod/digest-law-us)
+ *      - plugins/digest-law/skills/american-legal-digest/ (Claude/Codex plugin)
+ * 3. Rebuilds public/.well-known/agent-skills/index.json (Agent Skills
  *    discovery v0.2.0) from every `<name>/SKILL.md` beside it: name and
- * description from the YAML frontmatter, digest = sha256 of the file's
- * bytes (src/lib/agent-skills.ts). A SKILL.md without frontmatter, or whose
- * name is not its folder's, fails the run.
+ *    description from the YAML frontmatter, digest = sha256 of the file's
+ *    bytes (src/lib/agent-skills.ts).
  *
  *   bun scripts/agent-skills-index.ts
- *
- * Run it after editing a SKILL.md, and after the formatter has touched one:
- * src/lib/agent-discovery.test.ts fails when a digest no longer matches.
  */
-import { readdir, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 import {
@@ -29,49 +27,102 @@ import {
 import { allConcepts } from "../src/lib/concept-ids";
 import { toCatalog } from "../src/lib/mcp-catalog";
 
-const DIR = path.join(
-    import.meta.dirname,
-    "../public/.well-known/agent-skills"
-  ),
-  SKILL_MD = path.join(DIR, "american-legal-digest/SKILL.md"),
-  TEMPLATE = path.join(
-    import.meta.dirname,
-    "../src/skills/american-legal-digest/SKILL.template.md"
-  ),
-  areas = topLevelAreas(toCatalog(allConcepts()).concepts),
-  next = withAreas(
-    await Bun.file(TEMPLATE).text(),
-    areasBlock(areas, "https://digest.law")
-  ),
-  previous = (await Bun.file(SKILL_MD).exists())
-    ? await Bun.file(SKILL_MD).text()
-    : "";
+const ROOT = path.join(import.meta.dirname, ".."),
+  SRC_SKILL = path.join(ROOT, "src/skills/american-legal-digest"),
+  TARGETS = [
+    path.join(ROOT, "public/.well-known/agent-skills/american-legal-digest"),
+    path.join(ROOT, "skills/american-legal-digest"),
+    path.join(ROOT, "plugins/digest-law/skills/american-legal-digest"),
+  ],
+  WELL_KNOWN_DIR = path.join(ROOT, "public/.well-known/agent-skills");
 
+async function writeIfChanged(
+  filePath: string,
+  content: string | Uint8Array
+): Promise<boolean> {
+  await mkdir(path.dirname(filePath), { recursive: true });
+  const file = Bun.file(filePath),
+    nextBytes =
+      typeof content === "string" ? new TextEncoder().encode(content) : content;
+  if (await file.exists()) {
+    const prevBytes = await file.bytes();
+    if (
+      prevBytes.byteLength === nextBytes.byteLength &&
+      Buffer.compare(prevBytes, nextBytes) === 0
+    ) {
+      return false;
+    }
+  }
+  await writeFile(filePath, nextBytes);
+  return true;
+}
+
+async function collectCompanionFiles(
+  baseDir: string,
+  relDir = ""
+): Promise<string[]> {
+  const dirPath = relDir ? path.join(baseDir, relDir) : baseDir,
+    entries = await readdir(dirPath, { withFileTypes: true }),
+    found: string[] = [];
+  for (const entry of entries) {
+    const relPath = relDir ? `${relDir}/${entry.name}` : entry.name;
+    if (entry.isDirectory()) {
+      found.push(...(await collectCompanionFiles(baseDir, relPath)));
+    } else if (entry.name !== "SKILL.template.md") {
+      found.push(relPath);
+    }
+  }
+  return found.toSorted();
+}
+
+// oxlint-disable-next-line eslint/one-var -- runs after helper declarations
+const areas = topLevelAreas(toCatalog(allConcepts()).concepts);
 if (areas.length === 0) {
   console.error("No live top-level area in the registry; SKILL.md left as is.");
   process.exit(1);
 }
-if (next !== previous) {
-  await writeFile(SKILL_MD, next);
+
+// oxlint-disable-next-line eslint/one-var -- computed after areas check
+const companions = await collectCompanionFiles(SRC_SKILL),
+  nextSkillMd = withAreas(
+    await Bun.file(path.join(SRC_SKILL, "SKILL.template.md")).text(),
+    areasBlock(areas, "https://digest.law")
+  );
+
+let changedCount = 0;
+for (const target of TARGETS) {
+  if (await writeIfChanged(path.join(target, "SKILL.md"), nextSkillMd)) {
+    changedCount += 1;
+  }
+  for (const relFile of companions) {
+    const raw = await readFile(path.join(SRC_SKILL, relFile));
+    if (await writeIfChanged(path.join(target, relFile), raw)) {
+      changedCount += 1;
+    }
+  }
 }
+
 console.log(
-  `american-legal-digest/SKILL.md: ${areas.length} areas${next === previous ? " (unchanged)" : ""}`
+  `american-legal-digest: ${areas.length} areas synced across ${TARGETS.length} targets (${changedCount === 0 ? "unchanged" : `${changedCount} file(s) updated`})`
 );
 
-// oxlint-disable-next-line eslint/one-var -- the index is read only after SKILL.md is rewritten
-const entries = await readdir(DIR, { withFileTypes: true }),
+// oxlint-disable-next-line eslint/one-var -- the index is read only after SKILL.md is synced
+const entries = await readdir(WELL_KNOWN_DIR, { withFileTypes: true }),
   names = entries
     .filter((entry) => entry.isDirectory())
     .map((entry) => entry.name)
     .toSorted(),
   skills = await Promise.all(
     names.map(async (name) =>
-      skillEntry(name, await Bun.file(path.join(DIR, name, "SKILL.md")).bytes())
+      skillEntry(
+        name,
+        await Bun.file(path.join(WELL_KNOWN_DIR, name, "SKILL.md")).bytes()
+      )
     )
   );
 
-await writeFile(
-  path.join(DIR, "index.json"),
+await writeIfChanged(
+  path.join(WELL_KNOWN_DIR, "index.json"),
   `${JSON.stringify(
     {
       $schema: "https://schemas.agentskills.io/discovery/0.2.0/schema.json",

@@ -1,0 +1,19 @@
+{
+  "name": "digest-law",
+  "description": "Free, open-access United States legal research: ranked concept search across every doctrinal area, Markdown digests with full retained primary sources and search/rejection audit logs, and permanent w3id.org concept IRIs. No API key or login required.",
+  "version": "1.1.0",
+  "author": {
+    "name": "American Legal Digest"
+  },
+  "homepage": "https://digest.law",
+  "keywords": [
+    "law",
+    "legal-research",
+    "united-states-law",
+    "caselaw",
+    "statutes",
+    "skos",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

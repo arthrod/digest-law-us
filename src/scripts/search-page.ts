@@ -21,7 +21,7 @@ interface McpConceptHit {
   definition?: string;
   id: string;
   iri: string;
-  kind?: "digest" | "grouping";
+  kind?: "area" | "container" | "digest";
   label: string;
   published: boolean;
   url: string | null;

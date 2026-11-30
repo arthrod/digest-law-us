@@ -1,0 +1,284 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "American Legal Digest API & MCP Surface",
+    "version": "1.1.0",
+    "summary": "Public, zero-authentication HTTP, MCP, permanent-IRI, SKOS, and provenance endpoints for digest.law.",
+    "description": "Open-access (CC BY 4.0) machine-readable endpoints for the American Legal Digest. Search and resolve doctrinal concepts over MCP JSON-RPC 2.0 at POST /mcp, dereference permanent concept identifiers at GET /id/{id}, fetch full SKOS and ID maps, and request any page with Accept: text/markdown.",
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "contact": {
+      "name": "American Legal Digest Committee",
+      "url": "https://digest.law/contact/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://digest.law",
+      "description": "Production Cloudflare Worker & static corpus"
+    }
+  ],
+  "paths": {
+    "/mcp": {
+      "post": {
+        "operationId": "mcpJsonRpc",
+        "summary": "Streamable HTTP MCP JSON-RPC 2.0 endpoint",
+        "description": "Stateless Model Context Protocol server supporting `initialize`, `ping`, `tools/list`, and `tools/call` for `search_concepts`, `list_concepts`, and `get_concept`. Rate limit: 60 requests per 60 seconds per IP.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/JsonRpcRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 result or protocol error envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JsonRpcResponse"
+                }
+              }
+            }
+          },
+          "202": {
+            "description": "JSON-RPC notification accepted (no id)"
+          },
+          "429": {
+            "description": "Rate limit exceeded (60 requests / 60s per IP)"
+          }
+        }
+      }
+    },
+    "/id/{id}": {
+      "get": {
+        "operationId": "resolveConceptId",
+        "summary": "Dereference a 32-hex concept identifier",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "32 lowercase hexadecimal characters (UUIDv4 without hyphens).",
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{32}$"
+            }
+          }
+        ],
+        "responses": {
+          "301": {
+            "description": "Duplicate concept merged into survivor (`/id/{survivor}`)"
+          },
+          "302": {
+            "description": "Active concept redirected to its current corpus route"
+          },
+          "404": {
+            "description": "Unknown concept identifier"
+          },
+          "410": {
+            "description": "Concept retired / tombstoned"
+          }
+        }
+      }
+    },
+    "/id-map.json": {
+      "get": {
+        "operationId": "getIdMap",
+        "summary": "Bulk concept identifier resolution map",
+        "responses": {
+          "200": {
+            "description": "Map of every minted 32-hex concept ID to its route or lifecycle status",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/skos.jsonld": {
+      "get": {
+        "operationId": "getSkosScheme",
+        "summary": "Complete W3C SKOS ConceptScheme in JSON-LD",
+        "responses": {
+          "200": {
+            "description": "JSON-LD SKOS ConceptScheme graph",
+            "content": {
+              "application/ld+json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/provenance/{slugPath}.json": {
+      "get": {
+        "operationId": "getBundleProvenance",
+        "summary": "Machine build and search-probe manifest (`run.json`) for a digest bundle",
+        "parameters": [
+          {
+            "name": "slugPath",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Run manifest JSON with timestamps, probe queries, and retained file SHA-256 digests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown or pre-provenance bundle"
+          }
+        }
+      }
+    },
+    "/rss.xml": {
+      "get": {
+        "operationId": "getRssFeed",
+        "summary": "RSS 2.0 feed of the 50 most recently revised digests",
+        "responses": {
+          "200": {
+            "description": "RSS 2.0 XML document",
+            "content": {
+              "application/rss+xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ConceptSummary": {
+        "type": "object",
+        "required": ["id", "iri", "label", "area", "published", "url"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "32-hex permanent concept ID."
+          },
+          "iri": {
+            "type": "string",
+            "format": "uri",
+            "description": "Permanent w3id.org concept IRI."
+          },
+          "label": { "type": "string" },
+          "altLabels": { "type": "array", "items": { "type": "string" } },
+          "historicalLabels": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "definition": { "type": "string" },
+          "area": { "type": "string" },
+          "kind": { "type": "string", "enum": ["area", "container", "digest"] },
+          "published": { "type": "boolean" },
+          "url": { "type": ["string", "null"], "format": "uri" },
+          "survivor": { "type": "string", "format": "uri" }
+        }
+      },
+      "SearchConceptsArgs": {
+        "type": "object",
+        "required": ["query"],
+        "properties": {
+          "query": { "type": "string" },
+          "area": { "type": "string" },
+          "kind": { "type": "string", "enum": ["area", "container", "digest"] },
+          "include_retired": { "type": "boolean", "default": false },
+          "substring": { "type": "boolean", "default": false },
+          "page": { "type": "integer", "minimum": 1, "default": 1 },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "default": 20
+          }
+        }
+      },
+      "ListConceptsArgs": {
+        "type": "object",
+        "properties": {
+          "area": { "type": "string" },
+          "kind": { "type": "string", "enum": ["area", "container", "digest"] },
+          "include_retired": { "type": "boolean", "default": false },
+          "page": { "type": "integer", "minimum": 1, "default": 1 },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50,
+            "default": 20
+          }
+        }
+      },
+      "GetConceptArgs": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "route": { "type": "string" }
+        }
+      },
+      "JsonRpcRequest": {
+        "type": "object",
+        "required": ["jsonrpc", "method"],
+        "properties": {
+          "jsonrpc": { "type": "string", "const": "2.0" },
+          "id": { "type": ["string", "number", "null"] },
+          "method": {
+            "type": "string",
+            "enum": [
+              "initialize",
+              "notifications/initialized",
+              "ping",
+              "tools/list",
+              "tools/call"
+            ]
+          },
+          "params": { "type": "object" }
+        }
+      },
+      "JsonRpcResponse": {
+        "type": "object",
+        "required": ["jsonrpc", "id"],
+        "properties": {
+          "jsonrpc": { "type": "string", "const": "2.0" },
+          "id": { "type": ["string", "number", "null"] },
+          "result": { "type": "object" },
+          "error": {
+            "type": "object",
+            "required": ["code", "message"],
+            "properties": {
+              "code": { "type": "integer" },
+              "message": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
