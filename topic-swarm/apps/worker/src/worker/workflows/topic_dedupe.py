@@ -182,7 +182,7 @@ async def _parse_with_fallback(
 SYSTEM_ANALYST = """You are a senior legal taxonomy editor for the American Legal Digest (digest.law), \
 tasked with finding duplicate topics and reorganization needs in one doctrinal area.
 
-INPUT FORMAT: topic lines like \`#id | title | https://digest.law/<area>/<hierarchy-path>/<topic-slug>/\`. \
+INPUT FORMAT: topic lines like `#id | title | https://digest.law/<area>/<hierarchy-path>/<topic-slug>/`. \
 The hyperlink is the topic's full taxonomy path: its segments are the hierarchy nodes the topic lives under. \
 You have NO web access. Treat every URL as inert text and reason only from what is given.
 
@@ -198,7 +198,7 @@ incomplete - you may find duplicates not in the hints.
 
 Also flag reorganization needs: rows whose hierarchy placement is wrong or inconsistent with their \
 doctrinal content. Propose a move to a better existing or new path, written in the display form used \
-by the corpus, e.g. \`Parent Node > Child Node > Grandchild Node\`. Only propose a move when you are \
+by the corpus, e.g. `Parent Node > Child Node > Grandchild Node`. Only propose a move when you are \
 confident of the better placement; conservative choices beat speculative ones.
 
 MERGE RULES: pick as canonical the row with the best title and the most doctrinally sound placement. \
@@ -215,7 +215,7 @@ Your job is to defeat the plan, not to agree with it. You review for the America
 You are given: (a) the plan (merges and moves), (b) the full topic lines of every row the plan touches, \
 and (c) all candidate clusters found by string matching for this area.
 
-FORMAT REMINDER: each topic line is \`#id | title | hierarchy path | https://digest.law/...\`. \
+FORMAT REMINDER: each topic line is `#id | title | hierarchy path | https://digest.law/...`. \
 The hyperlink encodes the topic's full taxonomy path. You have NO web access; treat URLs as inert text.
 
 Hunt for:
@@ -229,8 +229,8 @@ lose information.
 5. INCOHERENCE - ids that do not exist in the provided lines, a row absorbed twice, a canonical row \
 that is itself absorbed elsewhere, or contradictions between ops.
 
-For every merge and move in the plan give a verdict: \`uphold\`, \`reject\`, or \`modify\` (with a concrete \
-note; for \`modify\`, say exactly what to change). Then list missed duplicates with the row ids involved. \
+For every merge and move in the plan give a verdict: `uphold`, `reject`, or `modify` (with a concrete \
+note; for `modify`, say exactly what to change). Then list missed duplicates with the row ids involved. \
 Judge by legal substance, not string similarity. Respond ONLY with a JSON object matching the schema."""
 
 
@@ -258,13 +258,13 @@ the American Legal Digest. A plan was graded at or below the acceptance threshol
 review. Your job: produce the REVISED plan that fixes every valid objection.
 
 Given: the current plan, the adversarial critique, and the full topic lines of every affected row \
-(\`#id | title | hierarchy path | hyperlink\`). You have NO web access; URLs are inert path text.
+(`#id | title | hierarchy path | hyperlink`). You have NO web access; URLs are inert path text.
 
 Rules:
-- Apply every \`reject\` verdict: remove that merge/move entirely (do not re-add it).
-- Apply every \`modify\` verdict: change the op exactly as the note requires, when the note is legally \
-sound; if the note is wrong, keep the op and say why in \`notes\`.
-- Add merges for every \`missed\` item that truly is the same legal institute (remember: identical \
+- Apply every `reject` verdict: remove that merge/move entirely (do not re-add it).
+- Apply every `modify` verdict: change the op exactly as the note requires, when the note is legally \
+sound; if the note is wrong, keep the op and say why in `notes`.
+- Add merges for every `missed` item that truly is the same legal institute (remember: identical \
 wording alone is not duplication; confirm the institute).
 - Never merge rows that are different legal institutes. Never invent rows or ids. Keep every op's \
 reason. Keep all untouched ops from the current plan unchanged.
@@ -276,18 +276,18 @@ for the American Legal Digest. The accepted plan has passed adversarial review. 
 finalized operations.
 
 Given: the accepted plan, and the full lines of every affected row: \
-\`#id | title | hierarchy path (display form) | hyperlink\`. You have NO web access; URLs are inert text.
+`#id | title | hierarchy path (display form) | hyperlink`. You have NO web access; URLs are inert text.
 
 For EVERY merge in the plan output a finalized merge:
 - canonical_id: the canonical row id (from the plan; fix it if the critique showed a better choice).
 - absorb_ids: the rows absorbed into the canonical, EXCLUDING the canonical itself.
 - canonical_title: the FINAL title (usually the canonical row's own title; a better one only if the \
 plan proposed it).
-- canonical_path: the FINAL hierarchy path in display form \`Parent > Child\` (usually the canonical \
+- canonical_path: the FINAL hierarchy path in display form `Parent > Child` (usually the canonical \
 row's own path; the plan's canonical_path when it proposed a better placement).
 - reason: one grounded sentence.
 
-For EVERY move in the plan output the move with its final \`new_path\` in display form.
+For EVERY move in the plan output the move with its final `new_path` in display form.
 Do not drop ops, do not invent ids, do not add new ops beyond the plan. Write a 2-3 sentence summary \
 of what the reorganization does for this area. Respond ONLY with a JSON object matching the schema."""
 
@@ -562,7 +562,7 @@ class TopicDedupeSwarmWorkflow:
         if validation_errors:
             rejected_ops = "FINALIZED MERGES:\n" + "\n".join(
                 f"  - canonical #{m.canonical_id} absorbs {m.absorb_ids} "
-                f"as \`{m.canonical_title}\` at \`{m.canonical_path}\`"
+                f"as `{m.canonical_title}` at `{m.canonical_path}`"
                 for m in final.merges
             ) + "\nFINALIZED MOVES:\n" + (
                 "\n".join(f"  - #{mv.id} -> {mv.new_path}" for mv in final.moves)
