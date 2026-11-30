@@ -6,6 +6,8 @@ interface Props {
 /* oxlint-disable eslint/sort-vars -- chip reads dark; sorting would hit the TDZ */
 const { tone = "light" } = Astro.props,
  dark = tone === "dark",
+ rawPath = Astro.url.pathname,
+ currentPath = rawPath === "/" ? "/" : rawPath.replace(/\/?$/u, "/"),
 
 /**
  * Nav lives behind a MENU disclosure rather than inline: the bar had grown to
@@ -20,14 +22,14 @@ const { tone = "light" } = Astro.props,
   { href: "/committee/", label: "Committee" },
   { href: "/about/", label: "About" },
   { href: "/contact/", label: "Contact" },
-],
+ ],
 
  chip = [
   "ald-meta inline-flex h-[30px] items-center gap-2 rounded-[2px] border px-2.5 no-underline",
   dark
     ? "border-white/30 text-white/80 hover:bg-white/10"
     : "border-hairline text-ink-muted hover:border-ink",
-];
+ ];
 /* oxlint-enable eslint/sort-vars */
 ---
 
@@ -62,22 +64,34 @@ const { tone = "light" } = Astro.props,
         ]}
       >
         {
-          links.map(link => (
-            <a
-              class:list={[
-                "px-4 py-2 no-underline",
-                dark ? "hover:bg-white/10" : "hover:bg-field",
-              ]}
-              href={link.href}
-            >
-              {link.label}
-            </a>
-          ))
+          links.map(link => {
+            const active = currentPath === link.href;
+            return (
+              <a
+                aria-current={active ? "page" : undefined}
+                class:list={[
+                  "px-4 py-2 no-underline",
+                  dark ? "hover:bg-white/10" : "hover:bg-field",
+                  active && (dark ? "bg-white/10 font-medium" : "bg-field font-medium"),
+                ]}
+                href={link.href}
+              >
+                {link.label}
+              </a>
+            );
+          })
         }
       </nav>
     </details>
 
-    <a class:list={chip} href="/search/"
+    <a
+      aria-current={currentPath === "/search/" ? "page" : undefined}
+      class:list={[
+        ...chip,
+        currentPath === "/search/" &&
+          (dark ? "border-white/70 text-white" : "border-ink text-ink"),
+      ]}
+      href="/search/"
       >Search<span aria-hidden="true">/</span></a
     >
 
@@ -210,8 +224,11 @@ const { tone = "light" } = Astro.props,
     }
     const el = menu();
     if (el?.open) {
+      const hadFocus = el.contains(document.activeElement);
       el.open = false;
-      el.querySelector("summary")?.focus();
+      if (hadFocus) {
+        el.querySelector("summary")?.focus();
+      }
     }
   });
 </script>

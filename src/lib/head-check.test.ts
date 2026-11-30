@@ -190,6 +190,9 @@ describe("headProblems: digest pages", () => {
       "article:modified_time:",
     ],
     ["no section", without("article:section"), "article:section:"],
+    ["no OpenSearch link", without("/opensearch.xml"), "opensearch link:"],
+    ["no citation_title", without("citation_title"), "citation_title:"],
+    ["no DC.identifier", without("DC.identifier"), "DC.identifier:"],
     [
       "the boilerplate description",
       replacing(

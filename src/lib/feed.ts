@@ -166,6 +166,7 @@ export function feedOptions(entries: FeedEntry[]): RSSOptions {
   const [newest] = entries,
     channel = [
       "<language>en-us</language>",
+      "<copyright>CC BY 4.0 — American Legal Digest</copyright>",
       `<atom:link href="${FEED_URL}" rel="self" type="application/rss+xml"/>`,
     ];
   if (newest) {

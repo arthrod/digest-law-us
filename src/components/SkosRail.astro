@@ -211,9 +211,11 @@ const {
                 m.url ? (
                   <a
                     href={m.url}
+                    rel="noopener noreferrer"
                     class="decoration-cite-ext underline underline-offset-2"
                   >
-                    {m.label} ↗
+                    {m.label} <span aria-hidden="true">↗</span>
+                    <span class="sr-only"> (external link)</span>
                   </a>
                 ) : (
                   <span class="text-ink-muted">
@@ -273,6 +275,8 @@ const {
 
 <script>
   // Island № 2 — TOC scroll-highlight + citation clipboard buttons.
+  import { announceCopy } from "@/lib/clipboard-announce";
+
   let tocObserver: IntersectionObserver | null = null;
 
   function initRailCopy(): void {
@@ -283,12 +287,13 @@ const {
         continue;
       }
       btn.dataset.copyBound = "1";
-      const original = btn.textContent ?? "Copy";
+      const original = btn.textContent?.trim() ?? "Copy";
       btn.addEventListener("click", async () => {
         const text = btn.dataset.railCopy ?? "";
         try {
           await navigator.clipboard?.writeText(text);
           btn.textContent = "Copied ✓";
+          announceCopy(`Copied ${original} to clipboard`);
           setTimeout(() => {
             btn.textContent = original;
           }, 1500);

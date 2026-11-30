@@ -17,9 +17,10 @@ Send `Accept: text/markdown` to any page URL on `https://digest.law` to receive 
 
 ## Bulk Data, Identity, & Feeds
 
-- [Permanent Concept ID Map](https://digest.law/id-map.json): JSON map of every live, merged, and retired 32-hex concept ID to its route and permanent `w3id.org` IRI.
+- [Permanent Concept ID Map](https://digest.law/id-map.json): JSON map of every live, merged, and retired 32-hex concept ID to its route and permanent `w3id.org` IRI (`/id/{id}` responds `301` for active or merged concepts, `410` for retired concepts, and `404` for unknown IDs).
 - [SKOS Concept Scheme (`JSON-LD`)](https://digest.law/skos.jsonld): W3C SKOS taxonomy graph with `broader`, `narrower`, `related`, and external vocabulary alignments (EuroVoc, FOLIO, LIST, SALI/LMSS, West 1914).
 - [Recent Revisions Feed (`RSS 2.0`)](https://digest.law/rss.xml): 50 most recently generated or revised digests.
+- [OpenSearch Description](https://digest.law/opensearch.xml): Browser omnibox search descriptor (`https://digest.law/search/?q={searchTerms}`).
 - [Sitemap Index](https://digest.law/sitemap-index.xml): Complete index of published pages.
 
 ## Editorial & Governance Documentation
@@ -28,3 +29,4 @@ Send `Accept: text/markdown` to any page URL on `https://digest.law` to receive 
 - [Editorial Committee](https://digest.law/committee/): Reviewers, scope, and correction channels.
 - [Protocol](https://digest.law/protocol/): Open research and provenance specification.
 - [About](https://digest.law/about/): Live corpus figures, licensing (`CC BY 4.0`), and citation format.
+- [Security Policy (`RFC 9116`)](https://digest.law/.well-known/security.txt): Vulnerability and licensing disclosure contacts.

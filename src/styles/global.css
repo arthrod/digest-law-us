@@ -16,9 +16,16 @@
   }
   a,
   button,
-  summary {
+  summary,
+  input,
+  select,
+  textarea,
+  [tabindex]:not([tabindex="-1"]) {
     outline-color: var(--ald-ink);
     @apply outline-offset-2 focus-visible:outline-2;
+  }
+  main#main:focus {
+    outline: none;
   }
   button:not(:disabled),
   [role="button"]:not(:disabled),
@@ -32,6 +39,12 @@
     padding: 0 2px;
     color: inherit;
     background: var(--ald-mark);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
 

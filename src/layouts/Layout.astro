@@ -29,7 +29,7 @@ const {
 ---
 
 <!doctype html>
-<html class="overflow-y-scroll scroll-smooth" lang={SITE.lang}>
+<html class="overflow-y-scroll motion-safe:scroll-smooth" lang={SITE.lang}>
   <head>
     <meta charset="UTF-8">
     <meta content="width=device-width, initial-scale=1" name="viewport">
@@ -148,6 +148,12 @@ const {
       >Skip to content</a
     >
     <slot />
+    <div
+      aria-atomic="true"
+      aria-live="polite"
+      class="sr-only"
+      data-copy-live
+    ></div>
     <script>
       import "@/scripts/theme";
     </script>

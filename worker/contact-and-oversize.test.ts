@@ -55,15 +55,22 @@ function postJson(
 }
 
 describe("POST /api/contact", () => {
-  test("rejects non-POST methods with 405", async () => {
+  test("rejects non-POST methods with 405 and Allow: POST", async () => {
     const { env } = contactEnv(),
-      response = await worker.fetch(
+      htmlResponse = await worker.fetch(
+        new Request("https://digest.law/api/contact"),
+        env
+      ),
+      jsonResponse = await worker.fetch(
         new Request("https://digest.law/api/contact", {
           headers: { accept: "application/json" },
         }),
         env
       );
-    expect(response.status).toBe(405);
+    expect(jsonResponse.status).toBe(405);
+    expect(jsonResponse.headers.get("allow")).toBe("POST");
+    expect(htmlResponse.status).toBe(405);
+    expect(htmlResponse.headers.get("allow")).toBe("POST");
   });
 
   test("rejects cross-origin submissions with 403", async () => {

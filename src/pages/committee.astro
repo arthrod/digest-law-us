@@ -51,7 +51,11 @@ const corpus = await getCorpus(),
 
 <Layout {description} {title}>
   <SiteHeader />
-  <main class="mx-auto w-full max-w-250 flex-1 px-5 sm:px-9" id="main">
+  <main
+    class="mx-auto w-full max-w-250 flex-1 px-5 sm:px-9"
+    id="main"
+    tabindex="-1"
+  >
     <div class="pt-9 pb-11">
       <div class="ald-meta text-ink-muted mb-4 text-[0.6875rem]">
         Who gates the merge

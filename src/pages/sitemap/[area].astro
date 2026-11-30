@@ -7,6 +7,7 @@
 import AreaTree from "@/components/AreaTree.astro";
 import SiteFooter from "@/components/SiteFooter.astro";
 import SiteHeader from "@/components/SiteHeader.astro";
+import TreeControls from "@/components/TreeControls.astro";
 import Layout from "@/layouts/Layout.astro";
 import { cacheKeyFrom, subtreeStamps } from "@/lib/cache-keys";
 import { getCorpus } from '@/lib/corpus';
@@ -43,24 +44,32 @@ const node = areaNode(await getCorpus(), Astro.params.area),
 
 <Layout {description} {title}>
   <SiteHeader />
-  <main class="mx-auto w-full max-w-[900px] flex-1 px-5 sm:px-9" id="main">
+  <main
+    class="mx-auto w-full max-w-[900px] flex-1 px-5 sm:px-9"
+    id="main"
+    tabindex="-1"
+  >
     <div class="pt-8 pb-11">
       <h1
         class="font-display text-[1.75rem] leading-[1.1] tracking-[-0.03em] sm:text-[2.25rem]"
       >
         {node.label}
       </h1>
-      <div class="ald-meta text-ink-muted mt-3">
-        {`${topics} · `}
-        <a
-          class="decoration-cite-ext underline underline-offset-2"
-          href={`/${node.slugPath}/`}>area page</a
-        >
-        {" · "}
-        <a
-          class="decoration-cite-ext underline underline-offset-2"
-          href="/sitemap/">full map</a
-        >
+      <div class="ald-meta text-ink-muted mt-3 flex flex-wrap items-center gap-x-2 gap-y-2">
+        <span>
+          {`${topics} · `}
+          <a
+            class="decoration-cite-ext underline underline-offset-2"
+            href={`/${node.slugPath}/`}>area page</a
+          >
+          {" · "}
+          <a
+            class="decoration-cite-ext underline underline-offset-2"
+            href="/sitemap/">full map</a
+          >
+        </span>
+        <span class="flex-1"></span>
+        <TreeControls />
       </div>
       <div class="border-hairline mt-5 border-t pb-3 pl-1">
         <AreaTree node={node} depth={1} />

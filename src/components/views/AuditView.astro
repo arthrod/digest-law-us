@@ -32,6 +32,8 @@ if (!audit) {
 /* oxlint-disable eslint/sort-vars -- areaLabel reads crumbTrail, started reads runInfo; sorting would hit the TDZ */
 // oxlint-disable-next-line eslint/one-var -- declared after the !audit guard; render(audit) must not run before the throw
 const run = corpus.runsByDir.get(node.dir),
+ caselawIdx = corpus.caselawByDir.get(node.dir),
+ statutoryIdx = corpus.statutoryByDir.get(node.dir),
 
  { Content } = await render(audit),
 
@@ -44,7 +46,7 @@ const run = corpus.runsByDir.get(node.dir),
   })),
   { href: `/${slugPath}/`, label: node.label },
   { label: "Audit" },
-],
+ ],
 
  areaLabel = crumbTrail[0]?.label ?? "",
  runInfo = run?.data.run,
@@ -59,7 +61,11 @@ const run = corpus.runsByDir.get(node.dir),
 
 <Layout {description} {title}>
   <SiteHeader />
-  <main class="mx-auto w-full max-w-[1100px] flex-1 px-5 sm:px-9" id="main">
+  <main
+    class="mx-auto w-full max-w-[1100px] flex-1 px-5 sm:px-9"
+    id="main"
+    tabindex="-1"
+  >
     <div class="pt-7 pb-11">
       <Crumbs items={crumbs} />
       <h1
@@ -81,20 +87,45 @@ const run = corpus.runsByDir.get(node.dir),
         {typeof visited === "number" && (
             <>
               <span class="ald-diamond" />
-              <span>{visited} URLs visited</span>
+              <span>
+                {visited} URL{visited === 1 ? "" : "s"} visited
+              </span>
             </>
           )}
         <span class="ald-diamond"></span>
         <span class="text-accent">{retained} retained</span>
-        <span class="flex-1"></span>
-        {run && (
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 sm:ml-auto">
+          <a
+            class="decoration-cite-ext text-ink underline underline-offset-3"
+            href={`/${slugPath}/`}
+          >
+            Digest
+          </a>
+          {caselawIdx && (
+            <a
+              class="decoration-cite-ext text-ink underline underline-offset-3"
+              href={`/${slugPath}/caselaw/`}
+            >
+              Caselaw index
+            </a>
+          )}
+          {statutoryIdx && (
+            <a
+              class="decoration-cite-ext text-ink underline underline-offset-3"
+              href={`/${slugPath}/statutory/`}
+            >
+              Statutory index
+            </a>
+          )}
+          {run && (
             <a
               href={`/provenance/${slugPath}.json`}
               class="decoration-cite-ext text-ink-muted underline underline-offset-3"
             >
-              run.json — full machine log
+              run.json
             </a>
           )}
+        </div>
       </div>
 
       <span class="hidden" data-pagefind-filter="area">{areaLabel}</span>
@@ -102,6 +133,24 @@ const run = corpus.runsByDir.get(node.dir),
       <article class="ald-prose mt-7" data-pagefind-body>
         <Content />
       </article>
+
+      <nav
+        aria-label="Audit navigation"
+        class="ald-meta border-hairline text-ink-muted no-print mt-10 flex flex-wrap items-center gap-x-4 gap-y-2 border-t pt-4"
+        data-pagefind-ignore
+      >
+        <a
+          class="decoration-cite-ext text-ink underline underline-offset-2"
+          href={`/${slugPath}/`}
+          >← Back to digest: {node.label}</a
+        >
+        <a
+          class="decoration-cite-ext hover:text-ink underline underline-offset-2 sm:ml-auto"
+          href="#main"
+        >
+          Back to top ↑
+        </a>
+      </nav>
     </div>
   </main>
   <SiteFooter />

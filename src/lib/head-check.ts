@@ -126,6 +126,13 @@ function everyPage(tags: HeadTag[], blocks: unknown[]): (string | null)[] {
         tag.attrs.type === "application/rss+xml" &&
         (tag.attrs.href ?? "").endsWith("/rss.xml")
     ),
+    opensearch = tags.some(
+      (tag) =>
+        tag.name === "link" &&
+        tag.attrs.rel === "search" &&
+        tag.attrs.type === "application/opensearchdescription+xml" &&
+        (tag.attrs.href ?? "").endsWith("/opensearch.xml")
+    ),
     webmcp = tags.some(
       (tag) => tag.name === "script" && tag.attrs.src === "/webmcp.js"
     ),
@@ -143,6 +150,9 @@ function everyPage(tags: HeadTag[], blocks: unknown[]): (string | null)[] {
     expectMeta(tags, "og:image:height", "630"),
     expectMeta(tags, "og:image:alt"),
     feed ? null : "feed link: no <link rel=alternate> to /rss.xml",
+    opensearch
+      ? null
+      : "opensearch link: no <link rel=search> to /opensearch.xml",
     webmcp ? null : "webmcp: no <script src=/webmcp.js>",
     ...blocks
       .filter((block) => block instanceof Error)
@@ -176,6 +186,8 @@ function digestProblems(tags: HeadTag[], blocks: unknown[]): string[] {
       expectMeta(tags, "og:type", "article"),
       expectMeta(tags, "article:modified_time"),
       expectMeta(tags, "article:section"),
+      expectMeta(tags, "citation_title"),
+      expectMeta(tags, "DC.identifier"),
       BOILERPLATE.some((text) => description.startsWith(text))
         ? `description: boilerplate "${description}"`
         : null,

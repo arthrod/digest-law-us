@@ -174,7 +174,12 @@ function wantsJson(request: Request): boolean {
 }
 
 /** Minimal styled confirmation for the no-JavaScript path. */
-function htmlPage(heading: string, body: string, status: number): Response {
+function htmlPage(
+  heading: string,
+  body: string,
+  status: number,
+  extraHeaders?: Record<string, string>
+): Response {
   return new Response(
     `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -193,22 +198,35 @@ function htmlPage(heading: string, body: string, status: number): Response {
 <p><a href="/contact/">← Back to contact</a> · <a href="/">digest.law</a></p>
 </main></body></html>`,
     {
-      headers: { "content-type": "text/html; charset=utf-8" },
+      headers: {
+        "content-type": "text/html; charset=utf-8",
+        ...extraHeaders,
+      },
       status,
     }
   );
 }
 
-function fail(request: Request, message: string, status: number): Response {
+function fail(
+  request: Request,
+  message: string,
+  status: number,
+  extraHeaders?: Record<string, string>
+): Response {
   if (wantsJson(request)) {
-    return Response.json({ error: message }, { status });
+    return Response.json({ error: message }, { headers: extraHeaders, status });
   }
-  return htmlPage("That did not send", escapeHtml(message), status);
+  return htmlPage(
+    "That did not send",
+    escapeHtml(message),
+    status,
+    extraHeaders
+  );
 }
 
 async function handleContact(request: Request, env: Env): Promise<Response> {
   if (request.method !== "POST") {
-    return fail(request, "Use POST.", 405);
+    return fail(request, "Use POST.", 405, { Allow: "POST" });
   }
 
   const declared = Number(request.headers.get("content-length") ?? "0"),

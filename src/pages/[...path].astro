@@ -120,6 +120,9 @@ export async function getStaticPaths() {
       paths.push({
         cacheKey: cacheKeyFrom("audit", [
           stampEntry(audit),
+          stampEntry(node.digest),
+          stampEntry(caselawIdx),
+          stampEntry(statutoryIdx),
           stampEntry(run),
           ...sources.map(stampEntry),
         ]),
@@ -131,6 +134,7 @@ export async function getStaticPaths() {
       paths.push({
         cacheKey: cacheKeyFrom("caselaw", [
           stampEntry(caselawIdx),
+          stampEntry(statutoryIdx),
           stampEntry(run),
           stampEntry(audit),
         ]),
@@ -142,6 +146,7 @@ export async function getStaticPaths() {
       paths.push({
         cacheKey: cacheKeyFrom("statutory", [
           stampEntry(statutoryIdx),
+          stampEntry(caselawIdx),
           stampEntry(run),
           stampEntry(audit),
         ]),

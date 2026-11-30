@@ -118,7 +118,11 @@ const { html } = await renderSourceChunk(meta.relFile, span),
       )}
   </div>
 
-  <main class="mx-auto w-full max-w-[1100px] flex-1 px-5 sm:px-9" id="main">
+  <main
+    class="mx-auto w-full max-w-[1100px] flex-1 px-5 sm:px-9"
+    id="main"
+    tabindex="-1"
+  >
     <div class="pt-7 pb-10" data-pagefind-ignore>
       <Crumbs items={crumbs} />
       <div class="mt-4 mb-3.5 flex flex-wrap items-center gap-2.5">
@@ -144,7 +148,7 @@ const { html } = await renderSourceChunk(meta.relFile, span),
             <a
               href={meta.resource}
               class="decoration-cite-ext min-w-0 truncate underline underline-offset-3"
-              rel="nofollow"
+              rel="nofollow noopener noreferrer"
             >
               Origin: {originDisplay}
             </a>
@@ -268,6 +272,7 @@ const { html } = await renderSourceChunk(meta.relFile, span),
   </main>
   <SiteFooter />
   <script>
+    import { announceCopy } from "@/lib/clipboard-announce";
     import "@/scripts/reader-highlight";
 
     function initShaCopy(): void {
@@ -284,6 +289,7 @@ const { html } = await renderSourceChunk(meta.relFile, span),
           try {
             await navigator.clipboard?.writeText(hash);
             btn.textContent = "Copied ✓";
+            announceCopy("Copied full SHA-256 hash to clipboard");
             setTimeout(() => {
               btn.textContent = original;
             }, 1500);

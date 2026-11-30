@@ -21,7 +21,11 @@ const corpus = await getCorpus(),
 
 <Layout {description} {title}>
   <SiteHeader />
-  <main class="mx-auto w-full max-w-[900px] flex-1 px-5 sm:px-9" id="main">
+  <main
+    class="mx-auto w-full max-w-[900px] flex-1 px-5 sm:px-9"
+    id="main"
+    tabindex="-1"
+  >
     <div class="pt-8 pb-11">
       <h1
         class="font-display text-[1.75rem] leading-[1.1] tracking-[-0.03em] sm:text-[2.25rem]"

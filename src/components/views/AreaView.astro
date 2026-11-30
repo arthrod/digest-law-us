@@ -9,7 +9,9 @@ import AreaTree from "@/components/AreaTree.astro";
 import Crumbs from "@/components/Crumbs.astro";
 import SiteFooter from "@/components/SiteFooter.astro";
 import SiteHeader from "@/components/SiteHeader.astro";
+import TreeControls from "@/components/TreeControls.astro";
 import Layout from "@/layouts/Layout.astro";
+import { conceptIriFor } from "@/lib/concept-ids";
 import { getCorpus } from "@/lib/corpus";
 import { formatDate } from "@/lib/labels";
 import { conceptJsonLd } from "@/lib/skos";
@@ -29,6 +31,7 @@ if (!node) {
 // oxlint-disable-next-line eslint/one-var -- declared after the !node guard; hoisting would read node.children before the throw
 const groupCount = node.children.filter((c) => c.children.length > 0).length,
  updated = formatDate(node.latest),
+ resolvedIri = conceptIriFor(slugPath),
 
  isSmallArea = node.topicCount <= 4,
 
@@ -37,10 +40,10 @@ const groupCount = node.children.filter((c) => c.children.length > 0).length,
  adjacent = [
   ...siblings.slice(Math.max(0, index - 2), index),
   ...siblings.slice(index, index + 2),
-].slice(0, 3),
+ ].slice(0, 3),
 
  title = `${node.label} — American Legal Digest`,
- description = `${node.topicCount} published digest topics in ${node.label}, each with retained public sources and a machine-readable audit trail.`;
+ description = `${node.topicCount} published digest topic${node.topicCount === 1 ? "" : "s"} in ${node.label}, each with retained public sources and a machine-readable audit trail.`;
 /* oxlint-enable eslint/sort-vars */
 ---
 
@@ -49,7 +52,11 @@ const groupCount = node.children.filter((c) => c.children.length > 0).length,
     <script type="application/ld+json" set:html={conceptJsonLd(corpus, node)} />
   </Fragment>
   <SiteHeader />
-  <main class="mx-auto w-full max-w-[900px] flex-1 px-5 sm:px-9" id="main">
+  <main
+    class="mx-auto w-full max-w-[900px] flex-1 px-5 sm:px-9"
+    id="main"
+    tabindex="-1"
+  >
     <div class="pt-7 pb-11">
       <Crumbs items={[{ label: "Digest", href: "/" }, { label: node.label }]} />
       <div class="mt-4 flex flex-wrap items-baseline gap-x-5 gap-y-2">
@@ -61,7 +68,10 @@ const groupCount = node.children.filter((c) => c.children.length > 0).length,
         <span class="flex-1"></span>
         <span class="ald-meta text-ink-muted text-[0.65625rem]">
           {`${node.topicCount} topic${node.topicCount === 1 ? "" : "s"}`}
-          {groupCount > 0 && ` · ${groupCount} groups`}
+          {
+            groupCount > 0 &&
+              ` · ${groupCount} group${groupCount === 1 ? "" : "s"}`
+          }
           {updated && ` · updated ${updated}`}
         </span>
       </div>
@@ -74,11 +84,20 @@ const groupCount = node.children.filter((c) => c.children.length > 0).length,
               <span class="ald-diamond" />
             </>
           )}
-        <span>{node.sourceCount} sources held</span>
-        <span class="flex-1"></span>
-        <span class="text-ink hidden sm:inline"
-          >Groups collapse — native, no JS</span
+        <span
+          >{node.sourceCount} source{node.sourceCount === 1 ? "" : "s"} held</span
         >
+        <span class="flex-1"></span>
+        <TreeControls />
+      </div>
+      <div class="ald-meta text-ink-muted mt-3 flex flex-wrap items-baseline gap-x-2 gap-y-1 text-[0.5625rem]">
+        <span>{resolvedIri.registered ? "Permanent IRI:" : "Concept IRI:"}</span>
+        <a
+          class="font-mono text-ink decoration-cite-ext break-all lowercase underline underline-offset-2"
+          href={resolvedIri.iri}
+        >
+          {resolvedIri.iri}
+        </a>
       </div>
 
       <div class="mt-6">

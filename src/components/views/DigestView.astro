@@ -218,7 +218,11 @@ const parentNode = crumbTrail.at(-2),
     ))}
   </Fragment>
   <SiteHeader />
-  <main class="mx-auto w-full max-w-[1280px] flex-1 px-5 sm:px-10" id="main">
+  <main
+    class="mx-auto w-full max-w-[1280px] flex-1 px-5 sm:px-10"
+    id="main"
+    tabindex="-1"
+  >
     <div class="pt-7">
       <Crumbs items={crumbs} />
       <h1
@@ -416,6 +420,7 @@ const parentNode = crumbTrail.at(-2),
   </main>
   <SiteFooter />
   <script>
+    import { announceCopy } from "@/lib/clipboard-announce";
     import "@/scripts/reader-highlight";
 
     function initSectionAnchors(): void {
@@ -442,6 +447,7 @@ const parentNode = crumbTrail.at(-2),
             await navigator.clipboard?.writeText(url);
             btn.textContent = "✓";
             btn.dataset.copied = "1";
+            announceCopy(`Copied link to section ${label} to clipboard`);
             setTimeout(() => {
               btn.textContent = "§";
               delete btn.dataset.copied;

@@ -7,6 +7,7 @@
    ============================================================ */
 
 :root {
+  color-scheme: light;
   /* —— Type ————————————————————————————— */
   --ald-font-display:
     "eliza", "Source Serif 4", "Iowan Old Style", Palatino, Georgia, serif;
@@ -89,6 +90,7 @@
 
 /* —— Dark — designed surfaces, not an inversion ————— */
 [data-theme="dark"] {
+  color-scheme: dark;
   --ald-surface: #12151c;
   --ald-panel: #2b2e35;
   --ald-field: #1b1f27;
@@ -149,6 +151,7 @@
 
   :root,
   [data-theme="dark"] {
+    color-scheme: light;
     --ald-surface: #ffffff;
     --ald-panel: #fafafa;
     --ald-field: #f1efee;

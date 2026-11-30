@@ -143,8 +143,14 @@ describe("organizationJsonLd", () => {
       "@context": "https://schema.org",
       "@id": `${SITE}#organization`,
       "@type": "Organization",
+      description:
+        "Open-access, source-verifiable digest of United States legal doctrine (CC BY 4.0).",
       logo: `${SITE}favicon.svg`,
       name: "American Legal Digest",
+      sameAs: [
+        "https://github.com/arthrod/digest-law-us",
+        "https://w3id.org/digest-law/us/",
+      ],
       url: SITE,
     });
   });
@@ -209,6 +215,8 @@ describe("the built JSON-LD meets check-head's rules", () => {
         '<meta content="article" property="og:type">',
         '<meta content="2026-11-04" property="article:modified_time">',
         '<meta content="Evidence Law" property="article:section">',
+        '<meta content="Proof of writings" name="citation_title">',
+        '<meta content="https://w3id.org/digest-law/concept/0123456789abcdef0123456789abcdef" name="DC.identifier">',
         script(article({ dateModified: "2026-11-04" })),
       ],
       [script(breadcrumbJsonLd(TRAIL))]

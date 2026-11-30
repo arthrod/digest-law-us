@@ -37,7 +37,11 @@ const cellClass = (i: number) => {
 
 <Layout {description} {title}>
   <SiteHeader />
-  <main class="mx-auto w-full max-w-250 flex-1 px-5 sm:px-9" id="main">
+  <main
+    class="mx-auto w-full max-w-250 flex-1 px-5 sm:px-9"
+    id="main"
+    tabindex="-1"
+  >
     <div class="pt-9 pb-11">
       <div class="ald-meta text-ink-muted mb-4 text-[0.6875rem]">Contact</div>
       <h1
@@ -102,7 +106,8 @@ const cellClass = (i: number) => {
                   Name <span class="text-ink-muted">(required)</span>
                 </label>
                 <input
-                  class="border-hairline bg-field font-ui text-ink focus:border-ink mt-2 h-[42px] w-full rounded-[2px] border px-3 text-[0.875rem] focus-visible:outline-ink focus-visible:outline-2 focus-visible:outline-offset-2"
+                  autocomplete="name"
+                  class="border-hairline bg-field font-ui text-ink focus:border-ink focus-visible:outline-ink mt-2 h-[42px] w-full rounded-[2px] border px-3 text-[0.875rem] focus-visible:outline-2 focus-visible:outline-offset-2"
                   id="f-name"
                   maxlength={LIMITS.name}
                   name="name"
@@ -115,7 +120,8 @@ const cellClass = (i: number) => {
                   Email <span class="text-ink-muted">(required)</span>
                 </label>
                 <input
-                  class="border-hairline bg-field font-ui text-ink focus:border-ink mt-2 h-[42px] w-full rounded-[2px] border px-3 text-[0.875rem] focus-visible:outline-ink focus-visible:outline-2 focus-visible:outline-offset-2"
+                  autocomplete="email"
+                  class="border-hairline bg-field font-ui text-ink focus:border-ink focus-visible:outline-ink mt-2 h-[42px] w-full rounded-[2px] border px-3 text-[0.875rem] focus-visible:outline-2 focus-visible:outline-offset-2"
                   id="f-email"
                   maxlength={LIMITS.email}
                   name="email"
@@ -128,7 +134,8 @@ const cellClass = (i: number) => {
                   Organization or jurisdiction
                 </label>
                 <input
-                  class="border-hairline bg-field font-ui text-ink focus:border-ink mt-2 h-[42px] w-full rounded-[2px] border px-3 text-[0.875rem] focus-visible:outline-ink focus-visible:outline-2 focus-visible:outline-offset-2"
+                  autocomplete="organization"
+                  class="border-hairline bg-field font-ui text-ink focus:border-ink focus-visible:outline-ink mt-2 h-[42px] w-full rounded-[2px] border px-3 text-[0.875rem] focus-visible:outline-2 focus-visible:outline-offset-2"
                   id="f-org"
                   maxlength={LIMITS.organization}
                   name="organization"
@@ -140,7 +147,7 @@ const cellClass = (i: number) => {
                   Topic <span class="text-ink-muted">(required)</span>
                 </label>
                 <select
-                  class="border-hairline bg-field font-ui text-ink focus:border-ink mt-2 h-[42px] w-full rounded-[2px] border px-3 text-[0.875rem] focus-visible:outline-ink focus-visible:outline-2 focus-visible:outline-offset-2"
+                  class="border-hairline bg-field font-ui text-ink focus:border-ink focus-visible:outline-ink mt-2 h-[42px] w-full rounded-[2px] border px-3 text-[0.875rem] focus-visible:outline-2 focus-visible:outline-offset-2"
                   id="f-topic"
                   name="topic"
                   required
@@ -152,11 +159,21 @@ const cellClass = (i: number) => {
             </div>
 
             <div class="mt-5">
-              <label class="ald-meta block text-[0.59375rem]" for="f-message">
-                Message <span class="text-ink-muted">(required)</span>
-              </label>
+              <div class="flex items-baseline justify-between gap-2">
+                <label class="ald-meta block text-[0.59375rem]" for="f-message">
+                  Message <span class="text-ink-muted">(required)</span>
+                </label>
+                <span
+                  class="ald-meta text-ink-muted text-[0.53125rem] tabular-nums"
+                  data-max={LIMITS.message}
+                  id="f-message-count"
+                >
+                  Max {LIMITS.message.toLocaleString("en-US")} characters
+                </span>
+              </div>
               <textarea
-                class="border-hairline bg-field font-ui text-ink focus:border-ink mt-2 min-h-[160px] w-full rounded-[2px] border px-3 py-2.5 text-[0.875rem] leading-relaxed focus-visible:outline-ink focus-visible:outline-2 focus-visible:outline-offset-2"
+                aria-describedby="f-message-count"
+                class="border-hairline bg-field font-ui text-ink focus:border-ink focus-visible:outline-ink mt-2 min-h-[160px] w-full rounded-[2px] border px-3 py-2.5 text-[0.875rem] leading-relaxed focus-visible:outline-2 focus-visible:outline-offset-2"
                 id="f-message"
                 maxlength={LIMITS.message}
                 name="message"
@@ -243,7 +260,8 @@ const cellClass = (i: number) => {
     form.dataset.bound = "1";
 
     // oxlint-disable-next-line eslint/one-var -- must follow the null-form guard above; hoisting would call querySelector on null
-    const messageField = form.querySelector<HTMLTextAreaElement>("#f-message"),
+    const countEl = form.querySelector<HTMLElement>("#f-message-count"),
+     messageField = form.querySelector<HTMLTextAreaElement>("#f-message"),
      params = new URLSearchParams(window.location.search),
      status = form.querySelector<HTMLElement>("[data-contact-status]"),
      submit = form.querySelector<HTMLButtonElement>(
@@ -255,6 +273,14 @@ const cellClass = (i: number) => {
      wanted = params.get("topic");
     if (wanted && topic?.querySelector(`option[value="${CSS.escape(wanted)}"]`)) {
       topic.value = wanted;
+    }
+
+    function updateCount(): void {
+      if (!(countEl && messageField)) {
+        return;
+      }
+      const max = Number(countEl.dataset.max ?? messageField.maxLength ?? 5000);
+      countEl.textContent = `${messageField.value.length.toLocaleString("en-US")} / ${max.toLocaleString("en-US")}`;
     }
 
     // Deep links from a digest rail pre-fill the message template if the field is empty.
@@ -279,6 +305,8 @@ const cellClass = (i: number) => {
         : `Permanent IRI: ${digestParam}`;
       messageField.value = `${header}\n\nLine / issue:\n\nAuthority:\n`;
     }
+    updateCount();
+    messageField?.addEventListener("input", updateCount);
 
     form.addEventListener("submit", async event => {
       if (!(submit && status)) {

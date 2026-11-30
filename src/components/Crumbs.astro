@@ -24,7 +24,12 @@ const { items } = Astro.props,
             {item.label}
           </a>
         ) : (
-          <span class="text-ink">{item.label}</span>
+          <span
+            aria-current={i === items.length - 1 ? "page" : undefined}
+            class="text-ink"
+          >
+            {item.label}
+          </span>
         )}
       </>
     ))}

@@ -1,0 +1,66 @@
+---
+/**
+ * Progressive-enhancement Expand all / Collapse all controls for AreaTree.
+ * Hidden by default (zero-JS clean) and revealed only when the page contains
+ * at least one collapsible `details.ald-tree-group`.
+ */
+---
+
+<span
+  class="ald-meta no-print hidden items-center gap-2 text-[0.59375rem]"
+  data-tree-controls
+>
+  <button
+    class="decoration-cite-ext text-ink-muted hover:text-ink underline underline-offset-2"
+    data-tree-action="expand"
+    type="button"
+  >
+    Expand all
+  </button>
+  <span aria-hidden="true">·</span>
+  <button
+    class="decoration-cite-ext text-ink-muted hover:text-ink underline underline-offset-2"
+    data-tree-action="collapse"
+    type="button"
+  >
+    Collapse all
+  </button>
+</span>
+
+<script>
+  function initTreeControls(): void {
+    const controls = document.querySelectorAll<HTMLElement>(
+        "[data-tree-controls]"
+      ),
+      groups = document.querySelectorAll<HTMLDetailsElement>(
+        "main details.ald-tree-group"
+      );
+    if (!controls.length || !groups.length) {
+      return;
+    }
+    for (const bar of controls) {
+      bar.classList.remove("hidden");
+      bar.classList.add("inline-flex");
+      if (bar.dataset.treeControlsBound === "1") {
+        continue;
+      }
+      bar.dataset.treeControlsBound = "1";
+      bar.addEventListener("click", (event) => {
+        const action = (
+          event.target as HTMLElement | null
+        )?.closest<HTMLButtonElement>("[data-tree-action]")?.dataset.treeAction;
+        if (action !== "expand" && action !== "collapse") {
+          return;
+        }
+        for (const details of document.querySelectorAll<HTMLDetailsElement>(
+          "main details.ald-tree-group"
+        )) {
+          details.open = action === "expand";
+        }
+      });
+    }
+  }
+
+  initTreeControls();
+  document.addEventListener("astro:page-load", initTreeControls);
+</script>

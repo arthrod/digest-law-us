@@ -347,6 +347,9 @@ describe("the RSS document", () => {
     const empty = await getRssString(feedOptions([]));
     expect(itemsOf(empty)).toHaveLength(0);
     expect(empty).not.toContain("<lastBuildDate>");
+    expect(empty).toContain(
+      "<copyright>CC BY 4.0 — American Legal Digest</copyright>"
+    );
   });
 });
 

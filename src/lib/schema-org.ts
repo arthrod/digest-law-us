@@ -38,7 +38,16 @@ export function scriptJson(value: unknown): string {
 }
 
 export function organizationJsonLd(): string {
-  return scriptJson({ "@context": SCHEMA_ORG, ...ORGANIZATION });
+  return scriptJson({
+    "@context": SCHEMA_ORG,
+    ...ORGANIZATION,
+    description:
+      "Open-access, source-verifiable digest of United States legal doctrine (CC BY 4.0).",
+    sameAs: [
+      "https://github.com/arthrod/digest-law-us",
+      "https://w3id.org/digest-law/us/",
+    ],
+  });
 }
 
 export function websiteJsonLd(): string {
