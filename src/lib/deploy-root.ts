@@ -26,9 +26,11 @@ export const REQUIRED_ROOT_FILES: readonly string[] = [
   ".well-known/agent-skills/index.json",
   ".well-known/glama.json",
   ".well-known/mcp/server-card.json",
+  ".well-known/security.txt",
   "llms.txt",
   "openapi.json",
-  // Every page links to these two (Layout.astro).
+  // Every page links to these three (Layout.astro).
+  "opensearch.xml",
   "rss.xml",
   "webmcp.js",
 ];

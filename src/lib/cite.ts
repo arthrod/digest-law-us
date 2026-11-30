@@ -25,15 +25,18 @@ export interface DigestCitation {
   bibtex: string;
   id?: string;
   iri: string;
+  label: string;
   legalCitation: string;
   markdown: string;
   metaTags: CitationMetaTag[];
   pageUrl: string;
   registered: boolean;
+  ris: string;
   shortUrl: string;
 }
 
-const ISO_DATE_PREFIX_RE = /^(?<year>\d{4})-(?<month>\d{2})-(?<day>\d{2})/u;
+const ISO_DATE_PREFIX_RE = /^(?<year>\d{4})-(?<month>\d{2})-(?<day>\d{2})/u,
+  RIS_LINEBREAK_RE = /[\r\n]+/gu;
 
 function escapeBibtex(value: string): string {
   return value
@@ -45,6 +48,10 @@ function escapeBibtex(value: string): string {
     .replaceAll("$", "\\$")
     .replaceAll("#", "\\#")
     .replaceAll("_", "\\_");
+}
+
+function sanitizeRisLine(value: string): string {
+  return value.replaceAll(RIS_LINEBREAK_RE, " ").trim();
 }
 
 function bibtexKey(slugPath: string, id?: string): string {
@@ -102,14 +109,31 @@ export function buildDigestCitation(input: CitationInput): DigestCitation {
       "  note = {Permanent concept IRI; CC BY 4.0}",
       "}",
     ].join("\n"),
+    ris = [
+      "TY  - ELEC",
+      `TI  - ${sanitizeRisLine(label)}`,
+      "AU  - American Legal Digest",
+      "PB  - American Legal Digest",
+      "T2  - American Legal Digest",
+      ...(areaLabel ? [`KW  - ${sanitizeRisLine(areaLabel)}`] : []),
+      ...(highwire.year ? [`PY  - ${highwire.year}`] : []),
+      ...(highwire.date ? [`DA  - ${highwire.date}`] : []),
+      `UR  - ${iri}`,
+      "LA  - en",
+      "N1  - Permanent concept IRI; CC BY 4.0",
+      "ER  - ",
+    ].join("\n"),
     metaTags: CitationMetaTag[] = [
       { content: label, name: "citation_title" },
       { content: "American Legal Digest", name: "citation_author" },
+      { content: "American Legal Digest", name: "citation_publisher" },
       { content: "American Legal Digest", name: "citation_journal_title" },
+      { content: "en", name: "citation_language" },
       ...(highwire.date
         ? [{ content: highwire.date, name: "citation_publication_date" }]
         : []),
       { content: pageUrl, name: "citation_public_url" },
+      { content: iri, name: "DC.identifier" },
       ...(areaLabel ? [{ content: areaLabel, name: "citation_keywords" }] : []),
     ];
   /* oxlint-enable eslint/sort-vars */
@@ -118,11 +142,13 @@ export function buildDigestCitation(input: CitationInput): DigestCitation {
     bibtex,
     id,
     iri,
+    label,
     legalCitation,
     markdown,
     metaTags,
     pageUrl,
     registered,
+    ris,
     shortUrl,
   };
 }

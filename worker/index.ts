@@ -541,18 +541,47 @@ function defaultCache(): MarkdownCache | undefined {
     ?.default;
 }
 
+/**
+ * Ensure Worker-generated responses (/mcp, /id/*, /api/contact, oversize
+ * streams) carry the same baseline headers that public/_headers sets on
+ * static assets. Clones headers into a fresh Response so immutable headers
+ * on Response.redirect() never throw in workerd.
+ */
+function withSecurityHeaders(response: Response): Response {
+  const hasNosniff = response.headers.has("x-content-type-options"),
+    hasReferrer = response.headers.has("referrer-policy");
+  if (hasNosniff && hasReferrer) {
+    return response;
+  }
+  // oxlint-disable-next-line eslint/one-var -- allocates only when a header is missing
+  const headers = new Headers(response.headers);
+  if (!hasNosniff) {
+    headers.set("X-Content-Type-Options", "nosniff");
+  }
+  if (!hasReferrer) {
+    headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  }
+  return new Response(response.body, {
+    headers,
+    status: response.status,
+    statusText: response.statusText,
+  });
+}
+
 export default {
   async fetch(request: Request, env: Env, ctx?: WaitUntil): Promise<Response> {
     const render = async (page: Request) =>
-      withAgentLinks(await dispatch(page, env, ctx));
+      withSecurityHeaders(withAgentLinks(await dispatch(page, env, ctx)));
     if (
       (request.method === "GET" || request.method === "HEAD") &&
       prefersMarkdown(request.headers.get("accept"))
     ) {
-      return await negotiateMarkdown(request, env, render, {
-        cache: defaultCache(),
-        waitUntil: ctx ? (promise) => ctx.waitUntil(promise) : undefined,
-      });
+      return withSecurityHeaders(
+        await negotiateMarkdown(request, env, render, {
+          cache: defaultCache(),
+          waitUntil: ctx ? (promise) => ctx.waitUntil(promise) : undefined,
+        })
+      );
     }
     return varyOnAccept(await render(request));
   },

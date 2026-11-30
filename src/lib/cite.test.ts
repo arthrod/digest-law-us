@@ -31,17 +31,34 @@ describe("buildDigestCitation", () => {
     expect(cite.markdown).toBe(
       `[Proof of Writings — American Legal Digest](${cite.iri})`
     );
+    expect(cite.label).toBe("Proof of Writings");
     expect(cite.bibtex).toContain("author = {{American Legal Digest}}");
     expect(cite.bibtex).toContain("year = {2026}");
+    expect(cite.ris).toContain("TY  - ELEC\n");
+    expect(cite.ris).toContain("TI  - Proof of Writings\n");
+    expect(cite.ris).toContain(`UR  - ${cite.iri}\n`);
+    expect(cite.ris.endsWith("ER  - ")).toBe(true);
     expect(cite.metaTags).toContainEqual({
       content: "2026/11/04",
       name: "citation_publication_date",
     });
+    expect(cite.metaTags).toContainEqual({
+      content: cite.iri,
+      name: "DC.identifier",
+    });
+    expect(cite.metaTags).toContainEqual({
+      content: "American Legal Digest",
+      name: "citation_publisher",
+    });
+    expect(cite.metaTags).toContainEqual({
+      content: "en",
+      name: "citation_language",
+    });
   });
 
-  test("escapes BibTeX special characters and falls back cleanly for unregistered routes", () => {
+  test("escapes BibTeX special characters, sanitizes RIS newlines, and falls back cleanly", () => {
     const cite = buildDigestCitation({
-      areaLabel: "Mergers & Acquisitions",
+      areaLabel: "Mergers &\nAcquisitions",
       label: "Section 10(b) & Rule 10b-5_Liability",
       slugPath: "unregistered-test-area/rule-10b-5",
     });
@@ -52,6 +69,6 @@ describe("buildDigestCitation", () => {
     expect(cite.bibtex).toContain(
       String.raw`Section 10(b) \& Rule 10b-5\_Liability`
     );
-    expect(cite.bibtex).toContain(String.raw`Mergers \& Acquisitions`);
+    expect(cite.ris).toContain("KW  - Mergers & Acquisitions\n");
   });
 });

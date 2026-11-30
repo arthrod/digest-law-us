@@ -57,8 +57,8 @@ const {
         <span class="text-ink-muted">Machine-researched · review-gated</span>
       </>
     )}
-  <span class="flex-1"></span>
-  {links.sources && (
+  <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 sm:ml-auto">
+    {links.sources && (
       <a
         href={links.sources}
         class="decoration-accent text-ink underline decoration-1 underline-offset-3"
@@ -66,7 +66,7 @@ const {
         Sources ({sourceCount})
       </a>
     )}
-  {links.audit && (
+    {links.audit && (
       <a
         href={links.audit}
         class="decoration-cite-ext text-ink underline decoration-1 underline-offset-3"
@@ -74,28 +74,29 @@ const {
         Audit
       </a>
     )}
-  {links.caselaw && (
+    {links.caselaw && (
       <a
         href={links.caselaw}
-        class="decoration-cite-ext text-ink hidden underline decoration-1 underline-offset-3 sm:inline"
+        class="decoration-cite-ext text-ink underline decoration-1 underline-offset-3"
       >
         Caselaw index
       </a>
     )}
-  {links.statutory && (
+    {links.statutory && (
       <a
         href={links.statutory}
-        class="decoration-cite-ext text-ink hidden underline decoration-1 underline-offset-3 sm:inline"
+        class="decoration-cite-ext text-ink underline decoration-1 underline-offset-3"
       >
         Statutory index
       </a>
     )}
-  {links.run && (
+    {links.run && (
       <a
         href={links.run}
-        class="decoration-cite-ext text-ink-muted hidden underline decoration-1 underline-offset-3 sm:inline"
+        class="decoration-cite-ext text-ink-muted underline decoration-1 underline-offset-3"
       >
         run.json
       </a>
     )}
+  </div>
 </div>

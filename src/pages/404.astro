@@ -2,6 +2,11 @@
 import SiteFooter from "@/components/SiteFooter.astro";
 import SiteHeader from "@/components/SiteHeader.astro";
 import Layout from "@/layouts/Layout.astro";
+import { getCorpus } from "@/lib/corpus";
+
+const corpus = await getCorpus(),
+  // oxlint-disable-next-line eslint/sort-vars -- reads corpus (TDZ)
+  areas = corpus.areas.map((a) => ({ label: a.label, slug: a.slugPath }));
 ---
 
 <Layout title="Not found — American Legal Digest">
@@ -18,10 +23,40 @@ import Layout from "@/layouts/Layout.astro";
         class="font-ui text-ink-muted mt-4 max-w-[62ch] text-[0.9375rem] leading-relaxed"
       >
         The topic may not have cleared the evidence floor yet — only digests
-        holding at least two retained sources are published. Try the area
-        directory, the full map, or search.
+        holding at least two retained sources are published. Search the corpus
+        below, or browse the area directory and sitemap.
       </p>
-      <div class="mt-7 flex flex-wrap gap-2">
+
+      <form
+        action="/search/"
+        class="border-hairline bg-field focus-within:border-ink focus-within:outline-ink mt-6 flex max-w-[520px] items-center gap-2 rounded-[2px] border px-3 py-1.5 focus-within:outline-2 focus-within:outline-offset-2"
+        method="get"
+        role="search"
+      >
+        <label class="sr-only" for="not-found-search"
+          >Search American Legal Digest</label
+        >
+        <input
+          autocomplete="off"
+          class="font-ui text-ink placeholder:text-ink-muted min-w-0 flex-1 bg-transparent py-1.5 text-[0.90625rem] outline-none"
+          id="not-found-search"
+          name="q"
+          placeholder="Search doctrines, concepts, or citations…"
+          type="search"
+        >
+        <button
+          class="ald-meta bg-ink text-surface hover:opacity-90 rounded-[2px] px-3 py-1.5 text-[0.625rem]"
+          type="submit"
+        >
+          Search →
+        </button>
+      </form>
+
+      <div
+        class="mt-6 flex flex-wrap gap-2"
+        data-404-areas={JSON.stringify(areas)}
+        data-404-chips
+      >
         <a class="ald-chip" href="/">All areas</a>
         <a class="ald-chip" href="/sitemap/">Sitemap</a>
         <a class="ald-chip" href="/search/">Search</a>
@@ -31,3 +66,96 @@ import Layout from "@/layouts/Layout.astro";
   </main>
   <SiteFooter />
 </Layout>
+
+<script>
+  const NOISE_SEGMENTS = new Set([
+    "audit",
+    "caselaw",
+    "index",
+    "index.html",
+    "sources",
+    "statutory",
+  ]);
+
+  function deriveQueryFromPath(pathname: string): {
+    firstSegment: string;
+    query: string;
+  } {
+    /* oxlint-disable eslint/sort-vars -- firstSegment reads rawSegments (TDZ) */
+    const rawSegments = pathname.split("/").filter(Boolean),
+      firstSegment = rawSegments[0]?.toLowerCase() ?? "",
+      terms: string[] = [];
+    /* oxlint-enable eslint/sort-vars */
+
+    for (const raw of rawSegments) {
+      let decoded = raw;
+      try {
+        decoded = decodeURIComponent(raw);
+      } catch {
+        continue;
+      }
+      const lower = decoded.toLowerCase();
+      if (NOISE_SEGMENTS.has(lower) || /^\d+$/u.test(lower)) {
+        continue;
+      }
+      // oxlint-disable-next-line eslint/one-var -- computed after noise-segment early continue
+      const cleaned = decoded
+        .replace(/\.[a-z0-9]{1,6}$/iu, "")
+        .replaceAll(/[-_]+/gu, " ")
+        .replaceAll(/[^a-zA-Z0-9\s]/gu, " ")
+        .replaceAll(/\s+/gu, " ")
+        .trim();
+      if (cleaned.length >= 2) {
+        terms.push(cleaned);
+      }
+    }
+
+    // Prefer the most specific trailing segment(s) rather than the broad area prefix.
+    // oxlint-disable-next-line eslint/one-var -- reads terms filled by the loop above
+    const focused = terms.length > 1 ? terms.slice(-2) : terms;
+    return {
+      firstSegment,
+      query: focused.join(" ").slice(0, 100).trim(),
+    };
+  }
+
+  function enhance404(): void {
+    const chips = document.querySelector<HTMLElement>("[data-404-chips]"),
+      input = document.querySelector<HTMLInputElement>("#not-found-search");
+    if (!chips || chips.dataset.recoveryBound === "1") {
+      return;
+    }
+    chips.dataset.recoveryBound = "1";
+
+    // oxlint-disable-next-line eslint/one-var -- follows early return guard
+    const { firstSegment, query } = deriveQueryFromPath(
+      window.location.pathname
+    );
+    if (input && query && input.value.trim() === "") {
+      input.value = query;
+    }
+
+    if (!firstSegment) {
+      return;
+    }
+    try {
+      const areas = JSON.parse(chips.dataset["404Areas"] ?? "[]") as {
+          label: string;
+          slug: string;
+        }[],
+        matched = areas.find((a) => a.slug === firstSegment);
+      if (matched) {
+        const link = document.createElement("a");
+        link.className = "ald-chip border-ink text-ink";
+        link.href = `/${matched.slug}/`;
+        link.textContent = `Browse ${matched.label} →`;
+        chips.prepend(link);
+      }
+    } catch {
+      /* ignore malformed dataset */
+    }
+  }
+
+  enhance404();
+  document.addEventListener("astro:page-load", enhance404);
+</script>

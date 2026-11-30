@@ -243,16 +243,41 @@ const cellClass = (i: number) => {
     form.dataset.bound = "1";
 
     // oxlint-disable-next-line eslint/one-var -- must follow the null-form guard above; hoisting would call querySelector on null
-    const status = form.querySelector<HTMLElement>("[data-contact-status]"),
+    const messageField = form.querySelector<HTMLTextAreaElement>("#f-message"),
+     params = new URLSearchParams(window.location.search),
+     status = form.querySelector<HTMLElement>("[data-contact-status]"),
      submit = form.querySelector<HTMLButtonElement>(
       "[data-contact-submit]"
     ),
      topic = form.querySelector<HTMLSelectElement>("#f-topic"),
 
-    // Deep links from /committee/ preselect the topic: /contact/?topic=reviewer
-     wanted = new URLSearchParams(window.location.search).get("topic");
+    // Deep links from /committee/ or digests preselect the topic: /contact/?topic=correction
+     wanted = params.get("topic");
     if (wanted && topic?.querySelector(`option[value="${CSS.escape(wanted)}"]`)) {
       topic.value = wanted;
+    }
+
+    // Deep links from a digest rail pre-fill the message template if the field is empty.
+    // Only accept canonical digest.law / w3id.org IRIs to prevent external URL injection.
+    // oxlint-disable-next-line eslint/one-var -- reads params after topic selection
+    const digestParam = params.get("digest")?.trim() ?? "",
+      labelParam = (params.get("label") ?? "")
+        // oxlint-disable-next-line no-control-regex -- stripping control chars from URL query param
+        .replaceAll(/[\u0000-\u001F\u007F]+/gu, " ")
+        .trim()
+        .slice(0, 160),
+      validDigest =
+        digestParam.startsWith("https://w3id.org/digest-law/") ||
+        digestParam.startsWith("https://digest.law/");
+    if (
+      validDigest &&
+      messageField &&
+      messageField.value.trim() === ""
+    ) {
+      const header = labelParam
+        ? `Digest: ${labelParam}\nPermanent IRI: ${digestParam}`
+        : `Permanent IRI: ${digestParam}`;
+      messageField.value = `${header}\n\nLine / issue:\n\nAuthority:\n`;
     }
 
     form.addEventListener("submit", async event => {

@@ -48,7 +48,10 @@ const {
 ---
 
 {toc.length > 0 && (
-    <div class="no-print border-hairline border-l py-0.5 pl-5" data-toc>
+    <div
+      class="no-print border-hairline hidden border-l py-0.5 pl-5 lg:block"
+      data-toc
+    >
       <div class="ald-meta text-ink-muted mb-3">On this page</div>
       {toc.map((item) => (
         <a
@@ -67,7 +70,9 @@ const {
 
 {citation && (
     <>
-      {toc.length > 0 && <div class="ald-dashed text-cite-ext no-print my-5" />}
+      {toc.length > 0 && (
+        <div class="ald-dashed text-cite-ext no-print my-5 hidden lg:block" />
+      )}
       <div class="border-hairline bg-panel rounded-[2px] border px-4 py-3.5">
         <div class="ald-meta text-ink-muted mb-1.5">
           Cite &amp; permanent IRI
@@ -110,6 +115,21 @@ const {
           >
             BibTeX
           </button>
+          <button
+            class="border-hairline bg-surface hover:border-ink rounded-[2px] border px-2 py-1"
+            data-rail-copy={citation.ris}
+            type="button"
+          >
+            RIS
+          </button>
+        </div>
+        <div class="border-hairline/70 no-print mt-3 border-t pt-2.5">
+          <a
+            class="ald-meta text-ink-muted hover:text-ink decoration-cite-ext text-[0.5625rem] underline underline-offset-3"
+            href={`/contact/?topic=correction&digest=${encodeURIComponent(citation.iri)}&label=${encodeURIComponent(citation.label)}`}
+          >
+            Report a correction →
+          </a>
         </div>
       </div>
     </>

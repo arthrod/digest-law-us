@@ -168,7 +168,7 @@ const { tone = "light" } = Astro.props,
     }
     if (e.key === "/" || isCmdK) {
       const inlineInput = document.querySelector<HTMLInputElement>(
-        ".pagefind-ui__search-input, #search-fallback-input, #home-search"
+        ".pagefind-ui__search-input, #search-fallback-input, #home-search, #not-found-search"
       );
       if (inlineInput) {
         e.preventDefault();

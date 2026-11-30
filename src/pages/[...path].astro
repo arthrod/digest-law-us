@@ -64,7 +64,19 @@ export async function getStaticPaths() {
       // The SKOS rail resolves refs against the whole corpus: a target
       // digest appearing elsewhere flips its link to published, so the
       // resolution state of every ref is an input of this page.
+      /* oxlint-disable eslint/sort-vars -- each declarator reads earlier ones (TDZ) */
       const fm = node.digest.data,
+       parentSlug = node.slugPath.includes("/")
+        ? node.slugPath.slice(0, node.slugPath.lastIndexOf("/"))
+        : "",
+       parentNode = parentSlug ? corpus.nodeBySlugPath.get(parentSlug) : null,
+       pubSiblings = (parentNode?.children ?? []).filter((c) => c.published),
+       sibIdx = pubSiblings.findIndex((c) => c.slugPath === node.slugPath),
+       prevSib = sibIdx > 0 ? pubSiblings[sibIdx - 1] : null,
+       nextSib =
+        sibIdx !== -1 && sibIdx < pubSiblings.length - 1
+          ? pubSiblings[sibIdx + 1]
+          : null,
        refUrns = [
         ...fm.broader,
         ...fm.narrower,
@@ -73,6 +85,7 @@ export async function getStaticPaths() {
           Array.isArray(urns) ? urns : []
         ),
       ];
+      /* oxlint-enable eslint/sort-vars */
       paths.push({
         cacheKey: cacheKeyFrom("digest", [
           stampEntry(node.digest),
@@ -83,6 +96,8 @@ export async function getStaticPaths() {
           stampEntry(run),
           ...refUrns.map((urn) => stampRef(resolveRef(corpus, urn))),
           ...node.children.map((c) => `c:${c.slugPath}#${c.label}`),
+          ...(prevSib ? [`prev:${prevSib.slugPath}#${prevSib.label}`] : []),
+          ...(nextSib ? [`next:${nextSib.slugPath}#${nextSib.label}`] : []),
         ]),
         params: { path: node.slugPath },
         props: { kind: "digest", slugPath: node.slugPath },

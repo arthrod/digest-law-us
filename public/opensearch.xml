@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>digest.law</ShortName>
+  <Description>Search the American Legal Digest — open, source-verifiable syntheses of US legal doctrine.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image width="16" height="16" type="image/svg+xml">https://digest.law/favicon.svg</Image>
+  <Url type="text/html" method="get" template="https://digest.law/search/?q={searchTerms}" />
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://digest.law/opensearch.xml" />
+</OpenSearchDescription>

@@ -160,9 +160,17 @@ const { html } = await renderSourceChunk(meta.relFile, span),
         {sha && (
             <>
               <span class="ald-diamond" />
-              <span class="text-ink-muted">
+              <span class="text-ink-muted" title={sha}>
                 sha-256 {sha.slice(0, 4)}…{sha.slice(-2)}
               </span>
+              <button
+                aria-label="Copy full SHA-256 hash"
+                class="no-print border-hairline bg-surface hover:border-ink text-ink-muted hover:text-ink rounded-[2px] border px-1.5 py-0.5 text-[0.5625rem]"
+                data-sha-copy={sha}
+                type="button"
+              >
+                Copy hash
+              </button>
             </>
           )}
         <span class="flex-1"></span>
@@ -222,17 +230,71 @@ const { html } = await renderSourceChunk(meta.relFile, span),
           </div>
         )}
 
-      <div class="ald-meta text-ink-muted mt-8">
+      <nav
+        aria-label="Retained source navigation"
+        class="ald-meta border-hairline text-ink-muted no-print mt-10 flex flex-wrap items-center gap-x-4 gap-y-2 border-t pt-4"
+      >
         <a
-          class="decoration-cite-ext underline underline-offset-2"
+          class="decoration-cite-ext text-ink underline underline-offset-2"
           href={`/${slugPath}/`}
           >← Back to digest: {node.label}</a
         >
-      </div>
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-2 sm:ml-auto">
+          {position > 1 && siblings[position - 2] && (
+            <a
+              class="decoration-cite-ext hover:text-ink underline underline-offset-2"
+              href={`/${slugPath}/sources/${siblings[position - 2].data.slug}/`}
+            >
+              ← Source {position - 1}
+            </a>
+          )}
+          {position > 0 && position < siblings.length && siblings[position] && (
+            <a
+              class="decoration-cite-ext hover:text-ink underline underline-offset-2"
+              href={`/${slugPath}/sources/${siblings[position].data.slug}/`}
+            >
+              Source {position + 1} →
+            </a>
+          )}
+          <a
+            class="decoration-cite-ext hover:text-ink underline underline-offset-2"
+            href="#main"
+          >
+            Back to top ↑
+          </a>
+        </div>
+      </nav>
     </div>
   </main>
   <SiteFooter />
   <script>
     import "@/scripts/reader-highlight";
+
+    function initShaCopy(): void {
+      for (const btn of document.querySelectorAll<HTMLButtonElement>(
+        "[data-sha-copy]"
+      )) {
+        if (btn.dataset.copyBound === "1") {
+          continue;
+        }
+        btn.dataset.copyBound = "1";
+        const original = btn.textContent ?? "Copy hash";
+        btn.addEventListener("click", async () => {
+          const hash = btn.dataset.shaCopy ?? "";
+          try {
+            await navigator.clipboard?.writeText(hash);
+            btn.textContent = "Copied ✓";
+            setTimeout(() => {
+              btn.textContent = original;
+            }, 1500);
+          } catch {
+            /* clipboard unavailable */
+          }
+        });
+      }
+    }
+
+    initShaCopy();
+    document.addEventListener("astro:page-load", initShaCopy);
   </script>
 </Layout>

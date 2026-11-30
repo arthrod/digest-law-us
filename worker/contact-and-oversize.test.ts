@@ -116,6 +116,10 @@ describe("POST /api/contact", () => {
         env
       );
     expect(response.status).toBe(200);
+    expect(response.headers.get("x-content-type-options")).toBe("nosniff");
+    expect(response.headers.get("referrer-policy")).toBe(
+      "strict-origin-when-cross-origin"
+    );
     expect(await response.json()).toEqual({
       ok: true,
       routedTo: ["arthur@digest.law", "carolina@digest.law"],

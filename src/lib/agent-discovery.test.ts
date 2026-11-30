@@ -224,4 +224,32 @@ describe("Plugins, registry manifests, CITATION.cff, and LLM guides", () => {
       }
     }
   });
+
+  test("security.txt (RFC 9116), opensearch.xml, and _headers security baseline are valid", async () => {
+    const headerRules = await read("_headers").text(),
+      opensearch = await read("opensearch.xml").text(),
+      securityTxt = await read(".well-known/security.txt").text(),
+      // oxlint-disable-next-line eslint/sort-vars -- reads securityTxt (TDZ)
+      expiresMatch = /^Expires:\s*(?<iso>.+)$/mu.exec(securityTxt);
+
+    expect(securityTxt).toContain("Contact: mailto:arthur@digest.law");
+    expect(securityTxt).toContain(
+      `Canonical: ${SITE}/.well-known/security.txt`
+    );
+    expect(expiresMatch?.groups?.iso).toBeDefined();
+    expect(Date.parse(expiresMatch?.groups?.iso ?? "")).toBeGreaterThan(
+      Date.now()
+    );
+
+    expect(opensearch).toContain("<OpenSearchDescription");
+    expect(opensearch).toContain(`${SITE}/search/?q={searchTerms}`);
+
+    expect(headerRules).toContain(
+      "Strict-Transport-Security: max-age=31536000"
+    );
+    expect(headerRules).toContain("Cross-Origin-Opener-Policy: same-origin");
+    expect(headerRules).toContain(
+      "Content-Type: application/opensearchdescription+xml; charset=utf-8"
+    );
+  });
 });

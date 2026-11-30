@@ -93,7 +93,12 @@
   --ald-panel: #2b2e35;
   --ald-field: #1b1f27;
   --ald-ink: #efeee9;
-  --ald-ink-muted: rgba(239, 238, 233, 0.55);
+  --ald-ink-muted: rgba(
+    239,
+    238,
+    233,
+    0.72
+  ); /* ~7.5:1 on panel, ~9.8:1 on surface */
   --ald-hairline: rgba(255, 255, 255, 0.14);
   --ald-accent: var(--ald-accent-lift);
   --ald-mark: rgba(123, 180, 234, 0.28);
@@ -138,6 +143,10 @@
 
 /* —— Print — lawyers print ————————————————— */
 @media print {
+  @page {
+    margin: 0.75in;
+  }
+
   :root,
   [data-theme="dark"] {
     --ald-surface: #ffffff;

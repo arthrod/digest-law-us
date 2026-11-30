@@ -205,8 +205,84 @@ html[data-theme="dark"] .ald-prose .astro-code span {
   }
 }
 
+/* Deep-linkable prose headings + progressive-enhancement § copy button */
+.ald-prose :is(h1, h2, h3)[id] {
+  scroll-margin-top: 2rem;
+}
+
+.ald-prose .ald-section-anchor {
+  flex: none;
+  padding: 0 4px;
+  margin-left: 0.45rem;
+  font-family: var(--ald-font-mono);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  color: var(--ald-ink-muted);
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  border-radius: var(--ald-radius);
+  opacity: 0;
+  transition: opacity 150ms var(--ald-ease);
+}
+
+.ald-prose h1 .ald-section-anchor {
+  margin-left: auto;
+}
+
+.ald-prose :is(h1, h2):hover .ald-section-anchor,
+.ald-prose .ald-section-anchor:focus-visible,
+.ald-prose .ald-section-anchor[data-copied="1"] {
+  opacity: 1;
+}
+
+.ald-prose .ald-section-anchor:hover {
+  color: var(--ald-ink);
+}
+
+@media (hover: none) {
+  .ald-prose .ald-section-anchor {
+    opacity: 0.7;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ald-prose .ald-section-anchor {
+    transition: none;
+  }
+}
+
 @media print {
   .ald-prose {
     max-width: none;
+  }
+
+  .ald-prose h1,
+  .ald-prose h2,
+  .ald-prose h3,
+  .ald-prose h4 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .ald-prose p,
+  .ald-prose li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .ald-prose table {
+    display: table;
+    overflow: visible;
+  }
+
+  .ald-prose thead {
+    display: table-header-group;
+  }
+
+  .ald-prose tr,
+  .ald-prose figure {
+    break-inside: avoid;
+    page-break-inside: avoid;
   }
 }
