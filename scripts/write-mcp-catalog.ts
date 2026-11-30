@@ -13,21 +13,23 @@
  * the build, or a digest the frontmatter check left out, has no page to send
  * an agent to. Tombstones are kept; `/id/{id}` answers for them either way.
  * An empty catalog is refused rather than written, because the Worker would
- * serve it as "no matches" for every query. Labels are taken from the build's
- * `skos.jsonld` where it has one: the registry's label is the mint-time one.
+ * serve it as "no matches" for every query. Labels, SKOS synonyms, definitions,
+ * and node kinds (`area`, `digest`, `container`) are taken from `skos.jsonld`.
  */
 import { writeFile } from "node:fs/promises";
 import path from "node:path";
 
 import { allConcepts } from "../src/lib/concept-ids";
 import {
-  currentLabels,
+  currentSkosMetadata,
   toCatalog,
   withBuiltPages,
-  withCurrentLabels,
+  withSkosMetadata,
 } from "../src/lib/mcp-catalog";
 
-const dist = path.resolve(process.argv[2] ?? "dist"),
+const auditOf = (distDir: string, route: string) =>
+    Bun.file(path.join(distDir, route, "audit", "index.html")),
+  dist = path.resolve(process.argv[2] ?? "dist"),
   pageOf = (route: string) => Bun.file(path.join(dist, route, "index.html"));
 
 if (!(await Bun.file(path.join(dist, "index.html")).exists())) {
@@ -62,8 +64,7 @@ if (live === 0) {
   process.exit(1);
 }
 
-// Labels come from the build's SKOS dump: the registry keeps the label at
-// mint time, which goes stale on every rename or re-casing.
+// Labels, synonyms, definitions, and digest signals come from the build's SKOS dump.
 // oxlint-disable-next-line eslint/one-var -- read only once the catalog is known to be non-empty
 const skos = Bun.file(path.join(dist, "skos.jsonld")),
   // oxlint-disable-next-line eslint/sort-vars -- hasSkos depends on skos (TDZ)
@@ -73,12 +74,31 @@ if (!hasSkos) {
     `No skos.jsonld in ${dist}: keeping the registry's mint-time labels.`
   );
 }
-// oxlint-disable-next-line eslint/one-var -- labels need the existence check above
-const labels = hasSkos
-    ? currentLabels(await skos.json())
-    : new Map<string, string>(),
-  // oxlint-disable-next-line eslint/sort-vars -- labelled depends on labels (TDZ)
-  labelled = withCurrentLabels(catalog, labels);
+// oxlint-disable-next-line eslint/one-var -- metadata needs the existence check above
+const auditChecks = hasSkos
+    ? []
+    : await Promise.all(
+        [...built].map(async (route) =>
+          (await auditOf(dist, route).exists()) ? route : ""
+        )
+      ),
+  // oxlint-disable-next-line eslint/sort-vars -- digestRoutes depends on auditChecks
+  digestRoutes = new Set(auditChecks.filter(Boolean)),
+  metadata = hasSkos ? currentSkosMetadata(await skos.json()) : new Map(),
+  // oxlint-disable-next-line eslint/sort-vars -- labelled depends on metadata and digestRoutes
+  labelled = withSkosMetadata(
+    catalog,
+    metadata,
+    hasSkos || digestRoutes.size > 0
+      ? (route) =>
+          Boolean(
+            digestRoutes.has(route) ||
+            metadata.get(
+              catalog.concepts.find((c) => c.route === route)?.id ?? ""
+            )?.hasDigestSignals
+          )
+      : undefined
+  );
 
 await writeFile(
   path.join(dist, "mcp-catalog.json"),

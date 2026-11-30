@@ -11,11 +11,21 @@
 import {
   findConcept,
   listConcepts,
-  searchConcepts,
+  searchConceptsPage,
 } from "../src/lib/mcp-catalog";
-import type { Catalog, CatalogConcept } from "../src/lib/mcp-catalog";
+import type {
+  Catalog,
+  CatalogConcept,
+  ConceptKind,
+} from "../src/lib/mcp-catalog";
 
-const CONCEPT_IRI = "https://w3id.org/digest-law/concept/",
+const ANNOTATIONS = {
+    destructiveHint: false,
+    idempotentHint: true,
+    openWorldHint: false,
+    readOnlyHint: true,
+  },
+  CONCEPT_IRI = "https://w3id.org/digest-law/concept/",
   CORS = {
     "Access-Control-Allow-Headers":
       "content-type, mcp-session-id, mcp-protocol-version",
@@ -23,6 +33,7 @@ const CONCEPT_IRI = "https://w3id.org/digest-law/concept/",
     "Access-Control-Allow-Origin": "*",
     "Access-Control-Max-Age": "86400",
   },
+  DEFAULT_PROTOCOL_VERSION = "2025-06-18",
   /**
    * RFC 8288 relations sent on every HTML response, same set as
    * live-contracts: the RFC 9727 API catalog, the MCP server card, and the
@@ -46,32 +57,58 @@ const CONCEPT_IRI = "https://w3id.org/digest-law/concept/",
   ],
   INSTRUCTIONS =
     "Read-only access to the American Legal Digest concept catalog. " +
-    "Use search_concepts to match a label or route, list_concepts to browse an area, " +
-    "and get_concept to resolve one id or route to its page and permanent IRI. " +
-    "The digest prose is on the page at url — this catalog is labels and routes, not the full text. " +
+    "Use search_concepts to match words, phrases, prefixes (term*), proximity (NEAR3), or exclusions (-term / NOT) across topic labels, SKOS synonyms, and routes (ranked by relevance, with area facets and pagination); " +
+    "list_concepts to browse an area; and get_concept to resolve a concept id, UUID, w3id IRI, URL, URN, or route to its page and permanent IRI. " +
+    "To read the full digest or a retained source as markdown, fetch its url with Accept: text/markdown. " +
     "Digests are a map of doctrine pointing at authorities, not legal advice.",
-  PROTOCOL_VERSION = "2025-06-18",
+  KINDS = ["area", "container", "digest"] as const,
+  PROTOCOL_VERSIONS = new Set([
+    "2025-11-25",
+    "2025-06-18",
+    "2025-03-26",
+    "2024-11-05",
+  ]),
   SERVER_INFO = {
     name: "digest-law",
     title: "American Legal Digest",
-    version: "1.0.0",
+    version: "1.1.0",
   },
   SITE = "https://digest.law",
   TOOLS = [
     {
+      annotations: ANNOTATIONS,
       description:
-        "Search the concept catalog by label or route (substring, case-insensitive). Returns matching concepts with their pages. Does not search the full text of a digest.",
+        "Search the concept catalog across labels, SKOS synonyms, and routes (word-boundary tokens in any order, quoted phrases, prefix*, NEARn, OR, and NOT/-term; ranked by relevance). Returns matching concepts with total count, pagination, and area facets. Does not search full digest prose.",
       inputSchema: {
         properties: {
+          area: {
+            description:
+              "Optional route prefix filter, e.g. evidence-law or contract-law.",
+            type: "string",
+          },
           include_retired: {
             default: false,
             description: "Include tombstoned concepts. Off by default.",
             type: "boolean",
           },
-          limit: { default: 20, maximum: 50, minimum: 1, type: "integer" },
-          query: {
-            description: "Words from a concept label or route.",
+          kind: {
+            description:
+              "Optional node kind filter: digest (published digest), container (grouping heading), or area (top-level area).",
+            enum: ["area", "container", "digest"],
             type: "string",
+          },
+          limit: { default: 20, maximum: 50, minimum: 1, type: "integer" },
+          page: { default: 1, minimum: 1, type: "integer" },
+          query: {
+            description:
+              'Words, "exact phrases", prefix*, NEARn, OR, -excluded terms, or a concept IRI/id.',
+            type: "string",
+          },
+          substring: {
+            default: false,
+            description:
+              "Match query as a raw folded substring instead of word-boundary tokens.",
+            type: "boolean",
           },
         },
         required: ["query"],
@@ -80,8 +117,9 @@ const CONCEPT_IRI = "https://w3id.org/digest-law/concept/",
       name: "search_concepts",
     },
     {
+      annotations: ANNOTATIONS,
       description:
-        "List concepts in catalog order, optionally limited to one area (the first path segment, or a longer route prefix).",
+        "List concepts in catalog order, optionally limited to one area (the first path segment, or a longer route prefix) or node kind.",
       inputSchema: {
         properties: {
           area: {
@@ -89,6 +127,12 @@ const CONCEPT_IRI = "https://w3id.org/digest-law/concept/",
             type: "string",
           },
           include_retired: { default: false, type: "boolean" },
+          kind: {
+            description:
+              "Optional node kind filter: area, container, or digest.",
+            enum: ["area", "container", "digest"],
+            type: "string",
+          },
           limit: { default: 20, maximum: 50, minimum: 1, type: "integer" },
           page: { default: 1, minimum: 1, type: "integer" },
         },
@@ -97,13 +141,19 @@ const CONCEPT_IRI = "https://w3id.org/digest-law/concept/",
       name: "list_concepts",
     },
     {
+      annotations: ANNOTATIONS,
       description:
-        "Fetch one concept by its 32-character id or its current route. Returns the page URL and the permanent concept IRI.",
+        "Fetch one concept by its 32-character hex id, dashed UUID, w3id IRI, digest.law URL, taxonomy URN, or current route. Returns the page URL and the permanent concept IRI.",
       inputSchema: {
         properties: {
-          id: { description: "32 lowercase hex concept id.", type: "string" },
+          id: {
+            description:
+              "32 lowercase hex concept id, dashed UUID, or w3id/digest.law concept URL.",
+            type: "string",
+          },
           route: {
-            description: "Current route, e.g. evidence-law/proof-of-writings.",
+            description:
+              "Current route, page URL, legacy w3id URL, or urn:legal-taxonomy:issue:... URN.",
             type: "string",
           },
         },
@@ -156,7 +206,19 @@ function textArg(value: unknown): string {
 }
 
 function flag(value: unknown): boolean {
-  return value === true;
+  return value === true || value === "true" || value === "1";
+}
+
+function kindArg(value: unknown): ConceptKind | undefined {
+  const raw = textArg(value).toLowerCase();
+  return (KINDS as readonly string[]).includes(raw)
+    ? (raw as ConceptKind)
+    : undefined;
+}
+
+export function negotiateProtocolVersion(requested: unknown): string {
+  const asked = textArg(requested);
+  return PROTOCOL_VERSIONS.has(asked) ? asked : DEFAULT_PROTOCOL_VERSION;
 }
 
 let catalogPromise: Promise<Catalog | null> | null = null;
@@ -213,6 +275,9 @@ function present(concept: CatalogConcept): Json {
     retired: concept.retired,
     route: concept.route,
     url: `${SITE}/${concept.route}/`,
+    ...(concept.kind ? { kind: concept.kind } : {}),
+    ...(concept.altLabels?.length ? { alt_labels: concept.altLabels } : {}),
+    ...(concept.definition ? { definition: concept.definition } : {}),
     ...(concept.successor
       ? {
           successor: concept.successor,
@@ -229,41 +294,92 @@ function callTool(catalog: Catalog, name: string, args: Json): Json | null {
       throw new Error("query is required");
     }
     // oxlint-disable-next-line eslint/one-var -- search runs only after query is validated
-    const items = searchConcepts(
-      catalog,
-      query,
-      clampInt(args.limit, 1, 50, 20),
-      flag(args.include_retired)
-    );
-    return { count: items.length, items: items.map(present) };
+    const pageNum = clampInt(args.page, 1, 100_000, 1),
+      result = searchConceptsPage(catalog, {
+        area: textArg(args.area),
+        includeRetired: flag(args.include_retired),
+        kind: kindArg(args.kind),
+        limit: clampInt(args.limit, 1, 50, 20),
+        page: pageNum,
+        query,
+        substring: flag(args.substring),
+      });
+    return {
+      count: result.items.length,
+      facets: result.facets,
+      items: result.items.map(present),
+      page: pageNum,
+      ...(result.pinned ? { pinned: present(result.pinned) } : {}),
+      total: result.total,
+    };
   }
   if (name === "list_concepts") {
-    const page = listConcepts(catalog, {
-      area: textArg(args.area),
-      includeRetired: flag(args.include_retired),
-      limit: clampInt(args.limit, 1, 50, 20),
-      page: clampInt(args.page, 1, 100_000, 1),
-    });
+    const pageNum = clampInt(args.page, 1, 100_000, 1),
+      // oxlint-disable-next-line eslint/sort-vars -- result depends on pageNum
+      result = listConcepts(catalog, {
+        area: textArg(args.area),
+        includeRetired: flag(args.include_retired),
+        kind: kindArg(args.kind),
+        limit: clampInt(args.limit, 1, 50, 20),
+        page: pageNum,
+      });
     return {
-      count: page.items.length,
-      items: page.items.map(present),
-      page: clampInt(args.page, 1, 100_000, 1),
-      total: page.total,
+      count: result.items.length,
+      items: result.items.map(present),
+      page: pageNum,
+      total: result.total,
     };
   }
   if (name === "get_concept") {
     const concept = findConcept(catalog, {
-      id: textArg(args.id).toLowerCase(),
-      route: textArg(args.route).replaceAll(/^\/|\/$/gu, ""),
+      id: textArg(args.id),
+      route: textArg(args.route),
     });
     return concept ? present(concept) : null;
   }
   throw new Error(`unknown tool: ${name}`);
 }
 
+function handleToolsCall(
+  id: unknown,
+  params: Json | undefined,
+  catalog: Catalog | null
+): Json {
+  if (!catalog) {
+    return ok(id, {
+      content: [{ text: "Concept catalog is unavailable.", type: "text" }],
+      isError: true,
+    });
+  }
+  const args = (params?.arguments as Json | undefined) ?? {},
+    name = textArg(params?.name);
+  try {
+    const data = callTool(catalog, name, args);
+    if (data === null) {
+      return ok(id, {
+        content: [
+          {
+            text: "No concept found for that id or route. Pass a 32-hex id, w3id IRI, or use search_concepts first.",
+            type: "text",
+          },
+        ],
+        isError: true,
+      });
+    }
+    return ok(id, {
+      content: [{ text: JSON.stringify(data, null, 2), type: "text" }],
+      structuredContent: data,
+    });
+  } catch (error) {
+    const messageText = error instanceof Error ? error.message : String(error);
+    return ok(id, {
+      content: [{ text: `Error: ${messageText}`, type: "text" }],
+      isError: true,
+    });
+  }
+}
+
 function handleMessage(message: unknown, catalog: Catalog | null): Json | null {
-  // request.json() accepts any JSON: null, 5, "ping" and {"method": 5} all
-  // parse. They must come back as Invalid Request, not as a thrown TypeError.
   if (!message || typeof message !== "object" || Array.isArray(message)) {
     return err(null, -32_600, "Invalid Request");
   }
@@ -280,7 +396,7 @@ function handleMessage(message: unknown, catalog: Catalog | null): Json | null {
     return ok(id, {
       capabilities: { tools: { listChanged: false } },
       instructions: INSTRUCTIONS,
-      protocolVersion: PROTOCOL_VERSION,
+      protocolVersion: negotiateProtocolVersion(params?.protocolVersion),
       serverInfo: SERVER_INFO,
     });
   }
@@ -294,35 +410,7 @@ function handleMessage(message: unknown, catalog: Catalog | null): Json | null {
     return ok(id, { tools: TOOLS });
   }
   if (method === "tools/call") {
-    if (!catalog) {
-      return ok(id, {
-        content: [{ text: "Concept catalog is unavailable.", type: "text" }],
-        isError: true,
-      });
-    }
-    const args = ((params as Json | undefined)?.arguments as Json) ?? {},
-      name = textArg((params as Json | undefined)?.name);
-    try {
-      const data = callTool(catalog, name, args);
-      if (data === null) {
-        return ok(id, {
-          content: [
-            { text: "No concept found for that id or route.", type: "text" },
-          ],
-          isError: true,
-        });
-      }
-      return ok(id, {
-        content: [{ text: JSON.stringify(data, null, 2), type: "text" }],
-      });
-    } catch (error) {
-      const messageText =
-        error instanceof Error ? error.message : String(error);
-      return ok(id, {
-        content: [{ text: `Error: ${messageText}`, type: "text" }],
-        isError: true,
-      });
-    }
+    return handleToolsCall(id, params, catalog);
   }
   return err(id, -32_601, `Method not found: ${method}`);
 }
@@ -475,9 +563,6 @@ export async function handleMcp(
     return json(err(null, -32_700, "Parse error"), 400);
   }
 
-  // oxlint-disable-next-line eslint/one-var -- catalog loads only after the rate limit and the parse
-  // One POST spends one rate-limit token, so a batch is capped: without a
-  // cap, one request could run thousands of catalog scans.
   if (
     Array.isArray(message) &&
     (message.length === 0 || message.length > MAX_BATCH)

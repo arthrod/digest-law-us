@@ -82,7 +82,7 @@ describe("MCP JSON-RPC", () => {
     expect(response.headers.get("allow")).toBe("POST, OPTIONS");
   });
 
-  test("POST initialize names the server", async () => {
+  test("POST initialize names the server and negotiates protocolVersion", async () => {
     const response = await handleMcp(post(initialize), envWith(CATALOG)),
       // oxlint-disable-next-line eslint/sort-vars -- body is read from response
       body = (await response.json()) as {
@@ -90,6 +90,22 @@ describe("MCP JSON-RPC", () => {
       };
     expect(body.result.serverInfo.name).toBe("digest-law");
     expect(body.result.protocolVersion).toBe("2025-06-18");
+
+    // oxlint-disable-next-line eslint/one-var -- negotiates newest MCP revision when asked
+    const modern = await handleMcp(
+        post({
+          id: 99,
+          jsonrpc: "2.0",
+          method: "initialize",
+          params: { protocolVersion: "2025-11-25" },
+        }),
+        envWith(CATALOG)
+      ),
+      // oxlint-disable-next-line eslint/sort-vars -- modernBody reads modern
+      modernBody = (await modern.json()) as {
+        result: { protocolVersion: string };
+      };
+    expect(modernBody.result.protocolVersion).toBe("2025-11-25");
   });
 
   test("tools/list advertises the catalog tools", async () => {
@@ -108,14 +124,14 @@ describe("MCP JSON-RPC", () => {
     ]);
   });
 
-  test("search_concepts returns the page and the permanent IRI", async () => {
+  test("search_concepts returns the page, permanent IRI, total, page, facets, and structuredContent", async () => {
     const response = await handleMcp(
         post({
           id: 3,
           jsonrpc: "2.0",
           method: "tools/call",
           params: {
-            arguments: { query: "proof" },
+            arguments: { query: "writings proof" },
             name: "search_concepts",
           },
         }),
@@ -123,18 +139,62 @@ describe("MCP JSON-RPC", () => {
       ),
       // oxlint-disable-next-line eslint/sort-vars -- body is read from response
       body = (await response.json()) as {
-        result: { content: { text: string }[] };
+        result: {
+          content: { text: string }[];
+          structuredContent: {
+            facets: { areas: { area: string; count: number }[] };
+            items: { iri: string; url: string }[];
+            page: number;
+            total: number;
+          };
+        };
       },
       // oxlint-disable-next-line eslint/sort-vars -- data is parsed from body
       data = JSON.parse(toolText(body)) as {
         items: { iri: string; url: string }[];
+        page: number;
+        total: number;
       };
+    expect(data.total).toBe(1);
+    expect(data.page).toBe(1);
     expect(data.items[0]?.url).toBe(
       "https://digest.law/evidence-law/proof-of-writings/"
     );
     expect(data.items[0]?.iri).toBe(
       "https://w3id.org/digest-law/concept/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
     );
+    expect(body.result.structuredContent.facets.areas).toEqual([
+      { area: "evidence-law", count: 1 },
+    ]);
+  });
+
+  test("get_concept accepts w3id IRIs, dashed UUIDs, digest.law URLs, and URNs", async () => {
+    for (const arg of [
+      {
+        id: "https://w3id.org/digest-law/concept/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      },
+      { id: "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa" },
+      { route: "https://digest.law/evidence-law/proof-of-writings/" },
+      { route: "urn:legal-taxonomy:issue:Evidence_Law.PROOF_OF_WRITINGS" },
+    ]) {
+      const response = await handleMcp(
+          post({
+            id: 11,
+            jsonrpc: "2.0",
+            method: "tools/call",
+            params: { arguments: arg, name: "get_concept" },
+          }),
+          envWith(CATALOG)
+        ),
+        // oxlint-disable-next-line eslint/sort-vars -- body reads response
+        body = (await response.json()) as {
+          result: { isError?: boolean; structuredContent?: { id: string } };
+        };
+      expect(body.result.isError).toBeUndefined();
+      expect(body.result.structuredContent?.id).toBe(
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      );
+    }
   });
 
   test("a missing concept is a tool error, not an HTTP error", async () => {

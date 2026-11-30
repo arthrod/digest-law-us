@@ -86,7 +86,12 @@ function onDocument(context: object) {
 }
 
 async function serverTools(): Promise<
-  { description: string; inputSchema: unknown; name: string }[]
+  {
+    annotations?: unknown;
+    description: string;
+    inputSchema: unknown;
+    name: string;
+  }[]
 > {
   const response = await handleMcp(
       new Request("https://digest.law/mcp", {
@@ -99,7 +104,12 @@ async function serverTools(): Promise<
     // oxlint-disable-next-line eslint/sort-vars -- reply is read from response
     reply = (await response.json()) as {
       result: {
-        tools: { description: string; inputSchema: unknown; name: string }[];
+        tools: {
+          annotations?: unknown;
+          description: string;
+          inputSchema: unknown;
+          name: string;
+        }[];
       };
     };
   return reply.result.tools;
@@ -125,11 +135,12 @@ describe("public/webmcp.js", () => {
     expect(requests).toHaveLength(0);
   });
 
-  test("registers every /mcp tool with the server's description and schema", async () => {
+  test("registers every /mcp tool with the server's description, annotations, and schema", async () => {
     const context = modelContext();
     load(onDocument(context));
     expect(
-      context.tools.map(({ description, inputSchema, name }) => ({
+      context.tools.map(({ annotations, description, inputSchema, name }) => ({
+        annotations,
         description,
         inputSchema,
         name,

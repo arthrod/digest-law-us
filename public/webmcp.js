@@ -10,15 +10,16 @@
  * Every page loads this file (Layout.astro), and it ships with the root
  * Worker: a change here is a root-only deploy, not a rebuild. The tools must
  * match /mcp's tools/list; worker/webmcp.test.ts compares them.
- *
- * registerTool is the API, and it returns a promise that rejects a name
- * registered twice; provideContext, which the spec is dropping
- * (webmachinelearning/webmcp#101), is used only where registerTool is absent.
- * Chrome before 155 passes a tool's arguments as a JSON string.
  */
 /* oxlint-disable unicorn/consistent-function-scoping -- a classic script: a function outside the IIFE would be a global */
 (() => {
-  const argumentsOf = (args) =>
+  const annotations = {
+      destructiveHint: false,
+      idempotentHint: true,
+      openWorldHint: false,
+      readOnlyHint: true,
+    },
+    argumentsOf = (args) =>
       typeof args === "string" ? JSON.parse(args) : (args ?? {}),
     asError = (text) => ({
       content: [{ text, type: "text" }],
@@ -51,9 +52,18 @@
       }
     },
     context = document.modelContext ?? navigator.modelContext,
+    kindEnum = ["area", "container", "digest"],
     limit = { default: 20, maximum: 50, minimum: 1, type: "integer" },
+    page = { default: 1, minimum: 1, type: "integer" },
+    registerOne = async (target, each) => {
+      try {
+        await target.registerTool(each);
+      } catch {
+        // Already registered by an earlier page of this visit.
+      }
+    },
     tool = (name, description, inputSchema) => ({
-      annotations: { readOnlyHint: true },
+      annotations,
       description,
       execute: (args, options) => call(name, args, options?.signal),
       inputSchema,
@@ -62,18 +72,37 @@
     tools = [
       tool(
         "search_concepts",
-        "Search the concept catalog by label or route (substring, case-insensitive). Returns matching concepts with their pages. Does not search the full text of a digest.",
+        "Search the concept catalog across labels, SKOS synonyms, and routes (word-boundary tokens in any order, quoted phrases, prefix*, NEARn, OR, and NOT/-term; ranked by relevance). Returns matching concepts with total count, pagination, and area facets. Does not search full digest prose.",
         {
           properties: {
+            area: {
+              description:
+                "Optional route prefix filter, e.g. evidence-law or contract-law.",
+              type: "string",
+            },
             include_retired: {
               default: false,
               description: "Include tombstoned concepts. Off by default.",
               type: "boolean",
             },
-            limit,
-            query: {
-              description: "Words from a concept label or route.",
+            kind: {
+              description:
+                "Optional node kind filter: digest (published digest), container (grouping heading), or area (top-level area).",
+              enum: kindEnum,
               type: "string",
+            },
+            limit,
+            page,
+            query: {
+              description:
+                'Words, "exact phrases", prefix*, NEARn, OR, -excluded terms, or a concept IRI/id.',
+              type: "string",
+            },
+            substring: {
+              default: false,
+              description:
+                "Match query as a raw folded substring instead of word-boundary tokens.",
+              type: "boolean",
             },
           },
           required: ["query"],
@@ -82,7 +111,7 @@
       ),
       tool(
         "list_concepts",
-        "List concepts in catalog order, optionally limited to one area (the first path segment, or a longer route prefix).",
+        "List concepts in catalog order, optionally limited to one area (the first path segment, or a longer route prefix) or node kind.",
         {
           properties: {
             area: {
@@ -90,21 +119,31 @@
               type: "string",
             },
             include_retired: { default: false, type: "boolean" },
+            kind: {
+              description:
+                "Optional node kind filter: area, container, or digest.",
+              enum: kindEnum,
+              type: "string",
+            },
             limit,
-            page: { default: 1, minimum: 1, type: "integer" },
+            page,
           },
           type: "object",
         }
       ),
       tool(
         "get_concept",
-        "Fetch one concept by its 32-character id or its current route. Returns the page URL and the permanent concept IRI.",
+        "Fetch one concept by its 32-character hex id, dashed UUID, w3id IRI, digest.law URL, taxonomy URN, or current route. Returns the page URL and the permanent concept IRI.",
         {
           properties: {
-            id: { description: "32 lowercase hex concept id.", type: "string" },
+            id: {
+              description:
+                "32 lowercase hex concept id, dashed UUID, or w3id/digest.law concept URL.",
+              type: "string",
+            },
             route: {
               description:
-                "Current route, e.g. evidence-law/proof-of-writings.",
+                "Current route, page URL, legacy w3id URL, or urn:legal-taxonomy:issue:... URN.",
               type: "string",
             },
           },
@@ -118,13 +157,7 @@
   }
   if (typeof context.registerTool === "function") {
     for (const each of tools) {
-      try {
-        // Already registered by an earlier page of this visit: a rejection,
-        // or a throw in older drafts. Either way the tool is there.
-        Promise.resolve(context.registerTool(each)).catch(() => false);
-      } catch {
-        // See above.
-      }
+      registerOne(context, each);
     }
   } else if (typeof context.provideContext === "function") {
     try {

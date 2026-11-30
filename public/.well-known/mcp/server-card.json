@@ -2,27 +2,27 @@
   "serverInfo": {
     "name": "digest-law",
     "title": "American Legal Digest",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
-  "description": "Read-only MCP access to the American Legal Digest concept catalog: labels, routes, and permanent concept IRIs. The digest prose lives on each concept's page. Digests are a map of doctrine, not legal advice.",
+  "description": "Read-only MCP access to the American Legal Digest concept catalog: ranked search across labels, SKOS synonyms, and routes with area facets and pagination, plus permanent w3id concept IRIs. Read digest prose via Accept: text/markdown on any page URL. Digests are a map of doctrine, not legal advice.",
   "transport": {
     "type": "streamable-http",
     "endpoint": "https://digest.law/mcp"
   },
   "capabilities": { "tools": { "listChanged": false } },
-  "documentation": "https://digest.law/",
+  "documentation": "https://digest.law/agents/",
   "tools": [
     {
       "name": "search_concepts",
-      "description": "Search concept labels and routes."
+      "description": "Ranked search across concept labels, SKOS synonyms, and routes with area facets and pagination."
     },
     {
       "name": "list_concepts",
-      "description": "List concepts, optionally under one area, with pagination."
+      "description": "List concepts, optionally under one area or kind, with pagination."
     },
     {
       "name": "get_concept",
-      "description": "Fetch one concept by id or current route."
+      "description": "Fetch one concept by id, UUID, w3id IRI, URL, URN, or current route."
     }
   ]
 }

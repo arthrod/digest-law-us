@@ -5,6 +5,7 @@ import {
   findConcept,
   listConcepts,
   searchConcepts,
+  searchConceptsPage,
   toCatalog,
   withBuiltPages,
   withCurrentLabels,
@@ -219,5 +220,109 @@ describe("current labels", () => {
       "Withdrawn",
     ]);
     expect(refreshed).toBe(1);
+  });
+});
+
+describe("ranked multi-word search, pagination, facets, and SKOS synonyms (#424)", () => {
+  const JURY_FIXTURE = {
+    concepts: [
+      {
+        id: "11111111111111111111111111111111",
+        kind: "digest" as const,
+        label: "Damages for Injury to Goods",
+        retired: false,
+        route: "agriculture-law/damages-for-injury-to-goods",
+      },
+      {
+        id: "22222222222222222222222222222222",
+        kind: "digest" as const,
+        label: "Wilful and Malicious Injury to Property",
+        retired: false,
+        route: "bankruptcy-law/wilful-and-malicious-injury-to-property",
+      },
+      {
+        altLabels: ["Contractual Jury Waiver"],
+        definition: "Enforceability of pre-dispute contractual jury waivers.",
+        id: "33333333333333333333333333333333",
+        kind: "digest" as const,
+        label: "Waiver of Jury Trial",
+        retired: false,
+        route: "procedural-law/trial/waiver-of-jury-trial",
+      },
+      {
+        id: "44444444444444444444444444444444",
+        kind: "container" as const,
+        label: "Bank Officer Fraud in Commercial Loan Applications",
+        retired: false,
+        route: "banking-law/loans/bank-officer-fraud",
+      },
+      {
+        id: "55555555555555555555555555555555",
+        kind: "digest" as const,
+        label: "Fraud",
+        retired: false,
+        route: "law-of-wrongdoing/fraud",
+      },
+    ],
+    version: 1 as const,
+  };
+
+  test("matches multi-word queries in any order and does not match 'jury' inside 'injury'", () => {
+    expect(
+      searchConcepts(JURY_FIXTURE, "jury trial waiver", 10, false).map(
+        (c) => c.label
+      )
+    ).toEqual(["Waiver of Jury Trial"]);
+    expect(
+      searchConcepts(JURY_FIXTURE, "waiver jury", 10, false).map((c) => c.label)
+    ).toEqual(["Waiver of Jury Trial"]);
+    expect(
+      searchConcepts(JURY_FIXTURE, "jury", 10, false).map((c) => c.label)
+    ).toEqual(["Waiver of Jury Trial"]);
+  });
+
+  test("ranks exact doctrinal headings ahead of alphabetically earlier narrow sub-topics", () => {
+    const hits = searchConcepts(JURY_FIXTURE, "fraud", 10, false);
+    expect(hits.map((c) => c.route)).toEqual([
+      "law-of-wrongdoing/fraud",
+      "banking-law/loans/bank-officer-fraud",
+    ]);
+  });
+
+  test("matches SKOS altLabels, supports substring opt-in, and paginates with area facets", () => {
+    expect(
+      searchConceptsPage(JURY_FIXTURE, {
+        limit: 10,
+        query: "contractual waiver",
+      }).items[0]?.label
+    ).toBe("Waiver of Jury Trial");
+
+    // Substring opt-in finds 'jury' inside 'injury' when explicitly asked.
+    expect(
+      searchConceptsPage(JURY_FIXTURE, {
+        limit: 10,
+        query: "jury",
+        substring: true,
+      }).total
+    ).toBe(3);
+
+    // Pagination + area facets on fraud.
+    const page1 = searchConceptsPage(JURY_FIXTURE, {
+        limit: 1,
+        page: 1,
+        query: "fraud",
+      }),
+      page2 = searchConceptsPage(JURY_FIXTURE, {
+        limit: 1,
+        page: 2,
+        query: "fraud",
+      });
+    expect(page1.total).toBe(2);
+    expect(page1.items[0]?.route).toBe("law-of-wrongdoing/fraud");
+    expect(page2.items[0]?.route).toBe("banking-law/loans/bank-officer-fraud");
+    expect(page1.facets.areas).toEqual([
+      { area: "banking-law", count: 1 },
+      { area: "law-of-wrongdoing", count: 1 },
+    ]);
   });
 });
