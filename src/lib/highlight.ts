@@ -1,5 +1,5 @@
 /**
- * Zero-regex post-search reader highlighter — ported from
+ * Scanner-based post-search reader highlighter — ported from
  * `librejustice/packages/lj-textsearch/src/highlight.rs`.
  *
  * Scans text identically to `TOKEN_SOURCE`, finds disjoint UTF-16 offset ranges
@@ -27,10 +27,11 @@ export interface Highlight {
   terms: HighlightTerm[];
 }
 
-const LETTER_OR_DIGIT_RE = /[\p{L}\p{N}]/u;
+const ALNUM_RE = /[\p{L}\p{N}]/u,
+  WORD_CHAR_RE = /[\p{L}\p{N}\p{Mn}]/u;
 
 function isWordCodeUnit(ch: string): boolean {
-  return ch === "-" || LETTER_OR_DIGIT_RE.test(ch);
+  return ch === "-" || ch === "\u00AD" || WORD_CHAR_RE.test(ch);
 }
 
 function isDigit(ch: string): boolean {
@@ -61,7 +62,7 @@ function numberEnd(text: string, start: number): number | null {
   return groups > 0 ? end : null;
 }
 
-/** Scan `text` into `{start, end, folded}` UTF-16 token spans (lone `-` kept). */
+/** Scan `text` into `{start, end, folded}` UTF-16 token spans, matching `tokensRaw`. */
 export function scanTokens(text: string): TextSpan[] {
   const spans: TextSpan[] = [];
   let cursor = 0;
@@ -87,11 +88,15 @@ export function scanTokens(text: string): TextSpan[] {
         end += nextCh.length;
       }
     }
-    spans.push({
-      end,
-      folded: foldChars(text.slice(cursor, end)),
-      start: cursor,
-    });
+    // oxlint-disable-next-line eslint/one-var -- raw read after token bounds are finalized
+    const raw = text.slice(cursor, end);
+    if (ALNUM_RE.test(raw)) {
+      spans.push({
+        end,
+        folded: foldChars(raw),
+        start: cursor,
+      });
+    }
     cursor = end;
   }
   return spans;
@@ -168,7 +173,7 @@ function skipOperand(items: readonly Item[], start: number): number {
 function foldedWords(text: string): string[] {
   return scanTokens(text)
     .map((t) => t.folded)
-    .filter((f) => LETTER_OR_DIGIT_RE.test(f));
+    .filter((f) => ALNUM_RE.test(f));
 }
 
 function slotsTerm(toks: string[], slop?: number): HighlightTerm | null {
@@ -307,15 +312,25 @@ function matchNearRanges(
         .map((tok, idx) => (tok.folded === word ? idx : -1))
         .filter((idx) => idx >= 0)
     ),
-    out: [number, number][] = [],
-    windowSize = term.slop + term.words.length;
-  for (let wi = 0; wi < at.length; wi += 1) {
-    for (const pos of at[wi] ?? []) {
-      const joined = at.every(
-        (other, wj) =>
-          wj === wi || other.some((q) => Math.abs(q - pos) <= windowSize)
-      );
-      if (joined && toks[pos]) {
+    maxSpan = term.slop + term.words.length - 1,
+    out: [number, number][] = [];
+  if (at.some((list) => list.length === 0)) {
+    return out;
+  }
+  // Collect all valid windows [minPos, minPos + maxSpan] containing every word.
+  // oxlint-disable-next-line eslint/one-var -- computed after empty-word guard
+  const windows: [number, number][] = [];
+  for (const list of at) {
+    for (const minPos of list) {
+      const limit = minPos + maxSpan;
+      if (at.every((other) => other.some((q) => q >= minPos && q <= limit))) {
+        windows.push([minPos, limit]);
+      }
+    }
+  }
+  for (const list of at) {
+    for (const pos of list) {
+      if (windows.some(([lo, hi]) => pos >= lo && pos <= hi) && toks[pos]) {
         out.push([toks[pos].start, toks[pos].end]);
       }
     }

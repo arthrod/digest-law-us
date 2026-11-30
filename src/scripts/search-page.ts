@@ -13,24 +13,14 @@
  *   opened digests/sources highlight matched spans in the reader.
  */
 
-import { detectConceptLookup, withHighlightParam } from "@/lib/search-client";
-
-interface McpConceptHit {
-  altLabels?: string[];
-  area: string;
-  definition?: string;
-  id: string;
-  iri: string;
-  kind?: "area" | "container" | "digest";
-  label: string;
-  published: boolean;
-  url: string | null;
-}
-
-interface McpSearchPayload {
-  concepts?: McpConceptHit[];
-  total?: number;
-}
+import {
+  areaLabelFromRoute,
+  detectConceptLookup,
+  normalizeMcpConcept,
+  normalizeMcpSearchPayload,
+  withHighlightParam,
+} from "@/lib/search-client";
+import type { McpConceptHit } from "@/lib/search-client";
 
 interface PagefindController {
   triggerSearch: (term: string) => void;
@@ -41,6 +31,7 @@ const BASE_TITLE = "Search — American Legal Digest",
 
 let activeAbort: AbortController | null = null,
   activeQuery = "",
+  booting: Promise<void> | null = null,
   debounceTimer: ReturnType<typeof setTimeout> | null = null,
   kbIndex = -1,
   listenersBound = false,
@@ -168,10 +159,12 @@ function buildConceptRow(
     metaLine = document.createElement("div"),
     row = document.createElement("div"),
     subText =
-      hit.altLabels && hit.altLabels.length > 0
-        ? `also: ${hit.altLabels.slice(0, 4).join(" · ")}`
+      hit.alt_labels && hit.alt_labels.length > 0
+        ? `also: ${hit.alt_labels.slice(0, 4).join(" · ")}`
         : (hit.definition ?? ""),
-    titleEl = hit.url
+    targetUrl = hit.url ?? hit.successor_url ?? null,
+    // oxlint-disable-next-line eslint/sort-vars -- titleEl reads targetUrl (TDZ)
+    titleEl = targetUrl
       ? document.createElement("a")
       : document.createElement("span");
 
@@ -179,10 +172,10 @@ function buildConceptRow(
     "ald-concept-hit border-hairline flex flex-col gap-1 border-t py-2.5 first:border-t-0";
   row.dataset.resultItem = "true";
 
-  if (titleEl instanceof HTMLAnchorElement && hit.url) {
+  if (titleEl instanceof HTMLAnchorElement && targetUrl) {
     titleEl.href = pinned
-      ? hit.url
-      : withHighlightParam(hit.url, query, window.location.origin);
+      ? targetUrl
+      : withHighlightParam(targetUrl, query, window.location.origin);
     titleEl.className =
       "ald-result-primary font-display text-ink decoration-cite-ext text-[1.0625rem] leading-snug no-underline hover:underline hover:underline-offset-3";
   } else {
@@ -192,16 +185,19 @@ function buildConceptRow(
 
   metaLine.className =
     "ald-meta text-ink-muted flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[0.59375rem]";
-  areaSpan.textContent = hit.area || "Concept";
+  areaSpan.textContent = areaLabelFromRoute(hit.route);
   metaLine.append(areaSpan);
 
   if (hit.kind) {
     appendMetaChip(metaLine, hit.kind);
   }
-  if (!hit.published) {
-    appendMetaChip(metaLine, "unpublished / withdrawn");
+  if (hit.retired) {
+    appendMetaChip(
+      metaLine,
+      hit.successor_url ? "merged → successor" : "retired"
+    );
   }
-  if (pinned || !hit.url) {
+  if (pinned || !targetUrl) {
     const iriCode = document.createElement("code"),
       sep = document.createElement("span");
     sep.setAttribute("aria-hidden", "true");
@@ -291,36 +287,34 @@ function scheduleConceptSearch(rawQuery: string): void {
     activeAbort = controller;
     try {
       if (directId) {
-        const exact = (await callMcpTool(
-          "get_concept",
-          { id: directId },
-          controller.signal
-        )) as McpConceptHit | null;
+        const exact = normalizeMcpConcept(
+          await callMcpTool("get_concept", { id: directId }, controller.signal)
+        );
         if (controller.signal.aborted) {
           return;
         }
-        if (exact?.iri) {
+        if (exact) {
           renderConceptMatches([exact], 1, query, true);
           return;
         }
       }
 
       // oxlint-disable-next-line eslint/one-var -- runs only when directId did not short-circuit
-      const payload = (await callMcpTool(
-        "search_concepts",
-        { limit: 5, query },
-        controller.signal
-      )) as McpSearchPayload | null;
+      const payload = normalizeMcpSearchPayload(
+        await callMcpTool(
+          "search_concepts",
+          { limit: 5, query },
+          controller.signal
+        )
+      );
       if (controller.signal.aborted) {
         return;
       }
-      // oxlint-disable-next-line eslint/one-var -- concepts read after abort check
-      const concepts = payload?.concepts ?? [];
       renderConceptMatches(
-        concepts,
-        payload?.total ?? concepts.length,
+        payload.hits,
+        payload.total,
         query,
-        false
+        Boolean(payload.pinned && payload.hits.length === 1)
       );
     } catch {
       if (!controller.signal.aborted) {
@@ -552,7 +546,7 @@ async function probePagefindAvailable(): Promise<boolean> {
   }
 }
 
-async function bootSearchPage(): Promise<void> {
+async function bootSearchPageImpl(): Promise<void> {
   const pageFindSearch =
     document.querySelector<HTMLElement>("#pagefind-search");
   if (!pageFindSearch) {
@@ -624,6 +618,16 @@ async function bootSearchPage(): Promise<void> {
     syncUrlParam("");
     scheduleConceptSearch("");
   });
+}
+
+function bootSearchPage(): Promise<void> {
+  if (booting) {
+    return booting;
+  }
+  booting = bootSearchPageImpl().finally(() => {
+    booting = null;
+  });
+  return booting;
 }
 
 document.addEventListener("astro:page-load", () => {

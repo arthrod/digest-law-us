@@ -33,7 +33,7 @@ const ANNOTATIONS = {
     "Access-Control-Allow-Origin": "*",
     "Access-Control-Max-Age": "86400",
   },
-  DEFAULT_PROTOCOL_VERSION = "2025-06-18",
+  DEFAULT_PROTOCOL_VERSION = "2025-11-25",
   /**
    * RFC 8288 relations sent on every HTML response, same set as
    * live-contracts: the RFC 9727 API catalog, the MCP server card, and the

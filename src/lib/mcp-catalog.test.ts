@@ -325,4 +325,37 @@ describe("ranked multi-word search, pagination, facets, and SKOS synonyms (#424)
       { area: "law-of-wrongdoing", count: 1 },
     ]);
   });
+
+  test("ranks exact OR branch hits ahead of sub-topics, indexes definitions, resolves dashed UUID URLs, and filters pinned", () => {
+    // Exact branch hit ("Fraud") ranks above sub-topic even in an OR query.
+    const orHits = searchConceptsPage(JURY_FIXTURE, {
+        limit: 10,
+        query: "fraud OR duress",
+      }),
+      wrongArea = searchConceptsPage(JURY_FIXTURE, {
+        area: "evidence-law",
+        limit: 10,
+        query: "55555555555555555555555555555555",
+      });
+    expect(orHits.items[0]?.label).toBe("Fraud");
+
+    // Definition tokens are searchable.
+    expect(
+      searchConceptsPage(JURY_FIXTURE, {
+        limit: 10,
+        query: "pre-dispute enforceability",
+      }).items.map((c) => c.label)
+    ).toEqual(["Waiver of Jury Trial"]);
+
+    // Dashed UUID in /id/ and /concept/ URLs resolves cleanly.
+    expect(
+      findConcept(JURY_FIXTURE, {
+        id: "https://w3id.org/digest-law/concept/55555555-5555-5555-5555-555555555555",
+      })?.label
+    ).toBe("Fraud");
+
+    // Pinned concept is omitted when excluded by area or kind filter.
+    expect(wrongArea.total).toBe(0);
+    expect(wrongArea.pinned).toBeUndefined();
+  });
 });

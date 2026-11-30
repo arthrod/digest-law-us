@@ -89,23 +89,23 @@ describe("MCP JSON-RPC", () => {
         result: { protocolVersion: string; serverInfo: { name: string } };
       };
     expect(body.result.serverInfo.name).toBe("digest-law");
-    expect(body.result.protocolVersion).toBe("2025-06-18");
+    expect(body.result.protocolVersion).toBe("2025-11-25");
 
-    // oxlint-disable-next-line eslint/one-var -- negotiates newest MCP revision when asked
-    const modern = await handleMcp(
+    // oxlint-disable-next-line eslint/one-var -- negotiates older supported MCP revision when asked
+    const older = await handleMcp(
         post({
           id: 99,
           jsonrpc: "2.0",
           method: "initialize",
-          params: { protocolVersion: "2025-11-25" },
+          params: { protocolVersion: "2025-06-18" },
         }),
         envWith(CATALOG)
       ),
-      // oxlint-disable-next-line eslint/sort-vars -- modernBody reads modern
-      modernBody = (await modern.json()) as {
+      // oxlint-disable-next-line eslint/sort-vars -- olderBody reads older
+      olderBody = (await older.json()) as {
         result: { protocolVersion: string };
       };
-    expect(modernBody.result.protocolVersion).toBe("2025-11-25");
+    expect(olderBody.result.protocolVersion).toBe("2025-06-18");
   });
 
   test("tools/list advertises the catalog tools", async () => {

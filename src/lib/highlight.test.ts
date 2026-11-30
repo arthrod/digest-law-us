@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
 
 import { highlightMarks, parseHighlight, scanTokens } from "./highlight";
-import { TOKEN_SOURCE } from "./textsearch";
+import { tokensRaw } from "./textsearch";
 
 function marked(query: string, text: string): string[] {
   return highlightMarks(parseHighlight(query), text).map(([start, end]) =>
@@ -10,13 +10,12 @@ function marked(query: string, text: string): string[] {
 }
 
 describe("highlight", () => {
-  test("scanTokens cuts text identically to TOKEN_SOURCE regex", () => {
-    const re = new RegExp(TOKEN_SOURCE, "gu"),
-      sample =
-        "Under 17 U.S.C. § 105; No. 19-1392, 2008/115/CE, 3.000 dollars, attorney-client - privilege, 12-ab, 1.2.3., Cy-Près, ½";
+  test("scanTokens cuts text identically to tokensRaw (including NFD marks, soft hyphens, and dropping lone dashes)", () => {
+    const sample =
+      "Under 17 U.S.C. § 105; No. 19-1392, 2008/115/CE, 3.000 dollars, attorney-client - privilege, 12-ab, 1.2.3., Cy-Près, re\u0301sume\u0301, negli\u00ADgence, ½";
     expect(
       scanTokens(sample).map((span) => sample.slice(span.start, span.end))
-    ).toEqual([...sample.matchAll(re)].map((m) => m[0]));
+    ).toEqual(tokensRaw(sample));
   });
 
   test("folds diacritics and ignores stopwords", () => {

@@ -89,14 +89,8 @@ const auditChecks = hasSkos
   labelled = withSkosMetadata(
     catalog,
     metadata,
-    hasSkos || digestRoutes.size > 0
-      ? (route) =>
-          Boolean(
-            digestRoutes.has(route) ||
-            metadata.get(
-              catalog.concepts.find((c) => c.route === route)?.id ?? ""
-            )?.hasDigestSignals
-          )
+    !hasSkos && digestRoutes.size > 0
+      ? (route) => digestRoutes.has(route)
       : undefined
   );
 

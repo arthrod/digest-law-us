@@ -91,4 +91,37 @@ describe("parseQuery and matchesParsedQuery", () => {
     expect(matches("fraud -criminal", "Criminal Wire Fraud")).toBe(false);
     expect(matches("fraud NOT criminal", "Criminal Wire Fraud")).toBe(false);
   });
+
+  test("handles NFD combining marks, soft hyphens, chained NEAR, exact NEAR0, and parenthesized NOT (A OR B)", () => {
+    expect(tokenize("re\u0301sume\u0301 negli\u00ADgence")).toEqual([
+      "resume",
+      "negligence",
+    ]);
+    // NEAR0 requires adjacent tokens (0 intervening words).
+    expect(matches("best NEAR0 evidence", "best evidence rule")).toBe(true);
+    expect(matches("best NEAR0 evidence", "best written evidence")).toBe(false);
+    // Chained NEAR3 matches when all 3 words fit within the window.
+    expect(
+      matches(
+        "waiver NEAR2 jury NEAR2 trial",
+        "contractual waiver of civil jury trial"
+      )
+    ).toBe(true);
+    expect(
+      matches("waiver NEAR0 jury NEAR0 trial", "waiver of jury and civil trial")
+    ).toBe(false);
+    // Parenthesized NOT (A OR B) excludes both A and B rather than matching B positively.
+    expect(matches("lease NOT (residential OR farm)", "Commercial Lease")).toBe(
+      true
+    );
+    expect(
+      matches("lease NOT (residential OR farm)", "Residential Lease")
+    ).toBe(false);
+    expect(matches("lease NOT (residential OR farm)", "Farm Lease")).toBe(
+      false
+    );
+    expect(matches("lease NOT (residential OR farm)", "Farm Subsidy")).toBe(
+      false
+    );
+  });
 });

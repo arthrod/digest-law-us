@@ -12,7 +12,13 @@
 
 import { isBoilerplate } from "./describe";
 import { fold, slug } from "./fold";
-import { matchesParsedQuery, parseQuery, tokenize } from "./textsearch";
+import {
+  branchMatchesTokens,
+  branchPositiveWords,
+  matchesParsedQuery,
+  parseQuery,
+  tokenize,
+} from "./textsearch";
 import type { ParsedQuery } from "./textsearch";
 
 export type ConceptKind = "area" | "container" | "digest";
@@ -105,7 +111,8 @@ const AREA_SPLIT = "/",
   DEFINITION_MAX = 220,
   FACET_LIMIT = 15,
   HEX_ID = /^[0-9a-f]{32}$/iu,
-  ID_IN_URL = /(?:\/concept\/|\/id\/)(?<id>[0-9a-f]{32})\/?$/iu,
+  ID_IN_URL =
+    /(?:\/concept\/|\/id\/)(?<id>[0-9a-f]{32}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\/?$/iu,
   LEGACY_URL = /^https?:\/\/w3id\.org\/digest-law\/us\/(?<route>.+?)\/?$/iu,
   SITE_URL = /^https?:\/\/(?:www\.)?digest\.law\/(?<route>.+?)\/?$/iu,
   indexCache = new WeakMap<Catalog, IndexedConcept[]>();
@@ -219,6 +226,8 @@ function buildIndex(catalog: Catalog): IndexedConcept[] {
         BOUNDARY,
         ...tokenize(alt),
       ]),
+      defFolded = concept.definition ? fold(concept.definition) : "",
+      defTokens = concept.definition ? tokenize(concept.definition) : [],
       depth = concept.route.split(AREA_SPLIT).length,
       labelFolded = fold(concept.label),
       labelTokens = tokenize(concept.label),
@@ -230,8 +239,19 @@ function buildIndex(catalog: Catalog): IndexedConcept[] {
       area: areaOf(concept.route),
       concept,
       depth,
-      fieldTokens: [...labelTokens, ...altTokens, BOUNDARY, ...routeTokens],
-      foldedHaystack: [labelFolded, ...altFolded, routeFolded].join("\n"),
+      fieldTokens: [
+        ...labelTokens,
+        ...altTokens,
+        BOUNDARY,
+        ...routeTokens,
+        ...(defTokens.length > 0 ? [BOUNDARY, ...defTokens] : []),
+      ],
+      foldedHaystack: [
+        labelFolded,
+        ...altFolded,
+        routeFolded,
+        ...(defFolded ? [defFolded] : []),
+      ].join("\n"),
       labelFolded,
       labelTokens,
       order,
@@ -257,33 +277,56 @@ function hasContiguousWords(
   return false;
 }
 
+function scoreBranchWords(
+  entry: IndexedConcept,
+  words: readonly string[],
+  foldedCandidate: string
+): number {
+  if (foldedCandidate && entry.labelFolded === foldedCandidate) {
+    return 1000;
+  }
+  if (foldedCandidate && entry.altFolded.includes(foldedCandidate)) {
+    return 720;
+  }
+  if (foldedCandidate && entry.labelFolded.startsWith(`${foldedCandidate} `)) {
+    return 520;
+  }
+  if (hasContiguousWords(entry.labelTokens, words)) {
+    return 380;
+  }
+  if (words.length > 0 && words.every((w) => entry.labelTokens.includes(w))) {
+    return 240;
+  }
+  if (
+    words.length > 0 &&
+    words.every(
+      (w) => entry.labelTokens.includes(w) || entry.altTokens.includes(w)
+    )
+  ) {
+    return 160;
+  }
+  return 60;
+}
+
 function scoreEntry(
   entry: IndexedConcept,
   foldedQuery: string,
   parsed: ParsedQuery
 ): number {
   let kindBonus = 0,
-    score = 60;
-  if (entry.labelFolded === foldedQuery) {
-    score = 1000;
-  } else if (entry.altFolded.includes(foldedQuery)) {
-    score = 720;
-  } else if (entry.labelFolded.startsWith(`${foldedQuery} `)) {
-    score = 520;
-  } else if (hasContiguousWords(entry.labelTokens, parsed.positiveWords)) {
-    score = 380;
-  } else if (
-    parsed.positiveWords.length > 0 &&
-    parsed.positiveWords.every((w) => entry.labelTokens.includes(w))
-  ) {
-    score = 240;
-  } else if (
-    parsed.positiveWords.length > 0 &&
-    parsed.positiveWords.every(
-      (w) => entry.labelTokens.includes(w) || entry.altTokens.includes(w)
-    )
-  ) {
-    score = 160;
+    score = scoreBranchWords(entry, parsed.positiveWords, foldedQuery);
+  for (const branch of parsed.branches) {
+    if (!branchMatchesTokens(branch, entry.fieldTokens)) {
+      continue;
+    }
+    const words = branchPositiveWords(branch),
+      // oxlint-disable-next-line eslint/sort-vars -- branchFolded depends on words
+      branchFolded = words.join(" "),
+      // oxlint-disable-next-line eslint/sort-vars -- branchScore depends on branchFolded
+      branchScore = scoreBranchWords(entry, words, branchFolded);
+    if (branchScore > score) {
+      score = branchScore;
+    }
   }
   if (entry.concept.kind === "digest") {
     kindBonus = 25;
@@ -307,7 +350,7 @@ function normalizeIdInput(raw: string): string {
   }
   // oxlint-disable-next-line eslint/one-var -- URL regex runs only after direct hex/UUID checks
   const urlMatch = ID_IN_URL.exec(trimmed);
-  return urlMatch?.groups?.id?.toLowerCase() ?? "";
+  return urlMatch?.groups?.id?.replaceAll("-", "").toLowerCase() ?? "";
 }
 
 /** Match a concept id, UUID, w3id IRI, site URL, URN, or exact current route. */
@@ -362,7 +405,14 @@ export function searchConceptsPage(
     }),
     index = buildIndex(catalog),
     parsed = parseQuery(options.query),
-    pinned = direct && (includeRetired || !direct.retired) ? direct : undefined,
+    // oxlint-disable-next-line eslint/sort-vars -- pinned depends on direct
+    pinned =
+      direct &&
+      (includeRetired || !direct.retired) &&
+      (!options.kind || direct.kind === options.kind) &&
+      (!options.area || inArea(direct.route, options.area))
+        ? direct
+        : undefined,
     scored: { entry: IndexedConcept; score: number }[] = [];
 
   for (const entry of index) {
@@ -384,11 +434,7 @@ export function searchConceptsPage(
     });
   }
 
-  if (
-    pinned &&
-    (!options.kind || pinned.kind === options.kind) &&
-    !scored.some((item) => item.entry.concept.id === pinned.id)
-  ) {
+  if (pinned && !scored.some((item) => item.entry.concept.id === pinned.id)) {
     const pinnedEntry = index.find((e) => e.concept.id === pinned.id);
     if (pinnedEntry) {
       scored.push({ entry: pinnedEntry, score: 2000 });

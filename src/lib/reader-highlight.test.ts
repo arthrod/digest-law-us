@@ -69,6 +69,15 @@ describe("computeBlockNodeSlices", () => {
     expect(byNode.get(2)).toEqual([{ end: 5, markIndex: 0, start: 0 }]);
   });
 
+  test("preserves whitespace-only text nodes between inline elements", () => {
+    const nodes = ["due", " ", "process"],
+      // oxlint-disable-next-line eslint/sort-vars -- destructure reads nodes (TDZ)
+      { byNode, marksAdded } = computeBlockNodeSlices(nodes, '"due process"');
+    expect(marksAdded).toBe(1);
+    expect(byNode.get(0)).toEqual([{ end: 3, markIndex: 0, start: 0 }]);
+    expect(byNode.get(2)).toEqual([{ end: 7, markIndex: 0, start: 0 }]);
+  });
+
   test("honors remainingBudget cap", () => {
     const { marksAdded } = computeBlockNodeSlices(
       ["rule one, rule two, rule three, rule four"],

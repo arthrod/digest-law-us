@@ -18,7 +18,7 @@ import { foldChars } from "./fold";
  * `3.000`) stay whole as one token; otherwise letters, digits, and internal
  * hyphens (`10b-5`, `non-compete`, `quasi-contract`) stay together.
  */
-export const TOKEN_SOURCE = String.raw`\p{N}+(?:[./-]\p{N}+)+|[\p{L}\p{N}-]+`;
+export const TOKEN_SOURCE = String.raw`\p{N}+(?:[./-]\p{N}+)+|[\p{L}\p{N}\p{Mn}\u00AD-]+`;
 
 // oxlint-disable-next-line eslint/one-var -- private constants follow exported TOKEN_SOURCE
 const ALNUM_RE = /[\p{L}\p{N}]/u,
@@ -131,7 +131,7 @@ export function contentChunks(
 }
 
 interface LexItem {
-  kind: "bare" | "phrase";
+  kind: "bare" | "lparen" | "phrase" | "rparen";
   slop?: number;
   text: string;
 }
@@ -163,13 +163,19 @@ function lexQuery(query: string): LexItem[] {
     const ch = query[cursor] ?? "";
     if (/\s/u.test(ch)) {
       cursor += 1;
+    } else if (ch === "(") {
+      items.push({ kind: "lparen", text: "(" });
+      cursor += 1;
+    } else if (ch === ")") {
+      items.push({ kind: "rparen", text: ")" });
+      cursor += 1;
     } else if (ch === '"') {
       const { item, next } = readQuoted(query, cursor);
       items.push(item);
       cursor = next;
     } else {
       let end = cursor;
-      while (end < query.length && !/[\s"]/u.test(query[end] ?? "")) {
+      while (end < query.length && !/[\s"()]/u.test(query[end] ?? "")) {
         end += 1;
       }
       items.push({ kind: "bare", text: query.slice(cursor, end) });
@@ -233,6 +239,9 @@ function bareAtom(raw: string, allowStopword: boolean): QueryAtom | null {
 }
 
 function itemToAtom(item: LexItem, allowStopword: boolean): QueryAtom | null {
+  if (item.kind === "lparen" || item.kind === "rparen") {
+    return null;
+  }
   if (item.kind === "phrase") {
     return slotsAtom(tokenize(item.text), item.slop);
   }
@@ -252,6 +261,11 @@ function atomWords(atom: QueryAtom): string[] {
   return atom.slots.filter((s): s is string => s !== null);
 }
 
+/** Positive words required by a single `OR` branch (for branch-aware ranking). */
+export function branchPositiveWords(branch: QueryBranch): string[] {
+  return [...new Set(branch.required.flatMap(atomWords))];
+}
+
 function proximitySlop(text: string): number | null {
   const match = PROX_RE.exec(text);
   return match?.groups?.slop ? Number(match.groups.slop) : null;
@@ -263,6 +277,7 @@ function hasNonStopwordBare(items: readonly LexItem[]): boolean {
       return true;
     }
     if (
+      item.kind === "bare" &&
       !["AND", "ET", "NOT", "OR", "OU", "SAUF"].includes(item.text) &&
       !item.text.startsWith("-") &&
       proximitySlop(item.text) === null &&
@@ -285,12 +300,48 @@ function parseBranch(
   while (index < items.length) {
     const current = items[index];
     index += 1;
-    if (!current) {
+    if (!current || current.kind === "rparen") {
+      continue;
+    }
+    if (current.kind === "lparen") {
+      if (negateNext) {
+        negateNext = false;
+        let depth = 1;
+        while (index < items.length && depth > 0) {
+          const inner = items[index];
+          index += 1;
+          if (!inner) {
+            continue;
+          }
+          if (inner.kind === "lparen") {
+            depth += 1;
+            continue;
+          }
+          if (inner.kind === "rparen") {
+            depth -= 1;
+            continue;
+          }
+          if (
+            inner.kind === "bare" &&
+            ["AND", "ET", "NOT", "OR", "OU", "SAUF"].includes(inner.text)
+          ) {
+            continue;
+          }
+          // oxlint-disable-next-line eslint/one-var -- computed after early-continue guards
+          const negAtom = itemToAtom(inner, true);
+          if (negAtom) {
+            excluded.push(negAtom);
+          }
+        }
+      }
       continue;
     }
     if (
       current.kind === "bare" &&
-      (current.text === "AND" || current.text === "ET")
+      (current.text === "AND" ||
+        current.text === "ET" ||
+        current.text === "OR" ||
+        current.text === "OU")
     ) {
       continue;
     }
@@ -323,23 +374,26 @@ function parseBranch(
       excluded.push(atom);
       continue;
     }
-    // oxlint-disable-next-line eslint/one-var -- checked only for positive atoms
-    const nextItem = items[index],
-      slop = nextItem?.kind === "bare" ? proximitySlop(nextItem.text) : null,
-      // oxlint-disable-next-line eslint/sort-vars -- rightItem depends on slop
-      rightItem = slop === null ? undefined : items[index + 1],
-      // oxlint-disable-next-line eslint/sort-vars -- rightAtom depends on rightItem
-      rightAtom = rightItem ? itemToAtom(rightItem, true) : null;
-    if (slop === null || !rightAtom) {
-      required.push(atom);
-    } else {
-      required.push({
-        kind: "near",
-        slop,
-        words: [...atomWords(atom), ...atomWords(rightAtom)],
-      });
+    let maxSlop = 0,
+      nearWords: string[] | null = null;
+    while (index + 1 < items.length) {
+      const nextItem = items[index],
+        slop = nextItem?.kind === "bare" ? proximitySlop(nextItem.text) : null,
+        // oxlint-disable-next-line eslint/sort-vars -- rightItem depends on slop
+        rightItem = slop === null ? undefined : items[index + 1],
+        // oxlint-disable-next-line eslint/sort-vars -- rightAtom depends on rightItem
+        rightAtom = rightItem ? itemToAtom(rightItem, true) : null;
+      if (slop === null || !rightAtom) {
+        break;
+      }
+      nearWords ??= [...atomWords(atom)];
+      nearWords.push(...atomWords(rightAtom));
+      maxSlop = Math.max(maxSlop, slop);
       index += 2;
     }
+    required.push(
+      nearWords ? { kind: "near", slop: maxSlop, words: nearWords } : atom
+    );
   }
   return { excluded, required };
 }
@@ -353,8 +407,19 @@ export function parseQuery(query: string): ParsedQuery {
   // oxlint-disable-next-line eslint/one-var -- groups populated after empty check
   const allowStopwords = !hasNonStopwordBare(items),
     groups: LexItem[][] = [[]];
+  let depth = 0;
   for (const item of items) {
-    if (item.kind === "bare" && (item.text === "OR" || item.text === "OU")) {
+    if (item.kind === "lparen") {
+      depth += 1;
+      groups.at(-1)?.push(item);
+    } else if (item.kind === "rparen") {
+      depth = Math.max(0, depth - 1);
+      groups.at(-1)?.push(item);
+    } else if (
+      depth === 0 &&
+      item.kind === "bare" &&
+      (item.text === "OR" || item.text === "OU")
+    ) {
       groups.push([]);
     } else {
       groups.at(-1)?.push(item);
@@ -364,9 +429,7 @@ export function parseQuery(query: string): ParsedQuery {
   const branches = groups
       .map((group) => parseBranch(group, allowStopwords))
       .filter((b) => b.required.length > 0 || b.excluded.length > 0),
-    positiveWords = [
-      ...new Set(branches.flatMap((b) => b.required.flatMap(atomWords))),
-    ];
+    positiveWords = [...new Set(branches.flatMap(branchPositiveWords))];
   return { branches, positiveWords };
 }
 
@@ -393,7 +456,8 @@ export function atomMatchesTokens(
     }
     return false;
   }
-  const positions = atom.words.map((word) => {
+  const maxSpan = atom.slop + atom.words.length - 1,
+    positions = atom.words.map((word) => {
       const indices: number[] = [];
       for (let idx = 0; idx < tokens.length; idx += 1) {
         if (tokens[idx] === word) {
@@ -401,17 +465,36 @@ export function atomMatchesTokens(
         }
       }
       return indices;
-    }),
-    windowSize = atom.slop + atom.words.length;
+    });
   if (positions.some((list) => list.length === 0)) {
     return false;
   }
-  // oxlint-disable-next-line eslint/one-var -- first read after empty check
-  const [first = []] = positions;
-  return first.some((anchor) =>
-    positions.every((list) =>
-      list.some((pos) => Math.abs(pos - anchor) <= windowSize)
-    )
+  // A tuple (p_0..p_{k-1}) satisfies max(p) - min(p) <= maxSpan iff every word
+  // appears inside [minPos, minPos + maxSpan] for some minPos in positions.
+  for (const list of positions) {
+    for (const minPos of list) {
+      const limit = minPos + maxSpan;
+      if (
+        positions.every((other) =>
+          other.some((pos) => pos >= minPos && pos <= limit)
+        )
+      ) {
+        return true;
+      }
+    }
+  }
+  return false;
+}
+
+/** True when `tokens` satisfy a single `QueryBranch`. */
+export function branchMatchesTokens(
+  branch: QueryBranch,
+  tokens: readonly string[]
+): boolean {
+  return (
+    branch.required.length > 0 &&
+    branch.required.every((atom) => atomMatchesTokens(atom, tokens)) &&
+    branch.excluded.every((atom) => !atomMatchesTokens(atom, tokens))
   );
 }
 
@@ -423,10 +506,5 @@ export function matchesParsedQuery(
   if (parsed.branches.length === 0) {
     return false;
   }
-  return parsed.branches.some(
-    (branch) =>
-      branch.required.length > 0 &&
-      branch.required.every((atom) => atomMatchesTokens(atom, tokens)) &&
-      branch.excluded.every((atom) => !atomMatchesTokens(atom, tokens))
-  );
+  return parsed.branches.some((branch) => branchMatchesTokens(branch, tokens));
 }

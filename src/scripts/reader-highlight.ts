@@ -30,6 +30,20 @@ function unwrapMarks(article: HTMLElement): void {
   }
 }
 
+function isSkippedInsideArticle(
+  el: Element | null,
+  article: HTMLElement
+): boolean {
+  let cursor: Element | null = el;
+  while (cursor && cursor !== article) {
+    if (cursor.matches(SKIP_ANCESTOR)) {
+      return true;
+    }
+    cursor = cursor.parentElement;
+  }
+  return false;
+}
+
 function collectBlockGroups(article: HTMLElement): Map<Element, Text[]> {
   const groups = new Map<Element, Text[]>(),
     walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
@@ -40,8 +54,8 @@ function collectBlockGroups(article: HTMLElement): Map<Element, Text[]> {
       parent = textNode.parentElement;
     if (
       parent &&
-      textNode.data.trim().length > 0 &&
-      !parent.closest(SKIP_ANCESTOR)
+      textNode.data.length > 0 &&
+      !isSkippedInsideArticle(parent, article)
     ) {
       const block = parent.closest(BLOCK_SELECTOR) ?? article,
         list = groups.get(block);
