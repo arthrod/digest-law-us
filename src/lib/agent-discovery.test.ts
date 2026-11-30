@@ -6,14 +6,7 @@ import { describe, expect, test } from "bun:test";
 import { createHash } from "node:crypto";
 
 import type { SkillEntry } from "./agent-skills";
-import {
-  areasBlock,
-  skillEntry,
-  topLevelAreas,
-  withAreas,
-} from "./agent-skills";
-import { allConcepts } from "./concept-ids";
-import { toCatalog } from "./mcp-catalog";
+import { AREAS_END, AREAS_START, skillEntry } from "./agent-skills";
 
 const PUBLIC = new URL("../../public/", import.meta.url),
   ROOT = new URL("../../", import.meta.url),
@@ -32,6 +25,15 @@ const PUBLIC = new URL("../../public/", import.meta.url),
     $schema: string;
     skills: SkillEntry[];
   };
+
+function stripGeneratedAreas(md: string): string {
+  const end = md.indexOf(AREAS_END),
+    start = md.indexOf(AREAS_START);
+  if (start === -1 || end === -1 || end < start) {
+    return md;
+  }
+  return `${md.slice(0, start)}${AREAS_START}\n${AREAS_END}${md.slice(end + AREAS_END.length)}`;
+}
 
 function hrefs(): string[] {
   return catalog.linkset.flatMap((entry) =>
@@ -114,25 +116,26 @@ describe("Agent Skills index (v0.2.0) and multi-target sync", () => {
     }
   });
 
-  test("published SKILL.md matches live concept-ids.json and mirrors identically to skills/ and plugins/", async () => {
-    const areas = topLevelAreas(toCatalog(allConcepts()).concepts),
-      expected = withAreas(
-        await readRoot(
-          "src/skills/american-legal-digest/SKILL.template.md"
-        ).text(),
-        areasBlock(areas, SITE)
-      ),
-      pluginCopy = await readRoot(
+  test("published SKILL.md matches SKILL.template.md outside generated area counts and mirrors identically to skills/ and plugins/", async () => {
+    const pluginCopy = await readRoot(
         "plugins/digest-law/skills/american-legal-digest/SKILL.md"
       ).text(),
       repoSkillCopy = await readRoot(
         "skills/american-legal-digest/SKILL.md"
       ).text(),
+      templateText = await readRoot(
+        "src/skills/american-legal-digest/SKILL.template.md"
+      ).text(),
       wellKnownCopy = await read(
         ".well-known/agent-skills/american-legal-digest/SKILL.md"
       ).text();
 
-    expect(wellKnownCopy).toBe(expected);
+    // Area counts are refreshed on `pnpm run skills:index` / `pnpm run build`;
+    // comparing outside the generated block catches template drift without
+    // breaking CI when hourly concept-ids.json sync PRs land between builds.
+    expect(stripGeneratedAreas(wellKnownCopy)).toBe(
+      stripGeneratedAreas(templateText)
+    );
     expect(repoSkillCopy).toBe(wellKnownCopy);
     expect(pluginCopy).toBe(wellKnownCopy);
 
@@ -162,7 +165,7 @@ describe("Agent Skills index (v0.2.0) and multi-target sync", () => {
   });
 });
 
-describe("Plugins, registry manifests, and LLM guides", () => {
+describe("Plugins, registry manifests, CITATION.cff, and LLM guides", () => {
   test("Claude Code and OpenAI Codex plugin manifests point to existing assets and .mcp.json", async () => {
     const claudeMarket = (await readRoot(
         ".claude-plugin/marketplace.json"
@@ -201,13 +204,24 @@ describe("Plugins, registry manifests, and LLM guides", () => {
     expect(rootMcp.mcpServers["digest-law"]?.url).toBe(`${SITE}/mcp`);
   });
 
-  test("glama.json, llms.txt, and llms-install.md are published and consistent", async () => {
-    const rootGlama = await readRoot("glama.json").json(),
+  test("glama.json, llms.txt, llms-install.md, and CITATION.cff are valid and consistent", async () => {
+    const cff = await readRoot("CITATION.cff").text(),
+      rootGlama = await readRoot("glama.json").json(),
       wellKnownGlama = await read(".well-known/glama.json").json();
     expect(wellKnownGlama).toEqual(rootGlama);
     expect(await read("llms.txt").text()).toContain(`${SITE}/mcp`);
     expect(await readRoot("llms-install.md").text()).toContain(
       "npx skills add arthrod/digest-law-us"
     );
+    expect(cff).toContain("cff-version: 1.2.0");
+    // Any orcid field in CFF 1.2.0 must be a valid https://orcid.org/0000-... URI.
+    for (const line of cff.split("\n")) {
+      const match = /^\s*orcid:\s*"?(?<val>[^"\s]+)"?/u.exec(line);
+      if (match?.groups?.val) {
+        expect(match.groups.val).toMatch(
+          /^https:\/\/orcid\.org\/\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/u
+        );
+      }
+    }
   });
 });

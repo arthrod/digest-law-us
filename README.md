@@ -89,8 +89,8 @@ Astro static site + Cloudflare Worker (`worker/index.ts`):
 
 Every corpus concept (both published digests and grouping headings) has a
 minted 32-hex identifier in `src/data/concept-ids.json` with public IRI
-`https://w3id.org/digest-law/concept/{id}` (`GET /id/{id}` answers `302` for
-live concepts, `301` to the survivor for merged duplicates, and `410` for
+`https://w3id.org/digest-law/concept/{id}` (`GET /id/{id}` answers `301` to the
+active route `/{route}/` or surviving route `/{survivor}/`, and `410` for
 retired concepts). Every digest embeds `skos:Concept` + `schema.org/Article`
 JSON-LD, Highwire/Zotero `citation_*` meta tags, and a visible citation rail
 with BibTeX and Markdown copy actions.

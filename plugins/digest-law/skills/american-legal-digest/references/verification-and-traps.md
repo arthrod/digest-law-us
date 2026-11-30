@@ -54,3 +54,31 @@ sourced from `digest.law`.
   when fetched with `Accept: text/markdown` and in `article:modified_time`).
 - Remind readers relying on an answer for a live matter to Shepardize / check
   subsequent enactments after the digest's revision date.
+
+## 6. Watch for Historical & West 1914 Taxonomy Headings
+
+- Because roughly 85% of the open-access public-domain source base dates from
+  1830–1930, some taxonomy nodes retain classical or West 1914 doctrinal
+  headings (e.g., _Trover and Conversion_, _Assumpsit_, _Quasi-Contracts_).
+- Check `alt_labels` and `historical_labels` when a modern practitioner term
+  misses, and never treat a nineteenth-century procedural label as current
+  statutory terminology without verifying modern codification.
+
+## 7. Handle Merged (`301`) and Retired (`410`) Concept IRIs Properly
+
+- When `get_concept` returns `retired: true` with `successor` /
+  `successor_url`, follow the surviving concept (the topic was deduplicated,
+  not deleted).
+- When `retired: true` has no `successor` (or `/id/{id}` returns `410 Gone`),
+  the bundle was withdrawn below the two-source evidence floor — never invent
+  a replacement URL.
+
+## 8. Cross-Check Modern Statutory & Regulatory Currency on Primary Portals
+
+When a matter requires up-to-the-minute federal or state enactments beyond the
+digest's retained sources, verify against official open US portals:
+
+- **Federal & state case law**: [CourtListener](https://www.courtlistener.com/)
+- **Federal statutes & Congressional publications**: [GovInfo](https://www.govinfo.gov/) and [U.S. Code (OLRC)](https://uscode.house.gov/)
+- **Federal regulations**: [eCFR](https://www.ecfr.gov/)
+- **Annotated rules & codes**: [Cornell LII](https://www.law.cornell.edu/)

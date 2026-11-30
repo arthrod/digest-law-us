@@ -77,11 +77,11 @@ session required. Server card:
 `https://digest.law/.well-known/mcp/server-card.json`. Rate limit: 60 requests
 per minute per IP.
 
-| Tool              | Arguments                                                                                                                        | Returns                                                                                                                                                |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `search_concepts` | `query` (required), `area?`, `kind?` (`area`\|`container`\|`digest`), `page?`, `limit?` (≤ 50), `substring?`, `include_retired?` | Ranked matches across preferred labels, SKOS synonyms, historical labels, and routes + `total`, `hasMore`, and `facets.areas`.                         |
-| `list_concepts`   | `area?`, `kind?` (`area`\|`container`\|`digest`), `page?`, `limit?` (≤ 50), `include_retired?`                                   | Catalog-order slice of concepts with `total`, `page`, and `hasMore`.                                                                                   |
-| `get_concept`     | `id?` or `route?` (32-hex id, dashed UUID, `w3id.org` IRI, `/id/…` URL, taxonomy URN, or route)                                  | Full concept record (`id`, `iri`, `label`, `altLabels`, `historicalLabels`, `definition`, `area`, `kind`, `published`, `url`, `survivor` when merged). |
+| Tool              | Arguments                                                                                                                        | Returns                                                                                                                                       |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| `search_concepts` | `query` (required), `area?`, `kind?` (`area`\|`container`\|`digest`), `page?`, `limit?` (≤ 50), `substring?`, `include_retired?` | `{ items, count, total, page, facets: { areas }, pinned? }` ranked across preferred labels, SKOS synonyms, routes, and definitions.           |
+| `list_concepts`   | `area?`, `kind?` (`area`\|`container`\|`digest`), `page?`, `limit?` (≤ 50), `include_retired?`                                   | `{ items, count, total, page }` slice of concepts in catalog order.                                                                           |
+| `get_concept`     | `id?` or `route?` (32-hex id, dashed UUID, `w3id.org` IRI, `/id/…` URL, taxonomy URN, or route)                                  | Full concept record (`id`, `iri`, `label`, `route`, `retired`, `url`, `kind?`, `alt_labels?`, `definition?`, `successor?`, `successor_url?`). |
 
 Without MCP, every area page lists its sub-topics, the full concept map is at
 `https://digest.law/id-map.json`, the SKOS graph is at
@@ -103,7 +103,7 @@ curl -H 'Accept: text/markdown' https://digest.law/evidence-law/proof-of-writing
 
 - **Permanent IRI**: `https://w3id.org/digest-law/concept/{id}` (routes can
   move when the taxonomy is refined; concept IDs never change).
-- **Short resolver**: `https://digest.law/id/{id}` (`302` live page, `301`
-  merged survivor, `410` retired concept).
+- **Short resolver**: `https://digest.law/id/{id}` (`301` to the active page
+  `/{route}/` or merged survivor `/{survivor}/`, `410` when retired).
 - **RSS feed**: `https://digest.law/rss.xml` (50 most recently revised digests).
 - **License**: CC BY 4.0 — attribute as `"American Legal Digest — United States, https://w3id.org/digest-law/us/"`. Digests map doctrine and authorities; they are not legal advice.

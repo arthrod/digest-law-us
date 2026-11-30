@@ -74,10 +74,7 @@
         ],
         "responses": {
           "301": {
-            "description": "Duplicate concept merged into survivor (`/id/{survivor}`)"
-          },
-          "302": {
-            "description": "Active concept redirected to its current corpus route"
+            "description": "Permanent redirect to the active concept's current corpus route (`/{route}/`) or the surviving route (`/{survivor}/`) when merged"
           },
           "404": {
             "description": "Unknown concept identifier"
@@ -178,7 +175,7 @@
     "schemas": {
       "ConceptSummary": {
         "type": "object",
-        "required": ["id", "iri", "label", "area", "published", "url"],
+        "required": ["id", "iri", "label", "retired", "route", "url"],
         "properties": {
           "id": {
             "type": "string",
@@ -190,17 +187,24 @@
             "description": "Permanent w3id.org concept IRI."
           },
           "label": { "type": "string" },
-          "altLabels": { "type": "array", "items": { "type": "string" } },
-          "historicalLabels": {
-            "type": "array",
-            "items": { "type": "string" }
-          },
+          "alt_labels": { "type": "array", "items": { "type": "string" } },
           "definition": { "type": "string" },
-          "area": { "type": "string" },
+          "route": {
+            "type": "string",
+            "description": "Current edition route (first segment is the area slug)."
+          },
           "kind": { "type": "string", "enum": ["area", "container", "digest"] },
-          "published": { "type": "boolean" },
+          "retired": { "type": "boolean" },
           "url": { "type": ["string", "null"], "format": "uri" },
-          "survivor": { "type": "string", "format": "uri" }
+          "successor": {
+            "type": "string",
+            "description": "Surviving route when a duplicate concept was merged."
+          },
+          "successor_url": {
+            "type": "string",
+            "format": "uri",
+            "description": "Surviving page URL when a duplicate concept was merged."
+          }
         }
       },
       "SearchConceptsArgs": {

@@ -88,12 +88,12 @@ codex plugin add digest-law@digest-law`,
 
  endpoints = [
   {
-    desc: "Stateless Streamable HTTP JSON-RPC 2.0 (`search_concepts`, `list_concepts`, `get_concept`; 60 req/min/IP).",
+    desc: "Stateless Streamable HTTP JSON-RPC 2.0 (search_concepts, list_concepts, get_concept; 60 req/min/IP).",
     href: "/.well-known/mcp/server-card.json",
     label: "POST https://digest.law/mcp",
   },
   {
-    desc: "Six-step US legal research and verification workflow (`Agent Skills Discovery v0.2.0`).",
+    desc: "Six-step US legal research and verification workflow (Agent Skills Discovery v0.2.0).",
     href: "/.well-known/agent-skills/american-legal-digest/SKILL.md",
     label: "/.well-known/agent-skills/american-legal-digest/SKILL.md",
   },
@@ -103,7 +103,7 @@ codex plugin add digest-law@digest-law`,
     label: "/llms.txt",
   },
   {
-    desc: "OpenAPI 3.1.0 contract for `/mcp`, `/id/{id}`, `/id-map.json`, `/skos.jsonld`, `/provenance/*`, and `/rss.xml`.",
+    desc: "OpenAPI 3.1.0 contract for /mcp, /id/{id}, /id-map.json, /skos.jsonld, /provenance/*, and /rss.xml.",
     href: "/openapi.json",
     label: "/openapi.json",
   },
@@ -144,7 +144,10 @@ codex plugin add digest-law@digest-law`,
       </p>
 
       <dl
-        class="border-hairline mt-8 grid grid-cols-2 border-t sm:grid-cols-4"
+        class:list={[
+          "border-hairline mt-8 grid grid-cols-2 border-t",
+          tiles.length === 4 ? "sm:grid-cols-4" : "sm:grid-cols-3",
+        ]}
       >
         {tiles.map((tile, i) => (
             <div class={tileClass(i)}>

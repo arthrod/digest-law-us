@@ -138,7 +138,16 @@
 
 /* —— Print — lawyers print ————————————————— */
 @media print {
-  :root {
+  :root,
+  [data-theme="dark"] {
+    --ald-surface: #ffffff;
+    --ald-panel: #fafafa;
+    --ald-field: #f1efee;
+    --ald-ink: #000000;
+    --ald-ink-muted: #444444;
+    --ald-hairline: #cccccc;
+    --ald-accent: #00274c;
+    --ald-cite-ext: #555555;
     --ald-text-prose: 11pt;
     --ald-leading-prose: 1.5;
   }

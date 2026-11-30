@@ -116,6 +116,20 @@ class DigestMcpTests(unittest.TestCase):
             [("https://digest.law/mcp", "search_concepts", {"query": "best evidence", "limit": 5})],
         )
 
+    def test_malformed_requests_return_standard_jsonrpc_codes(self) -> None:
+        non_obj = digest_mcp.handle_line("123", {"endpoint": "https://digest.law/mcp"})
+        self.assertIsNotNone(non_obj)
+        assert non_obj is not None
+        self.assertEqual(non_obj["error"]["code"], -32600)
+
+        bad_params = digest_mcp.handle_line(
+            json.dumps({"jsonrpc": "2.0", "id": 7, "method": "tools/call", "params": []}),
+            {"endpoint": "https://digest.law/mcp"},
+        )
+        self.assertIsNotNone(bad_params)
+        assert bad_params is not None
+        self.assertEqual(bad_params["error"]["code"], -32602)
+
 
 if __name__ == "__main__":
     unittest.main()

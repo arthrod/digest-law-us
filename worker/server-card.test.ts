@@ -4,7 +4,8 @@
  */
 import { describe, expect, test } from "bun:test";
 
-import { handleMcp } from "./mcp";
+import type { Catalog } from "../src/lib/mcp-catalog";
+import { handleMcp, resetMcpCatalogCache } from "./mcp";
 
 interface Card {
   serverInfo: { name: string; version: string };
@@ -13,20 +14,38 @@ interface Card {
 }
 
 interface RegistryManifest {
+  description: string;
   remotes: { type: string; url: string }[];
   version: string;
 }
 
 interface OpenApiDoc {
   components: {
-    schemas: Record<string, { properties?: Record<string, unknown> }>;
+    schemas: Record<
+      string,
+      { properties?: Record<string, unknown>; required?: string[] }
+    >;
   };
   info: { version: string };
   openapi: string;
   paths: Record<string, unknown>;
 }
 
-const card = (await Bun.file(
+const SAMPLE_CATALOG: Catalog = {
+    concepts: [
+      {
+        altLabels: ["Best Evidence Rule"],
+        definition: "Original writing required to prove content.",
+        id: "691cb57e28934dd3a48cf49fb2bd84bd",
+        kind: "digest",
+        label: "Original Document Requirement",
+        retired: false,
+        route: "evidence-law/original-document-requirement",
+      },
+    ],
+    version: 1,
+  },
+  card = (await Bun.file(
     new URL("../public/.well-known/mcp/server-card.json", import.meta.url)
   ).json()) as Card,
   openapi = (await Bun.file(
@@ -36,16 +55,20 @@ const card = (await Bun.file(
     new URL("../server.json", import.meta.url)
   ).json()) as RegistryManifest;
 
-async function live(method: string): Promise<Record<string, unknown>> {
+async function live(
+  method: string,
+  params: Record<string, unknown> = {}
+): Promise<Record<string, unknown>> {
+  resetMcpCatalogCache();
   const response = await handleMcp(
     new Request("https://digest.law/mcp", {
-      body: JSON.stringify({ id: 1, jsonrpc: "2.0", method, params: {} }),
+      body: JSON.stringify({ id: 1, jsonrpc: "2.0", method, params }),
       headers: { "content-type": "application/json" },
       method: "POST",
     }),
     {
       ASSETS: {
-        fetch: () => Promise.resolve(new Response("{}", { status: 404 })),
+        fetch: () => Promise.resolve(Response.json(SAMPLE_CATALOG)),
       },
     }
   );
@@ -82,13 +105,34 @@ describe("server card, server.json, and openapi.json parity", () => {
     }
   });
 
-  test("names the server and version initialize reports across all manifests", async () => {
+  test("live get_concept response keys match openapi.json ConceptSummary", async () => {
+    const result = (await live("tools/call", {
+        arguments: { id: "691cb57e28934dd3a48cf49fb2bd84bd" },
+        name: "get_concept",
+      })) as { structuredContent: Record<string, unknown> },
+      schema = openapi.components.schemas.ConceptSummary,
+      // oxlint-disable-next-line eslint/sort-vars -- allowed and required read schema
+      allowed = new Set(Object.keys(schema?.properties ?? {})),
+      // oxlint-disable-next-line eslint/sort-vars -- see above
+      required = schema?.required ?? [];
+    for (const reqKey of required) {
+      expect(result.structuredContent).toHaveProperty(reqKey);
+    }
+    for (const key of Object.keys(result.structuredContent)) {
+      expect(allowed.has(key)).toBe(true);
+    }
+  });
+
+  test("names the server and version initialize reports across all manifests and obeys MCP Registry limits", async () => {
     const { serverInfo } = (await live("initialize")) as {
       serverInfo: { name: string; version: string };
     };
     expect(card.serverInfo.name).toBe(serverInfo.name);
     expect(card.serverInfo.version).toBe(serverInfo.version);
     expect(registry.version).toBe(serverInfo.version);
+    // Official MCP Registry 2025-12-11 schema enforces maxLength: 100 on description.
+    expect(registry.description.length).toBeGreaterThan(0);
+    expect(registry.description.length).toBeLessThanOrEqual(100);
     expect(openapi.info.version).toBe(serverInfo.version);
     expect(openapi.openapi).toBe("3.1.0");
   });

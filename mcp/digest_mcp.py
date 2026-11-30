@@ -29,7 +29,7 @@ PROTOCOL_VERSIONS = (
     "2025-03-26",
     "2024-11-05",
 )
-DEFAULT_PROTOCOL_VERSION = "2025-06-18"
+DEFAULT_PROTOCOL_VERSION = "2025-11-25"
 
 INSTRUCTIONS = (
     "Read-only access to the American Legal Digest concept catalog. "
@@ -208,11 +208,27 @@ def post_rpc(endpoint: str, name: str, arguments: dict[str, Any]) -> dict[str, A
         with OPENER.open(req, timeout=60) as resp:
             envelope = json.load(resp)
     except urllib.error.HTTPError as error:
-        detail = error.read().decode("utf-8", "replace")
-        raise RuntimeError(f"HTTP {error.code}: {detail}") from error
+        raw_body = error.read().decode("utf-8", "replace")
+        try:
+            err_env = json.loads(raw_body)
+            err_obj = err_env.get("error") if isinstance(err_env, dict) else None
+            if isinstance(err_obj, dict) and isinstance(err_obj.get("message"), str):
+                if err_obj.get("code") == -32602:
+                    raise InvalidParams(err_obj["message"]) from error
+                return {
+                    "content": [{"type": "text", "text": err_obj["message"]}],
+                    "isError": True,
+                }
+        except json.JSONDecodeError:
+            pass
+        raise RuntimeError(f"HTTP {error.code}: {raw_body}") from error
     except urllib.error.URLError as error:
         raise RuntimeError(f"network error contacting {endpoint}: {error.reason}") from error
+    except json.JSONDecodeError as error:
+        raise RuntimeError(f"invalid JSON from {endpoint}: {error}") from error
 
+    if not isinstance(envelope, dict):
+        raise RuntimeError("malformed JSON-RPC response from remote MCP server")
     if "error" in envelope and envelope["error"]:
         err = envelope["error"]
         message = err.get("message", "remote MCP error")
@@ -226,11 +242,22 @@ def post_rpc(endpoint: str, name: str, arguments: dict[str, Any]) -> dict[str, A
     return result
 
 
+def _dict_params(request: dict[str, Any]) -> dict[str, Any]:
+    raw_params = request.get("params")
+    if raw_params is None:
+        return {}
+    if not isinstance(raw_params, dict):
+        raise InvalidParams("params must be a JSON object")
+    return raw_params
+
+
 def dispatch(request: dict[str, Any], settings: dict[str, Any], transport=post_rpc) -> dict[str, Any]:
     """Dispatch a single JSON-RPC 2.0 request."""
     method = request.get("method", "")
+    if not isinstance(method, str) or not method:
+        raise InvalidParams("method must be a non-empty string")
     if method == "initialize":
-        asked = (request.get("params") or {}).get("protocolVersion")
+        asked = _dict_params(request).get("protocolVersion")
         version = asked if asked in PROTOCOL_VERSIONS else DEFAULT_PROTOCOL_VERSION
         return {
             "protocolVersion": version,
@@ -247,13 +274,54 @@ def dispatch(request: dict[str, Any], settings: dict[str, Any], transport=post_r
     if method == "tools/list":
         return {"tools": list(TOOLS)}
     if method == "tools/call":
-        params = request.get("params") or {}
+        params = _dict_params(request)
         name = params.get("name", "")
-        if name not in KNOWN_TOOLS:
+        if not isinstance(name, str) or name not in KNOWN_TOOLS:
             raise InvalidParams(f"Unknown tool: {name}")
         args = validate_arguments(name, params.get("arguments"))
         return transport(settings["endpoint"], name, args)
     raise MethodNotFound(f"Method not found: {method}")
+
+
+def handle_line(line: str, settings: dict[str, Any], transport=post_rpc) -> dict[str, Any] | None:
+    """Process one JSON-RPC line from stdin; return response dict or None for notifications."""
+    try:
+        request = json.loads(line)
+    except json.JSONDecodeError as error:
+        return {
+            "jsonrpc": "2.0",
+            "id": None,
+            "error": {"code": -32700, "message": f"Parse error: {error}"},
+        }
+    if not isinstance(request, dict):
+        return {
+            "jsonrpc": "2.0",
+            "id": None,
+            "error": {"code": -32600, "message": "Invalid Request: expected a JSON object"},
+        }
+    if "id" not in request:
+        return None
+    try:
+        result = dispatch(request, settings, transport=transport)
+        return {"jsonrpc": "2.0", "id": request["id"], "result": result}
+    except MethodNotFound as error:
+        return {
+            "jsonrpc": "2.0",
+            "id": request["id"],
+            "error": {"code": -32601, "message": str(error)},
+        }
+    except InvalidParams as error:
+        return {
+            "jsonrpc": "2.0",
+            "id": request["id"],
+            "error": {"code": -32602, "message": str(error)},
+        }
+    except Exception as error:  # noqa: BLE001
+        return {
+            "jsonrpc": "2.0",
+            "id": request["id"],
+            "error": {"code": -32603, "message": str(error)},
+        }
 
 
 def main() -> None:
@@ -269,45 +337,9 @@ def main() -> None:
         line = raw.strip()
         if not line:
             continue
-        try:
-            request = json.loads(line)
-        except json.JSONDecodeError as error:
-            print(
-                json.dumps(
-                    {
-                        "jsonrpc": "2.0",
-                        "id": None,
-                        "error": {"code": -32700, "message": f"Parse error: {error}"},
-                    }
-                ),
-                flush=True,
-            )
-            continue
-        if not isinstance(request, dict) or "id" not in request:
-            # Notifications (such as notifications/initialized) produce no response on stdio.
-            continue
-        try:
-            result = dispatch(request, settings)
-            body: dict[str, Any] = {"jsonrpc": "2.0", "id": request["id"], "result": result}
-        except MethodNotFound as error:
-            body = {
-                "jsonrpc": "2.0",
-                "id": request["id"],
-                "error": {"code": -32601, "message": str(error)},
-            }
-        except InvalidParams as error:
-            body = {
-                "jsonrpc": "2.0",
-                "id": request["id"],
-                "error": {"code": -32602, "message": str(error)},
-            }
-        except Exception as error:  # noqa: BLE001
-            body = {
-                "jsonrpc": "2.0",
-                "id": request["id"],
-                "error": {"code": -32603, "message": str(error)},
-            }
-        print(json.dumps(body, ensure_ascii=False), flush=True)
+        body = handle_line(line, settings)
+        if body is not None:
+            print(json.dumps(body, ensure_ascii=False), flush=True)
 
 
 if __name__ == "__main__":

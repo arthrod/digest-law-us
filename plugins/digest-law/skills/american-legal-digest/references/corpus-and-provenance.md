@@ -1,7 +1,7 @@
 # Corpus Anatomy, Provenance, and Concept Lifecycle
 
 Every topic in the American Legal Digest is published as an auditable evidence
-bundle rather than an standalone essay.
+bundle rather than a standalone essay.
 
 ## 1. Routes Inside a Published Bundle
 
@@ -31,9 +31,9 @@ a permanent 32-hex UUIDv4-derived identifier in `src/data/concept-ids.json`:
 
 - **Canonical IRI**: `https://w3id.org/digest-law/concept/{id}`
 - **Direct resolver**: `https://digest.law/id/{id}`
-  - `302 Found` → current page URL for a live published or grouping concept
-  - `301 Moved Permanently` → surviving `/id/{survivor}` when duplicate taxonomy nodes were merged
+  - `301 Moved Permanently` → current page URL (`/{route}/`) for an active concept, or surviving page URL (`/{survivor}/`) when duplicate taxonomy nodes were merged
   - `410 Gone` → retired/tombstoned concept that no longer clears the floor or was withdrawn
+  - `404 Not Found` → unknown concept identifier
 - **Bulk maps**:
   - `https://digest.law/id-map.json` — compact JSON lookup of every live, merged, and retired ID
   - `https://digest.law/skos.jsonld` — full W3C SKOS `ConceptScheme` graph (`broader`, `narrower`, `related`, EuroVoc/FOLIO/LIST/SALI/West 1914 mappings)
