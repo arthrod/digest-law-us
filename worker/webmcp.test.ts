@@ -87,7 +87,7 @@ function onDocument(context: object) {
 
 async function serverTools(): Promise<
   {
-    annotations?: unknown;
+    annotations: { readOnlyHint?: boolean } | undefined;
     description: string;
     inputSchema: unknown;
     name: string;
@@ -105,7 +105,7 @@ async function serverTools(): Promise<
     reply = (await response.json()) as {
       result: {
         tools: {
-          annotations?: unknown;
+          annotations: { readOnlyHint?: boolean } | undefined;
           description: string;
           inputSchema: unknown;
           name: string;

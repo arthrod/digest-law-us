@@ -1,0 +1,65 @@
+{
+  "manifest_version": 2,
+  "run": {
+    "started_at": "2026-11-15T18:10:00Z",
+    "finished_at": "2026-11-15T18:30:00Z",
+    "duration_seconds": 1200,
+    "attempts": 1,
+    "visited_urls": 14,
+    "retained_sources": 2
+  },
+  "probe": {
+    "channels": [
+      {
+        "channel": "cornell-lii",
+        "kind": "statutory",
+        "hits_total": 4,
+        "hits_relevant": 1,
+        "queries": [
+          "\"Federal Rules of Evidence\" \"Rule 1002\" original writing"
+        ]
+      },
+      {
+        "channel": "courtlistener",
+        "kind": "caselaw",
+        "hits_total": 9,
+        "hits_relevant": 1,
+        "queries": [
+          "\"Rule 1002\" \"best evidence\" \"prove its content\" original"
+        ]
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "Evidence_Law/Admissibility_and_Exclusionary_Rules/Best_Evidence_Rule/ORIGINAL_DOCUMENT_REQUIREMENT/_source_snippet_audit.md",
+      "bytes": 1057,
+      "sha256": "5dc89dfa8f3727fea3cbbfbe5c342bb1b70dfe685d8f780cfea215cb39c8e0e7"
+    },
+    {
+      "path": "Evidence_Law/Admissibility_and_Exclusionary_Rules/Best_Evidence_Rule/ORIGINAL_DOCUMENT_REQUIREMENT/caselaw_index.md",
+      "bytes": 674,
+      "sha256": "a12e243a8bd2232cde2ec307f3a991ccb12021cca913c6dce3682765dc9e3085"
+    },
+    {
+      "path": "Evidence_Law/Admissibility_and_Exclusionary_Rules/Best_Evidence_Rule/ORIGINAL_DOCUMENT_REQUIREMENT/ORIGINAL_DOCUMENT_REQUIREMENT.md",
+      "bytes": 6349,
+      "sha256": "7d28cbfc169337b17165712afdcad56f8a513b824930b8d6f3081185fc13f76c"
+    },
+    {
+      "path": "Evidence_Law/Admissibility_and_Exclusionary_Rules/Best_Evidence_Rule/ORIGINAL_DOCUMENT_REQUIREMENT/sources/sources/fre_rule_1002_cornell_lii.md",
+      "bytes": 1921,
+      "sha256": "aa2e02cf4a86b0e637a92a9e30baad089c237b8b6c6a9d1c443620bd00b7bf9c"
+    },
+    {
+      "path": "Evidence_Law/Admissibility_and_Exclusionary_Rules/Best_Evidence_Rule/ORIGINAL_DOCUMENT_REQUIREMENT/sources/sources/seiler_v_lucasfilm_797_f2d_1504.md",
+      "bytes": 345975,
+      "sha256": "1d5d0d3ee3df5d20c62fc172dee67a7bb652713c9fdce18e3e05045d2d886066"
+    },
+    {
+      "path": "Evidence_Law/Admissibility_and_Exclusionary_Rules/Best_Evidence_Rule/ORIGINAL_DOCUMENT_REQUIREMENT/statutory_index.md",
+      "bytes": 600,
+      "sha256": "c2bad55f1612796624510ade0ba131a81b24bc0f4fdc66dcc8cf51cfeb63627f"
+    }
+  ]
+}

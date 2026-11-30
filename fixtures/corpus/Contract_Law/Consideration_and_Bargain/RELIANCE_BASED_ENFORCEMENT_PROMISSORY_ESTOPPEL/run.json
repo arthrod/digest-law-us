@@ -1,0 +1,66 @@
+{
+  "manifest_version": 2,
+  "run": {
+    "started_at": "2026-11-18T14:00:00Z",
+    "finished_at": "2026-11-18T14:20:00Z",
+    "duration_seconds": 1200,
+    "attempts": 1,
+    "visited_urls": 9,
+    "retained_sources": 2
+  },
+  "probe": {
+    "channels": [
+      {
+        "channel": "case-law-harvard",
+        "kind": "caselaw",
+        "hits_total": 7,
+        "hits_relevant": 2,
+        "queries": [
+          "\"promissory estoppel\" \"Ricketts v. Scothorn\" OR \"Drennan v. Star Paving\""
+        ]
+      },
+      {
+        "channel": "uscode-cornell",
+        "kind": "statutory",
+        "hits_total": 2,
+        "hits_relevant": 0,
+        "queries": [
+          "\"promissory estoppel\" federal statute",
+          "\"detrimental reliance\" consideration statutory codification"
+        ]
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "Contract_Law/Consideration_and_Bargain/RELIANCE_BASED_ENFORCEMENT_PROMISSORY_ESTOPPEL/_source_snippet_audit.md",
+      "bytes": 632,
+      "sha256": "8a58a1bb70fb9e55347264f7cf965c69f589a52e81fda32c3936f1c04ac403ae"
+    },
+    {
+      "path": "Contract_Law/Consideration_and_Bargain/RELIANCE_BASED_ENFORCEMENT_PROMISSORY_ESTOPPEL/caselaw_index.md",
+      "bytes": 799,
+      "sha256": "1fcea7abefbcb191c9706bcd009458a89c5f491351f17110e11c32a9ea683be1"
+    },
+    {
+      "path": "Contract_Law/Consideration_and_Bargain/RELIANCE_BASED_ENFORCEMENT_PROMISSORY_ESTOPPEL/RELIANCE_BASED_ENFORCEMENT_PROMISSORY_ESTOPPEL.md",
+      "bytes": 3844,
+      "sha256": "1a82a9c19eadfc5d1b19b9f01817e22769f06f4a0366e3ec2708ec2530dbdce1"
+    },
+    {
+      "path": "Contract_Law/Consideration_and_Bargain/RELIANCE_BASED_ENFORCEMENT_PROMISSORY_ESTOPPEL/sources/sources/drennan_v_star_paving_51_cal2d_409.md",
+      "bytes": 1640,
+      "sha256": "d317a1fa5ab9dcd22dec2ce05b6a6ed9baba9f419dc56f3f08e5d72f01fcd0c6"
+    },
+    {
+      "path": "Contract_Law/Consideration_and_Bargain/RELIANCE_BASED_ENFORCEMENT_PROMISSORY_ESTOPPEL/sources/sources/rickets_v_scothorn_57_neb_51.md",
+      "bytes": 1656,
+      "sha256": "85bcafca11457b2e625ed6a1a7e603ba6e153b6af8d93fe364b066cebc122bd9"
+    },
+    {
+      "path": "Contract_Law/Consideration_and_Bargain/RELIANCE_BASED_ENFORCEMENT_PROMISSORY_ESTOPPEL/statutory_index.md",
+      "bytes": 375,
+      "sha256": "b9c1c4431b0100736dc480a57152c919b95bb600055bb17ca87101f71ff643b0"
+    }
+  ]
+}
