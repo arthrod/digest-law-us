@@ -11,7 +11,7 @@
 # 30) into build-deploy-<stamp>.mem.log: RAM, swap and peak of the scope, plus
 # host free RAM/swap.
 set -euo pipefail
-cd /home/arthrod/workspace/digest-law-us
+cd "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 STAMP=$(date +%Y%m%d-%H%M)
 LOG="$PWD/build-deploy-$STAMP.log"
 SWAP_MAX=${SWAP_MAX:-170G}

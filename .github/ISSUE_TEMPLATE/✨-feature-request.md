@@ -1,6 +1,6 @@
 ---
 name: "✨ Feature Request"
-about: Suggest an idea for improving AstroPaper
+about: Suggest an enhancement for digest.law, search, SKOS, or agent tooling
 title: "[Feature Request]: "
 labels: enhancement
 assignees: ""

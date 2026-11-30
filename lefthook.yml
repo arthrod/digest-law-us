@@ -6,7 +6,9 @@ pre-commit:
         - "**/*.jsx"
         - "**/*.ts"
         - "**/*.tsx"
+        - "**/*.astro"
         - "**/*.json"
         - "**/*.jsonc"
         - "**/*.css"
+        - "**/*.md"
       stage_fixed: true

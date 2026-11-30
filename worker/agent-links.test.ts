@@ -4,6 +4,7 @@
  */
 import { describe, expect, test } from "bun:test";
 
+import { parseJsonc } from "../src/lib/jsonc";
 import worker from "./index";
 import { withAgentLinks } from "./mcp";
 
@@ -93,9 +94,9 @@ describe("withAgentLinks", () => {
 
 describe("the home page", () => {
   test("reaches the Worker: wrangler routes / to it first", async () => {
-    const config = Bun.JSONC.parse(
+    const config = parseJsonc<{ assets: { run_worker_first: string[] } }>(
       await Bun.file(new URL("../wrangler.jsonc", import.meta.url)).text()
-    ) as { assets: { run_worker_first: string[] } };
+    );
     expect(config.assets.run_worker_first).toContain("/");
   });
 

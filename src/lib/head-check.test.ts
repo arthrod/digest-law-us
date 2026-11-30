@@ -92,7 +92,7 @@ describe("pageKind", () => {
     ["the home page", "/", html(PAGE_HEAD), "home"],
     ["a page with an Article", "/evidence-law/x/", digestPage(), "digest"],
     ["any other page", "/about/", html(PAGE_HEAD), "page"],
-  ])("%s", (_label, path, page, kind) => {
+  ] as const)("%s", (_label, path, page, kind) => {
     expect(pageKind(path, page)).toBe(kind);
   });
 });

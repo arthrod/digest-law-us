@@ -368,9 +368,10 @@ for (const concept of unminted) {
     );
   }
   // oxlint-disable-next-line eslint/one-var -- mint only after the refusal report above
-  const { id, uuid } = adoptable
-    ? { id: supplied, uuid: dashedUuid(supplied) }
-    : mintConceptId();
+  const { id, uuid } =
+    supplied && why === ""
+      ? { id: supplied, uuid: dashedUuid(supplied) }
+      : mintConceptId();
   takenIds.add(id);
   if (adoptable) {
     adopted += 1;

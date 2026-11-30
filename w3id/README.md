@@ -1,23 +1,18 @@
 # w3id.org/digest-law — redirect configuration
 
-`digest-law/.htaccess` is the redirect configuration for the project's
-permanent namespace. It is **not deployed from this repository**: w3id.org is
-a community-run redirect service, so the file has to be submitted upstream.
+`digest-law/.htaccess` is the reference redirect configuration for the
+project's permanent namespace. It is **not deployed directly from this
+repository**: w3id.org is a community-run redirect service (`perma-id/w3id.org`),
+where this configuration lives under `ids/digest-law/.htaccess` (merged in
+`perma-id/w3id.org#6791`).
 
-Until that pull request merges, every `https://w3id.org/digest-law/…` IRI the
-site publishes is a **stable name that does not dereference**. That is a
-legitimate state for an identifier — resolution and identity are different
-things — but it must not be described as if resolution already worked
-(P1-014G / R7-024).
-
-## Submitting
+## Updating upstream
 
 1. Fork <https://github.com/perma-id/w3id.org>.
-2. Copy `digest-law/` (this directory's `.htaccess`) to the repository root as
-   `digest-law/.htaccess`.
-3. Open a PR. w3id asks for a short statement of who maintains the namespace
-   and a commitment to keep it resolving; both belong in the PR body.
-4. After merge, run the checks below against the live service.
+2. Sync `digest-law/.htaccess` here with `ids/digest-law/.htaccess` in that
+   repository.
+3. Open a PR describing the change and run the verification checks below once
+   merged.
 
 ## What must be true before each rule is enabled
 

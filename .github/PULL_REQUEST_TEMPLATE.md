@@ -1,30 +1,22 @@
-## Description
+## Summary
 
-<!-- A clear and concise description of what the pull request does. Include any relevant motivation and background. -->
+<!-- Clear, concise description of what this pull request changes and why. -->
 
-## Types of changes
+## Build Tier Impact
 
-<!-- What types of changes does your code introduce to AstroPaper? Put an `x` in the boxes that apply -->
+<!-- Check the highest tier touched (see docs/2026-11-07-seo-agent-readiness.md): -->
 
-- [ ] Bug Fix (non-breaking change which fixes an issue)
-- [ ] New Feature (non-breaking change which adds functionality)
-- [ ] Documentation Update (if none of the other choices apply)
-- [ ] Others (any other types not listed above)
+- [ ] **Tier 0** — `worker/`, `public/` root assets, skills/plugins, scripts, docs, tests (root-only deploy)
+- [ ] **Tier 1** — Single Astro route (`/search/`, `/agents/`, `/rss.xml`, `/robots.txt`)
+- [ ] **Tier 2** — Shared layout/components/views (re-renders pages on next full build)
+- [ ] **Tier 3** — `astro.config.ts`, `content.config.ts`, or `pnpm-lock.yaml` (forces cold content sync)
 
-## Checklist
+## Verification
 
-<!-- Please follow this checklist and put an x in each of the boxes, like this: [x]. You can also fill these out after creating the PR. This is simply a reminder of what we are going to look for before merging your code. -->
-
-- [ ] I have read the [Contributing Guide](https://github.com/satnaing/astro-paper/blob/main/.github/CONTRIBUTING.md)
-- [ ] I have added the necessary documentation (if appropriate)
-- [ ] Breaking Change (fix or feature that would cause existing functionality to not work as expected)
-
-## Further comments
-
-<!-- If this is a relatively large or complex change, kick off the discussion by explaining why you chose the solution you did and what alternatives you considered, etc... -->
+- [ ] `pnpm test` passes
+- [ ] `pnpm run check` & `pnpm run format:check` pass
+- [ ] Read [.github/CONTRIBUTING.md](https://github.com/arthrod/digest-law-us/blob/main/.github/CONTRIBUTING.md)
 
 ## Related Issue
-
-<!-- If this PR is related to an existing issue, link to it here. -->
 
 Closes: #<!-- Issue number, if applicable -->

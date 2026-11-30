@@ -113,7 +113,7 @@ describe("ledeOf", () => {
     expect(lede.endsWith("…")).toBe(true);
     expect(words.join(" ").startsWith(lede.slice(0, -1))).toBe(true);
     expect(lede.at(-2)).not.toBe(" ");
-    expect(words).toContain(lede.slice(0, -1).split(" ").at(-1));
+    expect(words).toContain(lede.slice(0, -1).split(" ").at(-1) ?? "");
   });
 
   test.each([
@@ -209,7 +209,7 @@ describe("ledeOf for a meta description", () => {
     expect(lede.length).toBeLessThanOrEqual(160);
     expect(lede.length).toBeGreaterThan(140);
     expect(lede.endsWith("…")).toBe(true);
-    expect(words).toContain(lede.slice(0, -1).split(" ").at(-1));
+    expect(words).toContain(lede.slice(0, -1).split(" ").at(-1) ?? "");
   });
 });
 

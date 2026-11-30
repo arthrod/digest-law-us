@@ -9,8 +9,8 @@
  * published per concept as `digest:legacyIri` so nothing that was cited stops
  * resolving (P1-002).
  *
- * None of these w3id.org namespaces are configured to redirect yet — the
- * redirect PR is P1-014G and is tracked as PENDING in the ledger.
+ * `w3id.org/digest-law/*` redirects upstream (`ids/digest-law/.htaccess` in
+ * `perma-id/w3id.org`) to `digest.law/id/{id}`, `/skos.jsonld`, and `/profile/*`.
  */
 
 import { humanize, slugSegment } from "./labels";

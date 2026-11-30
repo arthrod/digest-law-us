@@ -64,6 +64,7 @@ import {
   staleCopies,
   staysOnRoot,
 } from "../src/lib/deploy-root";
+import { parseJsonc } from "../src/lib/jsonc";
 import {
   deployOrder,
   shardIgnoreLines,
@@ -109,82 +110,8 @@ const APP_ROOT = path.resolve(import.meta.dirname, ".."),
     .filter(Boolean),
   planOnly = process.argv.includes("--plan");
 
-// ---------------------------------------------------------------------------
-// JSONC — wrangler.jsonc is the single source of truth for the root Worker,
-// so the generated configs inherit from it rather than duplicating it.
-// ---------------------------------------------------------------------------
-
-/** Strip // and slash-star comments, then trailing commas — string-aware. */
-function parseJsonc(text: string): Record<string, unknown> {
-  let clean = "",
-    i = 0,
-    inString = false,
-    out = "";
-  while (i < text.length) {
-    const ch = text[i],
-      next = text[i + 1];
-    if (inString) {
-      out += ch;
-      if (ch === "\\") {
-        out += next ?? "";
-        i += 2;
-        continue;
-      }
-      if (ch === '"') {
-        inString = false;
-      }
-      i += 1;
-    } else if (ch === '"') {
-      inString = true;
-      out += ch;
-      i += 1;
-    } else if (ch === "/" && next === "/") {
-      while (i < text.length && text[i] !== "\n") {
-        i += 1;
-      }
-    } else if (ch === "/" && next === "*") {
-      i += 2;
-      while (i < text.length && !(text[i] === "*" && text[i + 1] === "/")) {
-        i += 1;
-      }
-      i += 2;
-    } else {
-      out += ch;
-      i += 1;
-    }
-  }
-  // Trailing commas: a `,` whose next meaningful character closes a scope.
-  inString = false;
-  for (let j = 0; j < out.length; j += 1) {
-    const ch = out[j];
-    if (inString) {
-      clean += ch;
-      if (ch === "\\") {
-        clean += out[j + 1] ?? "";
-        j += 1;
-      } else if (ch === '"') {
-        inString = false;
-      }
-      continue;
-    }
-    if (ch === '"') {
-      inString = true;
-      clean += ch;
-      continue;
-    }
-    if (ch === ",") {
-      let k = j + 1;
-      while (k < out.length && /\s/u.test(out[k] ?? "")) {
-        k += 1;
-      }
-      if (out[k] === "}" || out[k] === "]") {
-        continue;
-      }
-    }
-    clean += ch;
-  }
-  return JSON.parse(clean) as Record<string, unknown>;
-}
+// JSONC — wrangler.jsonc is the single source of truth for the root Worker
+// (parsed via src/lib/jsonc.ts), so generated configs inherit from it.
 
 // ---------------------------------------------------------------------------
 // Inventory
