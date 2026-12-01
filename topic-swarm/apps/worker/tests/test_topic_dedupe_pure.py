@@ -1,6 +1,8 @@
 """Pure-function tests for the topic dedupe swarm (no LLM calls, no network)."""
 
 from worker.workflows.topic_dedupe import (
+    Critique,
+    CritiqueItem,
     FinalMerge,
     FinalPlan,
     MergeOp,
@@ -8,6 +10,7 @@ from worker.workflows.topic_dedupe import (
     Plan,
     TopicRow,
     _affected_ids,
+    _drop_rejected,
     _plan_text,
     _row_line,
     _row_line_rich,
@@ -28,8 +31,7 @@ def test_row_lines() -> None:
 
 def test_affected_ids_union() -> None:
     plan = Plan(merges=[MergeOp(canonical_id=1, absorb_ids=[2])], moves=[MoveOp(id=3, new_path="A > B")])
-    ids = _affected_ids(plan, [[5, 6]])
-    assert ids == {1, 2, 3, 5, 6}
+    assert _affected_ids(plan, [[5, 6]]) == {1, 2, 3, 5, 6}
 
 
 def test_plan_text_renders_ops() -> None:
@@ -81,3 +83,33 @@ def test_validate_flags() -> None:
     assert any("empty canonical_title" in e for e in errors)
     assert any("empty new_path" in e for e in errors)
     assert any("move #99 does not exist" in e for e in errors)
+
+
+def test_drop_rejected_removes_rejected_ops() -> None:
+    critique = Critique(
+        verdicts=[
+            CritiqueItem(target="merge:1", verdict="reject", note="distinct institutes"),
+            CritiqueItem(target="merge:7", verdict="REJECT", note="case-insensitive verdict"),
+            CritiqueItem(target="move:3", verdict="reject", note="unsafe"),
+            CritiqueItem(target="merge:9", verdict="modify", note="keep: not a reject"),
+        ],
+        missed=[],
+    )
+    final, dropped = _drop_rejected(_final_plan(), critique)
+    assert len(dropped) == 2
+    assert all(m.canonical_id != 1 for m in final.merges)
+    assert all(mv.id != 3 for mv in final.moves)
+
+
+def test_drop_rejected_noop_on_clean_critique() -> None:
+    critique = Critique(verdicts=[CritiqueItem(target="merge:1", verdict="uphold", note="")], missed=[])
+    plan = _final_plan()
+    final, dropped = _drop_rejected(plan, critique)
+    assert final is plan and not dropped
+
+
+def test_drop_rejected_unrelated_target_is_noop() -> None:
+    critique = Critique(verdicts=[CritiqueItem(target="merge:7", verdict="reject", note="n")], missed=[])
+    plan = _final_plan()
+    final, dropped = _drop_rejected(plan, critique)
+    assert not dropped and len(final.merges) == 1 and final is plan

@@ -142,6 +142,7 @@ class AreaResult(BaseModel):
     accepted: FinalPlan
     kept_ids: list[int] = Field(default_factory=list)
     absorbed_ids: list[int] = Field(default_factory=list)
+    rejected_dropped: list[str] = Field(default_factory=list)
     validation_errors: list[str] = Field(default_factory=list)
 
 
@@ -393,6 +394,44 @@ def _affected_ids(plan: Plan, hint_clusters: list[list[int]]) -> set[int]:
     return ids
 
 
+
+def _drop_rejected(final: FinalPlan, critique: Critique) -> tuple[FinalPlan, list[str]]:
+    """Deterministically drop ops the adversarial agent rejected (safety net:
+    a plan can clear the grade threshold while still carrying rejected ops)."""
+    def targets(prefix: str) -> set[int]:
+        out: set[int] = set()
+        for v in critique.verdicts:
+            if v.verdict.strip().lower() != "reject":
+                continue
+            t = v.target.strip()
+            if not t.startswith(prefix):
+                continue
+            tail = t[len(prefix):]
+            tail = tail.split(" ")[0].strip(" #")
+            if tail.isdigit():
+                out.add(int(tail))
+        return out
+
+    rej_merges = targets("merge:")
+    rej_moves = targets("move:")
+    dropped: list[str] = []
+    merges = []
+    for m in final.merges:
+        if m.canonical_id in rej_merges:
+            dropped.append(f"merge #{m.canonical_id} (absorbs {m.absorb_ids})")
+        else:
+            merges.append(m)
+    moves = []
+    for mv in final.moves:
+        if mv.id in rej_moves:
+            dropped.append(f"move #{mv.id} -> {mv.new_path}")
+        else:
+            moves.append(mv)
+    if dropped:
+        return FinalPlan(merges=merges, moves=moves, summary=final.summary), dropped
+    return final, dropped
+
+
 def _validate_final(final: FinalPlan, all_ids: set[int]) -> list[str]:
     errors: list[str] = []
     all_canonicals = {m.canonical_id for m in final.merges}
@@ -549,6 +588,9 @@ class TopicDedupeSwarmWorkflow:
         final_prompt = (
             f"AREA: {data.area}\n\nACCEPTED PLAN (final score {score:.2f}):\n"
             f"{_plan_text(plan)}\n\n"
+            "FINAL ADVERSARIAL CRITIQUE (apply its sound `modify` notes; "
+            "drop every op it `reject`ed; keep the rest):\n"
+            f"{_critique_text(critique)}\n\n"
             f"AFFECTED ROWS ({len(affected)}):\n{affected_lines}\n\n"
             "Produce the finalized operations."
         )
@@ -581,6 +623,9 @@ class TopicDedupeSwarmWorkflow:
             soft_errors.extend(f"finalizer-repair {e}" for e in errs)
             validation_errors = _validate_final(final, all_ids)
 
+        final, rejected_dropped = _drop_rejected(final, critique)
+        validation_errors = _validate_final(final, all_ids) + validation_errors
+
         kept_ids = [r.id for r in data.rows]
         absorbed = sorted({a for m in final.merges for a in m.absorb_ids})
 
@@ -593,5 +638,6 @@ class TopicDedupeSwarmWorkflow:
             accepted=final,
             kept_ids=kept_ids,
             absorbed_ids=absorbed,
+            rejected_dropped=rejected_dropped,
             validation_errors=validation_errors + soft_errors,
         )
