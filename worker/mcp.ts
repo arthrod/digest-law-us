@@ -255,7 +255,7 @@ async function fetchCatalog(
   }
 }
 
-async function loadCatalog(
+export async function loadCatalog(
   request: Request,
   env: McpEnv
 ): Promise<Catalog | null> {

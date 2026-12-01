@@ -38,3 +38,12 @@
 /rss.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=3600
+/rss/*
+  Content-Type: application/rss+xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+# Downloadable skill archive for claude.ai web upload.
+/downloads/*.zip
+  Content-Type: application/zip
+  Content-Disposition: attachment; filename="american-legal-digest-skill.zip"
+  Cache-Control: public, max-age=3600

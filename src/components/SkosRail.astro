@@ -123,7 +123,33 @@ const {
             RIS
           </button>
         </div>
-        <div class="border-hairline/70 no-print mt-3 border-t pt-2.5">
+        <div class="ald-meta text-ink-muted no-print mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.5625rem]">
+          <span>Download:</span>
+          <button
+            aria-label="Download BibTeX file (.bib)"
+            class="decoration-cite-ext hover:text-ink underline underline-offset-2"
+            data-download-content={citation.bibtex}
+            data-download-filename={`${citation.filenameBase}.bib`}
+            data-download-mime="application/x-bibtex;charset=utf-8"
+            data-rail-download
+            type="button"
+          >
+            .bib
+          </button>
+          <span aria-hidden="true">·</span>
+          <button
+            aria-label="Download RIS file (.ris)"
+            class="decoration-cite-ext hover:text-ink underline underline-offset-2"
+            data-download-content={citation.ris}
+            data-download-filename={`${citation.filenameBase}.ris`}
+            data-download-mime="application/x-research-info-systems;charset=utf-8"
+            data-rail-download
+            type="button"
+          >
+            .ris
+          </button>
+        </div>
+        <div class="border-hairline/70 no-print mt-2.5 border-t pt-2.5">
           <a
             class="ald-meta text-ink-muted hover:text-ink decoration-cite-ext text-[0.5625rem] underline underline-offset-3"
             href={`/contact/?topic=correction&digest=${encodeURIComponent(citation.iri)}&label=${encodeURIComponent(citation.label)}`}
@@ -304,10 +330,42 @@ const {
     }
   }
 
+  function initRailDownload(): void {
+    for (const btn of document.querySelectorAll<HTMLButtonElement>(
+      "[data-rail-download]"
+    )) {
+      if (btn.dataset.downloadBound === "1") {
+        continue;
+      }
+      btn.dataset.downloadBound = "1";
+      btn.addEventListener("click", () => {
+        /* oxlint-disable eslint/sort-vars -- blob/url read content/mime/blob (TDZ) */
+        const anchor = document.createElement("a"),
+          content = btn.dataset.downloadContent ?? "",
+          filename = btn.dataset.downloadFilename ?? "citation.txt",
+          mime = btn.dataset.downloadMime ?? "text/plain;charset=utf-8",
+          blob = new Blob([content], { type: mime }),
+          url = URL.createObjectURL(blob);
+        /* oxlint-enable eslint/sort-vars */
+        anchor.href = url;
+        anchor.download = filename;
+        anchor.className = "hidden";
+        document.body.append(anchor);
+        anchor.click();
+        anchor.remove();
+        announceCopy(`Downloaded ${filename}`);
+        setTimeout(() => {
+          URL.revokeObjectURL(url);
+        }, 1000);
+      });
+    }
+  }
+
   function initTocHighlight(): void {
     tocObserver?.disconnect();
     tocObserver = null;
     initRailCopy();
+    initRailDownload();
 
     const bySlug = new Map<string, HTMLAnchorElement>(),
       links = document.querySelectorAll<HTMLAnchorElement>("[data-toc-link]");

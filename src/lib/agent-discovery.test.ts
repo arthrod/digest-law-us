@@ -7,6 +7,7 @@ import { createHash } from "node:crypto";
 
 import type { SkillEntry } from "./agent-skills";
 import { AREAS_END, AREAS_START, skillEntry } from "./agent-skills";
+import { readZip } from "./zip";
 
 const PUBLIC = new URL("../../public/", import.meta.url),
   ROOT = new URL("../../", import.meta.url),
@@ -251,5 +252,49 @@ describe("Plugins, registry manifests, CITATION.cff, and LLM guides", () => {
     expect(headerRules).toContain(
       "Content-Type: application/opensearchdescription+xml; charset=utf-8"
     );
+    expect(headerRules).toContain("Content-Type: application/zip");
+  });
+
+  test("downloadable skill .zip has valid Central Directory, CRC-32, and matches skill sources", async () => {
+    /* oxlint-disable eslint/sort-vars -- entries/byName/zippedSkill read earlier declarators (TDZ) */
+    const decoder = new TextDecoder(),
+      publishedSkill = await read(
+        ".well-known/agent-skills/american-legal-digest/SKILL.md"
+      ).text(),
+      zipBytes = await read(
+        "downloads/american-legal-digest-skill.zip"
+      ).bytes(),
+      entries = readZip(zipBytes),
+      byName = new Map(entries.map((entry) => [entry.name, entry.data])),
+      zippedSkill = decoder.decode(
+        byName.get("american-legal-digest/SKILL.md")
+      );
+    /* oxlint-enable eslint/sort-vars */
+
+    expect(entries.map((entry) => entry.name)).toEqual([
+      "american-legal-digest/agents/openai.yaml",
+      "american-legal-digest/references/corpus-and-provenance.md",
+      "american-legal-digest/references/install-mcp.md",
+      "american-legal-digest/references/verification-and-traps.md",
+      "american-legal-digest/SKILL.md",
+    ]);
+
+    expect(stripGeneratedAreas(zippedSkill)).toBe(
+      stripGeneratedAreas(publishedSkill)
+    );
+
+    for (const rel of [
+      "agents/openai.yaml",
+      "references/corpus-and-provenance.md",
+      "references/install-mcp.md",
+      "references/verification-and-traps.md",
+    ]) {
+      const disk = await readRoot(
+        `src/skills/american-legal-digest/${rel}`
+      ).text();
+      expect(decoder.decode(byName.get(`american-legal-digest/${rel}`))).toBe(
+        disk
+      );
+    }
   });
 });

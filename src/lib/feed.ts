@@ -1,10 +1,10 @@
 /**
- * `/rss.xml`: the most recently revised digests, newest first.
+ * `/rss.xml`, `/rss/{area}.xml`, and `/recent/`: the most recently revised
+ * digests, newest first.
  *
  * Pure functions over plain data, so the feed can be tested without a
- * build; src/pages/rss.xml.ts feeds them the corpus and hands the result to
- * `@astrojs/rss`. This module is imported by that one route only, so a
- * change here re-renders one file, not the corpus (rebuild tier 1).
+ * build. Imported only by the feed and recent routes, not by `[...path].astro`
+ * (rebuild tier 1).
  */
 import type { RSSFeedItem, RSSOptions } from "@astrojs/rss";
 
@@ -23,6 +23,8 @@ export const FEED_SIZE = 50;
 export interface FeedDigest {
   /** Label of the digest's area (the first breadcrumb). */
   area: string;
+  /** Top-level area route segment (e.g. "evidence-law"). */
+  areaSlug: string;
   definition: string;
   description: string;
   label: string;
@@ -116,10 +118,11 @@ export function feedDigests(
     uses.set(description, (uses.get(description) ?? 0) + 1);
   }
   return digests.map(({ data, node }) => {
-    const [area = ""] = node.slugPath.split("/"),
+    const [areaSlug = ""] = node.slugPath.split("/"),
       description = data.description ?? "";
     return {
-      area: corpus.nodeBySlugPath.get(area)?.label ?? humanize(area),
+      area: corpus.nodeBySlugPath.get(areaSlug)?.label ?? humanize(areaSlug),
+      areaSlug,
       definition: data.definition ?? "",
       description: (uses.get(description) ?? 0) > 1 ? "" : description,
       label: node.label,
@@ -176,10 +179,42 @@ export function feedOptions(entries: FeedEntry[]): RSSOptions {
   }
   return {
     customData: channel.join(""),
-    description: `The ${entries.length} most recently revised digests in the American Legal Digest, a public reference of American law with retained primary sources.`,
+    description: `The ${entries.length} most recently revised digest${entries.length === 1 ? "" : "s"} in the American Legal Digest, a public reference of American law with retained primary sources.`,
     items: entries.map(feedItem),
     site: SITE_BASE,
     title: FEED_TITLE,
+    xmlns: { atom: "http://www.w3.org/2005/Atom" },
+  };
+}
+
+/** Per-area RSS options for `/rss/{areaSlug}.xml`. */
+export function areaFeedOptions(
+  area: { label: string; slugPath: string },
+  entries: FeedEntry[]
+): RSSOptions {
+  /* oxlint-disable eslint/sort-vars -- channel reads selfUrl (TDZ) */
+  const [newest] = entries,
+    selfUrl = `${SITE_BASE}rss/${escapeXml(area.slugPath)}.xml`,
+    channel = [
+      "<language>en-us</language>",
+      "<copyright>CC BY 4.0 — American Legal Digest</copyright>",
+      `<atom:link href="${selfUrl}" rel="self" type="application/rss+xml"/>`,
+    ];
+  /* oxlint-enable eslint/sort-vars */
+  if (newest) {
+    channel.push(
+      `<lastBuildDate>${newest.revised.toUTCString()}</lastBuildDate>`
+    );
+  }
+  return {
+    customData: channel.join(""),
+    description:
+      entries.length === 0
+        ? `Recent revisions in ${area.label} — American Legal Digest.`
+        : `The ${entries.length} most recently revised digest${entries.length === 1 ? "" : "s"} in ${area.label}, American Legal Digest.`,
+    items: entries.map(feedItem),
+    site: `${SITE_BASE}${area.slugPath}/`,
+    title: `${area.label} — American Legal Digest`,
     xmlns: { atom: "http://www.w3.org/2005/Atom" },
   };
 }

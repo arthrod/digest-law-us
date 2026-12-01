@@ -26,8 +26,13 @@ import {
 } from "../src/lib/agent-skills";
 import { allConcepts } from "../src/lib/concept-ids";
 import { toCatalog } from "../src/lib/mcp-catalog";
+import { buildZip } from "../src/lib/zip";
 
 const ROOT = path.join(import.meta.dirname, ".."),
+  SKILL_ZIP = path.join(
+    ROOT,
+    "public/downloads/american-legal-digest-skill.zip"
+  ),
   SRC_SKILL = path.join(ROOT, "src/skills/american-legal-digest"),
   TARGETS = [
     path.join(ROOT, "public/.well-known/agent-skills/american-legal-digest"),
@@ -87,9 +92,22 @@ const companions = await collectCompanionFiles(SRC_SKILL),
   nextSkillMd = withAreas(
     await Bun.file(path.join(SRC_SKILL, "SKILL.template.md")).text(),
     areasBlock(areas, "https://digest.law")
-  );
+  ),
+  zipEntries = [
+    {
+      data: new TextEncoder().encode(nextSkillMd),
+      name: "american-legal-digest/SKILL.md",
+    },
+  ];
 
 let changedCount = 0;
+for (const relFile of companions) {
+  const raw = new Uint8Array(await readFile(path.join(SRC_SKILL, relFile)));
+  zipEntries.push({
+    data: raw,
+    name: `american-legal-digest/${relFile}`,
+  });
+}
 for (const target of TARGETS) {
   if (await writeIfChanged(path.join(target, "SKILL.md"), nextSkillMd)) {
     changedCount += 1;
@@ -101,9 +119,12 @@ for (const target of TARGETS) {
     }
   }
 }
+if (await writeIfChanged(SKILL_ZIP, buildZip(zipEntries))) {
+  changedCount += 1;
+}
 
 console.log(
-  `american-legal-digest: ${areas.length} areas synced across ${TARGETS.length} targets (${changedCount === 0 ? "unchanged" : `${changedCount} file(s) updated`})`
+  `american-legal-digest: ${areas.length} areas synced across ${TARGETS.length} targets + skill zip (${changedCount === 0 ? "unchanged" : `${changedCount} file(s) updated`})`
 );
 
 // oxlint-disable-next-line eslint/one-var -- the index is read only after SKILL.md is synced

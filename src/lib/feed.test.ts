@@ -4,6 +4,7 @@ import { getRssString } from "@astrojs/rss";
 
 import type { TreeNode } from "./corpus";
 import {
+  areaFeedOptions,
   FEED_SIZE,
   feedDigests,
   feedOptions,
@@ -18,6 +19,7 @@ const SITE = "https://digest.law/";
 function digest(slugPath: string, dates: Partial<FeedDigest> = {}): FeedDigest {
   return {
     area: "Evidence Law",
+    areaSlug: slugPath.split("/")[0] ?? "evidence-law",
     definition: "",
     description: `About ${slugPath}.`,
     label: slugPath.split("/").at(-1) ?? slugPath,
@@ -226,6 +228,7 @@ describe("feedDigests", () => {
     expect(digests).toEqual([
       {
         area: "Evidence Law",
+        areaSlug: "evidence-law",
         definition: "Defined.",
         description: "",
         label: "Proof of writings",
@@ -235,6 +238,7 @@ describe("feedDigests", () => {
       },
       {
         area: "orphan-area",
+        areaSlug: "orphan-area",
         definition: "",
         description: "",
         label: "Topic",
@@ -350,6 +354,42 @@ describe("the RSS document", () => {
     expect(empty).toContain(
       "<copyright>CC BY 4.0 — American Legal Digest</copyright>"
     );
+  });
+
+  test("areaFeedOptions renders per-area self link, copyright, and singular/plural descriptions", async () => {
+    const area = { label: "Evidence Law", slugPath: "evidence-law" },
+      emptyXml = await getRssString(areaFeedOptions(area, [])),
+      oneEntry = recentlyRevised([
+        digest("evidence-law/proof-of-writings", {
+          area: "Evidence Law",
+          areaSlug: "evidence-law",
+          modified: "2026-11-04",
+        }),
+      ]),
+      oneXml = await getRssString(areaFeedOptions(area, oneEntry)),
+      twoEntries = recentlyRevised([
+        digest("evidence-law/proof-of-writings", {
+          area: "Evidence Law",
+          areaSlug: "evidence-law",
+          modified: "2026-11-04",
+        }),
+        digest("evidence-law/hearsay", {
+          area: "Evidence Law",
+          areaSlug: "evidence-law",
+          modified: "2026-11-05",
+        }),
+      ]),
+      twoXml = await getRssString(areaFeedOptions(area, twoEntries));
+
+    expect(emptyXml).toContain(
+      '<atom:link href="https://digest.law/rss/evidence-law.xml" rel="self" type="application/rss+xml"/>'
+    );
+    expect(emptyXml).toContain(
+      "<copyright>CC BY 4.0 — American Legal Digest</copyright>"
+    );
+    expect(oneXml).toContain("1 most recently revised digest in Evidence Law");
+    expect(twoXml).toContain("2 most recently revised digests in Evidence Law");
+    expect(itemsOf(twoXml)).toHaveLength(2);
   });
 });
 

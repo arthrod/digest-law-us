@@ -1,0 +1,29 @@
+name: Production Smoke Check
+
+on:
+  workflow_dispatch:
+    inputs:
+      host:
+        description: "Target origin to test (defaults to https://digest.law)"
+        required: false
+        default: "https://digest.law"
+  # Uncomment after running `pnpm run deploy:full` so live digest.law serves
+  # /opensearch.xml, /.well-known/security.txt, /recent/, skill zip, and /id/{id} JSON-LD:
+  # schedule:
+  #   - cron: "0 13 * * 1" # Mondays 13:00 UTC
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    name: Smoke-test live endpoints
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run read-only production smoke suite
+        env:
+          H: ${{ inputs.host || 'https://digest.law' }}
+        run: bash scripts/smoke-prod.sh

@@ -17,7 +17,7 @@ import { LIMITS, topicById } from "../src/lib/committee";
 import { shardKeyFor } from "../src/lib/shard-split";
 import { negotiateMarkdown, prefersMarkdown, varyOnAccept } from "./markdown";
 import type { MarkdownAi, MarkdownCache } from "./markdown";
-import { handleMcp, withAgentLinks } from "./mcp";
+import { handleMcp, loadCatalog, withAgentLinks } from "./mcp";
 import type { RateLimit } from "./mcp";
 
 interface SendEmailMessage {
@@ -320,15 +320,14 @@ async function handleContact(request: Request, env: Env): Promise<Response> {
  * from the id map rather than baked into a redirect list.
  *
  * Status codes carry meaning here:
+ *   200  when a live concept is requested with `Accept: application/ld+json`
+ *        preferred over HTML (Cool URIs for the Semantic Web), answered with
+ *        a per-concept SKOS JSON-LD node from mcp-catalog.json
  *   301  the concept lives at this route today — or it was merged away as
  *        a duplicate and the concept that absorbed it lives there
  *   410  the concept is retired — it existed, it is gone, and its id is never
  *        reused. A 404 would wrongly suggest it never existed.
  *   404  no such id
- *
- * Content negotiation is deliberately NOT implemented: there is no per-concept
- * JSON-LD endpoint yet, so an Accept-driven branch would have nothing honest
- * to point at. The whole graph is at /skos.jsonld. Tracked with P1-014G.
  */
 interface IdMap {
   /** Merged-away duplicates → the survivor's current route. Optional: maps
@@ -339,6 +338,98 @@ interface IdMap {
 }
 
 let idMapPromise: Promise<IdMap | null> | null = null;
+
+function acceptQuality(params: string[]): number {
+  for (const param of params) {
+    const [name = "", value = ""] = param.split("=");
+    if (name.trim().toLowerCase() === "q") {
+      const q = Number(value.trim());
+      return Number.isFinite(q) ? Math.min(1, Math.max(0, q)) : 0;
+    }
+  }
+  return 1;
+}
+
+/** True when `Accept` explicitly prefers `application/ld+json` over `text/html`. */
+export function prefersJsonLd(accept: string | null): boolean {
+  let html = 0,
+    jsonLd = 0;
+  for (const range of (accept ?? "").split(",")) {
+    const [type = "", ...params] = range.split(";"),
+      media = type.trim().toLowerCase(),
+      q = acceptQuality(params);
+    if (media === "application/ld+json") {
+      jsonLd = Math.max(jsonLd, q);
+    } else if (media === "text/html") {
+      html = Math.max(html, q);
+    }
+  }
+  return jsonLd > 0 && jsonLd >= html;
+}
+
+function redirectWithVary(target: string): Response {
+  return new Response(null, {
+    headers: {
+      Location: target,
+      Vary: "Accept",
+    },
+    status: 301,
+  });
+}
+
+async function conceptJsonLdResponse(
+  request: Request,
+  env: Env,
+  id: string,
+  route: string
+): Promise<Response | null> {
+  const catalog = await loadCatalog(request, env);
+  if (!catalog) {
+    return null;
+  }
+  // oxlint-disable-next-line eslint/one-var -- search only after catalog loads
+  const concept = catalog.concepts.find((c) => c.id === id);
+  if (!concept) {
+    return null;
+  }
+  // oxlint-disable-next-line eslint/one-var -- build JSON-LD only after concept match
+  const doc = {
+      "@context": {
+        schema: "https://schema.org/",
+        skos: "http://www.w3.org/2004/02/skos/core#",
+      },
+      "@id": `https://w3id.org/digest-law/concept/${id}`,
+      "@type": "skos:Concept",
+      "schema:url": `https://digest.law/${route}/`,
+      "skos:inScheme": { "@id": "https://w3id.org/digest-law/us/" },
+      "skos:prefLabel": { "@language": "en", "@value": concept.label },
+      ...(concept.altLabels?.length
+        ? {
+            "skos:altLabel": concept.altLabels.map((value) => ({
+              "@language": "en",
+              "@value": value,
+            })),
+          }
+        : {}),
+      ...(concept.definition
+        ? {
+            "skos:definition": {
+              "@language": "en",
+              "@value": concept.definition,
+            },
+          }
+        : {}),
+    },
+    headers = {
+      "Cache-Control": "public, max-age=3600",
+      "Content-Type": "application/ld+json; charset=utf-8",
+      Vary: "Accept",
+    };
+  return new Response(
+    request.method === "HEAD" ? null : `${JSON.stringify(doc, null, 2)}\n`,
+    { headers, status: 200 }
+  );
+}
 
 /**
  * Never throws. A rejected fetch or a body that will not parse has to come
@@ -406,23 +497,26 @@ export async function handleConceptId(
     route = map.routes[id],
     survivor = map.replaced?.[id];
   if (route) {
-    return Response.redirect(
-      new URL(`/${route}/`, request.url).toString(),
-      301
-    );
+    if (prefersJsonLd(request.headers.get("accept"))) {
+      const jsonLd = await conceptJsonLdResponse(request, env, id, route);
+      if (jsonLd) {
+        return jsonLd;
+      }
+    }
+    return redirectWithVary(new URL(`/${route}/`, request.url).toString());
   }
   if (survivor) {
-    return Response.redirect(
-      new URL(`/${survivor}/`, request.url).toString(),
-      301
-    );
+    return redirectWithVary(new URL(`/${survivor}/`, request.url).toString());
   }
   if (gone) {
     return new Response(
       `Concept ${id} has been retired. Its last route was /${gone}/.\n` +
         "The identifier is never reused and never reassigned.\n",
       {
-        headers: { "Content-Type": "text/plain; charset=utf-8" },
+        headers: {
+          "Content-Type": "text/plain; charset=utf-8",
+          Vary: "Accept",
+        },
         status: 410,
       }
     );

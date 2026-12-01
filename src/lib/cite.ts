@@ -23,6 +23,7 @@ export interface CitationMetaTag {
 
 export interface DigestCitation {
   bibtex: string;
+  filenameBase: string;
   id?: string;
   iri: string;
   label: string;
@@ -52,6 +53,22 @@ function escapeBibtex(value: string): string {
 
 function sanitizeRisLine(value: string): string {
   return value.replaceAll(RIS_LINEBREAK_RE, " ").trim();
+}
+
+function sanitizeFilenameBase(slugPath: string): string {
+  /* oxlint-disable eslint/sort-vars -- clean reads tail (TDZ) */
+  const tail =
+      slugPath
+        .split("/")
+        .toReversed()
+        .find((segment) => segment.length > 0) ?? "concept",
+    clean = tail
+      .toLowerCase()
+      .replaceAll(/[^a-z0-9-]+/gu, "-")
+      .replaceAll(/^-+|-+$/gu, "")
+      .slice(0, 64);
+  /* oxlint-enable eslint/sort-vars */
+  return `digest-law-${clean || "concept"}`;
 }
 
 function bibtexKey(slugPath: string, id?: string): string {
@@ -90,6 +107,7 @@ export function buildDigestCitation(input: CitationInput): DigestCitation {
     resolved = conceptIriFor(slugPath),
     id = resolved.record?.id,
     { iri, registered } = resolved,
+    filenameBase = sanitizeFilenameBase(slugPath),
     pageUrl = `${SITE_BASE}${slugPath}/`,
     shortUrl = id ? `${SITE_BASE}id/${id}` : pageUrl,
     revDateStr = formatDate(modified ?? created),
@@ -140,6 +158,7 @@ export function buildDigestCitation(input: CitationInput): DigestCitation {
 
   return {
     bibtex,
+    filenameBase,
     id,
     iri,
     label,

@@ -9,7 +9,7 @@ Send `Accept: text/markdown` to any page URL on `https://digest.law` to receive 
 ## Agent & MCP Endpoints
 
 - [MCP Server (`POST https://digest.law/mcp`)](https://digest.law/.well-known/mcp/server-card.json): Stateless Streamable HTTP JSON-RPC 2.0 server (`search_concepts`, `list_concepts`, `get_concept`; `60 req/min/IP`; zero auth).
-- [Agent Research Skill (`SKILL.md`)](https://digest.law/.well-known/agent-skills/american-legal-digest/SKILL.md): Full US legal research and anti-hallucination verification workflow (`Agent Skills Discovery v0.2.0`).
+- [Agent Research Skill (`SKILL.md`)](https://digest.law/.well-known/agent-skills/american-legal-digest/SKILL.md): Full US legal research and anti-hallucination verification workflow (`Agent Skills Discovery v0.2.0`). Also available as a [downloadable `.zip` archive](https://digest.law/downloads/american-legal-digest-skill.zip) for `claude.ai` web upload.
 - [Agent Skills Index](https://digest.law/.well-known/agent-skills/index.json): SHA-256 verified skill manifest.
 - [OpenAPI 3.1 Specification](https://digest.law/openapi.json): Machine-readable HTTP contract for `/mcp`, `/id/{id}`, `/skos.jsonld`, `/id-map.json`, `/provenance/{route}.json`, and `/rss.xml`.
 - [API Catalog (RFC 9727)](https://digest.law/.well-known/api-catalog): Linkset index of machine-readable endpoints.
@@ -17,9 +17,9 @@ Send `Accept: text/markdown` to any page URL on `https://digest.law` to receive 
 
 ## Bulk Data, Identity, & Feeds
 
-- [Permanent Concept ID Map](https://digest.law/id-map.json): JSON map of every live, merged, and retired 32-hex concept ID to its route and permanent `w3id.org` IRI (`/id/{id}` responds `301` for active or merged concepts, `410` for retired concepts, and `404` for unknown IDs).
+- [Permanent Concept ID Map](https://digest.law/id-map.json): JSON map of every live, merged, and retired 32-hex concept ID to its route and permanent `w3id.org` IRI (`/id/{id}` responds `301` for active or merged concepts, `200 application/ld+json` when `Accept: application/ld+json` is preferred for a live concept, `410` for retired concepts, and `404` for unknown IDs).
 - [SKOS Concept Scheme (`JSON-LD`)](https://digest.law/skos.jsonld): W3C SKOS taxonomy graph with `broader`, `narrower`, `related`, and external vocabulary alignments (EuroVoc, FOLIO, LIST, SALI/LMSS, West 1914).
-- [Recent Revisions Feed (`RSS 2.0`)](https://digest.law/rss.xml): 50 most recently generated or revised digests.
+- [Recent Revisions (`/recent/` & `RSS 2.0`)](https://digest.law/recent/): Most recently generated or revised digests; global feed at `/rss.xml` and per-area feeds at `/rss/{area}.xml`.
 - [OpenSearch Description](https://digest.law/opensearch.xml): Browser omnibox search descriptor (`https://digest.law/search/?q={searchTerms}`).
 - [Sitemap Index](https://digest.law/sitemap-index.xml): Complete index of published pages.
 

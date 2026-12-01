@@ -10,7 +10,7 @@
 
 /** Top-level dist folders that never go to a shard. */
 export function staysOnRoot(folder: string): boolean {
-  return folder.startsWith(".");
+  return folder.startsWith(".") || folder === "downloads";
 }
 
 /**
@@ -27,6 +27,7 @@ export const REQUIRED_ROOT_FILES: readonly string[] = [
   ".well-known/glama.json",
   ".well-known/mcp/server-card.json",
   ".well-known/security.txt",
+  "downloads/american-legal-digest-skill.zip",
   "llms.txt",
   "openapi.json",
   // Every page links to these three (Layout.astro).

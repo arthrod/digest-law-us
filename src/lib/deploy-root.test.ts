@@ -28,8 +28,9 @@ const GENERATED = new Map([
   STATIC_FILES = REQUIRED_ROOT_FILES.filter((file) => !GENERATED.has(file));
 
 describe("staysOnRoot", () => {
-  test("dot-folders stay on root: /.well-known must answer without a shard", () => {
+  test("dot-folders and downloads stay on root without a shard", () => {
     expect(staysOnRoot(".well-known")).toBe(true);
+    expect(staysOnRoot("downloads")).toBe(true);
   });
 
   test("ordinary folders are left to the packer", () => {

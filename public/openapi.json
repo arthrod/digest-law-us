@@ -73,6 +73,16 @@
           }
         ],
         "responses": {
+          "200": {
+            "description": "SKOS JSON-LD concept document when `Accept: application/ld+json` is preferred over HTML for a live concept",
+            "content": {
+              "application/ld+json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
           "301": {
             "description": "Permanent redirect to the active concept's current corpus route (`/{route}/`) or the surviving route (`/{survivor}/`) when merged"
           },

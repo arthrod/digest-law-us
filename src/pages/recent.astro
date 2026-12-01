@@ -1,0 +1,115 @@
+---
+/**
+ * Human-readable mirror of `/rss.xml`: the most recently revised digests,
+ * newest first. Every number is derived from the corpus at build time.
+ */
+import SiteFooter from "@/components/SiteFooter.astro";
+import SiteHeader from "@/components/SiteHeader.astro";
+import Layout from "@/layouts/Layout.astro";
+import { getCorpus } from "@/lib/corpus";
+import { describeDigest } from "@/lib/describe";
+import { feedDigests, recentlyRevised, withLedes } from "@/lib/feed";
+import { formatDate } from "@/lib/labels";
+
+/* oxlint-disable eslint/sort-vars -- entries/count/description read earlier declarators (TDZ) */
+const corpus = await getCorpus(),
+  entries = withLedes(recentlyRevised(feedDigests(corpus)), corpus),
+  count = entries.length,
+  latestDate = entries[0] ? formatDate(entries[0].revised.toISOString()) : "",
+  title = "Recent revisions — American Legal Digest",
+  description =
+    count === 0
+      ? "Recently revised digests in the American Legal Digest."
+      : `The ${count} most recently revised digest${count === 1 ? "" : "s"} in the American Legal Digest, with retained public sources and build audits.`;
+/* oxlint-enable eslint/sort-vars */
+---
+
+<Layout {description} {title}>
+  <SiteHeader />
+  <main
+    class="mx-auto w-full max-w-[900px] flex-1 px-5 sm:px-9"
+    id="main"
+    tabindex="-1"
+  >
+    <div class="pt-9 pb-12">
+      <div class="ald-meta text-ink-muted mb-4 text-[0.6875rem]">
+        Corpus activity
+      </div>
+      <h1
+        class="font-display max-w-[24ch] text-[1.75rem] leading-[1.1] tracking-[-0.03em] sm:text-[2.25rem]"
+      >
+        Recent revisions
+      </h1>
+      <p
+        class="font-prose text-ink/78 mt-3.5 max-w-[58ch] text-[1.09375rem] leading-[1.55] sm:text-[1.1875rem]"
+      >
+        {count === 0
+          ? "No revised digests are indexed in this build."
+          : `The ${count} most recently generated or revised digest${count === 1 ? "" : "s"}, newest first. Subscribe to the global feed or any individual area feed for ongoing updates.`}
+      </p>
+
+      <div class="ald-meta border-hairline text-ink-muted mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 border-y py-3">
+        <span>{count} digest{count === 1 ? "" : "s"} listed</span>
+        {latestDate && (
+          <>
+            <span class="ald-diamond" />
+            <span>Latest: {latestDate}</span>
+          </>
+        )}
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 sm:ml-auto">
+          <a
+            class="decoration-cite-ext text-ink underline underline-offset-3"
+            href="/rss.xml"
+          >
+            RSS 2.0 feed
+          </a>
+          <a
+            class="decoration-cite-ext text-ink underline underline-offset-3"
+            href="/sitemap/"
+          >
+            Full map
+          </a>
+        </div>
+      </div>
+
+      {count > 0 && (
+        <ol class="mt-4 list-none p-0">
+          {entries.map((entry) => {
+            const day = formatDate(entry.revised.toISOString()),
+              summary = describeDigest(entry);
+            return (
+              <li class="border-hairline border-b py-4">
+                <div class="ald-meta text-ink-muted flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[0.59375rem]">
+                  <time datetime={entry.revised.toISOString().slice(0, 10)}>
+                    {day}
+                  </time>
+                  <span class="ald-diamond" />
+                  <a
+                    class="decoration-cite-ext hover:text-ink underline underline-offset-2"
+                    href={`/${entry.areaSlug}/`}
+                  >
+                    {entry.area}
+                  </a>
+                </div>
+                <h2 class="font-display mt-1.5 text-[1.25rem] leading-snug tracking-[-0.02em]">
+                  <a
+                    class="decoration-cite-ext hover:text-accent underline underline-offset-3"
+                    href={`/${entry.slugPath}/`}
+                  >
+                    {entry.label}
+                  </a>
+                </h2>
+                {summary && (
+                  <p class="font-ui text-ink-muted mt-1.5 mb-0 max-w-[68ch] text-[0.875rem] leading-relaxed">
+                    {summary}
+                  </p>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      )}
+    </div>
+  </main>
+  <SiteFooter />
+</Layout>

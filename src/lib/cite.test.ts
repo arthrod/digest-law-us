@@ -32,6 +32,7 @@ describe("buildDigestCitation", () => {
       `[Proof of Writings — American Legal Digest](${cite.iri})`
     );
     expect(cite.label).toBe("Proof of Writings");
+    expect(cite.filenameBase).toMatch(/^digest-law-[a-z0-9-]+$/u);
     expect(cite.bibtex).toContain("author = {{American Legal Digest}}");
     expect(cite.bibtex).toContain("year = {2026}");
     expect(cite.ris).toContain("TY  - ELEC\n");

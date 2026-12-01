@@ -70,7 +70,7 @@ branch="chore/ids-sync-$stamp"
 runner_sha="$(git -C "$RUNNER" rev-parse --short origin/main)"
 git checkout -q -b "$branch"
 git add src/data/concept-ids.json
-for path in public/.well-known/agent-skills skills plugins/digest-law/skills; do
+for path in public/.well-known/agent-skills public/downloads skills plugins/digest-law/skills; do
   if [ -e "$path" ]; then
     git add "$path"
   fi

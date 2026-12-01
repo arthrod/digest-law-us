@@ -49,6 +49,12 @@ const groupCount = node.children.filter((c) => c.children.length > 0).length,
 
 <Layout {description} {title}>
   <Fragment slot="head">
+    <link
+      href={`/rss/${slugPath}.xml`}
+      rel="alternate"
+      title={`${node.label} — American Legal Digest`}
+      type="application/rss+xml"
+    />
     <script type="application/ld+json" set:html={conceptJsonLd(corpus, node)} />
   </Fragment>
   <SiteHeader />
@@ -87,6 +93,13 @@ const groupCount = node.children.filter((c) => c.children.length > 0).length,
         <span
           >{node.sourceCount} source{node.sourceCount === 1 ? "" : "s"} held</span
         >
+        <span class="ald-diamond" />
+        <a
+          class="decoration-cite-ext hover:text-ink underline underline-offset-2"
+          href={`/rss/${slugPath}.xml`}
+        >
+          RSS feed
+        </a>
         <span class="flex-1"></span>
         <TreeControls />
       </div>
