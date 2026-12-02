@@ -91464,6 +91464,26 @@
       "pathNotation": "CONTRACT_LAW.WARRANTIES.IMPLIED_WARRANTIES.IMPLIED_WARRANTY_OF_FITNESS_FOR_PARTICULAR_PURPOSE.UCC_2_315"
     },
     {
+      "id": "468d12b095f64b08b82bba02cd0fc272",
+      "keys": [
+        "contract-law/warranties/implied-warranties/warranty-of-title"
+      ],
+      "label": "Warranty of Title",
+      "minted": "2026-12-02",
+      "uuid": "468d12b0-95f6-4b08-b82b-ba02cd0fc272"
+    },
+    {
+      "id": "c42b4c36b2314e67a8cfaf7974ca29c1",
+      "keys": [
+        "contract-law/warranties/implied-warranties/warranty-of-title/exceptions-and-exclusions"
+      ],
+      "label": "EXCEPTIONS AND EXCLUSIONS",
+      "minted": "2026-12-02",
+      "uuid": "c42b4c36-b231-4e67-a8cf-af7974ca29c1",
+      "corpusIssueId": "d8f10c52-8d2a-50c3-a6c6-34f4ea810c35",
+      "pathNotation": "CONTRACT_LAW.WARRANTIES.IMPLIED_WARRANTIES.WARRANTY_OF_TITLE.EXCEPTIONS_AND_EXCLUSIONS"
+    },
+    {
       "id": "b1d2dde963714fd69ee33f682830ac1d",
       "keys": [
         "contract-law/warranties/warranties-by-agents"
@@ -138229,6 +138249,26 @@
       "pathNotation": "CORPORATE_LAW.CORPORATE_GOVERNANCE_LAW.LIABILITY_TO_CREDITORS.LIABILITY_OF_INFANTS_AND_MARRIED_WOMEN_AS_TRANSFEREES"
     },
     {
+      "id": "db30b23e71d24280bf5bd41f1fdc5b8a",
+      "keys": [
+        "corporate-law/corporate-governance-law/liability-to-creditors/statutory-liability"
+      ],
+      "label": "Statutory Liability",
+      "minted": "2026-12-02",
+      "uuid": "db30b23e-71d2-4280-bf5b-d41f1fdc5b8a"
+    },
+    {
+      "id": "65d701f05db644ad83a7c28dafe2af90",
+      "keys": [
+        "corporate-law/corporate-governance-law/liability-to-creditors/statutory-liability/timing-of-attachment"
+      ],
+      "label": "TIMING OF ATTACHMENT",
+      "minted": "2026-12-02",
+      "uuid": "65d701f0-5db6-44ad-83a7-c28dafe2af90",
+      "corpusIssueId": "ee8c9fa9-a45c-59ff-b8f3-bed08d2e4736",
+      "pathNotation": "CORPORATE_LAW.CORPORATE_GOVERNANCE_LAW.LIABILITY_TO_CREDITORS.STATUTORY_LIABILITY.TIMING_OF_ATTACHMENT"
+    },
+    {
       "id": "dbdad221474f43ef8005d435d15b5f5f",
       "keys": [
         "corporate-law/corporate-governance-law/liability-to-third-parties"
@@ -157594,6 +157634,17 @@
       "uuid": "957eb2fc-a697-4d01-b554-ab2f3a478192"
     },
     {
+      "id": "689f952bc5d247b4ac22e0602a4a8118",
+      "keys": [
+        "criminal-law/capital-punishment/constitutional-and-legal-challenges-to-the-death-penalty"
+      ],
+      "label": "CONSTITUTIONAL AND LEGAL CHALLENGES TO THE DEATH PENALTY",
+      "minted": "2026-12-02",
+      "uuid": "689f952b-c5d2-47b4-ac22-e0602a4a8118",
+      "corpusIssueId": "e89746b0-e9c9-5940-9827-f1dd18325c94",
+      "pathNotation": "CRIMINAL_LAW.CAPITAL_PUNISHMENT.CONSTITUTIONAL_AND_LEGAL_CHALLENGES_TO_THE_DEATH_PENALTY"
+    },
+    {
       "id": "af3cd53d52ce41408ecb1943f630a6c4",
       "keys": [
         "criminal-law/capital-punishment/constitutional-limitations"
@@ -157737,6 +157788,17 @@
       "label": "Case Law",
       "minted": "2026-10-02",
       "uuid": "0707627a-df4b-4137-9fa8-86f894731595"
+    },
+    {
+      "id": "283344c330124f48969f9209070f5a9c",
+      "keys": [
+        "criminal-law/case-law/historical-case-references"
+      ],
+      "label": "HISTORICAL CASE REFERENCES",
+      "minted": "2026-12-02",
+      "uuid": "283344c3-3012-4f48-969f-9209070f5a9c",
+      "corpusIssueId": "5317fe59-dc39-53e7-a266-3339bc325d7b",
+      "pathNotation": "CRIMINAL_LAW.CASE_LAW.HISTORICAL_CASE_REFERENCES"
     },
     {
       "id": "67198dfffd1543b7883db5cf8cf564b7",
@@ -169114,6 +169176,17 @@
       "pathNotation": "CRIMINAL_LAW.INDICTMENTS.JOINDER_OF_OFFENSES_OR_COUNTS.DUPLICITY_IN_CHARGING"
     },
     {
+      "id": "71588d5e39a44eb4b3142e251e921faf",
+      "keys": [
+        "criminal-law/indictments/joinder-of-offenses/burglary-and-larceny-in-same-count"
+      ],
+      "label": "BURGLARY AND LARCENY IN SAME COUNT",
+      "minted": "2026-12-02",
+      "uuid": "71588d5e-39a4-4eb4-b314-2e251e921faf",
+      "corpusIssueId": "c52fe967-565e-5a6d-a9c5-bf9e4aa1caa7",
+      "pathNotation": "CRIMINAL_LAW.INDICTMENTS.JOINDER_OF_OFFENSES.BURGLARY_AND_LARCENY_IN_SAME_COUNT"
+    },
+    {
       "id": "5489338a36fb435a8dbfcb98e99faa09",
       "keys": [
         "criminal-law/indictments/joinder-of-offenses/joint-and-single-offenses-in-the-same-count"
@@ -169134,6 +169207,17 @@
       "uuid": "a90b3ce8-0ea2-4e05-bec0-286b192fbc42",
       "corpusIssueId": "a9aef02a-584d-5b4e-816e-08f067f08eb7",
       "pathNotation": "CRIMINAL_LAW.INDICTMENTS.JURISDICTIONAL_RULES_FOR_INDICTMENTS_IN_FEDERAL_COURTS"
+    },
+    {
+      "id": "30a9c0a585fc4410b15150bfeea9a58b",
+      "keys": [
+        "criminal-law/indictments/jurisdictional-variations-by-state"
+      ],
+      "label": "JURISDICTIONAL VARIATIONS BY STATE",
+      "minted": "2026-12-02",
+      "uuid": "30a9c0a5-85fc-4410-b151-50bfeea9a58b",
+      "corpusIssueId": "05d2d16f-7d67-5971-96e2-9210d513e753",
+      "pathNotation": "CRIMINAL_LAW.INDICTMENTS.JURISDICTIONAL_VARIATIONS_BY_STATE"
     },
     {
       "id": "e9652eb3d83a4e6b9d04b79fb0dfdb9d",
@@ -182953,6 +183037,17 @@
       "pathNotation": "CRIMINAL_LAW.SEXUAL_OFFENSES.RAPE.STATUTORY_DEFINITIONS_AND_DEGREES"
     },
     {
+      "id": "85130ff47f044fcb9e09200e0e181c7f",
+      "keys": [
+        "criminal-law/sexual-offenses/seduction"
+      ],
+      "label": "SEDUCTION",
+      "minted": "2026-12-02",
+      "uuid": "85130ff4-7f04-4fcb-9e09-200e0e181c7f",
+      "corpusIssueId": "a82ddeba-0564-50ac-9b74-74200cb0036c",
+      "pathNotation": "CRIMINAL_LAW.SEXUAL_OFFENSES.SEDUCTION"
+    },
+    {
       "id": "23e781af5224433c882e72d544494f93",
       "uuid": "23e781af-5224-433c-882e-72d544494f93",
       "keys": [
@@ -188248,6 +188343,26 @@
       "label": "Lode Claims",
       "minted": "2026-10-02",
       "uuid": "db40fdd0-194d-46dc-9b34-84f44942accd"
+    },
+    {
+      "id": "2e5282a94d6e47658bc86788296e1d4b",
+      "keys": [
+        "environmental-and-natural-resource-law/mineral-resources-law/lode-claims-and-locations"
+      ],
+      "label": "Lode Claims and Locations",
+      "minted": "2026-12-02",
+      "uuid": "2e5282a9-4d6e-4765-8bc8-6788296e1d4b"
+    },
+    {
+      "id": "df1161530814474585fadf5d41ee6519",
+      "keys": [
+        "environmental-and-natural-resource-law/mineral-resources-law/lode-claims-and-locations/application-procedure-for-lodes-in-placers"
+      ],
+      "label": "APPLICATION PROCEDURE FOR LODES IN PLACERS",
+      "minted": "2026-12-02",
+      "uuid": "df116153-0814-4745-85fa-df5d41ee6519",
+      "corpusIssueId": "da35d2ff-1ade-5947-a73d-93ab2b157f44",
+      "pathNotation": "ENVIRONMENTAL_AND_NATURAL_RESOURCE_LAW.MINERAL_RESOURCES_LAW.LODE_CLAIMS_AND_LOCATIONS.APPLICATION_PROCEDURE_FOR_LODES_IN_PLACERS"
     },
     {
       "id": "5209c0f7a205492fa20e0da0218a1de7",
@@ -209425,6 +209540,26 @@
       "uuid": "0b9e3f41-b7b3-45d0-93ae-bddb8b96e1b7",
       "corpusIssueId": "de1ea8ab-c762-5bb2-8700-17037b5a9894",
       "pathNotation": "EVIDENCE_LAW.DOCUMENTARY_EVIDENCE.PUBLIC_DOCUMENTS.INSPECTION_OF_PUBLIC_DOCUMENTS"
+    },
+    {
+      "id": "174456543f2a4d2484a7cc206979bb35",
+      "keys": [
+        "evidence-law/documentary-evidence/public-documents/legislative-acts"
+      ],
+      "label": "Legislative Acts",
+      "minted": "2026-12-02",
+      "uuid": "17445654-3f2a-4d24-84a7-cc206979bb35"
+    },
+    {
+      "id": "0ecddcc44a5a4d83a45b48a2e2c21d08",
+      "keys": [
+        "evidence-law/documentary-evidence/public-documents/legislative-acts/state-public-laws"
+      ],
+      "label": "STATE PUBLIC LAWS",
+      "minted": "2026-12-02",
+      "uuid": "0ecddcc4-4a5a-4d83-a45b-48a2e2c21d08",
+      "corpusIssueId": "54eaf3a2-8ec2-5305-8a92-47284328a273",
+      "pathNotation": "EVIDENCE_LAW.DOCUMENTARY_EVIDENCE.PUBLIC_DOCUMENTS.LEGISLATIVE_ACTS.STATE_PUBLIC_LAWS"
     },
     {
       "id": "c6e1aa47dc264d909d0ab9df5ce14d01",
@@ -271847,6 +271982,35 @@
       "pathNotation": "INSURANCE_LAW.FIRE_INSURANCE.NATURE_AS_PERSONAL_CONTRACT"
     },
     {
+      "id": "c2fe89850e9f4c4591f8325e7486a8f7",
+      "keys": [
+        "insurance-law/fire-insurance/policy-conditions-and-clauses"
+      ],
+      "label": "Policy Conditions and Clauses",
+      "minted": "2026-12-02",
+      "uuid": "c2fe8985-0e9f-4c45-91f8-325e7486a8f7"
+    },
+    {
+      "id": "4a63a572dd264f179071bded74ceecc9",
+      "keys": [
+        "insurance-law/fire-insurance/policy-conditions-and-clauses/other-insurance-and-pro-rata-liability"
+      ],
+      "label": "Other Insurance and Pro Rata Liability",
+      "minted": "2026-12-02",
+      "uuid": "4a63a572-dd26-4f17-9071-bded74ceecc9"
+    },
+    {
+      "id": "f266330f8c214afb815d1a7a7f6c6572",
+      "keys": [
+        "insurance-law/fire-insurance/policy-conditions-and-clauses/other-insurance-and-pro-rata-liability/american-clause"
+      ],
+      "label": "AMERICAN CLAUSE",
+      "minted": "2026-12-02",
+      "uuid": "f266330f-8c21-4afb-815d-1a7a7f6c6572",
+      "corpusIssueId": "65cd748a-a319-5f56-8223-d2ca3b5c0620",
+      "pathNotation": "INSURANCE_LAW.FIRE_INSURANCE.POLICY_CONDITIONS_AND_CLAUSES.OTHER_INSURANCE_AND_PRO_RATA_LIABILITY.AMERICAN_CLAUSE"
+    },
+    {
       "id": "eeeb5db4c9924ea987c707e85880bb0c",
       "keys": [
         "insurance-law/fire-insurance/policy-formation-and-interpretation"
@@ -278941,6 +279105,17 @@
       "uuid": "70d740d0-37c9-455b-afa0-b6ee6bf7386b",
       "corpusIssueId": "fac0216b-1a66-515b-acf4-711758a9596f",
       "pathNotation": "INSURANCE_LAW.MARINE_INSURANCE.ATTACHMENT_AND_DURATION_OF_RISK.FIRE_RISK.INCENDIARISM"
+    },
+    {
+      "id": "8064de6ae76041e38d307be9b9e84473",
+      "keys": [
+        "insurance-law/marine-insurance/attachment-and-duration-of-risk/goods-insured-at-and-from"
+      ],
+      "label": "GOODS INSURED AT AND FROM",
+      "minted": "2026-12-02",
+      "uuid": "8064de6a-e760-41e3-8d30-7be9b9e84473",
+      "corpusIssueId": "73111d96-f3f1-553b-afd0-280420aa74e6",
+      "pathNotation": "INSURANCE_LAW.MARINE_INSURANCE.ATTACHMENT_AND_DURATION_OF_RISK.GOODS_INSURED_AT_AND_FROM"
     },
     {
       "id": "4e80d03e68cf47e694333d1f4578d20b",
@@ -333993,6 +334168,17 @@
       "pathNotation": "LAW_OF_OBLIGATIONS.AUTHORITY_OF_AGENT.CONSTRUCTION_OF_AUTHORITY.SCOPE_OF_AUTHORITY.CONFINEMENT_TO_PRINCIPAL_S_BUSINESS"
     },
     {
+      "id": "06766e4c8e784fec8e60fb68fadce911",
+      "keys": [
+        "law-of-obligations/authority-of-agent/contract-formation-by-agents"
+      ],
+      "label": "CONTRACT FORMATION BY AGENTS",
+      "minted": "2026-12-02",
+      "uuid": "06766e4c-8e78-4fec-8e60-fb68fadce911",
+      "corpusIssueId": "28701df2-fbc2-5cfe-ae4d-876173f8368e",
+      "pathNotation": "LAW_OF_OBLIGATIONS.AUTHORITY_OF_AGENT.CONTRACT_FORMATION_BY_AGENTS"
+    },
+    {
       "id": "b3c4f0566da54f70ba44b7010275fd1c",
       "keys": [
         "law-of-obligations/authority-of-agent/contract-liability-of-principal"
@@ -344333,6 +344519,17 @@
       "uuid": "959c15e7-b0df-4d86-b233-5895c319a831",
       "corpusIssueId": "2b90d844-94d6-552e-9533-c79a2b39d632",
       "pathNotation": "LAW_OF_OBLIGATIONS.RECOVERY_OF_OVERPAYMENTS"
+    },
+    {
+      "id": "f12e14d61870486ca9bcbbe5301c056d",
+      "keys": [
+        "law-of-obligations/recovery-of-unjust-or-illegal-charges"
+      ],
+      "label": "RECOVERY OF UNJUST OR ILLEGAL CHARGES",
+      "minted": "2026-12-02",
+      "uuid": "f12e14d6-1870-486c-a9bc-bbe5301c056d",
+      "corpusIssueId": "977a1918-5c6a-561b-8d52-a35fd028e6cb",
+      "pathNotation": "LAW_OF_OBLIGATIONS.RECOVERY_OF_UNJUST_OR_ILLEGAL_CHARGES"
     },
     {
       "id": "30629f30e698447b9d53cd1426e39f5f",
@@ -356344,6 +356541,17 @@
       "uuid": "14f6be6d-8641-466f-8783-9b177fa70d48",
       "corpusIssueId": "9272bc24-097b-5b81-9a4d-e6a18f0a8f91",
       "pathNotation": "LAW_OF_WRONGDOING.NEGLIGENCE_AND_MALPRACTICE_LAW.CAUSATION.LOSS_OF_CHANCE_DOCTRINE"
+    },
+    {
+      "id": "9542059d9830460bacce4a30abead376",
+      "keys": [
+        "law-of-wrongdoing/negligence-and-malpractice-law/causation/plaintiff-s-fault-and-contributory-negligence"
+      ],
+      "label": "PLAINTIFF'S FAULT AND CONTRIBUTORY NEGLIGENCE",
+      "minted": "2026-12-02",
+      "uuid": "9542059d-9830-460b-acce-4a30abead376",
+      "corpusIssueId": "aa30bb7d-6fb1-5f2d-ab81-7159edd1bdb5",
+      "pathNotation": "LAW_OF_WRONGDOING.NEGLIGENCE_AND_MALPRACTICE_LAW.CAUSATION.PLAINTIFF_S_FAULT_AND_CONTRIBUTORY_NEGLIGENCE"
     },
     {
       "id": "59c28c5ed43141c387551bd6d1fb978e",
@@ -399772,6 +399980,35 @@
       "pathNotation": "PERSONAL_AND_FAMILY_LAW.LEGAL_PROFESSIONALS_AND_REPRESENTATIVES.AUTHORITY_AND_POWERS_OF_ATTORNEYS_AND_COUNSEL"
     },
     {
+      "id": "22fc67022ca84765bc7d1afc391aacdc",
+      "keys": [
+        "personal-and-family-law/legal-relationships-and-status"
+      ],
+      "label": "Legal Relationships and Status",
+      "minted": "2026-12-02",
+      "uuid": "22fc6702-2ca8-4765-bc7d-1afc391aacdc"
+    },
+    {
+      "id": "b6f9d400c3004d329e4fd28aa7476ddd",
+      "keys": [
+        "personal-and-family-law/legal-relationships-and-status/privity"
+      ],
+      "label": "Privity",
+      "minted": "2026-12-02",
+      "uuid": "b6f9d400-c300-4d32-9e4f-d28aa7476ddd"
+    },
+    {
+      "id": "df92306fa69646369291e70b79ed7e36",
+      "keys": [
+        "personal-and-family-law/legal-relationships-and-status/privity/definition-and-scope-of-privity"
+      ],
+      "label": "DEFINITION AND SCOPE OF PRIVITY",
+      "minted": "2026-12-02",
+      "uuid": "df92306f-a696-4636-9291-e70b79ed7e36",
+      "corpusIssueId": "8789e720-967d-5d26-aa1e-758aeb838342",
+      "pathNotation": "PERSONAL_AND_FAMILY_LAW.LEGAL_RELATIONSHIPS_AND_STATUS.PRIVITY.DEFINITION_AND_SCOPE_OF_PRIVITY"
+    },
+    {
       "id": "486a5973a1cb4316bdd3045b774107bb",
       "keys": [
         "personal-and-family-law/legal-representation"
@@ -411576,6 +411813,17 @@
       "uuid": "f8a39913-757a-4ede-afde-a3ed0135c51e",
       "corpusIssueId": "2541673e-1144-577e-9502-7b090615e402",
       "pathNotation": "PERSONAL_AND_FAMILY_LAW.MARRIAGE_LAW.MUTUAL_DUTIES_AND_OBLIGATIONS.SPOUSAL_SUPPORT_AND_SERVICES.HUSBAND_S_DUTIES_AND_RESPONSIBILITIES"
+    },
+    {
+      "id": "02373b60c6b14ac3ad6cb445050ec230",
+      "keys": [
+        "personal-and-family-law/marriage-law/mutual-duties-and-obligations/wife-s-control-over-separate-property"
+      ],
+      "label": "WIFE'S CONTROL OVER SEPARATE PROPERTY",
+      "minted": "2026-12-02",
+      "uuid": "02373b60-c6b1-4ac3-ad6c-b445050ec230",
+      "corpusIssueId": "e870c388-857b-5f84-9b0e-1a19317f9131",
+      "pathNotation": "PERSONAL_AND_FAMILY_LAW.MARRIAGE_LAW.MUTUAL_DUTIES_AND_OBLIGATIONS.WIFE_S_CONTROL_OVER_SEPARATE_PROPERTY"
     },
     {
       "id": "c199ee2fb7e94cae864ceae97bab1f71",
@@ -460720,6 +460968,17 @@
       "pathNotation": "PROCEDURAL_LAW.PARTIES_TO_ACTIONS"
     },
     {
+      "id": "08166fa0e692485080ee5386be92d2dd",
+      "keys": [
+        "procedural-law/parties-to-actions/defendants"
+      ],
+      "label": "DEFENDANTS",
+      "minted": "2026-12-02",
+      "uuid": "08166fa0-e692-4850-80ee-5386be92d2dd",
+      "corpusIssueId": "b734b4ba-ce1c-5dcc-b05b-3bbd32815eac",
+      "pathNotation": "PROCEDURAL_LAW.PARTIES_TO_ACTIONS.DEFENDANTS"
+    },
+    {
       "id": "b25177b283e64a35853cf5c6ff428820",
       "keys": [
         "procedural-law/parties-to-actions/joinder"
@@ -482370,6 +482629,15 @@
       "pathNotation": "PUBLIC_AND_ADMINISTRATIVE_LAW.FOOD_SAFETY_REGULATION.REGULATORY_STRUCTURE_AND_JURISDICTION.FRAGMENTATION_OF_FOOD_REGULATORY_AUTHORITY"
     },
     {
+      "id": "594b1710bc9542ac9607bfcb697851f2",
+      "keys": [
+        "public-and-administrative-law/food-safety/adulteration"
+      ],
+      "label": "Adulteration",
+      "minted": "2026-12-02",
+      "uuid": "594b1710-bc95-42ac-9607-bfcb697851f2"
+    },
+    {
       "id": "b333fe3cad634d71b7b63fff97c7f9ad",
       "uuid": "b333fe3c-ad63-4d71-b7b6-3fff97c7f9ad",
       "keys": [
@@ -482388,6 +482656,17 @@
       "label": "Inherent Versus Added Substances",
       "corpusIssueId": "44503b51-bbf9-502c-9e87-943172492d69",
       "pathNotation": "PUBLIC_AND_ADMINISTRATIVE_LAW.FOOD_SAFETY.ADULTERATION_OF_FOOD.INHERENT_VERSUS_ADDED_SUBSTANCES"
+    },
+    {
+      "id": "4973cf02c41147c2b5412228b6602d54",
+      "keys": [
+        "public-and-administrative-law/food-safety/adulteration/added-substances"
+      ],
+      "label": "ADDED SUBSTANCES",
+      "minted": "2026-12-02",
+      "uuid": "4973cf02-c411-47c2-b541-2228b6602d54",
+      "corpusIssueId": "c61b4203-01e3-575e-a774-b0d579127be3",
+      "pathNotation": "PUBLIC_AND_ADMINISTRATIVE_LAW.FOOD_SAFETY.ADULTERATION.ADDED_SUBSTANCES"
     },
     {
       "id": "5cb5f39a98104cdfb87a0066b2394b98",
@@ -523042,6 +523321,26 @@
       "pathNotation": "REAL_ESTATE_LAW.LAND_USE_AND_ZONING_LAW.WATER_RIGHTS.FLOW_AND_USE_RIGHTS"
     },
     {
+      "id": "e520fcec83ce4a8896ed714f8e7843b9",
+      "keys": [
+        "real-estate-law/land-use-and-zoning-law/water-rights/irrigation-rights"
+      ],
+      "label": "Irrigation Rights",
+      "minted": "2026-12-02",
+      "uuid": "e520fcec-83ce-4a88-96ed-714f8e7843b9"
+    },
+    {
+      "id": "e73350f143624a35a6f2335f880368e6",
+      "keys": [
+        "real-estate-law/land-use-and-zoning-law/water-rights/irrigation-rights/special-benefits-from-irrigation"
+      ],
+      "label": "SPECIAL BENEFITS FROM IRRIGATION",
+      "minted": "2026-12-02",
+      "uuid": "e73350f1-4362-4a35-a6f2-335f880368e6",
+      "corpusIssueId": "35f357cd-f43a-5af4-b617-e1e38bb4d1bc",
+      "pathNotation": "REAL_ESTATE_LAW.LAND_USE_AND_ZONING_LAW.WATER_RIGHTS.IRRIGATION_RIGHTS.SPECIAL_BENEFITS_FROM_IRRIGATION"
+    },
+    {
       "id": "221887bc70b2493bae5daf838f4c1903",
       "keys": [
         "real-estate-law/land-use-and-zoning-law/water-rights/irrigation-systems-and-infrastructure"
@@ -537474,6 +537773,17 @@
       ],
       "minted": "2026-07-31",
       "label": "Mortgagee S Rights and Liabilities"
+    },
+    {
+      "id": "75b6db4e0eac4bb7a83121f6de8c8110",
+      "keys": [
+        "real-estate-law/mortgages/mortgagee-s-rights-and-liabilities/mortgagee-possession-after-forfeiture"
+      ],
+      "label": "MORTGAGEE POSSESSION AFTER FORFEITURE",
+      "minted": "2026-12-02",
+      "uuid": "75b6db4e-0eac-4bb7-a831-21f6de8c8110",
+      "corpusIssueId": "3f07ffc7-c947-5351-8421-b781bffa8894",
+      "pathNotation": "REAL_ESTATE_LAW.MORTGAGES.MORTGAGEE_S_RIGHTS_AND_LIABILITIES.MORTGAGEE_POSSESSION_AFTER_FORFEITURE"
     },
     {
       "id": "f21d64eed4f64086be978fb33dcc4db6",
@@ -562132,6 +562442,17 @@
       "uuid": "3425fee7-76ef-4142-8ad2-0c4d73f53f50",
       "corpusIssueId": "9d16592f-fb30-57bc-a956-0a22d1994c69",
       "pathNotation": "REMEDIES_LAW.EQUITABLE_DEFENSES.LACHES.COMMENCEMENT_OF_THE_LACHES_PERIOD"
+    },
+    {
+      "id": "9fef66a268c64eb582d0bfaa068f0ec5",
+      "keys": [
+        "remedies-law/equitable-defenses/laches/pendency-of-another-suit-as-excuse-for-delay"
+      ],
+      "label": "PENDENCY OF ANOTHER SUIT AS EXCUSE FOR DELAY",
+      "minted": "2026-12-02",
+      "uuid": "9fef66a2-68c6-4eb5-82d0-bfaa068f0ec5",
+      "corpusIssueId": "72817bea-e2a8-532f-b22a-ec1f4d771680",
+      "pathNotation": "REMEDIES_LAW.EQUITABLE_DEFENSES.LACHES.PENDENCY_OF_ANOTHER_SUIT_AS_EXCUSE_FOR_DELAY"
     },
     {
       "id": "b1ef9b29bca94a86ab06bd180fa94929",
