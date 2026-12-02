@@ -1,11 +1,18 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
+  "minimumReleaseAge": "7 days",
+  "internalChecksFilter": "strict",
   "packageRules": [
     {
       "description": "pnpm-workspace.yaml overrides are security floors for transitive deps; a major bump forces that major onto parents built for the old one (e.g. gray-matter needs js-yaml 3's safeLoad). Raise or remove those by hand.",
       "matchFileNames": ["pnpm-workspace.yaml"],
       "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
+      "description": "ignore is pinned to the exact version wrangler bundles; src/lib/shard-split.test.ts tests the shard rules against that engine. Move it only when wrangler's bundled copy moves.",
+      "matchPackageNames": ["ignore"],
       "enabled": false
     }
   ]
