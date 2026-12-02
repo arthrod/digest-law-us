@@ -14,6 +14,40 @@
       "description": "ignore is pinned to the exact version wrangler bundles; src/lib/shard-split.test.ts tests the shard rules against that engine. Move it only when wrangler's bundled copy moves.",
       "matchPackageNames": ["ignore"],
       "enabled": false
+    },
+    {
+      "description": "The pnpm image is tracked by the npm-backed custom manager above, which has release timestamps.",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["ghcr.io/pnpm/pnpm"],
+      "enabled": false
+    },
+    {
+      "description": "Keep the compose image and the Dockerfile pin on the same pnpm.",
+      "matchManagers": ["custom.regex"],
+      "matchPackageNames": ["pnpm"],
+      "groupName": "pnpm pins"
+    }
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "compose.yaml's pnpm image tag, looked up on npm: GHCR gives Renovate no release timestamps, so minimumReleaseAge would hold the docker update forever.",
+      "managerFilePatterns": ["/(^|/)compose\\.yaml$/"],
+      "matchStrings": [
+        "image: ghcr\\.io/pnpm/pnpm:(?<currentValue>\\d+\\.\\d+\\.\\d+)"
+      ],
+      "depNameTemplate": "pnpm",
+      "datasourceTemplate": "npm"
+    },
+    {
+      "customType": "regex",
+      "description": "The Dockerfile's corepack pnpm pin.",
+      "managerFilePatterns": ["/(^|/)Dockerfile$/"],
+      "matchStrings": [
+        "corepack prepare pnpm@(?<currentValue>\\d+\\.\\d+\\.\\d+)"
+      ],
+      "depNameTemplate": "pnpm",
+      "datasourceTemplate": "npm"
     }
   ]
 }
