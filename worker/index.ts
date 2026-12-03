@@ -15,6 +15,7 @@
 
 import { LIMITS, topicById } from "../src/lib/committee";
 import { shardKeyFor } from "../src/lib/shard-split";
+import { isSourcePage, SOURCE_ROBOTS } from "../src/lib/source-page";
 import { negotiateMarkdown, prefersMarkdown, varyOnAccept } from "./markdown";
 import type { MarkdownAi, MarkdownCache } from "./markdown";
 import { handleMcp, loadCatalog, withAgentLinks } from "./mcp";
@@ -90,6 +91,21 @@ const ALLOWED_ORIGINS = new Set([
   /** Envelope sender. Must be on a domain onboarded to Email Sending. */
   FROM = { email: "forms@digest.law", name: "digest.law contact form" },
   MAX_BODY_BYTES = 32_000;
+
+/** Mark a retained-source page noindex; pass every other response through. */
+function withSourceRobots(pathname: string, response: Response): Response {
+  if (!isSourcePage(pathname)) {
+    return response;
+  }
+  // oxlint-disable-next-line eslint/one-var -- copies headers only for source pages
+  const headers = new Headers(response.headers);
+  headers.set("X-Robots-Tag", SOURCE_ROBOTS);
+  return new Response(response.body, {
+    headers,
+    status: response.status,
+    statusText: response.statusText,
+  });
+}
 
 function clean(value: unknown, max: number): string {
   if (typeof value !== "string") {
@@ -682,19 +698,23 @@ function withSecurityHeaders(response: Response): Response {
 
 export default {
   async fetch(request: Request, env: Env, ctx?: WaitUntil): Promise<Response> {
-    const render = async (page: Request) =>
-      withSecurityHeaders(withAgentLinks(await dispatch(page, env, ctx)));
+    const { pathname } = new URL(request.url),
+      render = async (page: Request) =>
+        withSecurityHeaders(withAgentLinks(await dispatch(page, env, ctx)));
     if (
       (request.method === "GET" || request.method === "HEAD") &&
       prefersMarkdown(request.headers.get("accept"))
     ) {
-      return withSecurityHeaders(
-        await negotiateMarkdown(request, env, render, {
-          cache: defaultCache(),
-          waitUntil: ctx ? (promise) => ctx.waitUntil(promise) : undefined,
-        })
+      return withSourceRobots(
+        pathname,
+        withSecurityHeaders(
+          await negotiateMarkdown(request, env, render, {
+            cache: defaultCache(),
+            waitUntil: ctx ? (promise) => ctx.waitUntil(promise) : undefined,
+          })
+        )
       );
     }
-    return varyOnAccept(await render(request));
+    return withSourceRobots(pathname, varyOnAccept(await render(request)));
   },
 };
