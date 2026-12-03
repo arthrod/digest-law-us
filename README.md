@@ -119,7 +119,7 @@ pnpm run deploy                                                    # ids:check +
 
 Digest text and taxonomy metadata: [Creative Commons Attribution 4.0 International (`CC BY 4.0`)](https://creativecommons.org/licenses/by/4.0/). Retained sources: public domain or as-licensed by their issuing authority (17 U.S.C. § 105; _Georgia v. Public.Resource.Org_, 590 U.S. 255 (2020)). Site code: [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) (`LICENSE-CODE`; AstroPaper base MIT notice in `LICENSE-THEME`). Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff).
 
-Digests are machine-generated and review-gated. They map doctrine and authorities — they are **not legal advice**.
+Digests are machine-generated and machine-reviewed, not reviewed by a lawyer. They map doctrine and authorities — they are **not legal advice**.
 
 > American Legal Digest — United States. https://w3id.org/digest-law/us/ (CC BY 4.0).
 

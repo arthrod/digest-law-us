@@ -81,6 +81,20 @@ const ALLOWED_ORIGINS = new Set([
   /** A concept id: 32 lowercase hex (see the /id/ resolver, handleConceptId). */
   CONCEPT_ID = /^[0-9a-f]{32}$/u,
   /**
+   * Conditional request headers the asset bindings would answer with a 304
+   * before the page policy ever sees the body. They are stripped from the
+   * upstream fetch — a cached copy of a withheld source must not be
+   * revalidated back into service — and honored again against the final
+   * response in `revalidated`.
+   */
+  CONDITIONAL_HEADERS = new Set([
+    "if-match",
+    "if-modified-since",
+    "if-none-match",
+    "if-range",
+    "if-unmodified-since",
+  ]),
+  /**
    * Collapse control characters to spaces. The send binding takes structured
    * fields rather than raw MIME, so this is belt-and-braces against header
    * injection via `subject` / `replyTo`, and it keeps stray terminal escapes
@@ -90,7 +104,9 @@ const ALLOWED_ORIGINS = new Set([
   CONTROL_CHARS = /[\u0000-\u001F\u007F]/gu,
   /** Envelope sender. Must be on a domain onboarded to Email Sending. */
   FROM = { email: "forms@digest.law", name: "digest.law contact form" },
-  MAX_BODY_BYTES = 32_000;
+  MAX_BODY_BYTES = 32_000,
+  /** An ETag's opaque tag — weak validators compare equal to strong ones. */
+  opaqueTag = (tag: string) => tag.trim().replace(/^W\//u, "");
 
 function clean(value: unknown, max: number): string {
   if (typeof value !== "string") {
@@ -608,21 +624,6 @@ function serveOversize(
   return new Response(readable, { headers });
 }
 
-/**
- * Conditional request headers the asset bindings would answer with a 304
- * before the page policy ever sees the body. They are stripped from the
- * upstream fetch — a cached copy of a withheld source must not be
- * revalidated back into service — and honored again against the final
- * response in `revalidated`.
- */
-const CONDITIONAL_HEADERS = new Set([
-  "if-match",
-  "if-modified-since",
-  "if-none-match",
-  "if-range",
-  "if-unmodified-since",
-]);
-
 function unconditional(request: Request): Request {
   // Non-GET/HEAD requests are not revalidation paths; forward them as-is.
   if (!(request.method === "GET" || request.method === "HEAD")) {
@@ -635,9 +636,6 @@ function unconditional(request: Request): Request {
   );
   return new Request(request.url, { headers, method: request.method });
 }
-
-/** An ETag's opaque tag — weak validators compare equal to strong ones. */
-const opaqueTag = (tag: string) => tag.trim().replace(/^W\//u, "");
 
 /**
  * Answer the client's own If-None-Match against the post-policy response.
@@ -660,6 +658,7 @@ function revalidated(request: Request, response: Response): Response {
   ) {
     return response;
   }
+  // oxlint-disable-next-line eslint/one-var -- copies headers only for an actual 304
   const headers = new Headers(response.headers);
   headers.delete("content-length");
   return new Response(null, { headers, status: 304 });

@@ -5,7 +5,7 @@ Thank you for contributing to **digest.law**, the public site, SKOS exporter, an
 ## Ways to Contribute
 
 - **Substantive legal corrections or missing authorities**: Use the [contact form](https://digest.law/contact/?topic=correction) or open a [Bug Report](https://github.com/arthrod/digest-law-us/issues/new/choose) citing the topic IRI (`https://w3id.org/digest-law/concept/{id}`) and primary authority.
-- **Join the review committee**: Apply via [digest.law/contact/?topic=reviewer](https://digest.law/contact/?topic=reviewer).
+- **Apply to review**: Apply via [digest.law/contact/?topic=reviewer](https://digest.law/contact/?topic=reviewer).
 - **Site, search, accessibility, SKOS, or MCP improvements**: Open an issue or pull request in this repository.
 
 ## Local Development & Verification

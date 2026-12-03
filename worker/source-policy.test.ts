@@ -23,7 +23,13 @@ const SRC =
       status,
     }),
   page = (origin: string) =>
-    `<html><body><h1>T</h1><a href="${origin}" class="x" rel="nofollow">Origin: ${origin.slice(8, 30)}…</a><p>full text</p></body></html>`;
+    `<html><body><h1>T</h1><a href="${origin}" class="x" rel="nofollow">Origin: ${origin.slice(8, 30)}…</a><p>full text</p></body></html>`,
+  shardEnv = (body: string) =>
+    ({
+      ASSETS: { fetch: () => Promise.resolve(html("<p>root</p>")) },
+      SHARD_JURIS: { fetch: () => Promise.resolve(html(body)) },
+      SHARD_MAP: { "jurisprudence-and-legal-method": "SHARD_JURIS" },
+    }) as unknown as Parameters<typeof worker.fetch>[1];
 
 describe("origin detection", () => {
   test("reads the Origin link a source page renders", () => {
@@ -79,6 +85,7 @@ describe("applySourcePolicy", () => {
     );
     expect(res.status).toBe(451);
     expect(res.headers.get("x-robots-tag")).toBe("noindex, noarchive");
+    // oxlint-disable-next-line eslint/one-var -- declared after the assertions above; hoisting would change what they test
     const body = await res.text();
     expect(body).toContain(
       'href="https://harvardlawreview.org/print/vol-135/textualisms-mistake/"'
@@ -89,6 +96,7 @@ describe("applySourcePolicy", () => {
   test("digest pages and non-HTML responses are untouched", async () => {
     const topic = html("<p>digest</p>");
     expect(await applySourcePolicy(TOPIC, topic)).toBe(topic);
+    // oxlint-disable-next-line eslint/one-var -- declared after the assertions above; hoisting would change what they test
     const json = new Response("{}", {
       headers: { "content-type": "application/json" },
     });
@@ -139,6 +147,7 @@ describe("entity-encoded Origin hrefs", () => {
   test("the 451 page links the decoded origin, escaped once", async () => {
     const res = await applySourcePolicy(SRC, html(page(ENCODED)));
     expect(res.status).toBe(451);
+    // oxlint-disable-next-line eslint/one-var -- declared after the assertions above; hoisting would change what they test
     const body = await res.text();
     expect(body).toContain(`href="${ENCODED}"`);
     expect(body).not.toContain("abstract_id=1&amp;amp;download=yes");
@@ -146,13 +155,6 @@ describe("entity-encoded Origin hrefs", () => {
 });
 
 describe("wired into the Worker", () => {
-  const shardEnv = (body: string) =>
-    ({
-      ASSETS: { fetch: () => Promise.resolve(html("<p>root</p>")) },
-      SHARD_JURIS: { fetch: () => Promise.resolve(html(body)) },
-      SHARD_MAP: { "jurisprudence-and-legal-method": "SHARD_JURIS" },
-    }) as unknown as Parameters<typeof worker.fetch>[1];
-
   test("a source page served by a shard is noindex", async () => {
     const res = await worker.fetch(
       new Request(`https://digest.law${SRC.replace("textualism", "cfr")}`),
@@ -205,6 +207,7 @@ describe("conditional requests", () => {
         },
         SHARD_MAP: { "jurisprudence-and-legal-method": "SHARD_JURIS" },
       }) as unknown as Parameters<typeof worker.fetch>[1],
+    // oxlint-disable-next-line eslint/sort-vars -- later declarations await earlier ones; sorting would hit the TDZ
     revalidate = (path: string) =>
       new Request(`https://digest.law${path}`, {
         headers: { "if-none-match": ETAG },
@@ -255,6 +258,7 @@ describe("review claim on rendered pages", () => {
           '<span class="text-ink-muted">Machine-researched · review-gated</span>'
         )
       ),
+      // oxlint-disable-next-line eslint/sort-vars -- later declarations await earlier ones; sorting would hit the TDZ
       body = await res.text();
     expect(body).not.toContain("review-gated");
     expect(body).toContain(
@@ -266,6 +270,7 @@ describe("review claim on rendered pages", () => {
     const r = new Response("<span>Machine-researched · review-gated</span>", {
         headers: { "content-type": "text/html", etag: '"abc"' },
       }),
+      // oxlint-disable-next-line eslint/sort-vars -- later declarations await earlier ones; sorting would hit the TDZ
       out = await applyPagePolicy(TOPIC, r);
     expect(out.headers.get("etag")).toBeNull();
   });
@@ -287,12 +292,14 @@ describe("review claim on rendered pages", () => {
 
   test("the rewrite touches the strip only, never the retained text", async () => {
     const stray = `${page("https://www.govinfo.gov/x")}<p>the source text itself says review-gated</p>`,
+      // oxlint-disable-next-line eslint/sort-vars -- later declarations await earlier ones; sorting would hit the TDZ
       res = await applyPagePolicy(
         `${SRC.replace("textualism", "cfr")}`,
         html(
           `${stray.replace("</body></html>", "")}<span class="text-ink-muted">Machine-researched · review-gated</span></body></html>`
         )
       ),
+      // oxlint-disable-next-line eslint/sort-vars -- later declarations await earlier ones; sorting would hit the TDZ
       body = await res.text();
     expect(body).toContain("the source text itself says review-gated");
     expect(body).not.toContain("Machine-researched · review-gated");
@@ -300,8 +307,10 @@ describe("review claim on rendered pages", () => {
 
   test("pages without the claim and non-HTML pass through untouched", async () => {
     const plain = html("<p>nothing to change</p>"),
+      // oxlint-disable-next-line eslint/sort-vars -- later declarations await earlier ones; sorting would hit the TDZ
       out = await applyPagePolicy(TOPIC, plain);
     expect(await out.text()).toBe("<p>nothing to change</p>");
+    // oxlint-disable-next-line eslint/one-var -- declared after the assertions above; hoisting would change what they test
     const json = new Response('{"x":"review-gated"}', {
       headers: { "content-type": "application/json" },
     });

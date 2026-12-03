@@ -139,6 +139,7 @@ async function rewriteReviewClaim(res: Response): Promise<Response> {
       statusText: res.statusText,
     });
   }
+  // oxlint-disable-next-line eslint/one-var -- declared after the early return for unrewritten pages
   const headers = new Headers(res.headers);
   headers.delete("content-length");
   // The body differs from the asset the ETag describes.
