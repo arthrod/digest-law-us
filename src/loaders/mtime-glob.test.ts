@@ -184,7 +184,7 @@ describe("mtime-glob loader", () => {
     }).load(ctx);
     expect(store.map.size).toBe(1);
     expect(
-      await fs.exists(path.join(tmp, "cache", "mtime-index-digests.json"))
+      await fs.exists(posix.join(tmp, "cache", "mtime-index-digests.json"))
     ).toBe(true);
   });
 
