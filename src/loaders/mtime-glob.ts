@@ -30,9 +30,10 @@
  * gate / `smoke` remain content-level backstops. Set `CORPUS_SYNC_FORCE=1`
  * to re-ingest everything.
  */
-import { existsSync, promises as fs, mkdirSync } from "node:fs";
-import { posix } from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { promises as fs } from "node:fs";
+import type { Stats } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 import type { Loader } from "astro/loaders";
 import pLimit from "p-limit";
@@ -45,19 +46,17 @@ import { glob as tinyglobby } from "tinyglobby";
  * work through this structural superset.
  */
 interface MtimeLoaderCtx {
-  config: { cacheDir?: string; root: URL; prerenderConflictBehavior?: string };
+  config: { cacheDir?: string | URL; root: URL };
   collection: string;
   logger: {
     info: (m: string) => void;
     warn: (m: string) => void;
     error: (m: string) => void;
   };
-  watcher?:
-    | {
-        add: (p: string) => void;
-        on: (e: string, f: (p: string) => void) => void;
-      }
-    | undefined;
+  watcher?: {
+    add: (p: string) => void;
+    on: (e: string, f: (p: string) => void) => void;
+  };
   parseData: (a: {
     id: string;
     data: Record<string, unknown>;
@@ -99,33 +98,61 @@ export interface MtimeGlobOptions {
   deferRender?: boolean;
 }
 
-type Marker = Record<string, [mtimeMs: number, size: number]>;
+/**
+ * (mtimeMs, size) each entry was last ingested under, keyed by path relative
+ * to the base dir. `undefined` marks a dropped marker; JSON.stringify skips
+ * those, which is how stale entries leave the file without `delete`.
+ */
+type Marker = Record<string, [number, number] | undefined>;
 
 /**
  * Resolves a glob entry path, relative to `base`, to a file URL.
- * (Same escaping as astro's glob loader: `./` prefix keeps a leading `name:`
- * from parsing as a scheme; `#`/`?` are percent-encoded.)
+ * (Same escaping as astro's glob loader; a leading "name:" in entry cannot
+ * parse as a URL scheme because we concatenate onto the absolute base.)
  */
 function resolveEntryUrl(entry: string, base: URL): URL {
   return new URL(
-    `./${encodeURI(entry).replaceAll(/[#?]/g, encodeURIComponent)}`,
-    base
+    `${base.href}${encodeURI(entry).replaceAll(/[#?]/gu, encodeURIComponent)}`
   );
 }
 
 function sidecarPath(ctx: MtimeLoaderCtx, collection: string): string {
+  // The resolved config hands us cacheDir as a URL object (not the string
+  // astro.config.ts was written with) — handle both.
   const raw = ctx.config.cacheDir ?? "./.astro-cache",
-    dir = raw.startsWith("file://")
-      ? fileURLToPath(new URL(raw))
-      : fileURLToPath(new URL(raw, ctx.config.root));
-  return posix.join(dir, `mtime-index-${collection}.json`);
+    // oxlint-disable-next-line eslint/sort-vars -- dir derives from raw (TDZ)
+    dir =
+      raw instanceof URL
+        ? fileURLToPath(raw)
+        : raw.startsWith("file://")
+          ? fileURLToPath(new URL(raw))
+          : fileURLToPath(new URL(raw, ctx.config.root));
+  return path.posix.join(dir, `mtime-index-${collection}.json`);
 }
 
-async function readMarkers(path: string): Promise<Marker> {
+async function readMarkers(file: string): Promise<Marker> {
   try {
-    return JSON.parse(await fs.readFile(path, "utf8")) as Marker;
+    return JSON.parse(await fs.readFile(file, "utf8")) as Marker;
   } catch {
     return {};
+  }
+}
+
+async function pathExists(target: string): Promise<boolean> {
+  try {
+    await fs.stat(target);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** `fs.stat` that swallows ENOENT and friends; guards handle the undefined. */
+async function statQuiet(target: string): Promise<Stats | undefined> {
+  try {
+    return await fs.stat(target);
+  } catch {
+    return undefined;
   }
 }
 
@@ -134,40 +161,42 @@ async function readMarkers(path: string): Promise<Marker> {
  * See the module doc for the design.
  */
 export function mtimeGlob(options: MtimeGlobOptions): Loader {
-  const userGenerateId = options.generateId ?? ((opts) => opts.entry),
+  const userGenerateId =
+      options.generateId ?? ((opts: { entry: string }) => opts.entry),
+    // oxlint-disable-next-line eslint/sort-vars -- generateId wraps userGenerateId (TDZ)
     generateId = (opts: {
-      entry: string;
       base: string;
       data: Record<string, unknown>;
+      entry: string;
     }) => String(userGenerateId(opts)),
+    // oxlint-disable-next-line eslint/sort-vars -- closure state, no dependency order exists
     fileToIdMap = new Map<string, string>();
 
   return {
+    name: "mtime-glob-loader",
     load: async (rawCtx: Parameters<Loader["load"]>[0]) => {
       const ctx = rawCtx as unknown as MtimeLoaderCtx,
-        {
-          config,
-          collection,
-          logger,
-          watcher,
-          parseData,
-          store,
-          generateDigest,
-          entryTypes,
-        } = ctx,
+        { config, collection, logger, watcher, parseData, store, generateDigest, entryTypes } = ctx,
         renderFunctionByContentType = new WeakMap(),
         untouchedEntries = new Set(store.keys()),
+        // oxlint-disable-next-line eslint/sort-vars -- env read; declaration order
         force = process.env.CORPUS_SYNC_FORCE === "1",
+        // oxlint-disable-next-line eslint/sort-vars -- baseDir is the URL everything below resolves against
         baseDir = new URL(options.base, config.root);
       if (!baseDir.pathname.endsWith("/")) {
         baseDir.pathname = `${baseDir.pathname}/`;
       }
-      const basePath = fileURLToPath(baseDir);
-      if (!existsSync(baseDir)) {
+      // oxlint-disable-next-line eslint/one-var -- must follow the baseDir trailing-slash fix above
+      const basePath = fileURLToPath(baseDir),
+        // oxlint-disable-next-line eslint/sort-vars -- baseExists stats basePath (TDZ)
+        baseExists = await pathExists(basePath);
+      if (!baseExists) {
         logger.warn(`The base directory "${basePath}" does not exist.`);
       }
 
+      // oxlint-disable-next-line eslint/one-var -- must follow the missing-base warning above
       const markersPath = sidecarPath(ctx, collection),
+        // oxlint-disable-next-line eslint/sort-vars -- markers is read via markersPath (TDZ)
         markers = await readMarkers(markersPath);
       let ingested = 0,
         skipped = 0;
@@ -183,27 +212,26 @@ export function mtimeGlob(options: MtimeGlobOptions): Loader {
           return;
         }
         const fileUrl = resolveEntryUrl(entry, baseDir),
+          // oxlint-disable-next-line eslint/sort-vars -- contents is read from fileUrl (TDZ)
           contents = await fs
             .readFile(fileUrl, "utf8")
             .catch((error: Error) => {
               logger.error(`Error reading ${entry}: ${error.message}`);
-              return;
             });
         if (contents === undefined) {
           logger.warn(`No contents found for ${entry}`);
           return;
         }
-        const { body, data } = await entryType.getEntryInfo({
-            contents,
-            fileUrl,
-          }),
+        // oxlint-disable-next-line eslint/one-var, eslint/sort-vars -- must follow the no-contents guard above; id derives from data (TDZ)
+        const { body, data } = await entryType.getEntryInfo({ contents, fileUrl }),
           id = generateId({ base: baseDir.href, data, entry });
         if (oldId && oldId !== id) {
           store.delete(oldId);
         }
         untouchedEntries.delete(id);
-        const existingEntry = store.get(id),
-          digest = generateDigest(contents),
+        // oxlint-disable-next-line eslint/one-var -- must follow the old-id rename bookkeeping above
+        const digest = generateDigest(contents),
+          existingEntry = store.get(id),
           filePath = fileURLToPath(fileUrl);
         if (
           existingEntry &&
@@ -222,11 +250,9 @@ export function mtimeGlob(options: MtimeGlobOptions): Loader {
           fileToIdMap.set(filePath, id);
           return;
         }
-        const relativePath = posix.relative(
-            fileURLToPath(config.root),
-            filePath
-          ),
-          parsedData = await parseData({ data, filePath, id });
+        // oxlint-disable-next-line eslint/one-var -- must follow the digest-match early return above
+        const parsedData = await parseData({ data, filePath, id }),
+          relativePath = path.posix.relative(fileURLToPath(config.root), filePath);
         let rendered: unknown;
         if (entryType.getRenderFunction && !options.deferRender) {
           let render = renderFunctionByContentType.get(entryType);
@@ -269,14 +295,15 @@ export function mtimeGlob(options: MtimeGlobOptions): Loader {
         } as Parameters<typeof store.set>[0]);
         fileToIdMap.set(filePath, id);
         markers[entry] = [stats.mtimeMs, stats.size];
-        ingested++;
+        ingested += 1;
       }
 
+      // oxlint-disable-next-line eslint/one-var -- must follow the base-exists warning above
       const files = (await tinyglobby(options.pattern, {
         cwd: basePath,
         expandDirectories: false,
       })) as string[];
-      if (existsSync(baseDir) && files.length === 0) {
+      if (baseExists && files.length === 0) {
         logger.warn(
           `No files found matching "${options.pattern}" in directory "${basePath}"`
         );
@@ -291,19 +318,22 @@ export function mtimeGlob(options: MtimeGlobOptions): Loader {
         return entryTypes.get(`.${ext}`) as EntryType | undefined;
       }
 
+      // oxlint-disable-next-line eslint/one-var -- must follow the empty-glob warning above
       const limit = pLimit(16);
       await Promise.all(
         files.map((entry) =>
           limit(async () => {
             const entryType = configForFile(entry),
               filePath = fileURLToPath(resolveEntryUrl(entry, baseDir)),
-              stats = await fs.stat(filePath).catch(() => {});
+              stats = await statQuiet(filePath);
             if (!stats) {
               logger.warn(`Stat failed for ${entry}`);
               return;
             }
+            // oxlint-disable-next-line eslint/one-var, eslint/sort-vars -- must follow the stat-failure guard above; existing is looked up by probeId (TDZ)
             const marker = markers[entry],
               probeId = generateId({ base: baseDir.href, data: {}, entry }),
+              // oxlint-disable-next-line eslint/sort-vars -- existing is looked up by probeId (TDZ)
               existing = force ? undefined : store.get(probeId);
             if (
               !force &&
@@ -326,7 +356,7 @@ export function mtimeGlob(options: MtimeGlobOptions): Loader {
               }
               fileToIdMap.set(filePath, probeId);
               markers[entry] = [stats.mtimeMs, stats.size];
-              skipped++;
+              skipped += 1;
               return;
             }
             await ingest(entry, entryType, stats);
@@ -334,15 +364,19 @@ export function mtimeGlob(options: MtimeGlobOptions): Loader {
         )
       );
 
-      untouchedEntries.forEach((id) => store.delete(id));
-      // Prune markers for files that no longer match (or vanished).
+      for (const id of untouchedEntries) {
+        store.delete(id);
+      }
+      // Prune markers for files that no longer match: undefined values vanish
+      // in JSON.stringify, which avoids dynamic `delete` on the shared object.
+      // oxlint-disable-next-line eslint/one-var -- must follow the untouched cleanup above
       const matched = new Set(files);
       for (const key of Object.keys(markers)) {
         if (!matched.has(key)) {
-          delete markers[key];
+          markers[key] = undefined;
         }
       }
-      mkdirSync(posix.dirname(markersPath), { recursive: true });
+      await fs.mkdir(path.posix.dirname(markersPath), { recursive: true });
       await fs.writeFile(markersPath, JSON.stringify(markers), "utf8");
       logger.info(
         `mtime-glob [${collection}]: ${files.length} matched, ${skipped} skipped via mtime fast path, ${ingested} ingested`
@@ -352,35 +386,34 @@ export function mtimeGlob(options: MtimeGlobOptions): Loader {
         return;
       }
       watcher.add(basePath);
+      // oxlint-disable-next-line eslint/one-var -- must follow the watcher guard above
       const onChange = async (changedPath: string) => {
-        const entry = posix.relative(basePath, changedPath),
+        const entry = path.posix.relative(basePath, changedPath),
           entryType = configForFile(changedPath),
-          stats = await fs.stat(changedPath).catch(() => {});
+          stats = await statQuiet(changedPath);
         if (!stats) {
           return;
         }
-        delete markers[entry];
+        markers[entry] = undefined;
+        // oxlint-disable-next-line eslint/one-var -- must follow the stats guard above
         const oldId = fileToIdMap.get(changedPath);
         try {
           await ingest(entry, entryType, stats, oldId);
           logger.info(`Reloaded data from ${entry}`);
         } catch (error) {
-          logger.error(
-            `Failed to reload ${entry}: ${(error as Error).message}`
-          );
+          logger.error(`Failed to reload ${entry}: ${(error as Error).message}`);
         }
       };
       watcher.on("change", onChange);
       watcher.on("add", onChange);
-      watcher.on("unlink", async (deletedPath: string) => {
+      watcher.on("unlink", (deletedPath: string) => {
         const id = fileToIdMap.get(deletedPath);
         if (id) {
           store.delete(id);
           fileToIdMap.delete(deletedPath);
         }
-        delete markers[posix.relative(basePath, deletedPath)];
+        markers[path.posix.relative(basePath, deletedPath)] = undefined;
       });
     },
-    name: "mtime-glob-loader",
   };
 }

@@ -173,6 +173,21 @@ describe("mtime-glob loader", () => {
     expect(store.get("A/A")?.digest).not.toBe("SENTINEL");
   });
 
+  test("cacheDir as a resolved-URL object is handled", async () => {
+    await write("A/A.md", "---\ntitle: a\n---\nbody a");
+    const root = pathToFileURL(`${tmp}/`),
+      { ctx, store } = makeCtx(root, pathToFileURL(`${tmp}/cache/`));
+    await mtimeGlob({
+      base: "corpus",
+      generateId: rawId,
+      pattern: "**/*.md",
+    }).load(ctx);
+    expect(store.map.size).toBe(1);
+    expect(
+      await fs.exists(path.join(tmp, "cache", "mtime-index-digests.json"))
+    ).toBe(true);
+  });
+
   test("data-dependent generateId falls back to the full path", async () => {
     await write("A/A.md", "---\nslug: a-slug\n---\nbody a", 1_000_000_000);
     const root = pathToFileURL(`${tmp}/`),
