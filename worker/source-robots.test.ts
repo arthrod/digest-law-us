@@ -7,6 +7,7 @@ import { describe, expect, test } from "bun:test";
 
 import { isSourcePage, SOURCE_ROBOTS } from "../src/lib/source-page";
 import worker from "./index";
+import type { MarkdownAi } from "./markdown";
 
 type WorkerEnv = Parameters<typeof worker.fetch>[1];
 
@@ -80,11 +81,30 @@ describe("X-Robots-Tag", () => {
     expect(response.headers.get("x-robots-tag")).toBe(SOURCE_ROBOTS);
   });
 
-  test("the markdown rendition of a source page is noindex too", async () => {
+  test("the converted Markdown rendition of a source page is noindex too", async () => {
+    const ai: MarkdownAi = {
+        toMarkdown: () =>
+          Promise.resolve({
+            data: "# Retained source\n",
+            format: "markdown",
+            name: "index.html",
+          }),
+      },
+      response = await worker.fetch(get(SOURCE, { accept: "text/markdown" }), {
+        ...envAnswering(),
+        AI: ai,
+      } as unknown as WorkerEnv);
+    expect(response.headers.get("content-type")).toContain("text/markdown");
+    expect(await response.text()).toBe("# Retained source\n");
+    expect(response.headers.get("x-robots-tag")).toBe(SOURCE_ROBOTS);
+  });
+
+  test("the HTML fallback for a Markdown request is noindex too", async () => {
     const response = await worker.fetch(
       get(SOURCE, { accept: "text/markdown" }),
       envAnswering()
     );
+    expect(response.headers.get("content-type")).toContain("text/html");
     expect(response.headers.get("x-robots-tag")).toBe(SOURCE_ROBOTS);
   });
 });
