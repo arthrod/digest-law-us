@@ -17,7 +17,7 @@
     "check": "ultracite check",
     "typecheck": "tsc --noEmit",
     "deploy": "pnpm run ids:check && bun scripts/deploy-shards.ts",
-    "deploy:full": "pnpm run corpus:clean && pnpm run ids:mint && pnpm run ids:check && pnpm run build && pnpm run check:head && pnpm run skos:check && bun scripts/deploy-shards.ts && pnpm run smoke",
+    "deploy:full": "bash scripts/runner-sync.sh && pnpm run corpus:clean && pnpm run ids:mint && pnpm run ids:check && pnpm run build && pnpm run check:head && pnpm run skos:check && bun scripts/deploy-shards.ts && pnpm run smoke",
     "corpus:clean": "bash scripts/corpus-clean.sh",
     "corpus:clean:dry": "CORPUS_CLEAN_DRY=1 bash scripts/corpus-clean.sh",
     "deploy:plan": "bun scripts/deploy-shards.ts --plan",
