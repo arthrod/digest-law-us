@@ -45,7 +45,7 @@ function fakeStore() {
   };
 }
 
-function makeCtx(root: URL, cacheDir: string) {
+function makeCtx(root: URL, cacheDir: string | URL) {
   const store = fakeStore();
   return {
     ctx: {
