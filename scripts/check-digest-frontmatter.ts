@@ -44,6 +44,21 @@ const corpusRoot = path.resolve(CORPUS_DIR),
     ],
   }),
   /**
+   * Index/audit collections (caselaw, statutory, audits in
+   * src/content.config.ts): the same fatal-abort class as digests, checked
+   * parse-only — their schemas are passthrough, so a YAML syntax error is
+   * the only failure that kills a sync. Every pattern here must match a
+   * `defineCollection` glob.
+   */
+  indexFiles = await glob(
+    [
+      "**/caselaw_index.md",
+      "**/statutory_index.md",
+      "**/_source_snippet_audit.md",
+    ],
+    { cwd: corpusRoot }
+  ),
+  /**
    * Data-collection entries: the glob loader JSON.parses each of these, so one
    * broken manifest aborts content sync exactly like a bad digest does. Every
    * pattern here must match a `defineCollection` glob in src/content.config.ts.
@@ -71,6 +86,15 @@ for (const rel of files) {
   }
 }
 
+for (const rel of indexFiles) {
+  try {
+    parseFrontmatter(await readFile(path.join(corpusRoot, rel), "utf8"));
+  } catch (error) {
+    excluded.push(rel);
+    failures.push(`${rel}\n    unparseable frontmatter: ${String(error)}`);
+  }
+}
+
 for (const rel of manifests) {
   try {
     JSON.parse(await readFile(path.join(corpusRoot, rel), "utf8"));
@@ -86,7 +110,7 @@ await writeFile(
 );
 
 console.log(
-  `digests checked: ${files.length}, data entries checked: ${manifests.length}, failing: ${failures.length}${
+  `digests checked: ${files.length}, index/audit entries checked: ${indexFiles.length}, data entries checked: ${manifests.length}, failing: ${failures.length}${
     failures.length > 0
       ? ` (excluded from the build via ${FRONTMATTER_EXCLUDES_FILE})`
       : ""

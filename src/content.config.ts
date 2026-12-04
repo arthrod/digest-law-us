@@ -96,7 +96,7 @@ const rawId = ({ entry }: { entry: string }) =>
     loader: glob({
       base: CORPUS_DIR,
       generateId: rawId,
-      pattern: scoped(["**/caselaw_index.md"]),
+      pattern: scoped(["**/caselaw_index.md", ...frontmatterExcludes]),
     }),
     schema: indexSchema,
   }),
@@ -104,7 +104,7 @@ const rawId = ({ entry }: { entry: string }) =>
     loader: glob({
       base: CORPUS_DIR,
       generateId: rawId,
-      pattern: scoped(["**/statutory_index.md"]),
+      pattern: scoped(["**/statutory_index.md", ...frontmatterExcludes]),
     }),
     schema: indexSchema,
   }),
@@ -113,7 +113,7 @@ const rawId = ({ entry }: { entry: string }) =>
     loader: glob({
       base: CORPUS_DIR,
       generateId: rawId,
-      pattern: scoped(["**/_source_snippet_audit.md"]),
+      pattern: scoped(["**/_source_snippet_audit.md", ...frontmatterExcludes]),
       /** Rendered by `AuditView` via `render()`; see the note on `digests`. */
       retainBody: false,
     }),
