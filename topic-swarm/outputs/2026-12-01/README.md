@@ -31,7 +31,7 @@ Google Drive copies (single-file gzip + 3-part plain CSV): folder
 ## Totals
 - Rows: 24,862 -> 23,858 (1,004 absorbed; 744 merge ops, 733 move ops applied; 32 ops
   dropped by deterministic re-validation).
-- 35 areas finished at or above 0.85; 9 areas ended below the 0.8 threshold after 3
+- 36 areas finished at or above 0.85; 9 areas ended below the 0.8 threshold after 3
   rounds (see audit_summary.json): Procedural (0.45), Tax (0.45), Personal and Family
   (0.55), Corporate (0.65), Evidence, Insurance, Law of Obligations, Real Estate,
   Remedies (0.75). Their accepted ops were still applied but deserve a human pass.
