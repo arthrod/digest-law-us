@@ -338,7 +338,7 @@ const cellClass = (i: number) => {
         const body = document.createElement("p"),
           heading = document.createElement("div"),
           sent = document.createElement("div"),
-          to = data.routedTo?.join(" and ") ?? "the committee";
+          to = data.routedTo?.join(" and ") || "the committee";
         sent.className = "border-ink mt-3 border-t pt-6";
         sent.setAttribute("role", "status");
         heading.className = "ald-meta text-[0.6875rem]";
