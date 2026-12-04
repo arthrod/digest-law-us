@@ -6,6 +6,7 @@ import { CORPUS_DIR, PREVIEW_MODE } from "@/corpus.config";
 import { digestSchema } from "@/lib/digest-schema";
 import { readFrontmatterExcludes } from "@/lib/frontmatter-excludes";
 import { previewBundles } from "@/lib/preview";
+import { mtimeGlob } from "@/loaders/mtime-glob";
 import { sourcesLoader } from "@/loaders/sources";
 
 /** Keep raw corpus paths as ids — the URL scheme derives from them. */
@@ -40,7 +41,7 @@ const rawId = ({ entry }: { entry: string }) =>
   },
   // oxlint-disable-next-line eslint/sort-vars -- digests uses scoped/rawId above; sorting would hit the TDZ
   digests = defineCollection({
-    loader: glob({
+    loader: mtimeGlob({
       base: CORPUS_DIR,
       generateId: rawId,
       pattern: scoped([
