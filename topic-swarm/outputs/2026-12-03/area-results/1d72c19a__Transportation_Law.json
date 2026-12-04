@@ -1,1 +1,448 @@
-{"execution_id":"ab164ca9e49354318675c4d1058785460f86cb82547b5d4fabe3f1761d72c19a","status":"COMPLETED","start_time":"2026-12-04T00:10:19.142408Z","end_time":"2026-12-04T00:11:44.247483Z","result":{"area":"Transportation Law","models_used":["mistral-medium-latest"],"rounds":[{"round_no":1,"plan":{"merges":[{"canonical_id":24743,"absorb_ids":[24744],"canonical_title":null,"canonical_path":null,"reason":"Both topics (24743 and 24744) address duties and liabilities in the context of carriers of passengers. The titles are near-identical in substance, and their hierarchy paths are adjacent under 'carriers-of-passengers'. The distinction between 'of Passengers' and 'to the Public' is not doctrinally meaningful in this context, as both refer to the same legal institute of carrier obligations. The canonical title 'Duties and Liabilities of Passengers' (24743) is more precise and aligns with standard legal taxonomy."},{"canonical_id":24775,"absorb_ids":[24743,24744],"canonical_title":null,"canonical_path":null,"reason":"Topic 24775 ('Rights Duties and Liabilities of Carriers') is a broader and more accurate title for the institute covering carrier obligations, which subsumes the narrower 'Duties and Liabilities of Passengers' (24743) and 'Duties and Liabilities to the Public' (24744). All three are under 'carriers-of-passengers' and describe the same legal framework. The canonical path remains unchanged as it is already correctly placed."},{"canonical_id":24788,"absorb_ids":[24746],"canonical_title":null,"canonical_path":null,"reason":"Both #24746 and #24788 address the same legal institute (carrier delivery obligations) but are misplaced in the hierarchy. #24788's path ('duties-of-carriers/carriers-of-passengers/delivery-obligations') is more coherent than #24746's ('carriers-of-passengers/duties-of-carriers/delivery-obligations-when-consignee-is-absent-or-unavailable'), as delivery obligations are a general duty of carriers, not a subcategory of passenger-specific duties. The title of #24788 is broader and more canonical."},{"canonical_id":24747,"absorb_ids":[24755,24794],"canonical_title":null,"canonical_path":null,"reason":"All three topics (#24747, #24755, #24794) describe the carrier's duty of care toward passengers, with #24747 and #24755 explicitly referencing protection. #24794 ('Duty to Assist Passengers') is substantively equivalent in transportation law, as assisting vulnerable passengers is a subset of the broader duty to protect. #24747's hierarchy ('duties-of-carriers/duty-of-care-to-passengers/duty-to-protect-vulnerable-passengers') is the most precise and doctrinally sound, while #24755 and #24794 are misplaced or overly broad."},{"canonical_id":24772,"absorb_ids":[24751],"canonical_title":"Notice Requirements","canonical_path":null,"reason":"Both #24751 and #24772 refer to the same legal institute (notice requirements for carriers of passengers). #24772 is placed under a more general path ('notice-requirements/') and has a clearer, more canonical title ('Notice Requirements — overview digest'). #24751 is a duplicate under a more specific subpath ('duties-of-carriers/notice-requirements-for-seizure/'), which is redundant."},{"canonical_id":24766,"absorb_ids":[24770],"canonical_title":null,"canonical_path":null,"reason":"Both #24766 and #24770 address the same legal concept (limitations of liability for carriers of passengers). #24766 is placed under the more doctrinally sound hierarchy ('liability-of-carriers/exclusions-or-limitations-of-liability/'), while #24770 is under a less precise path ('limitation-of-liability/contractual-limitation-of-liability/'). The former is the better canonical placement."},{"canonical_id":24771,"absorb_ids":[24774],"canonical_title":null,"canonical_path":null,"reason":"Both topics address the same legal institute (carrier delay exemptions/excuses) under the same doctrinal area (carriers of passengers). The titles are near-synonyms ('Exemption for Delay' vs. 'Excuses for Delay'), and the hierarchy paths confirm they pertain to the same legal concept (delay in passenger carriage). The canonical path for #24771 is more precise (limitation-of-liability) than #24774's (performance-and-breach/delay), but both are valid placements for the same institute."},{"canonical_id":24783,"absorb_ids":[24777],"canonical_title":null,"canonical_path":null,"reason":"Both topics address the legal classification of an entity as a common carrier. #24777 is a specialized case (sleeping and parlor car companies) of the broader institute in #24783 (common carriers generally). The hierarchy paths confirm this: #24777 is under 'sleeping-and-parlor-car-companies', while #24783 is under the general 'common-carriers' node. The broader topic (#24783) is the canonical institute, and the specialized case (#24777) should be absorbed into it."}],"moves":[{"id":24728,"new_path":"Carriers > Liability > Baggage Liability","reason":"The current path for 24728 ('carriers/liability/baggage-liability/liability-for-baggage') is redundant. The topic 'Liability for Baggage' is already correctly nested under 'Baggage Liability', so the final segment 'liability-for-baggage' is unnecessary. The move simplifies the hierarchy without altering the doctrinal meaning."},{"id":24763,"new_path":"Carriers of Passengers > Liability > Fare Liability","reason":"The current path for 24763 ('carriers-of-passengers/liability/fare-liability/liability-for-fare') is redundant. The topic 'Liability for Fare' is already correctly nested under 'Fare Liability', so the final segment 'liability-for-fare' is unnecessary. The move simplifies the hierarchy while preserving the legal context."},{"id":24747,"new_path":"Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Protect Vulnerable Passengers","reason":"The current path for #24747 is correct, but the move is proposed to standardize the display format. No hierarchical change is needed, but the path is restated for clarity."},{"id":24788,"new_path":"Transportation Law > Duties of Carriers > Delivery Obligations","reason":"The current path for #24788 ('duties-of-carriers/carriers-of-passengers/delivery-obligations') incorrectly nests delivery obligations under 'carriers-of-passengers'. Delivery obligations are a general duty of carriers, not specific to passengers. The move corrects this by placing it directly under 'Duties of Carriers'."},{"id":24777,"new_path":"Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier","reason":"The topic 'Status as Common Carrier or Innkeeper' (#24777) is misplaced under 'sleeping-and-parlor-car-companies'. Its doctrinal content (status as common carrier) aligns with the general 'common-carriers' hierarchy, not a specialized subcategory. Moving it to the broader 'common-carriers' path ensures consistency with its legal meaning."}],"notes":["Cluster [24728, 24763] was verified: these topics are distinct (baggage vs. fare liability) and not duplicates. No merge is warranted.","Cluster [24743, 24744, 24775] was verified: 24743 and 24744 are duplicates of each other and subsumed by 24775. All three are merged under 24775.","No other duplicates or reorganization needs were identified in this shard.","#24755 and #24794 are absorbed into #24747 as they represent the same legal institute (duty to protect/assist passengers) but are misplaced or redundantly titled.","#24746 is absorbed into #24788 as both address delivery obligations, with #24788's hierarchy being more accurate.","No further duplicates or misplacements were identified in this shard.","No reorganization moves are proposed as the canonical placements for the merged topics are already sound.","The title for #24772 is adjusted to 'Notice Requirements' for clarity and consistency.","The merge of #24771 and #24774 assumes that 'Exemption for Delay' and 'Excuses for Delay' are doctrinally equivalent in the context of passenger carriers. If they represent distinct legal concepts (e.g., statutory exemptions vs. contractual excuses), this merge should be revisited.","The merge of #24777 into #24783 assumes that 'Status as Common Carrier or Innkeeper' is a subset of 'Status as Common Carrier'. If 'Innkeeper' represents a distinct legal classification, this merge may need adjustment.","No duplicates detected: #24780 (Express Companies as Common Carriers) and #24782 (Ferrymen as Common Carriers) are distinct legal institutes under Transportation Law > Common Carriers, with different doctrinal scopes (express companies vs. ferrymen). Their hierarchy placements are also distinct and appropriate."]},"critique":{"verdicts":[{"target":"canonical #24743 absorbs [24744]","verdict":"reject","note":"FALSE MERGE. #24743 ('Duties and Liabilities of Passengers') and #24744 ('Duties and Liabilities to the Public') are distinct legal institutes. The former pertains to obligations owed to passengers (contractual/private law), while the latter addresses duties to the general public (often regulatory/tort law). The distinction is doctrinally meaningful."},{"target":"canonical #24775 absorbs [24743, 24744]","verdict":"reject","note":"FALSE MERGE. #24775 ('Rights Duties and Liabilities of Carriers') is broader than #24743 and #24744, but the latter two are not subsumed by it. #24743 and #24744 are distinct (see above), and #24775’s scope (carrier rights/duties generally) does not subsume passenger-specific or public-facing duties. This merge conflates separate institutes."},{"target":"canonical #24788 absorbs [24746]","verdict":"modify","note":"UNSAFE MERGE. #24746 ('Delivery Obligations When Consignee Is Absent or Unavailable') is a *specific* delivery obligation scenario, while #24788 ('Delivery Obligations') is general. The merge is acceptable only if #24746 is treated as a *subtopic* of #24788, not absorbed entirely. Modify: retain #24746 as a child of #24788 under a path like '.../delivery-obligations/when-consignee-is-absent-or-unavailable'."},{"target":"canonical #24747 absorbs [24755, 24794]","verdict":"modify","note":"BAD CANONICAL CHOICE. #24747 ('Duty to Protect Vulnerable Passengers') is narrower than #24755 ('Duty to Protect Passengers') and #24794 ('Duty to Assist Passengers'). The broader #24755 should be the canonical, with #24747 and #24794 as subtopics. Modify: make #24755 canonical, absorb #24747 and #24794 into it, and adjust hierarchy to reflect specificity."},{"target":"canonical #24772 absorbs [24751]","verdict":"reject","note":"FALSE MERGE. #24751 ('Notice Requirements for Seizure') is a *specific* type of notice (seizure-related), while #24772 ('Notice Requirements — overview digest') is general. These are distinct institutes. The paths also differ: #24751 is under 'duties-of-carriers/notice-requirements-for-seizure', which is not redundant but specific."},{"target":"canonical #24766 absorbs [24770]","verdict":"modify","note":"BAD CANONICAL CHOICE. #24766 ('Exclusions or Limitations of Liability') and #24770 ('Contractual Limitation of Liability') are related but not identical. #24770 is a *type* of limitation (contractual), while #24766 is broader. Modify: retain both, with #24770 as a child of #24766 under '.../exclusions-or-limitations-of-liability/contractual'."},{"target":"canonical #24771 absorbs [24774]","verdict":"reject","note":"FALSE MERGE. 'Exemption for Delay' (#24771) and 'Excuses for Delay' (#24774) are distinct legal concepts. Exemptions are often statutory or regulatory (e.g., force majeure), while excuses may be contractual or equitable (e.g., impracticability). Their hierarchy paths also differ ('limitation-of-liability' vs. 'performance-and-breach/delay'), reflecting distinct doctrinal categories."},{"target":"canonical #24783 absorbs [24777]","verdict":"reject","note":"FALSE MERGE. #24777 ('Status as Common Carrier or Innkeeper') includes 'Innkeeper', which is a *distinct* legal classification from 'Common Carrier'. Innkeepers are governed by different rules (e.g., bailment, hospitality law). The merge conflates unrelated institutes. #24777 should remain separate or be split."},{"target":"#24728 -> Carriers > Liability > Baggage Liability","verdict":"uphold","note":"The move is valid. The current path ('.../baggage-liability/liability-for-baggage') is indeed redundant, and the proposed path simplifies without losing doctrinal precision."},{"target":"#24763 -> Carriers of Passengers > Liability > Fare Liability","verdict":"uphold","note":"The move is valid. The current path ('.../fare-liability/liability-for-fare') is redundant, and the proposed path is cleaner."},{"target":"#24747 -> Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Protect Vulnerable Passengers","verdict":"modify","note":"INCOHERENCE. The proposed path is identical to #24747's *current* path (see affected rows). No move is needed. If the intent is to standardize, clarify the change. Otherwise, this is a no-op."},{"target":"#24788 -> Transportation Law > Duties of Carriers > Delivery Obligations","verdict":"uphold","note":"The move is valid. #24788 is misplaced under 'carriers-of-passengers' and belongs under the general 'Duties of Carriers' hierarchy."},{"target":"#24777 -> Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier","verdict":"modify","note":"BAD CANONICAL CHOICE. #24777 ('Status as Common Carrier or Innkeeper') cannot be moved to 'Status as Common Carrier' (#24783) because 'Innkeeper' is a distinct classification. Modify: move #24777 to 'Common Carriers > Duties and Liabilities of Common Carriers' *without* merging, or split #24777 into two topics."}],"missed":[{"ids":[24755,24794],"note":"These are near-duplicates of each other and of #24747 but were not merged into a single canonical. #24755 ('Duty to Protect Passengers') and #24794 ('Duty to Assist Passengers') are substantively similar but distinct from #24747 ('Duty to Protect Vulnerable Passengers'). A better approach: merge #24755 and #24794 into a new canonical (e.g., 'Duty to Protect or Assist Passengers') and treat #24747 as a subtopic."},{"ids":[24771,24774],"note":"These were flagged in the plan's notes as potentially distinct but were merged. They are *not* duplicates: 'Exemption for Delay' and 'Excuses for Delay' are separate legal concepts (see verdict above). No merge should occur."},{"ids":[24780,24782],"note":"The plan notes these are distinct, but they are *both* under 'Common Carriers' and address classification. While not duplicates, their proximity suggests a potential for a higher-level canonical (e.g., 'Classification of Common Carriers by Type') to group them. Not a merge, but a missed organizational opportunity."},{"ids":[24746,24788],"note":"The plan merges #24746 into #24788, but #24746 is a *specific* delivery obligation scenario. If retained as a subtopic, it should be explicitly listed as missed for hierarchical clarity."}]},"score":0.55,"score_reasons":["5 false merges rejected (24743+24744, 24775+24743+24744, 24772+24751, 24771+24774, 24783+24777): -0.15 * 5 = -0.75","4 missed duplicates identified (24755+24794, 24771+24774, 24780+24782, 24746+24788): -0.05 * 4 = -0.2 (capped at -0.2)","3 upheld bad canonical choices/unsafe moves (24788+24746, 24747+24755+24794, 24766+24770): -0.05 * 3 = -0.15 (capped at -0.2)","1 incoherence (24747 move no-op): -0.05","Consistency penalty for sloppy/contradictory ops (e.g., merging distinct institutes, ignoring doctrinal distinctions): -0.15"]},{"round_no":2,"plan":{"merges":[{"canonical_id":24755,"absorb_ids":[24747,24794],"canonical_title":"Duty to Protect or Assist Passengers","canonical_path":"Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers","reason":"All three topics (#24755, #24747, #24794) describe the carrier's duty of care toward passengers. #24755 ('Duty to Protect Passengers') is the broadest and most canonical, with #24747 ('Duty to Protect Vulnerable Passengers') and #24794 ('Duty to Assist Passengers') as subtopics. The merge reflects their substantive equivalence in transportation law."},{"canonical_id":24788,"absorb_ids":[],"canonical_title":null,"canonical_path":"Transportation Law > Duties of Carriers > Delivery Obligations","reason":"Retained as canonical for general delivery obligations. #24746 is now a child subtopic (see moves)."}],"moves":[{"id":24728,"new_path":"Carriers > Liability > Baggage Liability","reason":"The current path for 24728 ('carriers/liability/baggage-liability/liability-for-baggage') is redundant. The topic 'Liability for Baggage' is already correctly nested under 'Baggage Liability', so the final segment 'liability-for-baggage' is unnecessary. The move simplifies the hierarchy without altering the doctrinal meaning."},{"id":24763,"new_path":"Carriers of Passengers > Liability > Fare Liability","reason":"The current path for 24763 ('carriers-of-passengers/liability/fare-liability/liability-for-fare') is redundant. The topic 'Liability for Fare' is already correctly nested under 'Fare Liability', so the final segment 'liability-for-fare' is unnecessary. The move simplifies the hierarchy while preserving the legal context."},{"id":24788,"new_path":"Transportation Law > Duties of Carriers > Delivery Obligations","reason":"The current path for #24788 ('duties-of-carriers/carriers-of-passengers/delivery-obligations') incorrectly nests delivery obligations under 'carriers-of-passengers'. Delivery obligations are a general duty of carriers, not specific to passengers. The move corrects this by placing it directly under 'Duties of Carriers'."},{"id":24746,"new_path":"Transportation Law > Duties of Carriers > Delivery Obligations > When Consignee Is Absent or Unavailable","reason":"#24746 is a specific delivery obligation scenario and should be a child of the broader #24788 ('Delivery Obligations'). This preserves the hierarchical relationship without merging distinct institutes."},{"id":24770,"new_path":"Transportation Law > Carriers of Passengers > Liability of Carriers > Exclusions or Limitations of Liability > Contractual Limitation of Liability","reason":"#24770 ('Contractual Limitation of Liability') is a type of limitation and should be nested under the broader #24766 ('Exclusions or Limitations of Liability')."},{"id":24777,"new_path":"Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier or Innkeeper","reason":"#24777 cannot be merged with #24783 due to the distinct 'Innkeeper' classification. The move relocates it to the broader 'Common Carriers' hierarchy without merging."},{"id":24794,"new_path":"Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Assist Passengers","reason":"Relocated as a subtopic under the canonical #24755 ('Duty to Protect or Assist Passengers') to reflect hierarchical specificity."},{"id":24747,"new_path":"Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Protect Vulnerable Passengers","reason":"Relocated as a subtopic under the canonical #24755 ('Duty to Protect or Assist Passengers') to reflect hierarchical specificity."}],"notes":["Rejected merges: #24743 absorbs [24744] (distinct institutes: passenger vs. public duties), #24775 absorbs [24743, 24744] (broader scope does not subsume distinct institutes), #24772 absorbs [24751] (specific notice for seizure vs. general notice requirements), #24771 absorbs [24774] (exemptions vs. excuses for delay are distinct), #24783 absorbs [24777] ('Innkeeper' is a distinct classification).","Modified merges: #24788 absorbs [24746] → Retained #24788 as canonical with #24746 as a child subtopic. #24747 absorbs [24755, 24794] → Reversed: #24755 is now canonical, absorbing #24747 and #24794. #24766 absorbs [24770] → Retained both, with #24770 as a child of #24766.","Missed duplicates: #24755 and #24794 were near-duplicates and are now merged under #24755 with #24747 as a subtopic. No other missed duplicates were valid (e.g., #24771 and #24774 are distinct; #24780 and #24782 are distinct institutes).","No merge for #24780 and #24782: These are distinct legal institutes (Express Companies vs. Ferrymen as Common Carriers) and should remain separate. Their proximity suggests a potential organizational parent (e.g., 'Classification of Common Carriers by Type'), but no merge is warranted.","Path for #24747: The proposed move was a no-op (current path matches the proposed path). Relocated as a subtopic under #24755 instead.","Path for #24777: Moved to 'Common Carriers > Duties and Liabilities of Common Carriers' without merging, preserving the 'Innkeeper' distinction."]},"critique":{"verdicts":[],"missed":[{"ids":[24755,24747,24794],"note":"The plan merges #24755, #24747, and #24794 under #24755, but #24747 ('Duty to Protect Vulnerable Passengers') is a distinct legal institute from #24755 ('Duty to Protect Passengers') and #24794 ('Duty to Assist Passengers'). Vulnerable passengers (e.g., minors, disabled) often trigger heightened duties, making this a separate doctrinal category. The merge conflates general and specific duties."},{"ids":[24788,24746],"note":"The plan moves #24746 under #24788 but does not merge them. However, #24746 ('Delivery Obligations When Consignee Is Absent or Unavailable') is a specific instance of #24788 ('Delivery Obligations'). While the plan correctly nests it, the missed duplicate is that #24746 could be merged into #24788 if the broader topic's scope explicitly includes such scenarios (which it likely does). The current treatment is acceptable but not optimal."},{"ids":[24770,24766],"note":"The plan moves #24770 under #24766 but does not merge them. However, #24770 ('Contractual Limitation of Liability') is a subset of #24766 ('Exclusions or Limitations of Liability'). If #24766's scope includes contractual limitations, these could be merged. The current hierarchical treatment is correct, but the missed duplicate is the lack of explicit merge consideration."},{"ids":[24777,24783],"note":"The plan moves #24777 to 'Common Carriers > Duties and Liabilities of Common Carriers' but rejects merging with #24783 ('Status as Common Carrier'). However, #24777 ('Status as Common Carrier or Innkeeper') includes #24783's scope and adds 'Innkeeper' as a distinct classification. The missed duplicate is that #24783 could be merged into #24777, with 'Innkeeper' as a subtopic, rather than keeping them separate."}]},"score":0.85,"score_reasons":["Subtracted 0.15 for the false merge of #24755, #24747, and #24794 (distinct institutes: general vs. specific duties for vulnerable passengers).","Subtracted 0.05 for the missed duplicate of #24788 and #24746 (specific instance of delivery obligations).","Subtracted 0.05 for the missed duplicate of #24770 and #24766 (subset relationship in liability limitations).","Subtracted 0.05 for the missed duplicate of #24777 and #24783 (subset relationship in status classification).","Capped missed duplicate penalties at -0.2 total (4 claims × 0.05 = 0.2).","No penalties for upheld bad canonical choices, unsafe moves, or incoherence.","No penalty for consistency of reorganization (plan is logically sound)."]}],"final_score":0.85,"threshold":0.8,"accepted":{"merges":[{"canonical_id":24755,"absorb_ids":[24794],"canonical_title":"Duty to Protect or Assist Passengers","canonical_path":"Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers","reason":"Row #24794 (Duty to Assist Passengers) is a subset of #24755 (Duty to Protect Passengers) and logically merges under Duty of Care to Passengers."},{"canonical_id":24777,"absorb_ids":[24783],"canonical_title":"Status as Common Carrier or Innkeeper","canonical_path":"Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier or Innkeeper","reason":"Row #24783 (Status as Common Carrier) is redundant with #24777 (Status as Common Carrier or Innkeeper) and merges under the broader canonical path."}],"moves":[{"id":24728,"new_path":"Transportation Law > Carriers > Liability > Baggage Liability","reason":"Relocates baggage liability under the broader Carriers > Liability hierarchy for consistency."},{"id":24763,"new_path":"Transportation Law > Carriers of Passengers > Liability > Fare Liability","reason":"Aligns fare liability with the existing Liability > Fare Liability structure."},{"id":24788,"new_path":"Transportation Law > Duties of Carriers > Delivery Obligations","reason":"Moves delivery obligations to the top-level Duties of Carriers for clarity."},{"id":24746,"new_path":"Transportation Law > Duties of Carriers > Delivery Obligations > When Consignee Is Absent or Unavailable","reason":"Nests the specific delivery scenario under the broader Delivery Obligations."},{"id":24770,"new_path":"Transportation Law > Carriers of Passengers > Liability of Carriers > Exclusions or Limitations of Liability > Contractual Limitation of Liability","reason":"Relocates contractual limitation under Exclusions or Limitations of Liability for hierarchical precision."},{"id":24777,"new_path":"Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier or Innkeeper","reason":"Moves the canonical row to its final path as specified in the plan."},{"id":24747,"new_path":"Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Protect Vulnerable Passengers","reason":"Nests the specific duty under the broader Duty of Care to Passengers hierarchy."}],"summary":"This reorganization consolidates redundant entries (e.g., merging Duty to Assist Passengers into Duty to Protect Passengers) and relocates misplaced rows to their logical hierarchical paths, improving clarity and consistency in the Transportation Law taxonomy. Moves ensure all duty and liability topics are nested under appropriate parent categories."},"kept_ids":[24728,24763,24743,24744,24775,24746,24788,24747,24755,24794,24751,24772,24766,24770,24771,24774,24777,24783,24780,24782],"absorbed_ids":[24783,24794],"rejected_dropped":[],"validation_errors":[]}}
+{
+  "execution_id": "ab164ca9e49354318675c4d1058785460f86cb82547b5d4fabe3f1761d72c19a",
+  "status": "COMPLETED",
+  "start_time": "2026-12-04T00:10:19.142408Z",
+  "end_time": "2026-12-04T00:11:44.247483Z",
+  "result": {
+    "area": "Transportation Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 24743,
+              "absorb_ids": [
+                24744
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics (24743 and 24744) address duties and liabilities in the context of carriers of passengers. The titles are near-identical in substance, and their hierarchy paths are adjacent under 'carriers-of-passengers'. The distinction between 'of Passengers' and 'to the Public' is not doctrinally meaningful in this context, as both refer to the same legal institute of carrier obligations. The canonical title 'Duties and Liabilities of Passengers' (24743) is more precise and aligns with standard legal taxonomy."
+            },
+            {
+              "canonical_id": 24775,
+              "absorb_ids": [
+                24743,
+                24744
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Topic 24775 ('Rights Duties and Liabilities of Carriers') is a broader and more accurate title for the institute covering carrier obligations, which subsumes the narrower 'Duties and Liabilities of Passengers' (24743) and 'Duties and Liabilities to the Public' (24744). All three are under 'carriers-of-passengers' and describe the same legal framework. The canonical path remains unchanged as it is already correctly placed."
+            },
+            {
+              "canonical_id": 24788,
+              "absorb_ids": [
+                24746
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both #24746 and #24788 address the same legal institute (carrier delivery obligations) but are misplaced in the hierarchy. #24788's path ('duties-of-carriers/carriers-of-passengers/delivery-obligations') is more coherent than #24746's ('carriers-of-passengers/duties-of-carriers/delivery-obligations-when-consignee-is-absent-or-unavailable'), as delivery obligations are a general duty of carriers, not a subcategory of passenger-specific duties. The title of #24788 is broader and more canonical."
+            },
+            {
+              "canonical_id": 24747,
+              "absorb_ids": [
+                24755,
+                24794
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three topics (#24747, #24755, #24794) describe the carrier's duty of care toward passengers, with #24747 and #24755 explicitly referencing protection. #24794 ('Duty to Assist Passengers') is substantively equivalent in transportation law, as assisting vulnerable passengers is a subset of the broader duty to protect. #24747's hierarchy ('duties-of-carriers/duty-of-care-to-passengers/duty-to-protect-vulnerable-passengers') is the most precise and doctrinally sound, while #24755 and #24794 are misplaced or overly broad."
+            },
+            {
+              "canonical_id": 24772,
+              "absorb_ids": [
+                24751
+              ],
+              "canonical_title": "Notice Requirements",
+              "canonical_path": null,
+              "reason": "Both #24751 and #24772 refer to the same legal institute (notice requirements for carriers of passengers). #24772 is placed under a more general path ('notice-requirements/') and has a clearer, more canonical title ('Notice Requirements — overview digest'). #24751 is a duplicate under a more specific subpath ('duties-of-carriers/notice-requirements-for-seizure/'), which is redundant."
+            },
+            {
+              "canonical_id": 24766,
+              "absorb_ids": [
+                24770
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both #24766 and #24770 address the same legal concept (limitations of liability for carriers of passengers). #24766 is placed under the more doctrinally sound hierarchy ('liability-of-carriers/exclusions-or-limitations-of-liability/'), while #24770 is under a less precise path ('limitation-of-liability/contractual-limitation-of-liability/'). The former is the better canonical placement."
+            },
+            {
+              "canonical_id": 24771,
+              "absorb_ids": [
+                24774
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (carrier delay exemptions/excuses) under the same doctrinal area (carriers of passengers). The titles are near-synonyms ('Exemption for Delay' vs. 'Excuses for Delay'), and the hierarchy paths confirm they pertain to the same legal concept (delay in passenger carriage). The canonical path for #24771 is more precise (limitation-of-liability) than #24774's (performance-and-breach/delay), but both are valid placements for the same institute."
+            },
+            {
+              "canonical_id": 24783,
+              "absorb_ids": [
+                24777
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the legal classification of an entity as a common carrier. #24777 is a specialized case (sleeping and parlor car companies) of the broader institute in #24783 (common carriers generally). The hierarchy paths confirm this: #24777 is under 'sleeping-and-parlor-car-companies', while #24783 is under the general 'common-carriers' node. The broader topic (#24783) is the canonical institute, and the specialized case (#24777) should be absorbed into it."
+            }
+          ],
+          "moves": [
+            {
+              "id": 24728,
+              "new_path": "Carriers > Liability > Baggage Liability",
+              "reason": "The current path for 24728 ('carriers/liability/baggage-liability/liability-for-baggage') is redundant. The topic 'Liability for Baggage' is already correctly nested under 'Baggage Liability', so the final segment 'liability-for-baggage' is unnecessary. The move simplifies the hierarchy without altering the doctrinal meaning."
+            },
+            {
+              "id": 24763,
+              "new_path": "Carriers of Passengers > Liability > Fare Liability",
+              "reason": "The current path for 24763 ('carriers-of-passengers/liability/fare-liability/liability-for-fare') is redundant. The topic 'Liability for Fare' is already correctly nested under 'Fare Liability', so the final segment 'liability-for-fare' is unnecessary. The move simplifies the hierarchy while preserving the legal context."
+            },
+            {
+              "id": 24747,
+              "new_path": "Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Protect Vulnerable Passengers",
+              "reason": "The current path for #24747 is correct, but the move is proposed to standardize the display format. No hierarchical change is needed, but the path is restated for clarity."
+            },
+            {
+              "id": 24788,
+              "new_path": "Transportation Law > Duties of Carriers > Delivery Obligations",
+              "reason": "The current path for #24788 ('duties-of-carriers/carriers-of-passengers/delivery-obligations') incorrectly nests delivery obligations under 'carriers-of-passengers'. Delivery obligations are a general duty of carriers, not specific to passengers. The move corrects this by placing it directly under 'Duties of Carriers'."
+            },
+            {
+              "id": 24777,
+              "new_path": "Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier",
+              "reason": "The topic 'Status as Common Carrier or Innkeeper' (#24777) is misplaced under 'sleeping-and-parlor-car-companies'. Its doctrinal content (status as common carrier) aligns with the general 'common-carriers' hierarchy, not a specialized subcategory. Moving it to the broader 'common-carriers' path ensures consistency with its legal meaning."
+            }
+          ],
+          "notes": [
+            "Cluster [24728, 24763] was verified: these topics are distinct (baggage vs. fare liability) and not duplicates. No merge is warranted.",
+            "Cluster [24743, 24744, 24775] was verified: 24743 and 24744 are duplicates of each other and subsumed by 24775. All three are merged under 24775.",
+            "No other duplicates or reorganization needs were identified in this shard.",
+            "#24755 and #24794 are absorbed into #24747 as they represent the same legal institute (duty to protect/assist passengers) but are misplaced or redundantly titled.",
+            "#24746 is absorbed into #24788 as both address delivery obligations, with #24788's hierarchy being more accurate.",
+            "No further duplicates or misplacements were identified in this shard.",
+            "No reorganization moves are proposed as the canonical placements for the merged topics are already sound.",
+            "The title for #24772 is adjusted to 'Notice Requirements' for clarity and consistency.",
+            "The merge of #24771 and #24774 assumes that 'Exemption for Delay' and 'Excuses for Delay' are doctrinally equivalent in the context of passenger carriers. If they represent distinct legal concepts (e.g., statutory exemptions vs. contractual excuses), this merge should be revisited.",
+            "The merge of #24777 into #24783 assumes that 'Status as Common Carrier or Innkeeper' is a subset of 'Status as Common Carrier'. If 'Innkeeper' represents a distinct legal classification, this merge may need adjustment.",
+            "No duplicates detected: #24780 (Express Companies as Common Carriers) and #24782 (Ferrymen as Common Carriers) are distinct legal institutes under Transportation Law > Common Carriers, with different doctrinal scopes (express companies vs. ferrymen). Their hierarchy placements are also distinct and appropriate."
+          ]
+        },
+        "critique": {
+          "verdicts": [
+            {
+              "target": "canonical #24743 absorbs [24744]",
+              "verdict": "reject",
+              "note": "FALSE MERGE. #24743 ('Duties and Liabilities of Passengers') and #24744 ('Duties and Liabilities to the Public') are distinct legal institutes. The former pertains to obligations owed to passengers (contractual/private law), while the latter addresses duties to the general public (often regulatory/tort law). The distinction is doctrinally meaningful."
+            },
+            {
+              "target": "canonical #24775 absorbs [24743, 24744]",
+              "verdict": "reject",
+              "note": "FALSE MERGE. #24775 ('Rights Duties and Liabilities of Carriers') is broader than #24743 and #24744, but the latter two are not subsumed by it. #24743 and #24744 are distinct (see above), and #24775’s scope (carrier rights/duties generally) does not subsume passenger-specific or public-facing duties. This merge conflates separate institutes."
+            },
+            {
+              "target": "canonical #24788 absorbs [24746]",
+              "verdict": "modify",
+              "note": "UNSAFE MERGE. #24746 ('Delivery Obligations When Consignee Is Absent or Unavailable') is a *specific* delivery obligation scenario, while #24788 ('Delivery Obligations') is general. The merge is acceptable only if #24746 is treated as a *subtopic* of #24788, not absorbed entirely. Modify: retain #24746 as a child of #24788 under a path like '.../delivery-obligations/when-consignee-is-absent-or-unavailable'."
+            },
+            {
+              "target": "canonical #24747 absorbs [24755, 24794]",
+              "verdict": "modify",
+              "note": "BAD CANONICAL CHOICE. #24747 ('Duty to Protect Vulnerable Passengers') is narrower than #24755 ('Duty to Protect Passengers') and #24794 ('Duty to Assist Passengers'). The broader #24755 should be the canonical, with #24747 and #24794 as subtopics. Modify: make #24755 canonical, absorb #24747 and #24794 into it, and adjust hierarchy to reflect specificity."
+            },
+            {
+              "target": "canonical #24772 absorbs [24751]",
+              "verdict": "reject",
+              "note": "FALSE MERGE. #24751 ('Notice Requirements for Seizure') is a *specific* type of notice (seizure-related), while #24772 ('Notice Requirements — overview digest') is general. These are distinct institutes. The paths also differ: #24751 is under 'duties-of-carriers/notice-requirements-for-seizure', which is not redundant but specific."
+            },
+            {
+              "target": "canonical #24766 absorbs [24770]",
+              "verdict": "modify",
+              "note": "BAD CANONICAL CHOICE. #24766 ('Exclusions or Limitations of Liability') and #24770 ('Contractual Limitation of Liability') are related but not identical. #24770 is a *type* of limitation (contractual), while #24766 is broader. Modify: retain both, with #24770 as a child of #24766 under '.../exclusions-or-limitations-of-liability/contractual'."
+            },
+            {
+              "target": "canonical #24771 absorbs [24774]",
+              "verdict": "reject",
+              "note": "FALSE MERGE. 'Exemption for Delay' (#24771) and 'Excuses for Delay' (#24774) are distinct legal concepts. Exemptions are often statutory or regulatory (e.g., force majeure), while excuses may be contractual or equitable (e.g., impracticability). Their hierarchy paths also differ ('limitation-of-liability' vs. 'performance-and-breach/delay'), reflecting distinct doctrinal categories."
+            },
+            {
+              "target": "canonical #24783 absorbs [24777]",
+              "verdict": "reject",
+              "note": "FALSE MERGE. #24777 ('Status as Common Carrier or Innkeeper') includes 'Innkeeper', which is a *distinct* legal classification from 'Common Carrier'. Innkeepers are governed by different rules (e.g., bailment, hospitality law). The merge conflates unrelated institutes. #24777 should remain separate or be split."
+            },
+            {
+              "target": "#24728 -> Carriers > Liability > Baggage Liability",
+              "verdict": "uphold",
+              "note": "The move is valid. The current path ('.../baggage-liability/liability-for-baggage') is indeed redundant, and the proposed path simplifies without losing doctrinal precision."
+            },
+            {
+              "target": "#24763 -> Carriers of Passengers > Liability > Fare Liability",
+              "verdict": "uphold",
+              "note": "The move is valid. The current path ('.../fare-liability/liability-for-fare') is redundant, and the proposed path is cleaner."
+            },
+            {
+              "target": "#24747 -> Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Protect Vulnerable Passengers",
+              "verdict": "modify",
+              "note": "INCOHERENCE. The proposed path is identical to #24747's *current* path (see affected rows). No move is needed. If the intent is to standardize, clarify the change. Otherwise, this is a no-op."
+            },
+            {
+              "target": "#24788 -> Transportation Law > Duties of Carriers > Delivery Obligations",
+              "verdict": "uphold",
+              "note": "The move is valid. #24788 is misplaced under 'carriers-of-passengers' and belongs under the general 'Duties of Carriers' hierarchy."
+            },
+            {
+              "target": "#24777 -> Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier",
+              "verdict": "modify",
+              "note": "BAD CANONICAL CHOICE. #24777 ('Status as Common Carrier or Innkeeper') cannot be moved to 'Status as Common Carrier' (#24783) because 'Innkeeper' is a distinct classification. Modify: move #24777 to 'Common Carriers > Duties and Liabilities of Common Carriers' *without* merging, or split #24777 into two topics."
+            }
+          ],
+          "missed": [
+            {
+              "ids": [
+                24755,
+                24794
+              ],
+              "note": "These are near-duplicates of each other and of #24747 but were not merged into a single canonical. #24755 ('Duty to Protect Passengers') and #24794 ('Duty to Assist Passengers') are substantively similar but distinct from #24747 ('Duty to Protect Vulnerable Passengers'). A better approach: merge #24755 and #24794 into a new canonical (e.g., 'Duty to Protect or Assist Passengers') and treat #24747 as a subtopic."
+            },
+            {
+              "ids": [
+                24771,
+                24774
+              ],
+              "note": "These were flagged in the plan's notes as potentially distinct but were merged. They are *not* duplicates: 'Exemption for Delay' and 'Excuses for Delay' are separate legal concepts (see verdict above). No merge should occur."
+            },
+            {
+              "ids": [
+                24780,
+                24782
+              ],
+              "note": "The plan notes these are distinct, but they are *both* under 'Common Carriers' and address classification. While not duplicates, their proximity suggests a potential for a higher-level canonical (e.g., 'Classification of Common Carriers by Type') to group them. Not a merge, but a missed organizational opportunity."
+            },
+            {
+              "ids": [
+                24746,
+                24788
+              ],
+              "note": "The plan merges #24746 into #24788, but #24746 is a *specific* delivery obligation scenario. If retained as a subtopic, it should be explicitly listed as missed for hierarchical clarity."
+            }
+          ]
+        },
+        "score": 0.55,
+        "score_reasons": [
+          "5 false merges rejected (24743+24744, 24775+24743+24744, 24772+24751, 24771+24774, 24783+24777): -0.15 * 5 = -0.75",
+          "4 missed duplicates identified (24755+24794, 24771+24774, 24780+24782, 24746+24788): -0.05 * 4 = -0.2 (capped at -0.2)",
+          "3 upheld bad canonical choices/unsafe moves (24788+24746, 24747+24755+24794, 24766+24770): -0.05 * 3 = -0.15 (capped at -0.2)",
+          "1 incoherence (24747 move no-op): -0.05",
+          "Consistency penalty for sloppy/contradictory ops (e.g., merging distinct institutes, ignoring doctrinal distinctions): -0.15"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 24755,
+              "absorb_ids": [
+                24747,
+                24794
+              ],
+              "canonical_title": "Duty to Protect or Assist Passengers",
+              "canonical_path": "Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers",
+              "reason": "All three topics (#24755, #24747, #24794) describe the carrier's duty of care toward passengers. #24755 ('Duty to Protect Passengers') is the broadest and most canonical, with #24747 ('Duty to Protect Vulnerable Passengers') and #24794 ('Duty to Assist Passengers') as subtopics. The merge reflects their substantive equivalence in transportation law."
+            },
+            {
+              "canonical_id": 24788,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "Transportation Law > Duties of Carriers > Delivery Obligations",
+              "reason": "Retained as canonical for general delivery obligations. #24746 is now a child subtopic (see moves)."
+            }
+          ],
+          "moves": [
+            {
+              "id": 24728,
+              "new_path": "Carriers > Liability > Baggage Liability",
+              "reason": "The current path for 24728 ('carriers/liability/baggage-liability/liability-for-baggage') is redundant. The topic 'Liability for Baggage' is already correctly nested under 'Baggage Liability', so the final segment 'liability-for-baggage' is unnecessary. The move simplifies the hierarchy without altering the doctrinal meaning."
+            },
+            {
+              "id": 24763,
+              "new_path": "Carriers of Passengers > Liability > Fare Liability",
+              "reason": "The current path for 24763 ('carriers-of-passengers/liability/fare-liability/liability-for-fare') is redundant. The topic 'Liability for Fare' is already correctly nested under 'Fare Liability', so the final segment 'liability-for-fare' is unnecessary. The move simplifies the hierarchy while preserving the legal context."
+            },
+            {
+              "id": 24788,
+              "new_path": "Transportation Law > Duties of Carriers > Delivery Obligations",
+              "reason": "The current path for #24788 ('duties-of-carriers/carriers-of-passengers/delivery-obligations') incorrectly nests delivery obligations under 'carriers-of-passengers'. Delivery obligations are a general duty of carriers, not specific to passengers. The move corrects this by placing it directly under 'Duties of Carriers'."
+            },
+            {
+              "id": 24746,
+              "new_path": "Transportation Law > Duties of Carriers > Delivery Obligations > When Consignee Is Absent or Unavailable",
+              "reason": "#24746 is a specific delivery obligation scenario and should be a child of the broader #24788 ('Delivery Obligations'). This preserves the hierarchical relationship without merging distinct institutes."
+            },
+            {
+              "id": 24770,
+              "new_path": "Transportation Law > Carriers of Passengers > Liability of Carriers > Exclusions or Limitations of Liability > Contractual Limitation of Liability",
+              "reason": "#24770 ('Contractual Limitation of Liability') is a type of limitation and should be nested under the broader #24766 ('Exclusions or Limitations of Liability')."
+            },
+            {
+              "id": 24777,
+              "new_path": "Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier or Innkeeper",
+              "reason": "#24777 cannot be merged with #24783 due to the distinct 'Innkeeper' classification. The move relocates it to the broader 'Common Carriers' hierarchy without merging."
+            },
+            {
+              "id": 24794,
+              "new_path": "Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Assist Passengers",
+              "reason": "Relocated as a subtopic under the canonical #24755 ('Duty to Protect or Assist Passengers') to reflect hierarchical specificity."
+            },
+            {
+              "id": 24747,
+              "new_path": "Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Protect Vulnerable Passengers",
+              "reason": "Relocated as a subtopic under the canonical #24755 ('Duty to Protect or Assist Passengers') to reflect hierarchical specificity."
+            }
+          ],
+          "notes": [
+            "Rejected merges: #24743 absorbs [24744] (distinct institutes: passenger vs. public duties), #24775 absorbs [24743, 24744] (broader scope does not subsume distinct institutes), #24772 absorbs [24751] (specific notice for seizure vs. general notice requirements), #24771 absorbs [24774] (exemptions vs. excuses for delay are distinct), #24783 absorbs [24777] ('Innkeeper' is a distinct classification).",
+            "Modified merges: #24788 absorbs [24746] → Retained #24788 as canonical with #24746 as a child subtopic. #24747 absorbs [24755, 24794] → Reversed: #24755 is now canonical, absorbing #24747 and #24794. #24766 absorbs [24770] → Retained both, with #24770 as a child of #24766.",
+            "Missed duplicates: #24755 and #24794 were near-duplicates and are now merged under #24755 with #24747 as a subtopic. No other missed duplicates were valid (e.g., #24771 and #24774 are distinct; #24780 and #24782 are distinct institutes).",
+            "No merge for #24780 and #24782: These are distinct legal institutes (Express Companies vs. Ferrymen as Common Carriers) and should remain separate. Their proximity suggests a potential organizational parent (e.g., 'Classification of Common Carriers by Type'), but no merge is warranted.",
+            "Path for #24747: The proposed move was a no-op (current path matches the proposed path). Relocated as a subtopic under #24755 instead.",
+            "Path for #24777: Moved to 'Common Carriers > Duties and Liabilities of Common Carriers' without merging, preserving the 'Innkeeper' distinction."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                24755,
+                24747,
+                24794
+              ],
+              "note": "The plan merges #24755, #24747, and #24794 under #24755, but #24747 ('Duty to Protect Vulnerable Passengers') is a distinct legal institute from #24755 ('Duty to Protect Passengers') and #24794 ('Duty to Assist Passengers'). Vulnerable passengers (e.g., minors, disabled) often trigger heightened duties, making this a separate doctrinal category. The merge conflates general and specific duties."
+            },
+            {
+              "ids": [
+                24788,
+                24746
+              ],
+              "note": "The plan moves #24746 under #24788 but does not merge them. However, #24746 ('Delivery Obligations When Consignee Is Absent or Unavailable') is a specific instance of #24788 ('Delivery Obligations'). While the plan correctly nests it, the missed duplicate is that #24746 could be merged into #24788 if the broader topic's scope explicitly includes such scenarios (which it likely does). The current treatment is acceptable but not optimal."
+            },
+            {
+              "ids": [
+                24770,
+                24766
+              ],
+              "note": "The plan moves #24770 under #24766 but does not merge them. However, #24770 ('Contractual Limitation of Liability') is a subset of #24766 ('Exclusions or Limitations of Liability'). If #24766's scope includes contractual limitations, these could be merged. The current hierarchical treatment is correct, but the missed duplicate is the lack of explicit merge consideration."
+            },
+            {
+              "ids": [
+                24777,
+                24783
+              ],
+              "note": "The plan moves #24777 to 'Common Carriers > Duties and Liabilities of Common Carriers' but rejects merging with #24783 ('Status as Common Carrier'). However, #24777 ('Status as Common Carrier or Innkeeper') includes #24783's scope and adds 'Innkeeper' as a distinct classification. The missed duplicate is that #24783 could be merged into #24777, with 'Innkeeper' as a subtopic, rather than keeping them separate."
+            }
+          ]
+        },
+        "score": 0.85,
+        "score_reasons": [
+          "Subtracted 0.15 for the false merge of #24755, #24747, and #24794 (distinct institutes: general vs. specific duties for vulnerable passengers).",
+          "Subtracted 0.05 for the missed duplicate of #24788 and #24746 (specific instance of delivery obligations).",
+          "Subtracted 0.05 for the missed duplicate of #24770 and #24766 (subset relationship in liability limitations).",
+          "Subtracted 0.05 for the missed duplicate of #24777 and #24783 (subset relationship in status classification).",
+          "Capped missed duplicate penalties at -0.2 total (4 claims × 0.05 = 0.2).",
+          "No penalties for upheld bad canonical choices, unsafe moves, or incoherence.",
+          "No penalty for consistency of reorganization (plan is logically sound)."
+        ]
+      }
+    ],
+    "final_score": 0.85,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 24755,
+          "absorb_ids": [
+            24794
+          ],
+          "canonical_title": "Duty to Protect or Assist Passengers",
+          "canonical_path": "Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers",
+          "reason": "Row #24794 (Duty to Assist Passengers) is a subset of #24755 (Duty to Protect Passengers) and logically merges under Duty of Care to Passengers."
+        },
+        {
+          "canonical_id": 24777,
+          "absorb_ids": [
+            24783
+          ],
+          "canonical_title": "Status as Common Carrier or Innkeeper",
+          "canonical_path": "Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier or Innkeeper",
+          "reason": "Row #24783 (Status as Common Carrier) is redundant with #24777 (Status as Common Carrier or Innkeeper) and merges under the broader canonical path."
+        }
+      ],
+      "moves": [
+        {
+          "id": 24728,
+          "new_path": "Transportation Law > Carriers > Liability > Baggage Liability",
+          "reason": "Relocates baggage liability under the broader Carriers > Liability hierarchy for consistency."
+        },
+        {
+          "id": 24763,
+          "new_path": "Transportation Law > Carriers of Passengers > Liability > Fare Liability",
+          "reason": "Aligns fare liability with the existing Liability > Fare Liability structure."
+        },
+        {
+          "id": 24788,
+          "new_path": "Transportation Law > Duties of Carriers > Delivery Obligations",
+          "reason": "Moves delivery obligations to the top-level Duties of Carriers for clarity."
+        },
+        {
+          "id": 24746,
+          "new_path": "Transportation Law > Duties of Carriers > Delivery Obligations > When Consignee Is Absent or Unavailable",
+          "reason": "Nests the specific delivery scenario under the broader Delivery Obligations."
+        },
+        {
+          "id": 24770,
+          "new_path": "Transportation Law > Carriers of Passengers > Liability of Carriers > Exclusions or Limitations of Liability > Contractual Limitation of Liability",
+          "reason": "Relocates contractual limitation under Exclusions or Limitations of Liability for hierarchical precision."
+        },
+        {
+          "id": 24777,
+          "new_path": "Transportation Law > Common Carriers > Duties and Liabilities of Common Carriers > Status as Common Carrier or Innkeeper",
+          "reason": "Moves the canonical row to its final path as specified in the plan."
+        },
+        {
+          "id": 24747,
+          "new_path": "Transportation Law > Carriers of Passengers > Duties of Carriers > Duty of Care to Passengers > Duty to Protect Vulnerable Passengers",
+          "reason": "Nests the specific duty under the broader Duty of Care to Passengers hierarchy."
+        }
+      ],
+      "summary": "This reorganization consolidates redundant entries (e.g., merging Duty to Assist Passengers into Duty to Protect Passengers) and relocates misplaced rows to their logical hierarchical paths, improving clarity and consistency in the Transportation Law taxonomy. Moves ensure all duty and liability topics are nested under appropriate parent categories."
+    },
+    "kept_ids": [
+      24728,
+      24763,
+      24743,
+      24744,
+      24775,
+      24746,
+      24788,
+      24747,
+      24755,
+      24751,
+      24772,
+      24766,
+      24770,
+      24771,
+      24774,
+      24777,
+      24780,
+      24782
+    ],
+    "absorbed_ids": [
+      24783,
+      24794
+    ],
+    "rejected_dropped": [],
+    "validation_errors": []
+  }
+}
