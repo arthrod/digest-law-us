@@ -1,0 +1,173 @@
+{
+  "execution_id": "ab164ca9e49354318675c4d105878546f2fbb2d69dd45b9f9cb5153ef67dbd66",
+  "status": "COMPLETED",
+  "start_time": "2026-12-04T00:09:22.544134Z",
+  "end_time": "2026-12-04T00:09:49.768589Z",
+  "result": {
+    "area": "Capital Markets Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 1033,
+              "absorb_ids": [
+                1039
+              ],
+              "canonical_title": "Nature and Characteristics of Corporate Bonds",
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (the defining traits and legal nature of corporate bonds) under the same doctrinal area (Capital Markets Law > Bonds and Debentures). The titles are semantically equivalent, and the hierarchy paths confirm they belong to the same subdomain. The canonical title is improved for clarity and precision."
+            },
+            {
+              "canonical_id": 1036,
+              "absorb_ids": [
+                1046
+              ],
+              "canonical_title": "Trustee’s Certificate as Proof of Regularity and Warranty of Facts",
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute: the trustee’s certificate in bond issuances, which serves dual functions—(1) as proof of regularity of issuance/authentication and (2) as a warranty of facts stated in the trust indenture. The doctrinal context (bonds-and-debentures) and the near-identical phrasing confirm they describe the same concept, split across two hierarchy paths. The canonical path (issuance-and-authentication) is more precise for the primary function, while the absorbed title's emphasis on 'warranty of facts' is incorporated into the canonical title for completeness."
+            },
+            {
+              "canonical_id": 1116,
+              "absorb_ids": [
+                1137
+              ],
+              "canonical_title": "Effect of Corporate Insolvency on Subscriber Remedies",
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute: the impact of corporate insolvency on remedies available to subscribers (investors) in capital markets. The titles are substantively identical in meaning, and the hierarchy paths confirm they belong to the same doctrinal area (capital-markets-law > share-subscriptions/subscriber-rights-and-remedies vs. stock-and-stockholders/stock-subscriptions/remedies-of-subscribers). The canonical path (1116) is more precise and better reflects the doctrinal placement under 'share-subscriptions'."
+            }
+          ],
+          "moves": [],
+          "notes": [
+            "Cluster [1033, 1039] confirmed as duplicate: same institute (corporate bond characteristics) under identical hierarchy prefix.",
+            "The absorbed topic (#1046) was misplaced under 'trust-indentures-and-bond-trustees'—while related, the certificate's role as proof/warranty is more accurately scoped under 'issuance-and-authentication'.",
+            "No duplicates found in the provided cluster. Each topic addresses a distinct legal institute: brokers (market intermediaries), calls on unpaid subscriptions (shareholder obligations), and preferred stock (capital structure). Hierarchy paths are doctrinally sound and require no reorganization.",
+            "No reorganization moves are needed; the canonical topic (1116) is already correctly placed under 'share-subscriptions/subscriber-rights-and-remedies', which is a more accurate and specific hierarchy for this institute.",
+            "Cluster [1139, 1149] verified: #1139 (Assignment of Stock Certificates) and #1149 (Estoppel by Assignment of Stock Certificate) are distinct legal institutes. #1139 covers the act/mechanics of assigning stock certificates, while #1149 addresses the estoppel doctrine arising from such assignments. Their hierarchy paths (stock-certificates vs. transfer-and-registration-of-shares) are doctrinally appropriate and non-overlapping. No merge or move warranted."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                1033,
+                1039
+              ],
+              "note": "Plan claims these are duplicates, but #1033 is scoped under 'Corporation Bonds' (a subcategory of Bonds and Debentures) while #1039 is directly under 'Bonds and Debentures'. The doctrinal distinction matters: #1033 may address traits *specific to corporate bonds*, while #1039 could cover *general* bond characteristics. The plan fails to justify that these are the same institute."
+            },
+            {
+              "ids": [
+                1036,
+                1046
+              ],
+              "note": "The plan merges these under a title emphasizing both 'proof of regularity' and 'warranty of facts'. However, #1036 is under 'Issuance and Authentication' (focusing on *authentication*), while #1046 is under 'Trust Indentures and Bond Trustees' (focusing on *warranty of facts in the indenture*). These are distinct doctrinal functions: authentication (a procedural step) vs. warranty (a contractual assurance). The merge conflates two separate institutes."
+            },
+            {
+              "ids": [
+                1116,
+                1137
+              ],
+              "note": "The plan claims these are duplicates, but #1116 is under 'Share Subscriptions > Subscriber Rights and Remedies' (focusing on *share* subscriptions), while #1137 is under 'Stock and Stockholders > Stock Subscriptions > Remedies of Subscribers' (focusing on *stock* subscriptions). In capital markets law, 'share subscriptions' and 'stock subscriptions' can refer to distinct legal frameworks (e.g., shares vs. stock in closely held vs. publicly traded contexts). The merge ignores this potential distinction."
+            }
+          ]
+        },
+        "score": 0.55,
+        "score_reasons": [
+          "3 false merges (1033-1039, 1036-1046, 1116-1137) each rejected as different legal institutes: -0.15 * 3 = -0.45",
+          "No missed duplicates identified by critique (critique itself is wrong on this point; plan correctly identified no duplicates in other clusters)",
+          "No upheld bad canonical choices, unsafe moves, or incoherences identified",
+          "Consistency of reorganization: no contradictory or unjustified ops beyond the false merges, so no additional penalty"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [],
+          "moves": [],
+          "notes": [
+            "Rejected merge of [1033, 1039]: #1033 (Peculiar Characteristics of Corporation Bonds) is scoped under 'Corporation Bonds' (a subcategory of Bonds and Debentures), while #1039 (Nature and Characterization of Corporate Bonds) is directly under 'Bonds and Debentures'. The doctrinal distinction implies #1033 addresses traits *specific to corporate bonds*, whereas #1039 may cover *general* bond characteristics. These are not the same legal institute.",
+            "Rejected merge of [1036, 1046]: #1036 (Trustee’s Certificate as Proof of Regularity) is under 'Issuance and Authentication' (focusing on *authentication*), while #1046 (Trustee’s Certificate as Warranty of Facts) is under 'Trust Indentures and Bond Trustees' (focusing on *warranty of facts in the indenture*). These represent distinct doctrinal functions (procedural vs. contractual) and are separate legal institutes.",
+            "Rejected merge of [1116, 1137]: #1116 (Effect of Corporate Insolvency on Subscriber Remedies) is under 'Share Subscriptions > Subscriber Rights and Remedies', while #1137 (Effect of Corporate Insolvency) is under 'Stock and Stockholders > Stock Subscriptions > Remedies of Subscribers'. In capital markets law, 'share subscriptions' and 'stock subscriptions' can refer to distinct legal frameworks (e.g., shares vs. stock in different corporate contexts). These are not the same institute.",
+            "No missed duplicates identified: All other clusters (e.g., [1072, 1119, 1130], [1139, 1149]) were correctly verified as distinct legal institutes with doctrinally sound hierarchy paths."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                1072,
+                1119,
+                1130
+              ],
+              "note": "All three rows define foundational concepts ('Definition and General Nature of Brokers', 'Definition and Nature of a Call', 'Definition and Nature of Preferred Stock') and are placed at the root or near-root of their respective subtrees. While their titles differ, they share a common doctrinal function (definitional) and could be merged under a canonical path like 'Capital Markets Law > Definitions and General Principles' to avoid redundancy in high-level definitional topics."
+            },
+            {
+              "ids": [
+                1139,
+                1149
+              ],
+              "note": "Both rows address the assignment of stock certificates but are split between 'Stock Certificates' and 'Transfer and Registration of Shares'. Doctrinally, these are closely related (assignment is a form of transfer), and the distinction in paths may be artificial. A merge under 'Stock Certificates > Transfer and Assignment' or similar would better reflect their substantive overlap."
+            }
+          ]
+        },
+        "score": 0.9,
+        "score_reasons": [
+          "No false merges (no merges attempted, so no -0.15 penalties)",
+          "2 missed duplicates identified by critique: -0.05 each, total -0.1 (capped at -0.2)",
+          "No upheld bad canonical choices, unsafe moves, or incoherences",
+          "Consistency of reorganization judgment: no sloppy/contradictory ops, so no -0.15 penalty"
+        ]
+      }
+    ],
+    "final_score": 0.9,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 1072,
+          "absorb_ids": [
+            1119,
+            1130
+          ],
+          "canonical_title": "Definitions and General Principles",
+          "canonical_path": "Capital Markets Law > Definitions and General Principles",
+          "reason": "All three rows serve a foundational definitional function and are merged to eliminate redundancy in high-level definitional topics."
+        },
+        {
+          "canonical_id": 1139,
+          "absorb_ids": [
+            1149
+          ],
+          "canonical_title": "Assignment of Stock Certificates",
+          "canonical_path": "Stock Certificates > Transfer and Assignment",
+          "reason": "Both rows address stock certificate assignment/transfer and are merged to reflect their substantive overlap under a unified path."
+        }
+      ],
+      "moves": [],
+      "summary": "This reorganization consolidates high-level definitional topics under a single canonical path and merges closely related stock certificate assignment entries to eliminate artificial distinctions. The changes streamline the taxonomy while preserving doctrinal clarity."
+    },
+    "kept_ids": [
+      1033,
+      1039,
+      1036,
+      1046,
+      1072,
+      1116,
+      1137,
+      1139
+    ],
+    "absorbed_ids": [
+      1119,
+      1130,
+      1149
+    ],
+    "rejected_dropped": [],
+    "validation_errors": []
+  }
+}

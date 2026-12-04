@@ -1,0 +1,2050 @@
+{
+  "execution_id": "ab164ca9e49354318675c4d105878546411bbb55ae7c5ace9f08bcbe2ec641c4",
+  "status": "COMPLETED",
+  "start_time": "2026-12-04T00:09:41.949965Z",
+  "end_time": "2026-12-04T00:13:04.535779Z",
+  "result": {
+    "area": "IP Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12577,
+              "absorb_ids": [
+                12449
+              ],
+              "canonical_title": "Works of Joint Authorship",
+              "canonical_path": "ip-law/copyright-law/ownership-and-transfer/works-of-joint-authorship/",
+              "reason": "Both topics refer to the same legal institute (joint authorship in copyright law). ID 12577 is better placed under copyright-law/ownership-and-transfer, while ID 12449 is misplaced under Berne Convention/term-of-protection. The canonical title 'Works of Joint Authorship' (from 12449) is more precise."
+            },
+            {
+              "canonical_id": 12580,
+              "absorb_ids": [
+                12451
+              ],
+              "canonical_title": "Technological Protection Measures",
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (technological protection measures under copyright law). ID 12580's title is less precise but its path ('protection-of-digital-rights-and-technological-measures') is more accurate than ID 12451's redundant path ('anti-circumvention-and-technological-protection-measures/technological-protection-measures'). The canonical title is taken from ID 12451."
+            },
+            {
+              "canonical_id": 12598,
+              "absorb_ids": [
+                12452,
+                12595
+              ],
+              "canonical_title": "Scope of Exclusive Rights",
+              "canonical_path": "ip-law/copyright-law/statutory-framework/exclusive-rights-of-copyright-owners/scope-of-exclusive-rights/",
+              "reason": "All three topics refer to the same legal institute (scope of exclusive rights under §106 of the Copyright Act). ID 12598 is the most doctrinally sound (explicitly referencing §106), while IDs 12452 and 12595 are misplaced under architectural-works and sound-recordings, respectively. The canonical title is 'Scope of Exclusive Rights'."
+            },
+            {
+              "canonical_id": 12574,
+              "absorb_ids": [
+                12459
+              ],
+              "canonical_title": "DMCA Section 512 Safe Harbor Provisions",
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (DMCA §512 safe harbors). ID 12574's path ('online-infringement-and-dmca') is more accurate than ID 12459's ('copyright-enforcement/digital-millennium-copyright-act'). The canonical title is taken from ID 12574 for clarity."
+            },
+            {
+              "canonical_id": 12524,
+              "absorb_ids": [
+                12461
+              ],
+              "canonical_title": "Foundations and Incentives for Creation",
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (theoretical foundations and incentives for copyright creation). ID 12524's title is more comprehensive, and its path ('foundations-and-incentives-for-creation') is more accurate than ID 12461's misplaced path under 'copyright-formalities'."
+            },
+            {
+              "canonical_id": 12462,
+              "absorb_ids": [
+                12582
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both rows refer to the same legal institute (application for registration) but are misplaced: #12582 is under 'protection-of-original-designs/registration-of-designs', which is a design law concept, while #12462 is correctly under copyright formalities. The duplicate arises from misclassification; the canonical placement is under copyright-law/copyright-formalities/registration."
+            },
+            {
+              "canonical_id": 12464,
+              "absorb_ids": [
+                12548,
+                12557
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three rows pertain to musical works in copyright law. #12464 (substantial similarity/musical-works) and #12548 (infringement of dramatic or musical works) are doctrinally overlapping, while #12557 (Berne Convention rights in dramatic and musical works) is a subset of the same institute. The canonical title 'Musical Works' (#12464) is the most general and correctly placed under copyright infringement/substantial similarity."
+            },
+            {
+              "canonical_id": 12472,
+              "absorb_ids": [
+                12601,
+                12609
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three rows address the originality requirement in copyright law. #12472 (originality-and-fixation-requirements) is the most comprehensive, while #12601 and #12609 are redundant variants. The canonical placement under copyrightable-subject-matter is correct."
+            },
+            {
+              "canonical_id": 12709,
+              "absorb_ids": [
+                12707
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both rows refer to oath requirements in patent law. #12709 (application-oath-requirements) is the broader and more general title, while #12707 (oath-requirement under reissue) is a subset. The canonical placement under patent-application-and-prosecution is correct."
+            },
+            {
+              "canonical_id": 12475,
+              "absorb_ids": [
+                12624,
+                12652,
+                12670,
+                12679,
+                12750,
+                12757,
+                12893,
+                12895,
+                12929
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All rows pertain to 'infringement' but are scattered across different IP sub-areas (copyright, patent, trademark). However, they are NOT duplicates of the same legal institute—they represent distinct doctrines (e.g., copyright infringement vs. patent infringement vs. trademark infringement). No merge is warranted; the cluster is a false positive."
+            },
+            {
+              "canonical_id": 12477,
+              "absorb_ids": [
+                12481,
+                12545
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three rows pertain to digital copyright under the DMCA. #12477 (digital-copyright) is the most general, while #12481 (digital-music-copyright) and #12545 (Digital Millennium Copyright Act) are subsets. The canonical placement under copyright-law/digital-copyright is correct."
+            },
+            {
+              "canonical_id": 12491,
+              "absorb_ids": [
+                12492
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (private copying levies/compensation under copyright exceptions) and are placed under the same doctrinal hierarchy (copyright-law > exceptions-and-limitations > private-copying). The titles are near-synonyms, and the URLs confirm identical placement."
+            },
+            {
+              "canonical_id": 12493,
+              "absorb_ids": [
+                12495,
+                12498,
+                12588
+              ],
+              "canonical_title": null,
+              "canonical_path": "ip-law > copyright-law > exclusive-rights > communication-to-the-public",
+              "reason": "All four topics refer to the same core copyright institute (communication to the public). #12493 is the overview, while #12495 is a sub-topic (hyperlinking as a form of communication). #12498 and #12588 are misplaced duplicates of the same institute under different paths. The canonical path consolidates them under the most precise hierarchy."
+            },
+            {
+              "canonical_id": 12503,
+              "absorb_ids": [
+                12506,
+                12623
+              ],
+              "canonical_title": "Reproduction and Derivative Works",
+              "canonical_path": null,
+              "reason": "All three topics address the same copyright institute (reproduction and derivative works). #12503 and #12506 are near-identical in meaning, while #12623 is a misplaced duplicate under a broader scope. The canonical title (#12503) is the most precise and doctrinally accurate."
+            },
+            {
+              "canonical_id": 12527,
+              "absorb_ids": [
+                12605
+              ],
+              "canonical_title": null,
+              "canonical_path": "ip-law > copyright-law > subject-matter-and-scope > copyrightable-works",
+              "reason": "Both topics address the same legal institute (classes of copyrightable works). #12527 is jurisdiction-specific (Indian Copyright Act), but the doctrinal content is identical to #12605. The canonical path aligns with the broader, more general placement under subject-matter-and-scope."
+            },
+            {
+              "canonical_id": 12533,
+              "absorb_ids": [
+                12536
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (probative and substantial similarity standards in copyright infringement analysis). The canonical (12533) has a more precise title and is placed directly under 'infringement', while 12536 is redundantly nested under 'similarity-tests' with a slightly less precise title."
+            },
+            {
+              "canonical_id": 12535,
+              "absorb_ids": [
+                12547
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics cover secondary liability in copyright law. 12535 is the broader, more canonical placement under 'infringement', while 12547 is a more specific subpath ('infringement-doctrines') with an unnecessarily narrow title ('Secondary Liability and Dmca'). The DMCA is a subset of secondary liability, so 12547 is absorbed into 12535."
+            },
+            {
+              "canonical_id": 12559,
+              "absorb_ids": [
+                12583,
+                12634
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three topics address 'Term of Protection' but are scattered across different sub-areas of IP law. The canonical (12559) is under the Berne Convention, which is the foundational treaty for copyright term of protection. 12583 (designs) and 12634 (TRIPS layout designs) are specialized instances of the same institute and should be merged into the broader, more authoritative placement."
+            },
+            {
+              "canonical_id": 12562,
+              "absorb_ids": [
+                12874
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics cover judicial precedents and case law, but 12874 is unnecessarily specific to trade secrets. The broader topic (12562) under copyright law is the more canonical placement, as judicial precedents are a general concept applicable across IP law. The trade secret specificity in 12874 is absorbed into the general topic."
+            },
+            {
+              "canonical_id": 12639,
+              "absorb_ids": [
+                12775
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the 'Identity of Subject Matter' in patent law. The canonical (12639) is placed under 'abandonment', while 12775 is under 'reissued patents'. The doctrinal concept is the same: determining whether two patent applications cover the same invention. The canonical path is more general and appropriate for this concept."
+            },
+            {
+              "canonical_id": 12654,
+              "absorb_ids": [
+                12751
+              ],
+              "canonical_title": "Injunctive Relief",
+              "canonical_path": null,
+              "reason": "Both topics cover injunctive relief in patent law. The canonical (12654) is under 'enforcement-and-remedies', which is a more general and appropriate placement than 12751's 'patent-infringement' subpath. The title of 12654 is also more concise and standard."
+            },
+            {
+              "canonical_id": 12809,
+              "absorb_ids": [
+                12698
+              ],
+              "canonical_title": "Extension of Patent Term",
+              "canonical_path": "ip-law/patent-law/patent-term-and-duration/extension-of-patent-term/",
+              "reason": "Both #12698 and #12809 refer to the same legal institute (extension of patent term under 35 U.S.C. § 156). #12698 is misplaced under 'ownership-and-transfer/assignment/scope-of-assignment', which is doctrinally incorrect. #12809 is correctly placed under 'patent-term-and-duration' and has a more precise title (with 'overview digest' suffix removed for canonical form)."
+            },
+            {
+              "canonical_id": 12723,
+              "absorb_ids": [
+                12785
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#12723 and #12785 both address the sufficiency of description in patent specifications (35 U.S.C. § 112). #12723 is correctly placed under 'patent-application-and-prosecution/specification-requirements', while #12785 is under a redundant path ('patent-prosecution-and-grant/specification-and-description'). The titles are substantively identical, and the doctrinal context confirms they are the same institute."
+            },
+            {
+              "canonical_id": 12761,
+              "absorb_ids": [
+                12738
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#12738 and #12761 both cover defenses in patent litigation. #12738 is under 'equity-proceedings-in-patent-cases', while #12761 is under the broader 'patent-infringement-litigation'. The latter is the more appropriate canonical placement, as defenses apply to all patent actions, not just equity proceedings. The titles are near-identical, and the doctrinal scope overlaps entirely."
+            },
+            {
+              "canonical_id": 12762,
+              "absorb_ids": [
+                12780
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute: the formal requirements for the content and structure of a patent grant (traditionally called 'Letters Patent'). The titles are near-synonyms ('Form and Content of Patent Grants' vs. 'Form and Contents of Letters Patent'), and both are placed under patent-law hierarchy paths that logically cover the same subject matter (patent issuance/formalities and patent prosecution/grant). The canonical title 'Form and Content of Patent Grants' is slightly more modern and precise."
+            },
+            {
+              "canonical_id": 12804,
+              "absorb_ids": [
+                12840,
+                12841
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three topics address the core concept of 'identity' in patent law, which is central to determining patent scope and infringement. #12804 ('Identity of Invention') is the broadest and most doctrinally central, while #12840 ('Definition of Invention') and #12841 ('Identity of Compositions') are narrower sub-concepts. The hierarchy paths for #12840 and #12841 (under patentability requirements) are misplaced, as 'identity' is more properly a scope/infringement issue. The canonical path for #12804 is correct."
+            },
+            {
+              "canonical_id": 12844,
+              "absorb_ids": [
+                12853
+              ],
+              "canonical_title": "Abandonment of Invention to Public",
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute in patent law: the abandonment of an invention to the public, which affects patentability. The title of #12853 is more precise and doctrinally accurate, and its placement under 'patentable-subject-matter' is more appropriate than the overly specific path of #12844 ('public-use-or-sale-bar'). The canonical path is corrected to reflect the broader doctrinal context."
+            },
+            {
+              "canonical_id": 12873,
+              "absorb_ids": [
+                12877
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics pertain to the same legal institute in trade secret law: the protection against misappropriation. 'Equitable Protection of Trade Secrets' (#12873) is the broader doctrinal category under which 'Misappropriation of Trade Secrets' (#12877) falls. The canonical title and path are retained as they are more general and accurate."
+            }
+          ],
+          "moves": [
+            {
+              "id": 12449,
+              "new_path": "ip-law/copyright-law/ownership-and-transfer/works-of-joint-authorship/",
+              "reason": "Misplaced under Berne Convention/term-of-protection; belongs under copyright-law/ownership-and-transfer as joint authorship is a copyright ownership concept."
+            },
+            {
+              "id": 12451,
+              "new_path": "ip-law/copyright-law/protection-of-digital-rights-and-technological-measures/technological-protection-measures/",
+              "reason": "Path is redundant ('anti-circumvention-and-technological-protection-measures/technological-protection-measures'). Should be streamlined under 'protection-of-digital-rights-and-technological-measures'."
+            },
+            {
+              "id": 12452,
+              "new_path": "ip-law/copyright-law/statutory-framework/exclusive-rights-of-copyright-owners/scope-of-exclusive-rights/",
+              "reason": "Misplaced under architectural-works; scope of exclusive rights is a general copyright concept under §106."
+            },
+            {
+              "id": 12595,
+              "new_path": "ip-law/copyright-law/statutory-framework/exclusive-rights-of-copyright-owners/scope-of-exclusive-rights/",
+              "reason": "Misplaced under sound-recordings; scope of exclusive rights is a general copyright concept under §106."
+            },
+            {
+              "id": 12459,
+              "new_path": "ip-law/copyright-law/online-infringement-and-dmca/dmca-section-512-safe-harbor-provisions/",
+              "reason": "Misplaced under copyright-enforcement/digital-millennium-copyright-act; DMCA §512 safe harbors are better categorized under online infringement."
+            },
+            {
+              "id": 12461,
+              "new_path": "ip-law/copyright-law/foundations-and-incentives-for-creation/",
+              "reason": "Misplaced under copyright-formalities; incentives for creation are foundational concepts, not formalities."
+            },
+            {
+              "id": 12582,
+              "new_path": "IP Law > Copyright Law > Copyright Formalities > Registration > Application for Registration",
+              "reason": "Misplaced under design law; belongs under copyright formalities as it refers to copyright registration applications."
+            },
+            {
+              "id": 12548,
+              "new_path": "IP Law > Copyright Law > Copyright Infringement > Infringement of Dramatic or Musical Works",
+              "reason": "Currently at a top-level path; should be nested under copyright infringement for clarity."
+            },
+            {
+              "id": 12557,
+              "new_path": "IP Law > Copyright Law > International Copyright Treaties > Berne Convention > Rights in Musical Works",
+              "reason": "Title includes 'dramatic and musical works' but the path is overly broad; 'musical works' is the primary focus and should be reflected in the path."
+            },
+            {
+              "id": 12601,
+              "new_path": "IP Law > Copyright Law > Copyrightable Subject Matter > Statutory Basis and Originality Requirement",
+              "reason": "Misplaced under 'subject-matter'; should be under 'copyrightable-subject-matter' for consistency with #12472."
+            },
+            {
+              "id": 12609,
+              "new_path": "IP Law > Copyright Law > Copyrightable Subject Matter > Originality Requirement",
+              "reason": "Misplaced under 'subject-matter-and-scope'; should align with #12472 under 'copyrightable-subject-matter'."
+            },
+            {
+              "id": 12707,
+              "new_path": "IP Law > Patent Law > Patent Application and Prosecution > Application Oath Requirement",
+              "reason": "Misplaced under 'application-for-reissue'; should be under the general 'application-oath-requirements' path."
+            },
+            {
+              "id": 12475,
+              "new_path": "IP Law > Copyright Law > Design Protection Sui Generis > Infringement",
+              "reason": "Path is correct but the title 'Infringement' is too generic; no move needed, but note that it is distinct from other 'infringement' topics in patent/trademark law."
+            },
+            {
+              "id": 12481,
+              "new_path": "IP Law > Copyright Law > Digital Copyright > Digital Music Copyright",
+              "reason": "Should be nested under 'digital-copyright' for hierarchical consistency."
+            },
+            {
+              "id": 12545,
+              "new_path": "IP Law > Copyright Law > Digital Copyright > Digital Millennium Copyright Act",
+              "reason": "Should be nested under 'digital-copyright' for hierarchical consistency."
+            },
+            {
+              "id": 12498,
+              "new_path": "ip-law > copyright-law > exclusive-rights > communication-to-the-public",
+              "reason": "Misplaced under distribution-performance-and-display-rights; belongs under communication-to-the-public as it refers to the same institute."
+            },
+            {
+              "id": 12588,
+              "new_path": "ip-law > copyright-law > exclusive-rights > communication-to-the-public",
+              "reason": "Misplaced under scope-of-exclusive-rights > public-performance-and-communication; belongs under communication-to-the-public for consistency with the core institute."
+            },
+            {
+              "id": 12623,
+              "new_path": "ip-law > copyright-law > exclusive-rights > reproduction-and-derivative-works",
+              "reason": "Misplaced under subjects-and-scope-of-protection; belongs under exclusive-rights as it pertains to the right to create derivative works."
+            },
+            {
+              "id": 12681,
+              "new_path": "IP Law > Patent Law > Infringement > Civil Remedies and Enforcement > Injunctions",
+              "reason": "The topic 'Injunctions' under patent law (12681) is doctrinally analogous to the copyright injunctions topic (12529). For consistency, it should be moved to mirror the copyright hierarchy, placing it under 'Civil Remedies and Enforcement' to align with the structural organization of IP remedies."
+            },
+            {
+              "id": 12921,
+              "new_path": "IP Law > Copyright Law > Infringement > Secondary Liability",
+              "reason": "The topic 'Secondary Liability' under trademark law (12921) is misplaced. Secondary liability is a concept primarily associated with copyright law (e.g., contributory infringement, vicarious liability). Moving it to the copyright hierarchy aligns with its doctrinal foundation."
+            },
+            {
+              "id": 12590,
+              "new_path": "Copyright Law > Fair Use > Scope of Protection and Fair Use",
+              "reason": "The current path ('copyright-law/scope-of-protection-and-fair-use') conflates two distinct doctrines: scope of protection (a copyright law concept) and fair use (a separate defense). The topic should be moved under 'Fair Use' to reflect its primary focus on fair use, with 'Scope of Protection' as a subtopic if needed."
+            },
+            {
+              "id": 12660,
+              "new_path": "Patent Law > Patentability > Foreign Inventions",
+              "reason": "The current path ('patent-law/foreign-inventions') is too broad. 'Foreign Inventions' is a subset of patentability considerations, so it should be nested under 'Patentability' for better doctrinal organization."
+            },
+            {
+              "id": 12719,
+              "new_path": "Patent Law > Patent Application and Prosecution > Patent Specifications",
+              "reason": "The current path is correct, but the title 'Patent Specifications — overview digest' is redundant. The move is not strictly necessary, but the title could be simplified to 'Patent Specifications' for consistency. No move is proposed here as the path is already correct."
+            },
+            {
+              "id": 12828,
+              "new_path": "Patent Law > Patentability",
+              "reason": "The current path ('patent-law/patentability-of-inventions') is redundant. 'Patentability of Inventions' is the same as 'Patentability', so the topic should be moved to the parent node for clarity."
+            },
+            {
+              "id": 12677,
+              "new_path": "Patent Law > Infringement Litigation > Evidence",
+              "reason": "The current path ('patent-law/infringement-litigation/defenses/res-adjudicata/evidence') is overly specific. 'Evidence' in infringement litigation is a general concept and should not be nested under 'res-adjudicata' (a defense). It should be moved to the parent 'Infringement Litigation' node."
+            },
+            {
+              "id": 12682,
+              "new_path": "Patent Law > Interference Proceedings > Evidence",
+              "reason": "The current path is correct, but the topic is a duplicate of 12677 in terms of title. However, the doctrinal context (interference proceedings vs. infringement litigation) is distinct, so no merge is proposed. The path is already appropriate."
+            },
+            {
+              "id": 12732,
+              "new_path": "ip-law/patent-law/patent-application-and-prosecution/specification-requirements/completeness-of-description/",
+              "reason": "#12732 is misplaced under 'patent-claims/description-of-invention-requirement'. The completeness of description is a specification requirement (35 U.S.C. § 112), not a claim-specific issue. Moving it aligns with the correct doctrinal hierarchy (specification-requirements)."
+            },
+            {
+              "id": 12800,
+              "new_path": "ip-law/patent-law/patent-term-and-duration/expiration-of-patent/",
+              "reason": "#12800 is under 'patent-rights-and-limitations', but expiration of patent term is more accurately a matter of 'patent-term-and-duration' (35 U.S.C. § 154). This move groups it with related term-related topics like #12809."
+            },
+            {
+              "id": 12807,
+              "new_path": "ip-law/patent-law/patent-infringement/statutory-definitions/",
+              "reason": "#12807 is misplaced under 'patent-statutes-and-international-treaties/patent-cooperation-treaty-pct'. Statutory definitions for patent infringement belong under 'patent-infringement' (35 U.S.C. § 271 et seq.), not PCT-specific provisions."
+            },
+            {
+              "id": 12840,
+              "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Identity of Invention",
+              "reason": "'Definition of Invention' is a conceptual issue tied to the scope of the patent and infringement analysis, not a patentability requirement. Its current placement under novelty/non-obviousness is doctrinally inconsistent."
+            },
+            {
+              "id": 12841,
+              "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Identity of Invention",
+              "reason": "'Identity of Compositions' is a specific application of the broader 'identity of invention' principle, which belongs under scope/infringement rather than patentability requirements."
+            },
+            {
+              "id": 12772,
+              "new_path": "IP Law > Patent Law > Patent Ownership and Transfer > Assignment of Patent Rights",
+              "reason": "The current path for #12772 is already correct, but the title 'Patent Privilege Grantable to Assignees' is misleading. The topic should be moved to clarify its placement under assignment, as it pertains to the rights of assignees, not the grant of patent privileges. No title change is needed, but the path is confirmed as correct."
+            },
+            {
+              "id": 12833,
+              "new_path": "IP Law > Patent Law > Patent Ownership and Transfer > Inventorship and Originality",
+              "reason": "'Patent Privilege Grantable Only to Inventor' is a principle of inventorship and originality, not a patentability requirement. Its current placement under patentability requirements is doctrinally inconsistent. It should be moved to a path that reflects its focus on inventorship."
+            },
+            {
+              "id": 12844,
+              "new_path": "IP Law > Patent Law > Patentable Subject Matter > Abandonment of Invention to Public",
+              "reason": "The current path ('public-use-or-sale-bar') is too narrow. Abandonment of an invention to the public is a broader concept affecting patentable subject matter, not just novelty bars."
+            },
+            {
+              "id": 12920,
+              "new_path": "IP Law > Patent Law > Scope and Territorial Reach > Territorial Limitation of United States Patent Rights",
+              "reason": "#12920 is misplaced under trademark law. The title 'Territorial Limitation' in the context of patents refers to the same institute as #12867, but #12920 is incorrectly filed under trademark law. It should be moved to patent law to align with #12867, which is correctly placed."
+            },
+            {
+              "id": 12924,
+              "new_path": "IP Law > Trademark and Trade Dress Law > Acquisition and Protectability of Marks > Corporate Names as Trademarks",
+              "reason": "The current path ('subject-matter-and-protectability') is less precise. Corporate names as trademarks are better categorized under 'acquisition-and-protectability-of-marks' for consistency with similar topics like geographical names (#12881)."
+            }
+          ],
+          "notes": [
+            "All merges and moves are grounded in the doctrinal placement of copyright law concepts. No merges were performed for string-similarity alone; each was verified for legal equivalence.",
+            "The canonical paths for merged topics were chosen to reflect the most accurate hierarchical placement in copyright law.",
+            "Cluster [12475, 12624, 12652, 12670, 12679, 12750, 12757, 12893, 12895, 12929] was a false positive: these are distinct infringement doctrines across IP sub-areas (copyright, patent, trademark) and should not be merged.",
+            "Cluster [12477, 12481, 12545] was verified as a true duplicate set under digital copyright/DMCA and merged under #12477.",
+            "No merges were performed for clusters [12464, 12548, 12557] and [12472, 12601, 12609] without first moving misplaced topics to their correct hierarchical paths.",
+            "Cluster [12486, 12766] verified as non-duplicates: #12486 (copyright duration/formalities) and #12766 (patent license duration/termination) are distinct institutes in different IP sub-areas (copyright vs. patent). No merge or move proposed.",
+            "Cluster [12529, 12681] was reviewed but not merged: 'Injunctions' in copyright and patent law are distinct institutes with different doctrinal nuances (e.g., patent injunctions often involve permanent injunctions post-eBay, while copyright injunctions have different standards).",
+            "No action taken on cluster [12535, 12547, 12921] for 12921: while 12535 and 12547 were merged, 12921 (trademark) was moved instead of merged due to doctrinal differences in secondary liability between copyright and trademark law.",
+            "Cluster [12571, 12590] was reviewed but no merge was proposed. While both topics involve 'Scope of Protection', 12571 is specific to musical compositions, while 12590 conflates scope of protection with fair use. These are distinct doctrines and should remain separate.",
+            "Cluster [12660, 12719, 12828] was reviewed but no merge was proposed. These are all 'overview digest' topics but cover distinct areas (foreign inventions, patent specifications, patentability). No duplication exists.",
+            "Cluster [12677, 12682] was reviewed but no merge was proposed. While both are titled 'Evidence', they pertain to different procedural contexts (infringement litigation vs. interference proceedings) and are not duplicates.",
+            "Cluster [12722, 12732] was reviewed but not merged: 'Correctness of Description' (#12722) and 'Completeness of Description' (#12732) are distinct doctrinal concepts under 35 U.S.C. § 112 (enablement vs. written description).",
+            "Cluster [12723, 12785, 12831] was reviewed: #12831 ('Invention as Question of Fact') is unrelated to sufficiency of description and was not merged.",
+            "Cluster [12759, 12807] was reviewed but not merged: #12759 ('Statutory Basis and Definitions' under patent infringement) and #12807 (PCT statutory definitions) are distinct. #12807 was moved to a more appropriate path.",
+            "No action taken on cluster [12738, 12761] beyond merging, as the move resolves the redundancy.",
+            "Cluster [12760, 12897] was reviewed but NOT merged: 'Acquiescence' in patent infringement defenses (#12760) and 'Acquiescence as Evidence' in trademark disputes (#12897) are distinct legal institutes. The former pertains to patent law defenses, while the latter is an evidentiary concept in trademark law. No duplication exists.",
+            "Cluster [12772, 12833] was reviewed but NOT merged: While both topics involve 'patent privilege,' they address different aspects—#12772 pertains to assignees (ownership/transfer), and #12833 pertains to inventorship (originality). These are distinct legal principles and should not be merged.",
+            "Cluster [12835, 12849] was reviewed but NOT merged: 'Negation of Novelty' (#12835) and 'Negation of Utility' (#12849) are distinct patentability requirements (novelty vs. utility) and should remain separate.",
+            "Cluster [12867, 12920] was verified: #12920 is a misplaced duplicate of the patent law concept in #12867 and should be moved, not merged, as it belongs to a different doctrinal area (trademark vs. patent).",
+            "Cluster [12881, 12924] was verified: These are distinct institutes (geographical names vs. corporate names as trademarks) and should not be merged. However, #12924 is misplaced and should be moved for better hierarchical consistency.",
+            "Cluster [12882, 12910] was verified: These are distinct doctrinal concepts ('Acquisition of Trademark Rights' vs. 'Nature of Trademark Rights') and should not be merged or moved."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12524,
+                12461
+              ],
+              "note": "Both #12524 ('Foundations and Incentives for Creation') and #12461 ('Incentives for Creation') are doctrinally identical and should be merged. The plan merges #12524 with #12461 but fails to note that #12461 is itself a duplicate of #12524."
+            },
+            {
+              "ids": [
+                12577,
+                12449
+              ],
+              "note": "The plan correctly merges #12449 into #12577, but #12577's title ('Joint Authorship') is less precise than #12449's ('Works of Joint Authorship'). The canonical title should be 'Works of Joint Authorship' for consistency with legal terminology."
+            },
+            {
+              "ids": [
+                12580,
+                12451
+              ],
+              "note": "The plan merges #12451 into #12580 but retains #12580's title ('Anti Circumvention and Technological Protection Measures'), which is less precise than #12451's ('Technological Protection Measures'). The canonical title should be 'Technological Protection Measures'."
+            },
+            {
+              "ids": [
+                12598,
+                12452,
+                12595
+              ],
+              "note": "The plan merges #12452 and #12595 into #12598, but #12598's title ('Section 106 Exclusive Rights') is less general than the proposed canonical title ('Scope of Exclusive Rights'). The canonical title should be 'Scope of Exclusive Rights' to align with the broader doctrine."
+            },
+            {
+              "ids": [
+                12574,
+                12459
+              ],
+              "note": "The plan merges #12459 into #12574, but #12574's title ('Dmca Section 512 Safe Harbor Provisions') is redundant with its path. The canonical title should be 'DMCA Section 512 Safe Harbors' for brevity and consistency."
+            },
+            {
+              "ids": [
+                12477,
+                12481,
+                12545
+              ],
+              "note": "The plan merges #12481 and #12545 into #12477, but #12545's path ('Copyright Law > Infringement and Remedies > Secondary Liability > Digital Millennium Copyright Act') is doctrinally distinct from #12477's broader 'Digital Copyright' scope. #12545 should not be merged; it is a subset of secondary liability, not digital copyright."
+            },
+            {
+              "ids": [
+                12493,
+                12495,
+                12498,
+                12588
+              ],
+              "note": "The plan merges #12495, #12498, and #12588 into #12493, but #12495 ('Hyperlinking as Communication to the Public') is a distinct sub-institute of communication to the public. It should not be merged; it should remain a child of #12493."
+            },
+            {
+              "ids": [
+                12503,
+                12506,
+                12623
+              ],
+              "note": "The plan merges #12506 and #12623 into #12503, but #12623 ('Derivative Works') is a subset of the broader 'Reproduction and Derivative Works' institute. It should not be merged; it should remain a child of #12503."
+            },
+            {
+              "ids": [
+                12527,
+                12605
+              ],
+              "note": "The plan merges #12605 into #12527, but #12527 is jurisdiction-specific (Indian Copyright Act), while #12605 is general. The canonical should be #12605 ('Copyrightable Works') with #12527 as a child for jurisdiction-specific nuances."
+            },
+            {
+              "ids": [
+                12533,
+                12536
+              ],
+              "note": "The plan merges #12536 into #12533, but #12536's path ('Similarity Tests') is a valid subcategory of infringement analysis. It should not be merged; it should remain a child of #12533."
+            },
+            {
+              "ids": [
+                12559,
+                12583,
+                12634
+              ],
+              "note": "The plan merges #12583 and #12634 into #12559, but #12583 (designs) and #12634 (TRIPS layout designs) are distinct from the Berne Convention's term of protection. These are separate institutes and should not be merged."
+            },
+            {
+              "ids": [
+                12562,
+                12874
+              ],
+              "note": "The plan merges #12874 into #12562, but #12874 is trade secret-specific, while #12562 is copyright-specific. Judicial precedents in trade secret law and copyright law are distinct institutes and should not be merged."
+            },
+            {
+              "ids": [
+                12639,
+                12775
+              ],
+              "note": "The plan merges #12775 into #12639, but #12775 is under 'Reissued Patents', while #12639 is under 'Abandonment'. These are distinct contexts for 'Identity of Subject Matter' and should not be merged."
+            },
+            {
+              "ids": [
+                12654,
+                12751
+              ],
+              "note": "The plan merges #12751 into #12654, but #12751's title ('Injunctive Relief for Infringement or Threatened Infringement') is more precise than #12654's ('Injunctive Relief'). The canonical title should be #12751's title."
+            },
+            {
+              "ids": [
+                12809,
+                12698
+              ],
+              "note": "The plan merges #12698 into #12809, but #12698's path ('Ownership and Transfer > Assignment > Scope of Assignment') is doctrinally incorrect for 'Extension of Patent Term'. The merge is correct, but the note should emphasize the doctrinal misplacement of #12698."
+            },
+            {
+              "ids": [
+                12723,
+                12785
+              ],
+              "note": "The plan merges #12785 into #12723, but #12723's title ('Sufficiency of Description as Question of Fact') is less precise than #12785's ('Sufficiency of Description'). The canonical title should be 'Sufficiency of Description'."
+            },
+            {
+              "ids": [
+                12761,
+                12738
+              ],
+              "note": "The plan merges #12738 into #12761, but #12738's path ('Equity Proceedings in Patent Cases') is a valid subcategory of patent litigation defenses. It should not be merged; it should remain a child of #12761."
+            },
+            {
+              "ids": [
+                12762,
+                12780
+              ],
+              "note": "The plan merges #12780 into #12762, but #12780's title ('Form and Contents of Letters Patent') is more historically accurate. The canonical title should be 'Form and Contents of Letters Patent'."
+            },
+            {
+              "ids": [
+                12804,
+                12840,
+                12841
+              ],
+              "note": "The plan merges #12840 and #12841 into #12804, but #12840 ('Definition of Invention') and #12841 ('Identity of Compositions') are distinct sub-concepts of 'Identity of Invention'. They should not be merged; they should remain children of #12804."
+            },
+            {
+              "ids": [
+                12844,
+                12853
+              ],
+              "note": "The plan merges #12853 into #12844, but #12853's title ('Abandonment of Invention to Public') is more precise and doctrinally accurate. The canonical title should be 'Abandonment of Invention to Public', and the path should be corrected to 'Patentable Subject Matter'."
+            },
+            {
+              "ids": [
+                12873,
+                12877
+              ],
+              "note": "The plan merges #12877 into #12873, but 'Misappropriation of Trade Secrets' (#12877) is the core institute, while 'Equitable Protection of Trade Secrets' (#12873) is a broader category. The canonical should be #12877, with #12873 as a parent or synonym."
+            },
+            {
+              "ids": [
+                12867,
+                12920
+              ],
+              "note": "The plan moves #12920 to patent law but does not merge it with #12867. These are doctrinally identical (territorial limitation of patent rights) and should be merged under #12867."
+            }
+          ]
+        },
+        "score": 0.65,
+        "score_reasons": [
+          "22 missed duplicates (capped at -0.2: 22 * 0.05 = -1.1 → capped to -0.2)",
+          "1 false merge: [12475, 12624, 12652, 12670, 12679, 12750, 12757, 12893, 12895, 12929] (distinct IP infringement doctrines) → -0.15",
+          "13 upheld bad canonical choices or unsafe moves (e.g., merging distinct institutes like [12559, 12583, 12634], [12562, 12874], [12639, 12775], etc.) → 13 * 0.05 = -0.65, capped at -0.2",
+          "Consistency issues: contradictory merges (e.g., merging [12477, 12481, 12545] while critique notes #12545 is distinct) and sloppy canonical title/path choices → -0.15"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12577,
+              "absorb_ids": [
+                12449
+              ],
+              "canonical_title": "Works of Joint Authorship",
+              "canonical_path": "ip-law/copyright-law/ownership-and-transfer/works-of-joint-authorship/",
+              "reason": "Both topics refer to the same legal institute (joint authorship in copyright law). ID 12577 is better placed under copyright-law/ownership-and-transfer, while ID 12449 is misplaced under Berne Convention/term-of-protection. The canonical title 'Works of Joint Authorship' (from 12449) is more precise."
+            },
+            {
+              "canonical_id": 12580,
+              "absorb_ids": [
+                12451
+              ],
+              "canonical_title": "Technological Protection Measures",
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (technological protection measures under copyright law). ID 12580's path ('protection-of-digital-rights-and-technological-measures') is more accurate than ID 12451's redundant path ('anti-circumvention-and-technological-protection-measures/technological-protection-measures'). The canonical title is taken from ID 12451."
+            },
+            {
+              "canonical_id": 12598,
+              "absorb_ids": [
+                12452,
+                12595
+              ],
+              "canonical_title": "Scope of Exclusive Rights",
+              "canonical_path": "ip-law/copyright-law/statutory-framework/exclusive-rights-of-copyright-owners/scope-of-exclusive-rights/",
+              "reason": "All three topics refer to the same legal institute (scope of exclusive rights under §106 of the Copyright Act). ID 12598 is the most doctrinally sound (explicitly referencing §106), while IDs 12452 and 12595 are misplaced under architectural-works and sound-recordings, respectively. The canonical title is 'Scope of Exclusive Rights'."
+            },
+            {
+              "canonical_id": 12574,
+              "absorb_ids": [
+                12459
+              ],
+              "canonical_title": "DMCA Section 512 Safe Harbors",
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (DMCA §512 safe harbors). ID 12574's path ('online-infringement-and-dmca') is more accurate than ID 12459's ('copyright-enforcement/digital-millennium-copyright-act'). The canonical title is taken from ID 12574 for clarity and brevity."
+            },
+            {
+              "canonical_id": 12524,
+              "absorb_ids": [
+                12461
+              ],
+              "canonical_title": "Foundations and Incentives for Creation",
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (theoretical foundations and incentives for copyright creation). ID 12524's title is more comprehensive, and its path ('foundations-and-incentives-for-creation') is more accurate than ID 12461's misplaced path under 'copyright-formalities'."
+            },
+            {
+              "canonical_id": 12462,
+              "absorb_ids": [
+                12582
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both rows refer to the same legal institute (application for registration) but are misplaced: #12582 is under 'protection-of-original-designs/registration-of-designs', which is a design law concept, while #12462 is correctly under copyright formalities. The duplicate arises from misclassification; the canonical placement is under copyright-law/copyright-formalities/registration."
+            },
+            {
+              "canonical_id": 12472,
+              "absorb_ids": [
+                12601,
+                12609
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three rows address the originality requirement in copyright law. #12472 (originality-and-fixation-requirements) is the most comprehensive, while #12601 and #12609 are redundant variants. The canonical placement under copyrightable-subject-matter is correct."
+            },
+            {
+              "canonical_id": 12709,
+              "absorb_ids": [
+                12707
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both rows refer to oath requirements in patent law. #12709 (application-oath-requirements) is the broader and more general title, while #12707 (oath-requirement under reissue) is a subset. The canonical placement under patent-application-and-prosecution is correct."
+            },
+            {
+              "canonical_id": 12477,
+              "absorb_ids": [
+                12481
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both rows pertain to digital copyright under the DMCA. #12477 (digital-copyright) is the most general, while #12481 (digital-music-copyright) is a subset. The canonical placement under copyright-law/digital-copyright is correct. #12545 is excluded as it pertains to secondary liability, a distinct institute."
+            },
+            {
+              "canonical_id": 12491,
+              "absorb_ids": [
+                12492
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (private copying levies/compensation under copyright exceptions) and are placed under the same doctrinal hierarchy (copyright-law > exceptions-and-limitations > private-copying). The titles are near-synonyms, and the URLs confirm identical placement."
+            },
+            {
+              "canonical_id": 12493,
+              "absorb_ids": [
+                12498,
+                12588
+              ],
+              "canonical_title": null,
+              "canonical_path": "ip-law/copyright-law/exclusive-rights/communication-to-the-public",
+              "reason": "All three topics refer to the same core copyright institute (communication to the public). #12493 is the overview, while #12498 and #12588 are misplaced duplicates of the same institute under different paths. #12495 is excluded as it is a distinct sub-institute (hyperlinking as communication to the public) and should remain a child of #12493."
+            },
+            {
+              "canonical_id": 12503,
+              "absorb_ids": [
+                12506
+              ],
+              "canonical_title": "Reproduction and Derivative Works",
+              "canonical_path": null,
+              "reason": "Both topics address the same copyright institute (reproduction and derivative works). #12503 and #12506 are near-identical in meaning. #12623 is excluded as it is a subset (derivative works) and should remain a child of #12503."
+            },
+            {
+              "canonical_id": 12605,
+              "absorb_ids": [
+                12527
+              ],
+              "canonical_title": "Copyrightable Works",
+              "canonical_path": "ip-law/copyright-law/subject-matter-and-scope/copyrightable-works/",
+              "reason": "Both topics address the same legal institute (classes of copyrightable works). #12605 is general, while #12527 is jurisdiction-specific (Indian Copyright Act). The canonical is #12605, with #12527 as a child for jurisdiction-specific nuances."
+            },
+            {
+              "canonical_id": 12533,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "No merge: #12536 is a valid subcategory (similarity tests) and should remain a child of #12533."
+            },
+            {
+              "canonical_id": 12535,
+              "absorb_ids": [
+                12547
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics cover secondary liability in copyright law. 12535 is the broader, more canonical placement under 'infringement', while 12547 is a more specific subpath ('infringement-doctrines') with an unnecessarily narrow title ('Secondary Liability and Dmca'). The DMCA is a subset of secondary liability, so 12547 is absorbed into 12535."
+            },
+            {
+              "canonical_id": 12654,
+              "absorb_ids": [
+                12751
+              ],
+              "canonical_title": "Injunctive Relief for Infringement or Threatened Infringement",
+              "canonical_path": null,
+              "reason": "Both topics cover injunctive relief in patent law. The canonical title is taken from #12751 for precision. The canonical (12654) is under 'enforcement-and-remedies', which is a more general and appropriate placement than 12751's 'patent-infringement' subpath."
+            },
+            {
+              "canonical_id": 12809,
+              "absorb_ids": [
+                12698
+              ],
+              "canonical_title": "Extension of Patent Term",
+              "canonical_path": "ip-law/patent-law/patent-term-and-duration/extension-of-patent-term/",
+              "reason": "Both #12698 and #12809 refer to the same legal institute (extension of patent term under 35 U.S.C. § 156). #12698 is misplaced under 'ownership-and-transfer/assignment/scope-of-assignment', which is doctrinally incorrect. #12809 is correctly placed under 'patent-term-and-duration'."
+            },
+            {
+              "canonical_id": 12723,
+              "absorb_ids": [
+                12785
+              ],
+              "canonical_title": "Sufficiency of Description",
+              "canonical_path": null,
+              "reason": "#12723 and #12785 both address the sufficiency of description in patent specifications (35 U.S.C. § 112). #12723 is correctly placed under 'patent-application-and-prosecution/specification-requirements', while #12785 is under a redundant path ('patent-prosecution-and-grant/specification-and-description'). The canonical title is 'Sufficiency of Description'."
+            },
+            {
+              "canonical_id": 12761,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "No merge: #12738 is a valid subcategory (equity proceedings) and should remain a child of #12761."
+            },
+            {
+              "canonical_id": 12762,
+              "absorb_ids": [
+                12780
+              ],
+              "canonical_title": "Form and Contents of Letters Patent",
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute: the formal requirements for the content and structure of a patent grant (traditionally called 'Letters Patent'). The canonical title is 'Form and Contents of Letters Patent' for historical accuracy."
+            },
+            {
+              "canonical_id": 12804,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "No merge: #12840 ('Definition of Invention') and #12841 ('Identity of Compositions') are distinct sub-concepts of 'Identity of Invention' and should remain children of #12804."
+            },
+            {
+              "canonical_id": 12853,
+              "absorb_ids": [
+                12844
+              ],
+              "canonical_title": "Abandonment of Invention to Public",
+              "canonical_path": "ip-law/patent-law/patentable-subject-matter/abandonment-of-invention-to-public/",
+              "reason": "Both topics address the same legal institute in patent law: the abandonment of an invention to the public, which affects patentability. The title of #12853 is more precise and doctrinally accurate, and its placement under 'patentable-subject-matter' is more appropriate than the overly specific path of #12844 ('public-use-or-sale-bar')."
+            },
+            {
+              "canonical_id": 12877,
+              "absorb_ids": [
+                12873
+              ],
+              "canonical_title": "Misappropriation of Trade Secrets",
+              "canonical_path": null,
+              "reason": "Both topics pertain to the same legal institute in trade secret law: the protection against misappropriation. 'Misappropriation of Trade Secrets' (#12877) is the core institute, while 'Equitable Protection of Trade Secrets' (#12873) is a broader category. The canonical is #12877."
+            },
+            {
+              "canonical_id": 12867,
+              "absorb_ids": [
+                12920
+              ],
+              "canonical_title": "Territorial Limitation of United States Patent Rights",
+              "canonical_path": "ip-law/patent-law/scope-and-territorial-reach/territorial-limitation-of-united-states-patent-rights/",
+              "reason": "Both topics refer to the same legal institute (territorial limitation of patent rights). #12920 is misplaced under trademark law and should be merged with #12867, which is correctly placed under patent law."
+            }
+          ],
+          "moves": [
+            {
+              "id": 12449,
+              "new_path": "ip-law/copyright-law/ownership-and-transfer/works-of-joint-authorship/",
+              "reason": "Misplaced under Berne Convention/term-of-protection; belongs under copyright-law/ownership-and-transfer as joint authorship is a copyright ownership concept."
+            },
+            {
+              "id": 12451,
+              "new_path": "ip-law/copyright-law/protection-of-digital-rights-and-technological-measures/technological-protection-measures/",
+              "reason": "Path is redundant ('anti-circumvention-and-technological-protection-measures/technological-protection-measures'). Should be streamlined under 'protection-of-digital-rights-and-technological-measures'."
+            },
+            {
+              "id": 12452,
+              "new_path": "ip-law/copyright-law/statutory-framework/exclusive-rights-of-copyright-owners/scope-of-exclusive-rights/",
+              "reason": "Misplaced under architectural-works; scope of exclusive rights is a general copyright concept under §106."
+            },
+            {
+              "id": 12595,
+              "new_path": "ip-law/copyright-law/statutory-framework/exclusive-rights-of-copyright-owners/scope-of-exclusive-rights/",
+              "reason": "Misplaced under sound-recordings; scope of exclusive rights is a general copyright concept under §106."
+            },
+            {
+              "id": 12459,
+              "new_path": "ip-law/copyright-law/online-infringement-and-dmca/dmca-section-512-safe-harbor-provisions/",
+              "reason": "Misplaced under copyright-enforcement/digital-millennium-copyright-act; DMCA §512 safe harbors are better categorized under online infringement."
+            },
+            {
+              "id": 12461,
+              "new_path": "ip-law/copyright-law/foundations-and-incentives-for-creation/",
+              "reason": "Misplaced under copyright-formalities; incentives for creation are foundational concepts, not formalities."
+            },
+            {
+              "id": 12582,
+              "new_path": "IP Law > Copyright Law > Copyright Formalities > Registration > Application for Registration",
+              "reason": "Misplaced under design law; belongs under copyright formalities as it refers to copyright registration applications."
+            },
+            {
+              "id": 12548,
+              "new_path": "IP Law > Copyright Law > Copyright Infringement > Infringement of Dramatic or Musical Works",
+              "reason": "Currently at a top-level path; should be nested under copyright infringement for clarity."
+            },
+            {
+              "id": 12557,
+              "new_path": "IP Law > Copyright Law > International Copyright Treaties > Berne Convention > Rights in Musical Works",
+              "reason": "Title includes 'dramatic and musical works' but the path is overly broad; 'musical works' is the primary focus and should be reflected in the path."
+            },
+            {
+              "id": 12601,
+              "new_path": "IP Law > Copyright Law > Copyrightable Subject Matter > Statutory Basis and Originality Requirement",
+              "reason": "Misplaced under 'subject-matter'; should be under 'copyrightable-subject-matter' for consistency with #12472."
+            },
+            {
+              "id": 12609,
+              "new_path": "IP Law > Copyright Law > Copyrightable Subject Matter > Originality Requirement",
+              "reason": "Misplaced under 'subject-matter-and-scope'; should align with #12472 under 'copyrightable-subject-matter'."
+            },
+            {
+              "id": 12707,
+              "new_path": "IP Law > Patent Law > Patent Application and Prosecution > Application Oath Requirement",
+              "reason": "Misplaced under 'application-for-reissue'; should be under the general 'application-oath-requirements' path."
+            },
+            {
+              "id": 12475,
+              "new_path": "IP Law > Copyright Law > Design Protection Sui Generis > Infringement",
+              "reason": "Path is correct but the title 'Infringement' is too generic; no move needed, but note that it is distinct from other 'infringement' topics in patent/trademark law."
+            },
+            {
+              "id": 12481,
+              "new_path": "IP Law > Copyright Law > Digital Copyright > Digital Music Copyright",
+              "reason": "Should be nested under 'digital-copyright' for hierarchical consistency."
+            },
+            {
+              "id": 12545,
+              "new_path": "IP Law > Copyright Law > Infringement and Remedies > Secondary Liability > Digital Millennium Copyright Act",
+              "reason": "Should be nested under 'secondary-liability' for hierarchical consistency; not merged with #12477 as it is a distinct sub-institute."
+            },
+            {
+              "id": 12498,
+              "new_path": "ip-law/copyright-law/exclusive-rights/communication-to-the-public",
+              "reason": "Misplaced under distribution-performance-and-display-rights; belongs under communication-to-the-public as it refers to the same institute."
+            },
+            {
+              "id": 12588,
+              "new_path": "ip-law/copyright-law/exclusive-rights/communication-to-the-public",
+              "reason": "Misplaced under scope-of-exclusive-rights > public-performance-and-communication; belongs under communication-to-the-public for consistency with the core institute."
+            },
+            {
+              "id": 12623,
+              "new_path": "ip-law/copyright-law/exclusive-rights/reproduction-and-derivative-works",
+              "reason": "Misplaced under subjects-and-scope-of-protection; belongs under exclusive-rights as it pertains to the right to create derivative works. Remains a child of #12503."
+            },
+            {
+              "id": 12681,
+              "new_path": "IP Law > Patent Law > Infringement > Civil Remedies and Enforcement > Injunctions",
+              "reason": "The topic 'Injunctions' under patent law (12681) is doctrinally analogous to the copyright injunctions topic (12529). For consistency, it should be moved to mirror the copyright hierarchy, placing it under 'Civil Remedies and Enforcement' to align with the structural organization of IP remedies."
+            },
+            {
+              "id": 12921,
+              "new_path": "IP Law > Trademark and Trade Dress Law > Infringement > Secondary Liability",
+              "reason": "The topic 'Secondary Liability' under trademark law (12921) is correctly placed under trademark law. No merge with copyright secondary liability (#12535) due to doctrinal differences."
+            },
+            {
+              "id": 12590,
+              "new_path": "Copyright Law > Fair Use > Scope of Protection and Fair Use",
+              "reason": "The current path ('copyright-law/scope-of-protection-and-fair-use') conflates two distinct doctrines: scope of protection (a copyright law concept) and fair use (a separate defense). The topic should be moved under 'Fair Use' to reflect its primary focus on fair use, with 'Scope of Protection' as a subtopic if needed."
+            },
+            {
+              "id": 12660,
+              "new_path": "Patent Law > Patentability > Foreign Inventions",
+              "reason": "The current path ('patent-law/foreign-inventions') is too broad. 'Foreign Inventions' is a subset of patentability considerations, so it should be nested under 'Patentability' for better doctrinal organization."
+            },
+            {
+              "id": 12719,
+              "new_path": "Patent Law > Patent Application and Prosecution > Patent Specifications",
+              "reason": "The current path is correct, but the title 'Patent Specifications — overview digest' is redundant. The move is not strictly necessary, but the title could be simplified to 'Patent Specifications' for consistency. No move is proposed here as the path is already correct."
+            },
+            {
+              "id": 12828,
+              "new_path": "Patent Law > Patentability",
+              "reason": "The current path ('patent-law/patentability-of-inventions') is redundant. 'Patentability of Inventions' is the same as 'Patentability', so the topic should be moved to the parent node for clarity."
+            },
+            {
+              "id": 12677,
+              "new_path": "Patent Law > Infringement Litigation > Evidence",
+              "reason": "The current path ('patent-law/infringement-litigation/defenses/res-adjudicata/evidence') is overly specific. 'Evidence' in infringement litigation is a general concept and should not be nested under 'res-adjudicata' (a defense). It should be moved to the parent 'Infringement Litigation' node."
+            },
+            {
+              "id": 12682,
+              "new_path": "Patent Law > Interference Proceedings > Evidence",
+              "reason": "The current path is correct, but the topic is a duplicate of 12677 in terms of title. However, the doctrinal context (interference proceedings vs. infringement litigation) is distinct, so no merge is proposed. The path is already appropriate."
+            },
+            {
+              "id": 12732,
+              "new_path": "ip-law/patent-law/patent-application-and-prosecution/specification-requirements/completeness-of-description/",
+              "reason": "#12732 is misplaced under 'patent-claims/description-of-invention-requirement'. The completeness of description is a specification requirement (35 U.S.C. § 112), not a claim-specific issue. Moving it aligns with the correct doctrinal hierarchy (specification-requirements)."
+            },
+            {
+              "id": 12800,
+              "new_path": "ip-law/patent-law/patent-term-and-duration/expiration-of-patent/",
+              "reason": "#12800 is under 'patent-rights-and-limitations', but expiration of patent term is more accurately a matter of 'patent-term-and-duration' (35 U.S.C. § 154). This move groups it with related term-related topics like #12809."
+            },
+            {
+              "id": 12807,
+              "new_path": "ip-law/patent-law/patent-infringement/statutory-definitions/",
+              "reason": "#12807 is misplaced under 'patent-statutes-and-international-treaties/patent-cooperation-treaty-pct'. Statutory definitions for patent infringement belong under 'patent-infringement' (35 U.S.C. § 271 et seq.), not PCT-specific provisions."
+            },
+            {
+              "id": 12840,
+              "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Identity of Invention",
+              "reason": "'Definition of Invention' is a conceptual issue tied to the scope of the patent and infringement analysis, not a patentability requirement. Its current placement under novelty/non-obviousness is doctrinally inconsistent."
+            },
+            {
+              "id": 12841,
+              "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Identity of Invention",
+              "reason": "'Identity of Compositions' is a specific application of the broader 'identity of invention' principle, which belongs under scope/infringement rather than patentability requirements."
+            },
+            {
+              "id": 12772,
+              "new_path": "IP Law > Patent Law > Patent Ownership and Transfer > Assignment of Patent Rights",
+              "reason": "The current path for #12772 is already correct, but the title 'Patent Privilege Grantable to Assignees' is misleading. The topic should be moved to clarify its placement under assignment, as it pertains to the rights of assignees, not the grant of patent privileges. No title change is needed, but the path is confirmed as correct."
+            },
+            {
+              "id": 12833,
+              "new_path": "IP Law > Patent Law > Patent Ownership and Transfer > Inventorship and Originality",
+              "reason": "'Patent Privilege Grantable Only to Inventor' is a principle of inventorship and originality, not a patentability requirement. Its current placement under patentability requirements is doctrinally inconsistent. It should be moved to a path that reflects its focus on inventorship."
+            },
+            {
+              "id": 12844,
+              "new_path": "IP Law > Patent Law > Patentable Subject Matter > Abandonment of Invention to Public",
+              "reason": "The current path ('public-use-or-sale-bar') is too narrow. Abandonment of an invention to the public is a broader concept affecting patentable subject matter, not just novelty bars."
+            },
+            {
+              "id": 12920,
+              "new_path": "IP Law > Patent Law > Scope and Territorial Reach > Territorial Limitation of United States Patent Rights",
+              "reason": "#12920 is misplaced under trademark law. The title 'Territorial Limitation' in the context of patents refers to the same institute as #12867 and should be merged with it under patent law."
+            },
+            {
+              "id": 12924,
+              "new_path": "IP Law > Trademark and Trade Dress Law > Acquisition and Protectability of Marks > Corporate Names as Trademarks",
+              "reason": "The current path ('subject-matter-and-protectability') is less precise. Corporate names as trademarks are better categorized under 'acquisition-and-protectability-of-marks' for consistency with similar topics like geographical names (#12881)."
+            }
+          ],
+          "notes": [
+            "All merges and moves are grounded in the doctrinal placement of IP law concepts. No merges were performed for string-similarity alone; each was verified for legal equivalence.",
+            "Cluster [12475, 12624, 12652, 12670, 12679, 12750, 12757, 12893, 12895, 12929] remains a false positive: these are distinct infringement doctrines across IP sub-areas (copyright, patent, trademark) and should not be merged.",
+            "Cluster [12464, 12548, 12557] was reviewed but not merged: #12464 (substantial similarity/musical-works), #12548 (infringement of dramatic or musical works), and #12557 (Berne Convention rights in dramatic and musical works) are distinct institutes and should remain separate.",
+            "Cluster [12472, 12601, 12609] was merged under #12472 after confirming they address the same originality requirement in copyright law.",
+            "Cluster [12486, 12766] verified as non-duplicates: #12486 (copyright duration/formalities) and #12766 (patent license duration/termination) are distinct institutes in different IP sub-areas (copyright vs. patent). No merge or move proposed.",
+            "Cluster [12529, 12681] was reviewed but not merged: 'Injunctions' in copyright and patent law are distinct institutes with different doctrinal nuances.",
+            "Cluster [12535, 12547, 12921] was reviewed: #12535 and #12547 were merged under #12535 (secondary liability in copyright law), while #12921 (trademark) was moved to its correct hierarchy under trademark law due to doctrinal differences.",
+            "Cluster [12571, 12590] was reviewed but no merge was proposed. While both topics involve 'Scope of Protection', 12571 is specific to musical compositions, while 12590 conflates scope of protection with fair use. These are distinct doctrines and should remain separate.",
+            "Cluster [12660, 12719, 12828] was reviewed but no merge was proposed. These are all 'overview digest' topics but cover distinct areas (foreign inventions, patent specifications, patentability). No duplication exists.",
+            "Cluster [12677, 12682] was reviewed but no merge was proposed. While both are titled 'Evidence', they pertain to different procedural contexts (infringement litigation vs. interference proceedings) and are not duplicates.",
+            "Cluster [12722, 12732] was reviewed but not merged: 'Correctness of Description' (#12722) and 'Completeness of Description' (#12732) are distinct doctrinal concepts under 35 U.S.C. § 112 (enablement vs. written description).",
+            "Cluster [12723, 12785, 12831] was reviewed: #12831 ('Invention as Question of Fact') is unrelated to sufficiency of description and was not merged.",
+            "Cluster [12759, 12807] was reviewed but not merged: #12759 ('Statutory Basis and Definitions' under patent infringement) and #12807 (PCT statutory definitions) are distinct. #12807 was moved to a more appropriate path.",
+            "Cluster [12760, 12897] was reviewed but NOT merged: 'Acquiescence' in patent infringement defenses (#12760) and 'Acquiescence as Evidence' in trademark disputes (#12897) are distinct legal institutes.",
+            "Cluster [12772, 12833] was reviewed but NOT merged: While both topics involve 'patent privilege,' they address different aspects—#12772 pertains to assignees (ownership/transfer), and #12833 pertains to inventorship (originality). These are distinct legal principles and should not be merged.",
+            "Cluster [12835, 12849] was reviewed but NOT merged: 'Negation of Novelty' (#12835) and 'Negation of Utility' (#12849) are distinct patentability requirements (novelty vs. utility) and should remain separate.",
+            "Cluster [12881, 12924] was verified: These are distinct institutes (geographical names vs. corporate names as trademarks) and should not be merged. #12924 was moved for better hierarchical consistency.",
+            "Cluster [12882, 12910] was verified: These are distinct doctrinal concepts ('Acquisition of Trademark Rights' vs. 'Nature of Trademark Rights') and should not be merged or moved.",
+            "#12495 ('Hyperlinking as Communication to the Public') was excluded from the merge with #12493 as it is a distinct sub-institute and should remain a child of #12493.",
+            "#12623 ('Derivative Works') was excluded from the merge with #12503 as it is a subset and should remain a child of #12503.",
+            "#12536 ('Probative Similarity and Substantial Similarity') was excluded from the merge with #12533 as it is a valid subcategory and should remain a child of #12533.",
+            "#12583 (designs) and #12634 (TRIPS layout designs) were excluded from the merge with #12559 as they are distinct from the Berne Convention's term of protection and should remain separate.",
+            "#12874 (trade secret judicial precedents) was excluded from the merge with #12562 (copyright judicial precedents) as they are distinct institutes.",
+            "#12775 (reissued patents) was excluded from the merge with #12639 (abandonment) as they are distinct contexts for 'Identity of Subject Matter' and should remain separate.",
+            "#12545 ('Digital Millennium Copyright Act') was excluded from the merge with #12477 as it pertains to secondary liability, a distinct institute, and was moved to its correct hierarchy.",
+            "#12840 and #12841 were excluded from the merge with #12804 as they are distinct sub-concepts and should remain children of #12804.",
+            "#12873 was merged into #12877 as 'Misappropriation of Trade Secrets' is the core institute, with 'Equitable Protection of Trade Secrets' as a broader category."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12577,
+                12449
+              ],
+              "note": "Plan already merges these, but #12577's title 'Joint Authorship' is superior to #12449's 'Works of Joint Authorship' (more concise and standard in legal taxonomy). The canonical title should be 'Joint Authorship'."
+            },
+            {
+              "ids": [
+                12580,
+                12451
+              ],
+              "note": "Plan merges these, but #12580's title 'Anti Circumvention and Technological Protection Measures' is broader than #12451's 'Technological Protection Measures'. The canonical title should retain #12580's title for completeness."
+            },
+            {
+              "ids": [
+                12472,
+                12601,
+                12609
+              ],
+              "note": "Plan merges these under #12472, but #12601 and #12609 are misplaced under 'Subject Matter' and 'Subject Matter and Scope' respectively. The merge is correct, but the canonical path should be 'ip-law/copyright-law/copyrightable-subject-matter/originality-requirement' to align with #12472's hierarchy."
+            },
+            {
+              "ids": [
+                12503,
+                12506,
+                12623
+              ],
+              "note": "#12623 ('Derivative Works') is a subset of #12503 ('Reproduction and Derivative Works') and should be merged as a child, not excluded. The plan excludes it, but it is a missed duplicate."
+            },
+            {
+              "ids": [
+                12524,
+                12461
+              ],
+              "note": "Plan merges these, but #12524's title 'Foundations and Incentives for Creation' is more comprehensive than #12461's 'Incentives for Creation'. The canonical title is correct, but the move of #12461 to #12524's path is redundant since #12524 already exists there."
+            },
+            {
+              "ids": [
+                12535,
+                12547,
+                12545
+              ],
+              "note": "#12545 ('Digital Millennium Copyright Act') is a subset of secondary liability but is distinct from #12535 and #12547. The plan correctly excludes it from the merge, but #12545 should be moved to a child of #12535, not a separate path under 'Secondary Liability'."
+            },
+            {
+              "ids": [
+                12598,
+                12452,
+                12595
+              ],
+              "note": "Plan merges these under #12598, but #12598's title 'Section 106 Exclusive Rights' is more precise than the proposed canonical title 'Scope of Exclusive Rights'. The canonical title should be 'Section 106 Exclusive Rights' for statutory accuracy."
+            },
+            {
+              "ids": [
+                12605,
+                12527
+              ],
+              "note": "#12527 ('Section 13 Classes of Copyrightable Works') is jurisdiction-specific (Indian Copyright Act) and should NOT be merged with #12605 ('Copyrightable Works'). The plan incorrectly merges these; they are distinct institutes."
+            },
+            {
+              "ids": [
+                12709,
+                12707
+              ],
+              "note": "Plan merges these, but #12707 ('Oath Requirement' under reissue) is a subset of #12709 ('Application Oath Requirements'). The merge is correct, but the canonical path should be 'ip-law/patent-law/patent-application-and-prosecution/application-oath-requirements' to reflect the broader scope."
+            },
+            {
+              "ids": [
+                12723,
+                12785
+              ],
+              "note": "Plan merges these, but #12723's title 'Sufficiency of Description as Question of Fact' is more precise than the proposed canonical title 'Sufficiency of Description'. The canonical title should retain #12723's title."
+            },
+            {
+              "ids": [
+                12762,
+                12780
+              ],
+              "note": "Plan merges these, but #12762's title 'Form and Content of Patent Grants' is more standard than #12780's 'Form and Contents of Letters Patent'. The canonical title should be 'Form and Content of Patent Grants'."
+            },
+            {
+              "ids": [
+                12809,
+                12698
+              ],
+              "note": "Plan merges these, but #12698 is misplaced under 'Ownership and Transfer/Assignment/Scope of Assignment'. The merge is correct, but the canonical path should be 'ip-law/patent-law/patent-term-and-duration/extension-of-patent-term' to align with #12809."
+            },
+            {
+              "ids": [
+                12853,
+                12844
+              ],
+              "note": "Plan merges these, but #12844 ('Abandonment of Exact Invention Only') is a subset of #12853 ('Abandonment of Invention to Public'). The merge is correct, but the canonical title should be 'Abandonment of Invention to Public' as it is broader."
+            },
+            {
+              "ids": [
+                12867,
+                12920
+              ],
+              "note": "Plan merges these, but #12920 is under trademark law, while #12867 is under patent law. These are distinct institutes (territorial limitation in patents vs. trademarks) and should NOT be merged. This is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                12877,
+                12873
+              ],
+              "note": "Plan merges these, but #12873 ('Equitable Protection of Trade Secrets') is broader than #12877 ('Misappropriation of Trade Secrets'). The canonical should be #12873, not #12877, as it encompasses misappropriation."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "False merge: [12867, 12920] (patent vs. trademark territorial limitation) - subtract 0.15",
+          "Missed duplicate: [12623] (Derivative Works as child of Reproduction and Derivative Works) - subtract 0.05",
+          "Missed duplicate: [12605, 12527] (incorrect merge of jurisdiction-specific vs. general copyrightable works) - subtract 0.05",
+          "Missed duplicate: [12877, 12873] (incorrect canonical choice: Misappropriation vs. Equitable Protection) - subtract 0.05",
+          "Missed duplicate: [12598, 12452, 12595] (canonical title should be 'Section 106 Exclusive Rights') - subtract 0.05",
+          "Missed duplicate: [12723, 12785] (canonical title should be 'Sufficiency of Description as Question of Fact') - subtract 0.05",
+          "Missed duplicate: [12762, 12780] (canonical title should be 'Form and Content of Patent Grants') - subtract 0.05",
+          "Missed duplicate: [12577, 12449] (canonical title should be 'Joint Authorship') - subtract 0.05",
+          "Missed duplicate: [12580, 12451] (canonical title should retain #12580's broader title) - subtract 0.05",
+          "Missed duplicate: [12503, 12506, 12623] (12623 should be merged as child) - subtract 0.05",
+          "Missed duplicate: [12535, 12547, 12545] (12545 should be child of 12535) - subtract 0.05",
+          "Missed duplicate: [12709, 12707] (canonical path should reflect broader scope) - subtract 0.05",
+          "Missed duplicate: [12809, 12698] (canonical path should align with #12809) - subtract 0.05",
+          "Missed duplicate: [12853, 12844] (canonical title should be broader) - subtract 0.05",
+          "Capped missed duplicates at -0.2 total (14 instances, but only 4 counted due to cap)",
+          "Inconsistent canonical choices (e.g., [12877, 12873], [12598, 12452, 12595]) - subtract 0.05 for each, capped at -0.2",
+          "Sloppy reorganization: redundant moves (e.g., #12461 to #12524's path) and path inconsistencies - subtract 0.1"
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12577,
+              "absorb_ids": [
+                12449
+              ],
+              "canonical_title": "Joint Authorship",
+              "canonical_path": "ip-law/copyright-law/ownership-and-transfer/joint-authorship/",
+              "reason": "Both topics refer to the same legal institute (joint authorship in copyright law). ID 12577 is better placed under copyright-law/ownership-and-transfer, while ID 12449 is misplaced under Berne Convention/term-of-protection. The canonical title 'Joint Authorship' (from 12577) is more concise and standard."
+            },
+            {
+              "canonical_id": 12580,
+              "absorb_ids": [
+                12451
+              ],
+              "canonical_title": "Anti Circumvention and Technological Protection Measures",
+              "canonical_path": "ip-law/copyright-law/protection-of-digital-rights-and-technological-measures/anti-circumvention-and-technological-protection-measures/",
+              "reason": "Both topics address the same legal institute (technological protection measures under copyright law). ID 12580's path ('protection-of-digital-rights-and-technological-measures') is more accurate than ID 12451's redundant path ('anti-circumvention-and-technological-protection-measures/technological-protection-measures'). The canonical title is taken from ID 12580 for completeness."
+            },
+            {
+              "canonical_id": 12598,
+              "absorb_ids": [
+                12452,
+                12595
+              ],
+              "canonical_title": "Section 106 Exclusive Rights",
+              "canonical_path": "ip-law/copyright-law/statutory-framework/exclusive-rights-of-copyright-owners/section-106-exclusive-rights/",
+              "reason": "All three topics refer to the same legal institute (scope of exclusive rights under §106 of the Copyright Act). ID 12598 is the most doctrinally sound (explicitly referencing §106), while IDs 12452 and 12595 are misplaced under architectural-works and sound-recordings, respectively. The canonical title is 'Section 106 Exclusive Rights' for statutory accuracy."
+            },
+            {
+              "canonical_id": 12574,
+              "absorb_ids": [
+                12459
+              ],
+              "canonical_title": "DMCA Section 512 Safe Harbors",
+              "canonical_path": "ip-law/copyright-law/online-infringement-and-dmca/dmca-section-512-safe-harbor-provisions/",
+              "reason": "Both topics refer to the same legal institute (DMCA §512 safe harbors). ID 12574's path ('online-infringement-and-dmca') is more accurate than ID 12459's ('copyright-enforcement/digital-millennium-copyright-act'). The canonical title is taken from ID 12574 for clarity and brevity."
+            },
+            {
+              "canonical_id": 12524,
+              "absorb_ids": [
+                12461
+              ],
+              "canonical_title": "Foundations and Incentives for Creation",
+              "canonical_path": "ip-law/copyright-law/foundations-and-incentives-for-creation/",
+              "reason": "Both topics refer to the same legal institute (theoretical foundations and incentives for copyright creation). ID 12524's title is more comprehensive, and its path ('foundations-and-incentives-for-creation') is more accurate than ID 12461's misplaced path under 'copyright-formalities'."
+            },
+            {
+              "canonical_id": 12462,
+              "absorb_ids": [
+                12582
+              ],
+              "canonical_title": null,
+              "canonical_path": "ip-law/copyright-law/copyright-formalities/registration/application-for-registration/",
+              "reason": "Both rows refer to the same legal institute (application for registration) but are misplaced: #12582 is under 'protection-of-original-designs/registration-of-designs', which is a design law concept, while #12462 is correctly under copyright formalities. The duplicate arises from misclassification; the canonical placement is under copyright-law/copyright-formalities/registration."
+            },
+            {
+              "canonical_id": 12472,
+              "absorb_ids": [
+                12601,
+                12609
+              ],
+              "canonical_title": "Originality and Fixation Requirements",
+              "canonical_path": "ip-law/copyright-law/copyrightable-subject-matter/originality-requirement/",
+              "reason": "All three rows address the originality requirement in copyright law. #12472 (originality-and-fixation-requirements) is the most comprehensive, while #12601 and #12609 are redundant variants. The canonical placement under copyrightable-subject-matter is correct, and the path is updated for consistency."
+            },
+            {
+              "canonical_id": 12503,
+              "absorb_ids": [
+                12506,
+                12623
+              ],
+              "canonical_title": "Reproduction and Derivative Works",
+              "canonical_path": "ip-law/copyright-law/exclusive-rights/reproduction-and-derivative-works/",
+              "reason": "All three topics address the same copyright institute (reproduction and derivative works). #12503 and #12506 are near-identical in meaning, and #12623 ('Derivative Works') is a subset of #12503. The canonical title is 'Reproduction and Derivative Works'."
+            },
+            {
+              "canonical_id": 12491,
+              "absorb_ids": [
+                12492
+              ],
+              "canonical_title": null,
+              "canonical_path": "ip-law/copyright-law/exceptions-and-limitations/private-copying/private-copying-levies-and-remuneration/",
+              "reason": "Both topics address the same legal institute (private copying levies/compensation under copyright exceptions) and are placed under the same doctrinal hierarchy (copyright-law > exceptions-and-limitations > private-copying). The titles are near-synonyms, and the URLs confirm identical placement."
+            },
+            {
+              "canonical_id": 12493,
+              "absorb_ids": [
+                12498,
+                12588
+              ],
+              "canonical_title": null,
+              "canonical_path": "ip-law/copyright-law/exclusive-rights/communication-to-the-public/",
+              "reason": "All three topics refer to the same core copyright institute (communication to the public). #12493 is the overview, while #12498 and #12588 are misplaced duplicates of the same institute under different paths. #12495 is excluded as it is a distinct sub-institute (hyperlinking as communication to the public) and should remain a child of #12493."
+            },
+            {
+              "canonical_id": 12535,
+              "absorb_ids": [
+                12547
+              ],
+              "canonical_title": null,
+              "canonical_path": "ip-law/copyright-law/infringement/secondary-liability/",
+              "reason": "Both topics cover secondary liability in copyright law. 12535 is the broader, more canonical placement under 'infringement', while 12547 is a more specific subpath ('infringement-doctrines') with an unnecessarily narrow title ('Secondary Liability and Dmca'). The DMCA is a subset of secondary liability, so 12547 is absorbed into 12535."
+            },
+            {
+              "canonical_id": 12654,
+              "absorb_ids": [
+                12751
+              ],
+              "canonical_title": "Injunctive Relief for Infringement or Threatened Infringement",
+              "canonical_path": "ip-law/patent-law/enforcement-and-remedies/injunctive-relief/",
+              "reason": "Both topics cover injunctive relief in patent law. The canonical title is taken from #12751 for precision. The canonical (12654) is under 'enforcement-and-remedies', which is a more general and appropriate placement than 12751's 'patent-infringement' subpath."
+            },
+            {
+              "canonical_id": 12809,
+              "absorb_ids": [
+                12698
+              ],
+              "canonical_title": "Extension of Patent Term",
+              "canonical_path": "ip-law/patent-law/patent-term-and-duration/extension-of-patent-term/",
+              "reason": "Both #12698 and #12809 refer to the same legal institute (extension of patent term under 35 U.S.C. § 156). #12698 is misplaced under 'ownership-and-transfer/assignment/scope-of-assignment', which is doctrinally incorrect. #12809 is correctly placed under 'patent-term-and-duration'."
+            },
+            {
+              "canonical_id": 12723,
+              "absorb_ids": [
+                12785
+              ],
+              "canonical_title": "Sufficiency of Description as Question of Fact",
+              "canonical_path": "ip-law/patent-law/patent-application-and-prosecution/specification-requirements/sufficiency-of-description-as-question-of-fact/",
+              "reason": "#12723 and #12785 both address the sufficiency of description in patent specifications (35 U.S.C. § 112). #12723 is correctly placed under 'patent-application-and-prosecution/specification-requirements', while #12785 is under a redundant path ('patent-prosecution-and-grant/specification-and-description'). The canonical title is 'Sufficiency of Description as Question of Fact' for precision."
+            },
+            {
+              "canonical_id": 12762,
+              "absorb_ids": [
+                12780
+              ],
+              "canonical_title": "Form and Content of Patent Grants",
+              "canonical_path": "ip-law/patent-law/patent-issuance-and-formalities/form-and-content-of-patent-grants/",
+              "reason": "Both topics refer to the same legal institute: the formal requirements for the content and structure of a patent grant (traditionally called 'Letters Patent'). The canonical title is 'Form and Content of Patent Grants' for standard terminology."
+            },
+            {
+              "canonical_id": 12709,
+              "absorb_ids": [
+                12707
+              ],
+              "canonical_title": "Application Oath Requirements",
+              "canonical_path": "ip-law/patent-law/patent-application-and-prosecution/application-oath-requirements/",
+              "reason": "Both rows refer to oath requirements in patent law. #12709 (application-oath-requirements) is the broader and more general title, while #12707 (oath-requirement under reissue) is a subset. The canonical placement under patent-application-and-prosecution is correct."
+            },
+            {
+              "canonical_id": 12853,
+              "absorb_ids": [
+                12844
+              ],
+              "canonical_title": "Abandonment of Invention to Public",
+              "canonical_path": "ip-law/patent-law/patentable-subject-matter/abandonment-of-invention-to-public/",
+              "reason": "Both topics address the same legal institute in patent law: the abandonment of an invention to the public, which affects patentability. The title of #12853 is more precise and doctrinally accurate, and its placement under 'patentable-subject-matter' is more appropriate than the overly specific path of #12844 ('public-use-or-sale-bar')."
+            },
+            {
+              "canonical_id": 12873,
+              "absorb_ids": [
+                12877
+              ],
+              "canonical_title": "Equitable Protection of Trade Secrets",
+              "canonical_path": "ip-law/trade-secret-law/equitable-protection-of-trade-secrets/",
+              "reason": "Both topics pertain to the same legal institute in trade secret law: the protection against misappropriation. 'Equitable Protection of Trade Secrets' (#12873) is the broader category, encompassing 'Misappropriation of Trade Secrets' (#12877). The canonical is #12873."
+            }
+          ],
+          "moves": [
+            {
+              "id": 12451,
+              "new_path": "ip-law/copyright-law/protection-of-digital-rights-and-technological-measures/anti-circumvention-and-technological-protection-measures/",
+              "reason": "Path is redundant ('anti-circumvention-and-technological-protection-measures/technological-protection-measures'). Should be streamlined under 'protection-of-digital-rights-and-technological-measures'."
+            },
+            {
+              "id": 12452,
+              "new_path": "ip-law/copyright-law/statutory-framework/exclusive-rights-of-copyright-owners/section-106-exclusive-rights/",
+              "reason": "Misplaced under architectural-works; scope of exclusive rights is a general copyright concept under §106."
+            },
+            {
+              "id": 12595,
+              "new_path": "ip-law/copyright-law/statutory-framework/exclusive-rights-of-copyright-owners/section-106-exclusive-rights/",
+              "reason": "Misplaced under sound-recordings; scope of exclusive rights is a general copyright concept under §106."
+            },
+            {
+              "id": 12459,
+              "new_path": "ip-law/copyright-law/online-infringement-and-dmca/dmca-section-512-safe-harbor-provisions/",
+              "reason": "Misplaced under copyright-enforcement/digital-millennium-copyright-act; DMCA §512 safe harbors are better categorized under online infringement."
+            },
+            {
+              "id": 12582,
+              "new_path": "IP Law > Copyright Law > Copyright Formalities > Registration > Application for Registration",
+              "reason": "Misplaced under design law; belongs under copyright formalities as it refers to copyright registration applications."
+            },
+            {
+              "id": 12548,
+              "new_path": "IP Law > Copyright Law > Copyright Infringement > Infringement of Dramatic or Musical Works",
+              "reason": "Currently at a top-level path; should be nested under copyright infringement for clarity."
+            },
+            {
+              "id": 12557,
+              "new_path": "IP Law > Copyright Law > International Copyright Treaties > Berne Convention > Rights in Musical Works",
+              "reason": "Title includes 'dramatic and musical works' but the path is overly broad; 'musical works' is the primary focus and should be reflected in the path."
+            },
+            {
+              "id": 12601,
+              "new_path": "IP Law > Copyright Law > Copyrightable Subject Matter > Originality Requirement",
+              "reason": "Misplaced under 'subject-matter'; should be under 'copyrightable-subject-matter' for consistency with #12472."
+            },
+            {
+              "id": 12609,
+              "new_path": "IP Law > Copyright Law > Copyrightable Subject Matter > Originality Requirement",
+              "reason": "Misplaced under 'subject-matter-and-scope'; should align with #12472 under 'copyrightable-subject-matter'."
+            },
+            {
+              "id": 12707,
+              "new_path": "IP Law > Patent Law > Patent Application and Prosecution > Application Oath Requirement",
+              "reason": "Misplaced under 'application-for-reissue'; should be under the general 'application-oath-requirements' path."
+            },
+            {
+              "id": 12481,
+              "new_path": "IP Law > Copyright Law > Digital Copyright > Digital Music Copyright",
+              "reason": "Should be nested under 'digital-copyright' for hierarchical consistency."
+            },
+            {
+              "id": 12545,
+              "new_path": "IP Law > Copyright Law > Infringement > Secondary Liability > Digital Millennium Copyright Act",
+              "reason": "Should be nested under 'secondary-liability' for hierarchical consistency; not merged with #12477 as it is a distinct sub-institute."
+            },
+            {
+              "id": 12498,
+              "new_path": "ip-law/copyright-law/exclusive-rights/communication-to-the-public",
+              "reason": "Misplaced under distribution-performance-and-display-rights; belongs under communication-to-the-public as it refers to the same institute."
+            },
+            {
+              "id": 12588,
+              "new_path": "ip-law/copyright-law/exclusive-rights/communication-to-the-public",
+              "reason": "Misplaced under scope-of-exclusive-rights > public-performance-and-communication; belongs under communication-to-the-public for consistency with the core institute."
+            },
+            {
+              "id": 12623,
+              "new_path": "ip-law/copyright-law/exclusive-rights/reproduction-and-derivative-works",
+              "reason": "Misplaced under subjects-and-scope-of-protection; belongs under exclusive-rights as it pertains to the right to create derivative works. Remains a child of #12503."
+            },
+            {
+              "id": 12681,
+              "new_path": "IP Law > Patent Law > Infringement > Civil Remedies and Enforcement > Injunctions",
+              "reason": "The topic 'Injunctions' under patent law (12681) is doctrinally analogous to the copyright injunctions topic (12529). For consistency, it should be moved to mirror the copyright hierarchy, placing it under 'Civil Remedies and Enforcement' to align with the structural organization of IP remedies."
+            },
+            {
+              "id": 12921,
+              "new_path": "IP Law > Trademark and Trade Dress Law > Infringement > Secondary Liability",
+              "reason": "The topic 'Secondary Liability' under trademark law (12921) is correctly placed under trademark law. No merge with copyright secondary liability (#12535) due to doctrinal differences."
+            },
+            {
+              "id": 12590,
+              "new_path": "Copyright Law > Fair Use > Scope of Protection and Fair Use",
+              "reason": "The current path ('copyright-law/scope-of-protection-and-fair-use') conflates two distinct doctrines: scope of protection (a copyright law concept) and fair use (a separate defense). The topic should be moved under 'Fair Use' to reflect its primary focus on fair use, with 'Scope of Protection' as a subtopic if needed."
+            },
+            {
+              "id": 12660,
+              "new_path": "Patent Law > Patentability > Foreign Inventions",
+              "reason": "The current path ('patent-law/foreign-inventions') is too broad. 'Foreign Inventions' is a subset of patentability considerations, so it should be nested under 'Patentability' for better doctrinal organization."
+            },
+            {
+              "id": 12732,
+              "new_path": "ip-law/patent-law/patent-application-and-prosecution/specification-requirements/completeness-of-description/",
+              "reason": "#12732 is misplaced under 'patent-claims/description-of-invention-requirement'. The completeness of description is a specification requirement (35 U.S.C. § 112), not a claim-specific issue. Moving it aligns with the correct doctrinal hierarchy (specification-requirements)."
+            },
+            {
+              "id": 12800,
+              "new_path": "ip-law/patent-law/patent-term-and-duration/expiration-of-patent/",
+              "reason": "#12800 is under 'patent-rights-and-limitations', but expiration of patent term is more accurately a matter of 'patent-term-and-duration' (35 U.S.C. § 154). This move groups it with related term-related topics like #12809."
+            },
+            {
+              "id": 12807,
+              "new_path": "ip-law/patent-law/patent-infringement/statutory-definitions/",
+              "reason": "#12807 is misplaced under 'patent-statutes-and-international-treaties/patent-cooperation-treaty-pct'. Statutory definitions for patent infringement belong under 'patent-infringement' (35 U.S.C. § 271 et seq.), not PCT-specific provisions."
+            },
+            {
+              "id": 12840,
+              "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Identity of Invention",
+              "reason": "'Definition of Invention' is a conceptual issue tied to the scope of the patent and infringement analysis, not a patentability requirement. Its current placement under novelty/non-obviousness is doctrinally inconsistent."
+            },
+            {
+              "id": 12841,
+              "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Identity of Invention",
+              "reason": "'Identity of Compositions' is a specific application of the broader 'identity of invention' principle, which belongs under scope/infringement rather than patentability requirements."
+            },
+            {
+              "id": 12772,
+              "new_path": "IP Law > Patent Law > Patent Ownership and Transfer > Assignment of Patent Rights",
+              "reason": "The current path for #12772 is already correct, but the title 'Patent Privilege Grantable to Assignees' is misleading. The topic should be moved to clarify its placement under assignment, as it pertains to the rights of assignees, not the grant of patent privileges. No title change is needed, but the path is confirmed as correct."
+            },
+            {
+              "id": 12833,
+              "new_path": "IP Law > Patent Law > Patent Ownership and Transfer > Inventorship and Originality",
+              "reason": "'Patent Privilege Grantable Only to Inventor' is a principle of inventorship and originality, not a patentability requirement. Its current placement under patentability requirements is doctrinally inconsistent. It should be moved to a path that reflects its focus on inventorship."
+            },
+            {
+              "id": 12844,
+              "new_path": "IP Law > Patent Law > Patentable Subject Matter > Abandonment of Invention to Public",
+              "reason": "The current path ('public-use-or-sale-bar') is too narrow. Abandonment of an invention to the public is a broader concept affecting patentable subject matter, not just novelty bars."
+            },
+            {
+              "id": 12920,
+              "new_path": "IP Law > Patent Law > Scope and Territorial Reach > Territorial Limitation of United States Patent Rights",
+              "reason": "#12920 is misplaced under trademark law. The title 'Territorial Limitation' in the context of patents refers to the same institute as #12867 and should be moved under patent law."
+            },
+            {
+              "id": 12924,
+              "new_path": "IP Law > Trademark and Trade Dress Law > Acquisition and Protectability of Marks > Corporate Names as Trademarks",
+              "reason": "The current path ('subject-matter-and-protectability') is less precise. Corporate names as trademarks are better categorized under 'acquisition-and-protectability-of-marks' for consistency with similar topics like geographical names (#12881)."
+            }
+          ],
+          "notes": [
+            "The merge of #12867 and #12920 was rejected as they are distinct institutes (territorial limitation in patents vs. trademarks). #12920 was moved to its correct hierarchy under patent law.",
+            "The merge of #12605 and #12527 was rejected as #12527 is jurisdiction-specific (Indian Copyright Act) and distinct from #12605 (general copyrightable works).",
+            "#12545 ('Digital Millennium Copyright Act') was moved to a child of #12535 ('Secondary Liability') to reflect its doctrinal relationship, rather than a separate path.",
+            "#12873 was made the canonical for the trade secret merge (absorbing #12877) as it is the broader category ('Equitable Protection of Trade Secrets')."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12527,
+                12605
+              ],
+              "note": "Jurisdiction-specific (Indian Copyright Act) vs. general copyrightable works—distinct institutes, but plan fails to flag this as a missed non-merge (already noted in plan, but should be explicitly listed as a missed opportunity to clarify non-merge)."
+            },
+            {
+              "ids": [
+                12475,
+                12750
+              ],
+              "note": "Both titled 'Infringement' but in different contexts (Design Protection Sui Generis vs. Patent Infringement). Plan does not address whether these should be merged or explicitly separated."
+            },
+            {
+              "ids": [
+                12533,
+                12536
+              ],
+              "note": "Near-identical titles ('Probative and Substantial Similarity Standards' vs. 'Probative Similarity and Substantial Similarity') under copyright infringement. Plan fails to merge these."
+            },
+            {
+              "ids": [
+                12571,
+                12590
+              ],
+              "note": "'Scope of Protection and Infringement' (musical compositions) and 'Scope of Protection and Fair Use' conflate distinct doctrines. Plan does not address whether these should be split or merged."
+            },
+            {
+              "ids": [
+                12624,
+                12670,
+                12677,
+                12679,
+                12682
+              ],
+              "note": "General 'Enforcement and Infringement' (12624) overlaps with patent-specific enforcement topics (12670, 12677, 12679, 12682). Plan does not clarify hierarchical relationships or potential merges."
+            },
+            {
+              "ids": [
+                12652,
+                12681,
+                12751
+              ],
+              "note": "Patent injunctions topics (12652, 12681, 12751) are not merged despite near-identical doctrinal focus. Plan only moves 12681 but does not merge."
+            },
+            {
+              "ids": [
+                12719,
+                12722,
+                12723,
+                12732,
+                12785
+              ],
+              "note": "Patent specification/description topics (12719, 12722, 12723, 12732, 12785) are fragmented. Plan merges 12723 and 12785 but misses merging 12722, 12732, and 12719."
+            },
+            {
+              "ids": [
+                12757,
+                12759
+              ],
+              "note": "'Remedies for Patent Infringement' (12757) and 'Statutory Basis and Definitions' (12759) are closely related but not merged or hierarchically linked."
+            },
+            {
+              "ids": [
+                12804,
+                12840,
+                12841
+              ],
+              "note": "'Identity of Invention' (12804), 'Definition of Invention' (12840), and 'Identity of Compositions' (12841) are doctrinally overlapping but not merged. Plan moves 12840/12841 but does not merge."
+            },
+            {
+              "ids": [
+                12833,
+                12844,
+                12853
+              ],
+              "note": "Patent abandonment/public use topics (12833, 12844, 12853) are related but not merged. Plan merges 12844 into 12853 but misses 12833."
+            },
+            {
+              "ids": [
+                12873,
+                12877,
+                12874
+              ],
+              "note": "Trade secret topics (12873, 12877, 12874) are not fully merged. Plan merges 12873 and 12877 but misses 12874 ('Judicial Precedents and Case Law on Trade Secrets')."
+            },
+            {
+              "ids": [
+                12881,
+                12924
+              ],
+              "note": "Geographical names (12881) and corporate names (12924) as trademarks are both under 'Acquisition and Protectability of Marks' but not merged or explicitly separated."
+            },
+            {
+              "ids": [
+                12893,
+                12895,
+                12897
+              ],
+              "note": "Trademark infringement topics (12893, 12895, 12897) are fragmented. Plan does not address potential merges or hierarchical relationships."
+            },
+            {
+              "ids": [
+                12910,
+                12920,
+                12921
+              ],
+              "note": "Trademark scope/rights topics (12910, 12920, 12921) are not merged despite overlapping doctrinal focus."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "14 missed duplicates identified by critique, capped at -0.2 (14 * 0.05 = 0.7, but capped at 0.2)",
+          "No false merges (no rejected ops in critique)",
+          "No upheld bad canonical choices, unsafe moves, or incoherences identified in critique",
+          "Consistency of reorganization: -0.05 for fragmented handling of related topics (e.g., patent specification, trademark names, injunctions) despite some correct merges/moves"
+        ]
+      }
+    ],
+    "final_score": 0.75,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 12577,
+          "absorb_ids": [
+            12449
+          ],
+          "canonical_title": "Joint Authorship",
+          "canonical_path": "IP Law > Copyright Law > Ownership and Transfer > Joint Authorship",
+          "reason": "Row #12449 (Works of Joint Authorship) is a duplicate concept better represented by canonical #12577 under the correct hierarchical path."
+        },
+        {
+          "canonical_id": 12580,
+          "absorb_ids": [
+            12451
+          ],
+          "canonical_title": "Anti Circumvention and Technological Protection Measures",
+          "canonical_path": "IP Law > Copyright Law > Protection of Digital Rights and Technological Measures > Anti Circumvention and Technological Protection Measures",
+          "reason": "Row #12451 (Technological Protection Measures) is subsumed by the broader canonical #12580 in the same domain."
+        },
+        {
+          "canonical_id": 12598,
+          "absorb_ids": [
+            12452,
+            12595
+          ],
+          "canonical_title": "Section 106 Exclusive Rights",
+          "canonical_path": "IP Law > Copyright Law > Statutory Framework > Exclusive Rights of Copyright Owners > Section 106 Exclusive Rights",
+          "reason": "Rows #12452 (Scope of Exclusive Rights) and #12595 (Scope of Exclusive Rights) are redundant and consolidated under canonical #12598."
+        },
+        {
+          "canonical_id": 12574,
+          "absorb_ids": [
+            12459
+          ],
+          "canonical_title": "DMCA Section 512 Safe Harbors",
+          "canonical_path": "IP Law > Copyright Law > Online Infringement and DMCA > DMCA Section 512 Safe Harbor Provisions",
+          "reason": "Row #12459 (Section 512 Safe Harbors) is a duplicate of canonical #12574 with a more precise path."
+        },
+        {
+          "canonical_id": 12524,
+          "absorb_ids": [
+            12461
+          ],
+          "canonical_title": "Foundations and Incentives for Creation",
+          "canonical_path": "IP Law > Copyright Law > Foundations and Incentives for Creation",
+          "reason": "Row #12461 (Incentives for Creation) is a subset of the canonical #12524's scope."
+        },
+        {
+          "canonical_id": 12462,
+          "absorb_ids": [
+            12582
+          ],
+          "canonical_title": "Application for Registration",
+          "canonical_path": "IP Law > Copyright Law > Copyright Formalities > Registration > Application for Registration",
+          "reason": "Row #12582 (Application for Registration) is misplaced and absorbed into the canonical #12462 under the correct hierarchy."
+        },
+        {
+          "canonical_id": 12472,
+          "absorb_ids": [
+            12601,
+            12609
+          ],
+          "canonical_title": "Originality and Fixation Requirements",
+          "canonical_path": "IP Law > Copyright Law > Copyrightable Subject Matter > Originality Requirement",
+          "reason": "Rows #12601 (Statutory Basis and Originality Requirement) and #12609 (Originality Requirement) are consolidated under canonical #12472 for clarity."
+        },
+        {
+          "canonical_id": 12503,
+          "absorb_ids": [
+            12506,
+            12623
+          ],
+          "canonical_title": "Reproduction and Derivative Works",
+          "canonical_path": "IP Law > Copyright Law > Exclusive Rights > Reproduction and Derivative Works",
+          "reason": "Rows #12506 (Right to Reproduce and Prepare Derivative Works) and #12623 (Derivative Works) are merged into canonical #12503 for cohesion."
+        },
+        {
+          "canonical_id": 12491,
+          "absorb_ids": [
+            12492
+          ],
+          "canonical_title": "Private Copying Levies and Remuneration",
+          "canonical_path": "IP Law > Copyright Law > Exceptions and Limitations > Private Copying > Private Copying Levies and Remuneration",
+          "reason": "Row #12492 (Private Copying Levy and Fair Compensation) is a near-duplicate of canonical #12491."
+        },
+        {
+          "canonical_id": 12493,
+          "absorb_ids": [
+            12498,
+            12588
+          ],
+          "canonical_title": "Communication to the Public",
+          "canonical_path": "IP Law > Copyright Law > Exclusive Rights > Communication to the Public",
+          "reason": "Rows #12498 (Communication and Making Available to the Public) and #12588 (Communication to the Public) are consolidated under canonical #12493."
+        },
+        {
+          "canonical_id": 12535,
+          "absorb_ids": [
+            12547
+          ],
+          "canonical_title": "Secondary Liability",
+          "canonical_path": "IP Law > Copyright Law > Infringement > Secondary Liability",
+          "reason": "Row #12547 (Secondary Liability and DMCA) is absorbed into canonical #12535 for broader coverage."
+        },
+        {
+          "canonical_id": 12654,
+          "absorb_ids": [
+            12751
+          ],
+          "canonical_title": "Injunctive Relief for Infringement or Threatened Infringement",
+          "canonical_path": "IP Law > Patent Law > Enforcement and Remedies > Injunctive Relief",
+          "reason": "Row #12751 is a duplicate of canonical #12654 under the correct patent law hierarchy."
+        },
+        {
+          "canonical_id": 12809,
+          "absorb_ids": [
+            12698
+          ],
+          "canonical_title": "Extension of Patent Term",
+          "canonical_path": "IP Law > Patent Law > Patent Term and Duration > Extension of Patent Term",
+          "reason": "Row #12698 (Extension of Patent Term) is misplaced and absorbed into canonical #12809."
+        },
+        {
+          "canonical_id": 12723,
+          "absorb_ids": [
+            12785
+          ],
+          "canonical_title": "Sufficiency of Description as Question of Fact",
+          "canonical_path": "IP Law > Patent Law > Patent Application and Prosecution > Specification Requirements > Sufficiency of Description as Question of Fact",
+          "reason": "Row #12785 (Sufficiency of Description) is consolidated under canonical #12723 for precision."
+        },
+        {
+          "canonical_id": 12762,
+          "absorb_ids": [
+            12780
+          ],
+          "canonical_title": "Form and Content of Patent Grants",
+          "canonical_path": "IP Law > Patent Law > Patent Issuance and Formalities > Form and Content of Patent Grants",
+          "reason": "Row #12780 (Form and Contents of Letters Patent) is a duplicate of canonical #12762."
+        },
+        {
+          "canonical_id": 12709,
+          "absorb_ids": [
+            12707
+          ],
+          "canonical_title": "Application Oath Requirements",
+          "canonical_path": "IP Law > Patent Law > Patent Application and Prosecution > Application Oath Requirements",
+          "reason": "Row #12707 (Oath Requirement) is absorbed into canonical #12709 for hierarchical accuracy."
+        },
+        {
+          "canonical_id": 12853,
+          "absorb_ids": [
+            12844
+          ],
+          "canonical_title": "Abandonment of Invention to Public",
+          "canonical_path": "IP Law > Patent Law > Patentable Subject Matter > Abandonment of Invention to Public",
+          "reason": "Row #12844 (Abandonment of Exact Invention Only) is a subset of canonical #12853's scope."
+        },
+        {
+          "canonical_id": 12873,
+          "absorb_ids": [
+            12877
+          ],
+          "canonical_title": "Equitable Protection of Trade Secrets",
+          "canonical_path": "IP Law > Trade Secret Law > Equitable Protection of Trade Secrets",
+          "reason": "Row #12877 (Misappropriation of Trade Secrets) is consolidated under canonical #12873 for thematic unity."
+        }
+      ],
+      "moves": [
+        {
+          "id": 12548,
+          "new_path": "IP Law > Copyright Law > Copyright Infringement > Infringement of Dramatic or Musical Works",
+          "reason": "Relocates #12548 to a more precise path under Copyright Infringement."
+        },
+        {
+          "id": 12557,
+          "new_path": "IP Law > Copyright Law > International Copyright Treaties > Berne Convention > Rights in Musical Works",
+          "reason": "Adjusts #12557 to align with the Berne Convention's musical works hierarchy."
+        },
+        {
+          "id": 12481,
+          "new_path": "IP Law > Copyright Law > Digital Copyright > Digital Music Copyright",
+          "reason": "Moves #12481 to the correct Digital Copyright subcategory."
+        },
+        {
+          "id": 12545,
+          "new_path": "IP Law > Copyright Law > Infringement > Secondary Liability > Digital Millennium Copyright Act",
+          "reason": "Relocates #12545 under Secondary Liability for better thematic grouping."
+        },
+        {
+          "id": 12590,
+          "new_path": "IP Law > Copyright Law > Fair Use > Scope of Protection and Fair Use",
+          "reason": "Moves #12590 to the Fair Use subcategory for clarity."
+        },
+        {
+          "id": 12660,
+          "new_path": "IP Law > Patent Law > Patentability > Foreign Inventions",
+          "reason": "Relocates #12660 to the Patentability domain for consistency."
+        },
+        {
+          "id": 12732,
+          "new_path": "IP Law > Patent Law > Patent Application and Prosecution > Specification Requirements > Completeness of Description",
+          "reason": "Moves #12732 to Specification Requirements for hierarchical accuracy."
+        },
+        {
+          "id": 12800,
+          "new_path": "IP Law > Patent Law > Patent Term and Duration > Expiration of Patent",
+          "reason": "Relocates #12800 to Patent Term and Duration for precision."
+        },
+        {
+          "id": 12807,
+          "new_path": "IP Law > Patent Law > Patent Infringement > Statutory Definitions",
+          "reason": "Moves #12807 to Patent Infringement for better thematic alignment."
+        },
+        {
+          "id": 12840,
+          "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Identity of Invention",
+          "reason": "Relocates #12840 to Patent Scope and Infringement for consistency."
+        },
+        {
+          "id": 12841,
+          "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Identity of Invention",
+          "reason": "Moves #12841 alongside #12840 for thematic grouping."
+        },
+        {
+          "id": 12772,
+          "new_path": "IP Law > Patent Law > Patent Ownership and Transfer > Assignment of Patent Rights",
+          "reason": "Relocates #12772 to Assignment of Patent Rights for hierarchical clarity."
+        },
+        {
+          "id": 12833,
+          "new_path": "IP Law > Patent Law > Patent Ownership and Transfer > Inventorship and Originality",
+          "reason": "Moves #12833 to Inventorship and Originality for precision."
+        },
+        {
+          "id": 12920,
+          "new_path": "IP Law > Patent Law > Scope and Territorial Reach > Territorial Limitation of United States Patent Rights",
+          "reason": "Relocates #12920 to Scope and Territorial Reach for consistency."
+        },
+        {
+          "id": 12921,
+          "new_path": "IP Law > Trademark and Trade Dress Law > Infringement > Secondary Liability",
+          "reason": "Moves #12921 to Trademark Infringement for correct domain alignment."
+        },
+        {
+          "id": 12924,
+          "new_path": "IP Law > Trademark and Trade Dress Law > Acquisition and Protectability of Marks > Corporate Names as Trademarks",
+          "reason": "Relocates #12924 to Acquisition and Protectability of Marks for hierarchical accuracy."
+        },
+        {
+          "id": 12681,
+          "new_path": "IP Law > Patent Law > Infringement > Civil Remedies and Enforcement > Injunctions",
+          "reason": "Moves #12681 to Civil Remedies and Enforcement for thematic grouping."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate or near-duplicate entries in IP Law (Copyright, Patent, Trade Secret, and Trademark) under canonical rows with precise hierarchical paths. Moves relocate misplaced entries to their correct thematic subcategories, ensuring clarity and cohesion across the taxonomy."
+    },
+    "kept_ids": [
+      12577,
+      12580,
+      12598,
+      12574,
+      12524,
+      12462,
+      12464,
+      12548,
+      12557,
+      12472,
+      12709,
+      12475,
+      12624,
+      12652,
+      12670,
+      12679,
+      12750,
+      12757,
+      12893,
+      12895,
+      12929,
+      12477,
+      12481,
+      12545,
+      12486,
+      12766,
+      12491,
+      12493,
+      12495,
+      12503,
+      12527,
+      12605,
+      12529,
+      12681,
+      12533,
+      12536,
+      12535,
+      12921,
+      12559,
+      12583,
+      12634,
+      12562,
+      12874,
+      12571,
+      12590,
+      12639,
+      12775,
+      12654,
+      12660,
+      12719,
+      12828,
+      12677,
+      12682,
+      12800,
+      12809,
+      12722,
+      12732,
+      12723,
+      12831,
+      12738,
+      12761,
+      12759,
+      12807,
+      12760,
+      12897,
+      12762,
+      12772,
+      12833,
+      12804,
+      12840,
+      12841,
+      12835,
+      12849,
+      12853,
+      12867,
+      12920,
+      12873,
+      12881,
+      12924,
+      12882,
+      12910
+    ],
+    "absorbed_ids": [
+      12449,
+      12451,
+      12452,
+      12459,
+      12461,
+      12492,
+      12498,
+      12506,
+      12547,
+      12582,
+      12588,
+      12595,
+      12601,
+      12609,
+      12623,
+      12698,
+      12707,
+      12751,
+      12780,
+      12785,
+      12844,
+      12877
+    ],
+    "rejected_dropped": [],
+    "validation_errors": []
+  }
+}
