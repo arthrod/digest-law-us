@@ -27,10 +27,11 @@ Design notes:
 
 from __future__ import annotations
 
+import re
 from datetime import timedelta
-from typing import Optional
+from typing import Literal, Optional
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 import mistralai.workflows as workflows
 from mistralai.workflows.plugins.mistralai import (
@@ -91,9 +92,22 @@ class Plan(BaseModel):
 
 
 class CritiqueItem(BaseModel):
-    target: str
-    verdict: str
+    target: str = Field(
+        description="The op this verdict applies to, as `merge:<canonical_id>` for a "
+        "merge (e.g. `merge:12`) or `move:<id>` for a move (e.g. `move:3`)."
+    )
+    verdict: Literal["uphold", "reject", "modify"]
     note: str = ""
+
+    @field_validator("verdict", mode="before")
+    @classmethod
+    def _normalize_verdict(cls, value: object) -> object:
+        """Accept any casing (`Reject`, `UPHOLD`, ...) from the model."""
+        if isinstance(value, str):
+            lowered = value.strip().lower()
+            if lowered in ("uphold", "reject", "modify"):
+                return lowered
+        return value
 
 
 class MissedItem(BaseModel):
@@ -144,6 +158,7 @@ class AreaResult(BaseModel):
     absorbed_ids: list[int] = Field(default_factory=list)
     rejected_dropped: list[str] = Field(default_factory=list)
     validation_errors: list[str] = Field(default_factory=list)
+    model_fallback_notes: list[str] = Field(default_factory=list)
 
 
 # --------------------------------------------------------------------------- #
@@ -197,6 +212,10 @@ A duplicate arises typically when one institute was filed under several hierarch
 String-similarity hint clusters are provided: verify each one; they contain false positives, and they are \
 incomplete - you may find duplicates not in the hints.
 
+GENERIC HEADINGS: rows with generic titles such as "General Principles", "Overview", \
+"Definitions", "In General", "Introduction and Basics", or "Definition and Scope" are DISTINCT topics \
+when they sit under different hierarchy parents; never merge them across different parents.
+
 Also flag reorganization needs: rows whose hierarchy placement is wrong or inconsistent with their \
 doctrinal content. Propose a move to a better existing or new path, written in the display form used \
 by the corpus, e.g. `Parent Node > Child Node > Grandchild Node`. Only propose a move when you are \
@@ -231,7 +250,9 @@ lose information.
 that is itself absorbed elsewhere, or contradictions between ops.
 
 For every merge and move in the plan give a verdict: `uphold`, `reject`, or `modify` (with a concrete \
-note; for `modify`, say exactly what to change). Then list missed duplicates with the row ids involved. \
+note; for `modify`, say exactly what to change). In `target`, identify each op as `merge:<canonical_id>` \
+for a merge (e.g. `merge:12`) or `move:<id>` for a move (e.g. `move:3`). Then list missed duplicates \
+with the row ids involved. \
 Judge by legal substance, not string similarity. Respond ONLY with a JSON object matching the schema."""
 
 
@@ -395,25 +416,43 @@ def _affected_ids(plan: Plan, hint_clusters: list[list[int]]) -> set[int]:
 
 
 
+_TARGET_RE = re.compile(r"^\s*(merge|canonical|move)\b\D*(\d+)", re.IGNORECASE)
+
+GENERIC_TITLES = {
+    "general principles",
+    "overview",
+    "definitions",
+    "in general",
+    "definition and scope",
+    "introduction and scope",
+    "introduction and basics",
+    "scope",
+    "definition",
+}
+
+
+def _is_generic_title(title: str) -> bool:
+    return title.strip().lower() in GENERIC_TITLES
+
+
+def _rejected_targets(kinds: set[str], critique: Critique) -> set[int]:
+    """Ids of ops the adversarial agent rejected. Lenient with target formats:
+    accepts `merge:12`, `merge: 12`, `Merge #12`, `canonical 12`, `move #3`, ..."""
+    out: set[int] = set()
+    for v in critique.verdicts:
+        if v.verdict.strip().lower() != "reject":
+            continue
+        m = _TARGET_RE.match(v.target)
+        if m and m.group(1).lower() in kinds:
+            out.add(int(m.group(2)))
+    return out
+
+
 def _drop_rejected(final: FinalPlan, critique: Critique) -> tuple[FinalPlan, list[str]]:
     """Deterministically drop ops the adversarial agent rejected (safety net:
     a plan can clear the grade threshold while still carrying rejected ops)."""
-    def targets(prefix: str) -> set[int]:
-        out: set[int] = set()
-        for v in critique.verdicts:
-            if v.verdict.strip().lower() != "reject":
-                continue
-            t = v.target.strip()
-            if not t.startswith(prefix):
-                continue
-            tail = t[len(prefix):]
-            tail = tail.split(" ")[0].strip(" #")
-            if tail.isdigit():
-                out.add(int(tail))
-        return out
-
-    rej_merges = targets("merge:")
-    rej_moves = targets("move:")
+    rej_merges = _rejected_targets({"merge", "canonical"}, critique)
+    rej_moves = _rejected_targets({"move"}, critique)
     dropped: list[str] = []
     merges = []
     for m in final.merges:
@@ -432,16 +471,133 @@ def _drop_rejected(final: FinalPlan, critique: Critique) -> tuple[FinalPlan, lis
     return final, dropped
 
 
-def _validate_final(final: FinalPlan, all_ids: set[int]) -> list[str]:
+def _merge_errors(
+    m: FinalMerge,
+    all_ids: set[int],
+    all_canonicals: set[int],
+    absorbed: set[int],
+    rows_by_id: dict[int, TopicRow],
+) -> list[str]:
     errors: list[str] = []
+    if m.canonical_id not in all_ids:
+        errors.append(f"merge canonical #{m.canonical_id} does not exist")
+    if not m.absorb_ids:
+        errors.append(f"merge #{m.canonical_id} absorbs nothing")
+    if m.canonical_id in m.absorb_ids:
+        errors.append(f"merge #{m.canonical_id} absorbs itself")
+    for a in m.absorb_ids:
+        if a not in all_ids:
+            errors.append(f"merge #{m.canonical_id} absorbs nonexistent #{a}")
+        elif a in absorbed:
+            errors.append(f"row #{a} is absorbed twice")
+        elif a in all_canonicals:
+            errors.append(f"row #{a} is both canonical and absorbed")
+        else:
+            absorbed.add(a)
+    if not m.canonical_title.strip():
+        errors.append(f"merge #{m.canonical_id} has empty canonical_title")
+    if not m.canonical_path.strip():
+        errors.append(f"merge #{m.canonical_id} has empty canonical_path")
+    canon_row = rows_by_id.get(m.canonical_id)
+    if canon_row is not None and _is_generic_title(canon_row.title):
+        for a in m.absorb_ids:
+            row = rows_by_id.get(a)
+            if (
+                row is not None
+                and _is_generic_title(row.title)
+                and row.hierarchy_path.strip() != canon_row.hierarchy_path.strip()
+            ):
+                errors.append(
+                    f"merge #{m.canonical_id} merges generic heading #{a} "
+                    "across different hierarchy parents"
+                )
+    return errors
+
+
+def _move_errors(
+    mv: MoveOp,
+    all_ids: set[int],
+    absorbed: set[int],
+    rows_by_id: dict[int, TopicRow],
+) -> list[str]:
+    errors: list[str] = []
+    if mv.id not in all_ids:
+        errors.append(f"move #{mv.id} does not exist")
+    elif mv.id in absorbed:
+        errors.append(f"move #{mv.id} targets an absorbed row")
+    if not mv.new_path.strip():
+        errors.append(f"move #{mv.id} has empty new_path")
+    row = rows_by_id.get(mv.id)
+    if row is not None and mv.new_path.strip() == row.hierarchy_path.strip():
+        errors.append(f"move #{mv.id} is a no-op (new path equals current path)")
+    return errors
+
+
+def _validate_final(
+    final: FinalPlan,
+    all_ids: set[int],
+    rows_by_id: Optional[dict[int, TopicRow]] = None,
+) -> list[str]:
+    errors: list[str] = []
+    rows_by_id = rows_by_id or {}
     all_canonicals = {m.canonical_id for m in final.merges}
     absorbed: set[int] = set()
     for m in final.merges:
+        errors.extend(_merge_errors(m, all_ids, all_canonicals, absorbed, rows_by_id))
+    for mv in final.moves:
+        errors.extend(_move_errors(mv, all_ids, absorbed, rows_by_id))
+    return errors
+
+
+def _drop_invalid(
+    final: FinalPlan, rows_by_id: dict[int, TopicRow]
+) -> tuple[FinalPlan, list[str]]:
+    """Deterministically drop ops that still fail validation after the repair
+    round, so an invalid plan is never returned as accepted. Survivors are
+    kept in plan order (first come, first kept) and the pass repeats until no
+    more merges drop, so rows absorbed only by dropped merges become
+    claimable by later merges."""
+    all_ids = set(rows_by_id)
+    dropped: list[str] = []
+    kept_merges = list(final.merges)
+    while True:
+        all_canonicals = {m.canonical_id for m in kept_merges}
+        absorbed: set[int] = set()
+        survivors: list[FinalMerge] = []
+        for m in kept_merges:
+            # Pass a copy: _merge_errors mutates `absorbed` while checking, but
+            # a merge that gets dropped must not claim its rows, so later
+            # merges can absorb them on the next pass.
+            errs = _merge_errors(m, all_ids, all_canonicals, set(absorbed), rows_by_id)
+            if errs:
+                dropped.append(
+                    f"merge #{m.canonical_id} (absorbs {m.absorb_ids}): " + "; ".join(errs[:3])
+                )
+            else:
+                survivors.append(m)
+                absorbed.update(m.absorb_ids)
+        if len(survivors) == len(kept_merges):
+            kept_moves: list[MoveOp] = []
+            for mv in final.moves:
+                errs = _move_errors(mv, all_ids, absorbed, rows_by_id)
+                if errs:
+                    dropped.append(f"move #{mv.id} -> {mv.new_path}: " + "; ".join(errs[:3]))
+                else:
+                    kept_moves.append(mv)
+            if not dropped:
+                return final, []
+            return FinalPlan(merges=survivors, moves=kept_moves, summary=final.summary), dropped
+        kept_merges = survivors
+
+
+def _plan_conflicts(plan: Plan, all_ids: set[int]) -> list[str]:
+    """Structural conflicts in a combined (multi-shard) plan, before review."""
+    errors: list[str] = []
+    canonicals = {m.canonical_id for m in plan.merges}
+    absorbed: set[int] = set()
+    for m in plan.merges:
         if m.canonical_id not in all_ids:
             errors.append(f"merge canonical #{m.canonical_id} does not exist")
-            continue
-        if not m.absorb_ids:
-            errors.append(f"merge #{m.canonical_id} absorbs nothing")
         if m.canonical_id in m.absorb_ids:
             errors.append(f"merge #{m.canonical_id} absorbs itself")
         for a in m.absorb_ids:
@@ -449,21 +605,15 @@ def _validate_final(final: FinalPlan, all_ids: set[int]) -> list[str]:
                 errors.append(f"merge #{m.canonical_id} absorbs nonexistent #{a}")
             elif a in absorbed:
                 errors.append(f"row #{a} is absorbed twice")
-            elif a in all_canonicals:
+            elif a in canonicals:
                 errors.append(f"row #{a} is both canonical and absorbed")
             else:
                 absorbed.add(a)
-        if not m.canonical_title.strip():
-            errors.append(f"merge #{m.canonical_id} has empty canonical_title")
-        if not m.canonical_path.strip():
-            errors.append(f"merge #{m.canonical_id} has empty canonical_path")
-    for mv in final.moves:
+    for mv in plan.moves:
         if mv.id not in all_ids:
             errors.append(f"move #{mv.id} does not exist")
         elif mv.id in absorbed:
             errors.append(f"move #{mv.id} targets an absorbed row")
-        if not mv.new_path.strip():
-            errors.append(f"move #{mv.id} has empty new_path")
     return errors
 
 
@@ -527,9 +677,18 @@ class TopicDedupeSwarmWorkflow:
             affected_lines = "\n".join(
                 _row_line_rich(rows_by_id[i]) for i in affected if i in rows_by_id
             )
+            conflicts = _plan_conflicts(plan, all_ids)
+            conflicts_text = (
+                "\n\nKNOWN STRUCTURAL CONFLICTS in the current plan (from combining "
+                "shard plans; the plan must resolve them):\n"
+                + "\n".join(f"  - {c}" for c in conflicts)
+                if conflicts
+                else ""
+            )
             adv_prompt = (
                 f"AREA: {data.area}\n\nPLAN UNDER REVIEW:\n{_plan_text(plan)}\n\n"
-                f"AFFECTED ROWS ({len(affected)}):\n{affected_lines}\n\n"
+                f"AFFECTED ROWS ({len(affected)}):\n{affected_lines}\n"
+                f"{conflicts_text}\n\n"
                 "Review the plan."
             )
             critique, model, errs = await adversarial_agent(adv_prompt, models)
@@ -600,7 +759,7 @@ class TopicDedupeSwarmWorkflow:
         soft_errors.extend(f"finalizer {e}" for e in errs)
 
         # --- 6. deterministic validation + one repair round ------------------- #
-        validation_errors = _validate_final(final, all_ids)
+        validation_errors = _validate_final(final, all_ids, rows_by_id)
         if validation_errors:
             rejected_ops = "FINALIZED MERGES:\n" + "\n".join(
                 f"  - canonical #{m.canonical_id} absorbs {m.absorb_ids} "
@@ -621,13 +780,20 @@ class TopicDedupeSwarmWorkflow:
             if model not in models_used:
                 models_used.append(model)
             soft_errors.extend(f"finalizer-repair {e}" for e in errs)
-            validation_errors = _validate_final(final, all_ids)
+            validation_errors = _validate_final(final, all_ids, rows_by_id)
 
         final, rejected_dropped = _drop_rejected(final, critique)
-        validation_errors = _validate_final(final, all_ids) + validation_errors
+        validation_errors = _validate_final(final, all_ids, rows_by_id)
+        if validation_errors:
+            # Never return an invalid plan as accepted: deterministically drop
+            # the ops that still fail validation.
+            final, invalid_dropped = _drop_invalid(final, rows_by_id)
+            rejected_dropped = rejected_dropped + invalid_dropped
+            validation_errors = _validate_final(final, all_ids, rows_by_id)
 
-        kept_ids = [r.id for r in data.rows]
         absorbed = sorted({a for m in final.merges for a in m.absorb_ids})
+        absorbed_set = set(absorbed)
+        kept_ids = [r.id for r in data.rows if r.id not in absorbed_set]
 
         return AreaResult(
             area=data.area,
@@ -639,5 +805,6 @@ class TopicDedupeSwarmWorkflow:
             kept_ids=kept_ids,
             absorbed_ids=absorbed,
             rejected_dropped=rejected_dropped,
-            validation_errors=validation_errors + soft_errors,
+            validation_errors=validation_errors,
+            model_fallback_notes=soft_errors,
         )
