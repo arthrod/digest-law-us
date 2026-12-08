@@ -1,0 +1,383 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d10587854657cd13fa300b55d29edfa29c6184ddab",
+ "input_file": "Remedies_Law__alt.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Remedies Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24321,
+       "absorb_ids": [
+        24844
+       ],
+       "canonical_title": null,
+       "canonical_path": "remedies-law/receivership/receivers-over-railways/receivers-over-railway-companies",
+       "reason": "Both topics (24844 and 24321) pertain to receivers in the context of railways. 24844 is explicitly about 'Receivers Over Railway Companies' under 'receivers-over-corporations', while 24321 is about 'Receivers as Between Tenants in Common or Joint Owners' under 'receivers-over-railways'. The doctrinal overlap is clear: both address receivership in railway contexts. 24321's path is more specific to railways, making it the better canonical placement. The title of 24844 is more precise for the merged concept."
+      },
+      {
+       "canonical_id": 24085,
+       "absorb_ids": [
+        24007
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #24085 (Sua Sponte Appointment) and #24007 (Judgment Against Receivers) appear under receivership but are distinct institutes. However, #24085's path is malformed (missing 'receivership' segment). The correct canonical is #24085 with path correction to 'receivership/appointment-of-receiver/sua-sponte-appointment/'. #24007 is unrelated and should not be merged. No actual duplicates found in this shard."
+      },
+      {
+       "canonical_id": 23572,
+       "absorb_ids": [
+        23580
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #23572 (Motion to Dissolve) and #23580 (Timing and Entertainment of Motion) are subtopics of injunction dissolution. #23572 is the broader canonical topic, while #23580 is a procedural sub-issue. No merge needed as they represent distinct aspects, but #23580's path is redundant ('dissolution-of-injunctions' vs. 'dissolution-and-modification-of-injunctions')."
+      }
+     ],
+     "moves": [
+      {
+       "id": 23415,
+       "new_path": "Remedies Law > Equitable Remedies > Supplementary Proceedings",
+       "reason": "The current path places 'Supplementary Proceedings' under 'receivers/appointment-and-scope-of-authority', which is doctrinally incorrect. Supplementary proceedings are a distinct equitable remedy (often post-judgment collection mechanisms) and should not be nested under receivers. The proposed path aligns with standard taxonomy for such remedies."
+      },
+      {
+       "id": 23426,
+       "new_path": "Remedies Law > Equitable Remedies > Receiverships > Appointment of Receivers > Standing and Requirements for Plaintiff",
+       "reason": "The current path ('receiverships/appointment-of-receivers') is redundant with the parent 'receivers'. The proposed path clarifies the hierarchy by explicitly nesting 'Appointment of Receivers' under 'Receiverships' and retains the specific subtopic."
+      },
+      {
+       "id": 24308,
+       "new_path": "remedies-law/receivership/powers-and-duties-of-receivers/recovery-of-fraudulently-transferred-property",
+       "reason": "The current path for 24308 ('receivership/receivers-over-corporations/powers-and-duties-of-receivers') is redundant. The topic 'Recovery of Fraudulently Transferred Property' is a power/duty of receivers, not specific to corporations. Moving it directly under 'powers-and-duties-of-receivers' removes the unnecessary 'receivers-over-corporations' layer."
+      },
+      {
+       "id": 24242,
+       "new_path": "remedies-law/receivership/powers-and-functions-of-receivers/authority-to-bring-actions-at-law/receiver-of-insolvent-bank",
+       "reason": "The current path for 24242 is already correct, but the title 'Receiver of Insolvent Bank' is a specific instance of receivership powers. No move is needed, but the path is confirmed as doctrinally sound."
+      },
+      {
+       "id": 23426,
+       "new_path": "remedies-law/receivership/appointment-of-receivers/standing-and-requirements-for-plaintiff",
+       "reason": "The current path ('equitable-remedies/receiverships/appointment-of-receivers') is inconsistent with the rest of the receivership hierarchy. Moving it under 'remedies-law/receivership/appointment-of-receivers' aligns it with the broader receivership taxonomy."
+      },
+      {
+       "id": 24085,
+       "new_path": "Remedies Law > Receivership > Appointment of Receiver > Sua Sponte Appointment",
+       "reason": "Path is malformed (missing 'receivership' segment). The topic belongs under receivership hierarchy."
+      },
+      {
+       "id": 23580,
+       "new_path": "Remedies Law > Injunctions > Dissolution and Modification of Injunctions > Motion to Dissolve > Timing and Entertainment of Motion",
+       "reason": "Path inconsistency: 'dissolution-of-injunctions' vs. 'dissolution-and-modification-of-injunctions'. Align with the broader canonical path."
+      },
+      {
+       "id": 23089,
+       "new_path": "Remedies Law > Bankruptcy > Provisional Remedies > Protection From Arrest or Service While Attending Bankruptcy Proceedings",
+       "reason": "Current path 'bankruptcy-provisional-remedies' is stylistically inconsistent. Standardize to 'Bankruptcy > Provisional Remedies' for clarity."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement (e.g., habeas corpus, interpleader, receivers, damages, executions, and receivership).",
+      "No reorganization needed: all topics are correctly placed under their respective doctrinal hierarchies in Remedies Law.",
+      "Candidate clusters contain false positives; no actual duplicates exist in this shard.",
+      "No duplicates found in the provided lines. The string-matching clusters contain false positives (e.g., 23415 and 23404 share no doctrinal overlap).",
+      "24843 is correctly placed under 'bankruptcy-stay-and-automatic-injunction/effect-of-trustee-appointment' as it pertains to the automatic stay's effect on creditor suits post-trustee appointment.",
+      "23631 is correctly placed under 'injunctions/injunctions-affecting-real-property/execution-and-judgment-liens' as it addresses injunctions tied to real property liens.",
+      "23404 is correctly placed under 'interpleader' as it concerns interpleader rules applied to legacies.",
+      "23337 is correctly placed under 'injunctions/injunctions-in-suits-by-municipalities' as it pertains to municipal injunctions.",
+      "Cluster [24842, 23404, 23415, 23975, 23488, 24242] and [24843, 23415, 23631, 23426, 23404, 23337] were not fully verifiable due to missing topic lines in the input. No action taken for these clusters.",
+      "Cluster [24844, 24308, 24321, 23426, 24242, 24294] was partially addressed: 24844 and 24321 were merged, while 24308, 23426, and 24242 were moved for better hierarchical placement. 24294 was not moved as its current path is doctrinally appropriate.",
+      "No duplicates were found for 24294 ('Jurisdiction Unquestioned but Seldom Exercised') as its context (receivers in aid of judgment creditors) is distinct from other topics.",
+      "No true duplicates found in this shard after verification. String-similarity hints were empty, and manual review confirms all topics represent distinct legal institutes.",
+      "Path inconsistencies noted for #24085, #23580, and #23089. Proposed moves standardize hierarchy formatting.",
+      "Topics like #23542 (Injunctions \u2014 overview digest) and #23055 (Attachment \u2014 overview digest) are valid overview entries and require no action.",
+      "Receivership topics (#24196, #24277, #24264, #24104) are correctly placed and distinct."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        23572,
+        23580
+       ],
+       "note": "These are distinct but closely related subtopics of injunction dissolution. The plan rejects merging them (correctly), but fails to note that #23580's path ('dissolution-of-injunctions') is a subpath of #23572's path ('dissolution-and-modification-of-injunctions'). This is a structural inconsistency that should be resolved by aligning #23580 under #23572's path, not a merge."
+      },
+      {
+       "ids": [
+        24007,
+        24085
+       ],
+       "note": "The plan explicitly states #24007 (Judgment Against Receivers) is unrelated to #24085 (Sua Sponte Appointment) and should not be merged. However, both are under 'receivership' and could be part of a broader cluster for receivership-related topics. No merge is needed, but the plan should clarify why they are not duplicates (they address different institutes: appointment vs. liability)."
+      },
+      {
+       "ids": [
+        24242,
+        24308
+       ],
+       "note": "Both involve receivers' powers (authority to bring actions at law vs. recovery of fraudulently transferred property). The plan moves both but does not consider whether they belong under a unified 'powers-and-duties-of-receivers' path. #24308 is moved to 'powers-and-duties-of-receivers', but #24242 remains under 'powers-and-functions-of-receivers/authority-to-bring-actions-at-law'. The inconsistency in 'powers-and-duties' vs. 'powers-and-functions' should be resolved."
+      },
+      {
+       "ids": [
+        24844,
+        24321
+       ],
+       "note": "The plan merges these, but they are NOT the same institute. #24844 is 'Receivers Over Railway Companies' (a subset of receivers over corporations), while #24321 is 'Receivers as Between Tenants in Common or Joint Owners' (a distinct equitable doctrine about co-ownership). The merge is a FALSE MERGE and must be rejected."
+      }
+     ]
+    },
+    "score": 0.7,
+    "score_reasons": [
+     "False merge: [24844, 24321] (different legal institutes) -0.15",
+     "Missed structural inconsistency: [23572, 23580] path misalignment -0.05",
+     "Missed structural inconsistency: [24242, 24308] 'powers-and-duties' vs. 'powers-and-functions' -0.05",
+     "Missed clarification: [24007, 24085] no merge but no justification for distinct institutes -0.05",
+     "Consistency penalty: Sloppy path standardization and unresolved structural inconsistencies -0.1"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 23415,
+       "new_path": "Remedies Law > Equitable Remedies > Supplementary Proceedings",
+       "reason": "The current path places 'Supplementary Proceedings' under 'receivers/appointment-and-scope-of-authority', which is doctrinally incorrect. Supplementary proceedings are a distinct equitable remedy (often post-judgment collection mechanisms) and should not be nested under receivers. The proposed path aligns with standard taxonomy for such remedies."
+      },
+      {
+       "id": 23426,
+       "new_path": "remedies-law/receivership/appointment-of-receivers/standing-and-requirements-for-plaintiff",
+       "reason": "The current path ('equitable-remedies/receiverships/appointment-of-receivers') is inconsistent with the rest of the receivership hierarchy. Moving it under 'remedies-law/receivership/appointment-of-receivers' aligns it with the broader receivership taxonomy."
+      },
+      {
+       "id": 24308,
+       "new_path": "remedies-law/receivership/powers-and-duties-of-receivers/recovery-of-fraudulently-transferred-property",
+       "reason": "The current path for 24308 ('receivership/receivers-over-corporations/powers-and-duties-of-receivers') is redundant. The topic 'Recovery of Fraudulently Transferred Property' is a power/duty of receivers, not specific to corporations. Moving it directly under 'powers-and-duties-of-receivers' removes the unnecessary 'receivers-over-corporations' layer."
+      },
+      {
+       "id": 24242,
+       "new_path": "remedies-law/receivership/powers-and-duties-of-receivers/authority-to-bring-actions-at-law/receiver-of-insolvent-bank",
+       "reason": "The current path for 24242 is inconsistent with the broader receivership taxonomy. Aligning it under 'powers-and-duties-of-receivers' (instead of 'powers-and-functions-of-receivers') standardizes the hierarchy and resolves the inconsistency noted in the critique."
+      },
+      {
+       "id": 24085,
+       "new_path": "Remedies Law > Receivership > Appointment of Receiver > Sua Sponte Appointment",
+       "reason": "Path is malformed (missing 'receivership' segment). The topic belongs under receivership hierarchy."
+      },
+      {
+       "id": 23580,
+       "new_path": "Remedies Law > Injunctions > Dissolution and Modification of Injunctions > Motion to Dissolve > Timing and Entertainment of Motion",
+       "reason": "Path inconsistency: 'dissolution-of-injunctions' vs. 'dissolution-and-modification-of-injunctions'. Align with the broader canonical path."
+      },
+      {
+       "id": 23089,
+       "new_path": "Remedies Law > Bankruptcy > Provisional Remedies > Protection From Arrest or Service While Attending Bankruptcy Proceedings",
+       "reason": "Current path 'bankruptcy-provisional-remedies' is stylistically inconsistent. Standardize to 'Bankruptcy > Provisional Remedies' for clarity."
+      }
+     ],
+     "notes": [
+      "Rejected merge of #24321 and #24844: These are distinct legal institutes. #24321 ('Receivers as Between Tenants in Common or Joint Owners') pertains to equitable co-ownership doctrine, while #24844 ('Receivers Over Railway Companies') is a subset of receivers over corporations. No doctrinal overlap justifies a merge.",
+      "No merge for #23572 and #23580: These are distinct subtopics of injunction dissolution (broader motion vs. procedural timing). However, #23580's path was aligned under #23572's hierarchy to resolve structural inconsistency.",
+      "No merge for #24007 and #24085: These address different institutes under receivership (#24007 = liability via 'Judgment Against Receivers'; #24085 = procedural appointment via 'Sua Sponte Appointment').",
+      "Resolved inconsistency for #24242 and #24308: Both now use 'powers-and-duties-of-receivers' (instead of 'powers-and-functions-of-receivers') to standardize the receivership hierarchy.",
+      "All other ops from the current plan remain unchanged as they were not flagged in the critique."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "#23415 -> Remedies Law > Equitable Remedies > Supplementary Proceedings",
+       "verdict": "uphold",
+       "note": "Supplementary proceedings are indeed a distinct equitable remedy (post-judgment collection mechanisms) and do not belong under receivers. The proposed path is doctrinally sound."
+      },
+      {
+       "target": "#23426 -> remedies-law/receivership/appointment-of-receivers/standing-and-requirements-for-plaintiff",
+       "verdict": "modify",
+       "note": "The move is correct in intent, but the proposed path is malformed (missing 'Remedies Law' root). Correct to: 'Remedies Law > Receivership > Appointment of Receivers > Standing and Requirements for Plaintiff'."
+      },
+      {
+       "target": "#24308 -> remedies-law/receivership/powers-and-duties-of-receivers/recovery-of-fraudulently-transferred-property",
+       "verdict": "uphold",
+       "note": "The topic is a general power/duty of receivers, not specific to corporations. Removing the 'receivers-over-corporations' layer is correct."
+      },
+      {
+       "target": "#24242 -> remedies-law/receivership/powers-and-duties-of-receivers/authority-to-bring-actions-at-law/receiver-of-insolvent-bank",
+       "verdict": "modify",
+       "note": "The move is correct in standardizing to 'powers-and-duties-of-receivers', but the proposed path is malformed (missing 'Remedies Law' root). Correct to: 'Remedies Law > Receivership > Powers and Duties of Receivers > Authority to Bring Actions at Law > Receiver of Insolvent Bank'."
+      },
+      {
+       "target": "#24085 -> Remedies Law > Receivership > Appointment of Receiver > Sua Sponte Appointment",
+       "verdict": "modify",
+       "note": "The path is malformed (missing 'Receivership' segment in the hierarchy). Correct to: 'Remedies Law > Receivership > Appointment of Receiver > Sua Sponte Appointment'."
+      },
+      {
+       "target": "#23580 -> Remedies Law > Injunctions > Dissolution and Modification of Injunctions > Motion to Dissolve > Timing and Entertainment of Motion",
+       "verdict": "uphold",
+       "note": "The move aligns the path with the broader canonical hierarchy ('dissolution-and-modification-of-injunctions' vs. 'dissolution-of-injunctions')."
+      },
+      {
+       "target": "#23089 -> Remedies Law > Bankruptcy > Provisional Remedies > Protection From Arrest or Service While Attending Bankruptcy Proceedings",
+       "verdict": "uphold",
+       "note": "Standardizing to 'Bankruptcy > Provisional Remedies' resolves stylistic inconsistency. The move is doctrinally sound."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        24321,
+        24844
+       ],
+       "note": "The plan correctly rejects merging these, but #24321's current path ('receivership/receivers-over-railways') is incorrect. It pertains to equitable co-ownership doctrine and should be moved to 'Remedies Law > Receivership > Receivers as Between Tenants in Common or Joint Owners'. #24844 is correctly placed under 'receivers-over-corporations'."
+      },
+      {
+       "ids": [
+        23572,
+        23580
+       ],
+       "note": "These are distinct subtopics (broader motion vs. procedural timing), but #23580's path was aligned under #23572's hierarchy. However, #23580's original path ('dissolution-of-injunctions') is a near-duplicate of #23572's path ('dissolution-and-modification-of-injunctions'). The plan should have merged the paths or explicitly noted the redundancy."
+      },
+      {
+       "ids": [
+        24007,
+        24085
+       ],
+       "note": "The plan correctly rejects merging these, but #24085's path ('receivers/appointment-of-receiver') is inconsistent with the broader receivership hierarchy. It should be moved to 'Remedies Law > Receivership > Appointment of Receiver > Sua Sponte Appointment' (as proposed), but the plan should also note that #24007 ('Judgment Against Receivers') is a distinct institute and should remain separate."
+      },
+      {
+       "ids": [
+        24242,
+        24308
+       ],
+       "note": "The plan resolves the inconsistency between 'powers-and-functions-of-receivers' and 'powers-and-duties-of-receivers', but #24242's current path ('receivership/powers-and-functions-of-receivers') is redundant. Both should be standardized to 'powers-and-duties-of-receivers' as proposed."
+      },
+      {
+       "ids": [
+        24842,
+        24843
+       ],
+       "note": "These are not duplicates, but their paths are stylistically inconsistent. #24842 is under 'Post Conviction Remedies > Habeas Corpus', while #24843 is under 'Provisional Remedies > Bankruptcy Stay'. No action is needed, but the plan should note the inconsistency for future review."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "No false merges (no subtraction for rejected merges).",
+     "Missed duplicates: 5 claims, but only 2 are justifiably identified as true missed duplicates ([23572, 23580] path redundancy and [24321] misplacement). Subtract 0.05 * 2 = 0.10 (capped at -0.2).",
+     "Uphold bad canonical choices: 3 malformed paths (#23426, #24242, #24085) identified in critique. Subtract 0.05 * 3 = 0.15 (capped at -0.2).",
+     "Consistency: Plan resolves some inconsistencies (e.g., #24242 and #24308) but fails to address others (e.g., #24321 misplacement, [23572, 23580] path redundancy). Subtract 0.05 for minor sloppiness."
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 23415,
+     "new_path": "Remedies Law > Equitable Remedies > Supplementary Proceedings",
+     "reason": "Supplementary proceedings are a distinct equitable remedy (post-judgment collection mechanisms) and do not belong under receivers."
+    },
+    {
+     "id": 23426,
+     "new_path": "Remedies Law > Receivership > Appointment of Receivers > Standing and Requirements for Plaintiff",
+     "reason": "Aligns the path with the broader receivership taxonomy and corrects the missing 'Remedies Law' root."
+    },
+    {
+     "id": 24308,
+     "new_path": "Remedies Law > Receivership > Powers and Duties of Receivers > Recovery of Fraudulently Transferred Property",
+     "reason": "The topic is a general power/duty of receivers, not specific to corporations; removing the redundant 'receivers-over-corporations' layer."
+    },
+    {
+     "id": 24242,
+     "new_path": "Remedies Law > Receivership > Powers and Duties of Receivers > Authority to Bring Actions at Law > Receiver of Insolvent Bank",
+     "reason": "Standardizes the hierarchy to 'powers-and-duties-of-receivers' and corrects the missing 'Remedies Law' root."
+    },
+    {
+     "id": 24085,
+     "new_path": "Remedies Law > Receivership > Appointment of Receiver > Sua Sponte Appointment",
+     "reason": "Corrects the malformed path by adding the missing 'Receivership' segment."
+    },
+    {
+     "id": 23580,
+     "new_path": "Remedies Law > Injunctions > Dissolution and Modification of Injunctions > Motion to Dissolve > Timing and Entertainment of Motion",
+     "reason": "Aligns the path with the broader canonical hierarchy ('dissolution-and-modification-of-injunctions')."
+    },
+    {
+     "id": 23089,
+     "new_path": "Remedies Law > Bankruptcy > Provisional Remedies > Protection From Arrest or Service While Attending Bankruptcy Proceedings",
+     "reason": "Standardizes the path to 'Bankruptcy > Provisional Remedies' for stylistic consistency."
+    },
+    {
+     "id": 24321,
+     "new_path": "Remedies Law > Receivership > Receivers as Between Tenants in Common or Joint Owners",
+     "reason": "Corrects the incorrect path; the topic pertains to equitable co-ownership doctrine, not railways."
+    }
+   ],
+   "summary": "This reorganization corrects doctrinal misplacements (e.g., supplementary proceedings under receivers), standardizes inconsistent paths (e.g., 'powers-and-duties-of-receivers' vs. 'powers-and-functions-of-receivers'), and resolves malformed or redundant hierarchies in the Remedies Law taxonomy. The moves ensure alignment with established legal taxonomy conventions."
+  },
+  "kept_ids": [
+   24842,
+   24843,
+   24844,
+   23337,
+   24196,
+   24407,
+   23542,
+   23265,
+   24007,
+   23600,
+   23765,
+   23153,
+   24294,
+   23809,
+   24242,
+   23426,
+   24277,
+   23181,
+   23457,
+   23778,
+   23975,
+   24104,
+   24321,
+   23488,
+   23189,
+   23580,
+   23631,
+   23735,
+   23404,
+   24264,
+   24308,
+   23055,
+   24378,
+   23415,
+   23754,
+   24085,
+   23089,
+   23168,
+   23572
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 4 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

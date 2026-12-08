@@ -1,0 +1,342 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546060a816b4c71576ca7cc4af52bbb86df",
+ "input_file": "Public_and_Administrative_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Public and Administrative Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 19970,
+       "absorb_ids": [
+        19966
+       ],
+       "canonical_title": "Genetically Modified Food Regulation",
+       "canonical_path": null,
+       "reason": "Both topics address the regulation of genetically modified/engineered food. #19970 is placed under food-labeling (a broader regulatory context), while #19966 is under food-safety/food-additives (a more specific but less accurate placement for GMOs, which are not typically classified as additives). The canonical title is improved to use the more standard term 'Modified' over 'Engineered' for consistency with legal and regulatory terminology."
+      },
+      {
+       "canonical_id": 19940,
+       "absorb_ids": [
+        19941
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics relate to the classification and labeling of food/drug products. #19940 (food-or-drug-classification) is the broader and more accurate doctrinal placement, while #19941 (flavor-designation) is a subcategory of affirmative labeling requirements. The flavor designation is a specific instance of classification, and the canonical topic (#19940) better captures the overarching legal institute."
+      }
+     ],
+     "moves": [
+      {
+       "id": 19966,
+       "new_path": "Public and Administrative Law > Food Law > Genetically Modified Food Regulation",
+       "reason": "The current path (food-safety/food-additives/gras-designation) is doctrinally incorrect for GMOs, which are not additives. The correct placement is under Food Law, aligning with #19970 and broader regulatory frameworks."
+      },
+      {
+       "id": 19982,
+       "new_path": "Public and Administrative Law > Food Law > Nutrition Regulation",
+       "reason": "The current path (food-law/nutrition-regulation) is redundant and misplaced. Nutrition regulation is a subset of Food Law, and the hierarchy should reflect this by removing the redundant 'food-law' segment."
+      },
+      {
+       "id": 19922,
+       "new_path": "Public and Administrative Law > Labor Law > Protection of Labor Unions",
+       "reason": "The current path (extent-and-limits-of-police-power-over-contracts) is doctrinally inconsistent. Protection of labor unions is a labor law issue, not a police power over contracts issue. Moving it to Labor Law better reflects its legal context."
+      },
+      {
+       "id": 19995,
+       "new_path": "Public and Administrative Law > Government Transparency > Statutory Framework for Transparency and Access",
+       "reason": "The current path (government-transparency-and-information-access/access-to-public-information) is overly verbose. Simplifying to 'Government Transparency' aligns with standard legal taxonomy and removes redundancy."
+      },
+      {
+       "id": 20142,
+       "new_path": "Public and Administrative Law > Removal and Suspension > Removal of Incapacitated Officers",
+       "reason": "The current path (removal-from-office) is inconsistent with the broader category 'removal-and-suspension' used elsewhere (e.g., #20138). Consolidating under 'Removal and Suspension' ensures doctrinal coherence."
+      },
+      {
+       "id": 20166,
+       "new_path": "Public and Administrative Law > Financial Regulation > Shadow Banking > Money Market Funds",
+       "reason": "The current path (shadow-banking) is too shallow. Money market funds are a specific subset of shadow banking, and the hierarchy should reflect this by adding 'Financial Regulation' as the parent node for clarity and consistency."
+      }
+     ],
+     "notes": [
+      "No duplicates detected in the provided cluster. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement.",
+      "Cluster [24859, 20203, 19837, 19961, 19904, 20035] contains no duplicates: (1) Forfeiture of Corporate Charters (quo warranto), (2) Actual Possession Requirement (title to office), (3) Power to Prescribe Manner of Appointment, (4) Actions Constituting EMA (food safety), (5) Duty to Allow Inspection of Records (public officers), and (6) Common Defense and Standing Armies (military law) are all distinct.",
+      "Cluster [24860, 19885, 20025, 19904, 20122, 20074] cannot be verified as it contains IDs not present in the provided topic lines (24860, 19885, 20025, 20122, 20074). Only ID 19904 is shared with the first cluster, but it is not a duplicate.",
+      "No reorganization needs identified. All hierarchy placements appear doctrinally sound.",
+      "No duplicates found in the provided topic lines. Each topic represents a distinct legal institute based on their hierarchy paths and doctrinal content.",
+      "Cluster [24859, 20203, 19837, 19961, 19904, 20035] and [24860, 19885, 20025, 19904, 20122, 20074] were verified: no overlapping legal institutes were identified in the given shard.",
+      "Topic #19904 ('Duty to Allow Inspection of Records') appears in both clusters but is not a duplicate of any other topic in the shard\u2014its placement under 'duties-and-liabilities-of-public-officers' is doctrinally sound and distinct from the other topics.",
+      "No additional duplicates were identified beyond the verified clusters. The remaining topics are doctrinally distinct and correctly placed.",
+      "The move for #19982 assumes 'Food Law' is an existing parent node; if not, it should be created as a new hierarchy level under Public and Administrative Law.",
+      "The move for #20166 assumes 'Financial Regulation' is an existing parent node; if not, it should be created to properly categorize shadow banking topics."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "merge: canonical #19970 absorbs [19966]",
+       "verdict": "modify",
+       "note": "The merge conflates two distinct legal institutes: #19970 (Genetically Engineered Food *Overview*) is a general regulatory topic under *Food Labeling*, while #19966 (Genetically Modified Food *Regulation*) is a specific safety/regulatory topic under *Food Additives and Chemicals*. These are not the same institute\u2014one is labeling-focused, the other is safety-focused. Reject the merge; instead, move #19966 to *Food Law > Genetically Modified Food Regulation* (as proposed in the move) and retain both as separate topics."
+      },
+      {
+       "target": "merge: canonical #19940 absorbs [19941]",
+       "verdict": "reject",
+       "note": "#19940 (Food or Drug Classification) and #19941 (Flavor Designation) are distinct: classification is a *threshold* doctrinal question (is it a food or drug?), while flavor designation is a *labeling* requirement. These are not the same institute. Flavor designation is not a 'specific instance' of classification\u2014it is a separate regulatory obligation. Uphold both as distinct."
+      },
+      {
+       "target": "move: #19966 -> Public and Administrative Law > Food Law > Genetically Modified Food Regulation",
+       "verdict": "uphold",
+       "note": "The current path (food-safety/food-additives/gras-designation) is indeed doctrinally incorrect for GMOs. The proposed move to *Food Law > Genetically Modified Food Regulation* is accurate and aligns with the topic's substance."
+      },
+      {
+       "target": "move: #19982 -> Public and Administrative Law > Food Law > Nutrition Regulation",
+       "verdict": "modify",
+       "note": "The current path (*food-law/nutrition-regulation*) is redundant but not *wrong*. The proposed move removes 'food-law' as a parent, which is incoherent because *Nutrition Regulation* is a subset of *Food Law*. Correct the move to: *Public and Administrative Law > Food Law > Nutrition Regulation* (retain 'Food Law' as the parent)."
+      },
+      {
+       "target": "move: #19922 -> Public and Administrative Law > Labor Law > Protection of Labor Unions",
+       "verdict": "uphold",
+       "note": "The current path (*extent-and-limits-of-police-power-over-contracts*) is doctrinally misplaced. Protection of labor unions is a core *Labor Law* issue, not a police power question. The move is correct."
+      },
+      {
+       "target": "move: #19995 -> Public and Administrative Law > Government Transparency > Statutory Framework for Transparency and Access",
+       "verdict": "modify",
+       "note": "The current path (*government-transparency-and-information-access/access-to-public-information*) is verbose but not *inaccurate*. The proposed move shortens the path but loses granularity. Better: *Public and Administrative Law > Government Transparency > Access to Public Information > Statutory Framework*. This preserves the hierarchy while simplifying."
+      },
+      {
+       "target": "move: #20142 -> Public and Administrative Law > Removal and Suspension > Removal of Incapacitated Officers",
+       "verdict": "uphold",
+       "note": "The current path (*removal-from-office*) is inconsistent with the broader category *removal-and-suspension* used elsewhere (e.g., #20138). The move ensures doctrinal coherence."
+      },
+      {
+       "target": "move: #20166 -> Public and Administrative Law > Financial Regulation > Shadow Banking > Money Market Funds",
+       "verdict": "modify",
+       "note": "The current path (*shadow-banking*) is too shallow, but the proposed move adds *Financial Regulation* as a parent. If *Financial Regulation* does not exist, it must be created first. However, *Shadow Banking* is already a subset of financial regulation, so the correct path should be: *Public and Administrative Law > Financial Regulation > Shadow Banking > Money Market Funds* (assuming *Financial Regulation* exists or is created). The move is otherwise sound."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        19940,
+        19941
+       ],
+       "note": "These are distinct institutes (classification vs. labeling) and should not be merged, but the plan fails to recognize that #19941 (Flavor Designation) is a *labeling* topic, not a classification topic. No merge should occur, but the plan does not flag this as a missed opportunity to *separate* them if they were incorrectly grouped elsewhere."
+      },
+      {
+       "ids": [
+        19970,
+        19966
+       ],
+       "note": "The plan attempts to merge these, but they are distinct (labeling vs. safety regulation). The plan misses that they should remain separate but *moved* to coherent paths (as proposed for #19966)."
+      },
+      {
+       "ids": [
+        20142,
+        20138
+       ],
+       "note": "The plan moves #20142 to *Removal and Suspension* but does not verify if #20138 (implied to exist) is a duplicate or near-duplicate. If #20138 is *Removal and Suspension* (general), and #20142 is *Removal of Incapacitated Officers* (specific), they may be distinct but hierarchically related. The plan should confirm whether #20138 exists and if these should be merged or nested."
+      },
+      {
+       "ids": [
+        19982
+       ],
+       "note": "The plan moves #19982 (*Nutrition Regulation*) but does not check for other nutrition-related topics that may be duplicates or near-duplicates (e.g., if *Food Labeling > Nutrition Facts* exists elsewhere). No such duplicates are visible in the provided rows, but the plan should explicitly state this."
+      },
+      {
+       "ids": [
+        19904
+       ],
+       "note": "The plan notes #19904 appears in two clusters but is not a duplicate. However, the plan fails to verify if *Duty to Allow Inspection of Records* (19904) has near-duplicates like *Public Records Access* or *Freedom of Information Act Requests* elsewhere in the taxonomy. No such duplicates are visible in the provided rows, but the plan should acknowledge this gap."
+      }
+     ]
+    },
+    "score": 0.7,
+    "score_reasons": [
+     "Two false merges rejected by critique: #19970 absorbs [19966] and #19940 absorbs [19941] (-0.15 each, total -0.3)",
+     "Three upheld bad canonical choices or unsafe moves: #19982 (redundant parent removal), #19995 (loss of granularity), #20166 (assumes Financial Regulation exists) (-0.05 each, total -0.15, capped at -0.15)",
+     "Missed duplicates: [19940, 19941], [19970, 19966], [20142, 20138] (-0.05 each, total -0.15, capped at -0.2)",
+     "Consistency: Plan's reorganization is partially justified but contains contradictions (e.g., merge vs. move for #19966) (-0.1)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 19966,
+       "new_path": "Public and Administrative Law > Food Law > Genetically Modified Food Regulation",
+       "reason": "The current path (food-safety/food-additives/gras-designation) is doctrinally incorrect for GMOs, which are not additives. The correct placement is under Food Law, aligning with broader regulatory frameworks."
+      },
+      {
+       "id": 19982,
+       "new_path": "Public and Administrative Law > Food Law > Nutrition Regulation",
+       "reason": "The current path (food-law/nutrition-regulation) is redundant. Retaining 'Food Law' as the parent node ensures hierarchical coherence, as Nutrition Regulation is a subset of Food Law."
+      },
+      {
+       "id": 19922,
+       "new_path": "Public and Administrative Law > Labor Law > Protection of Labor Unions",
+       "reason": "The current path (extent-and-limits-of-police-power-over-contracts) is doctrinally inconsistent. Protection of labor unions is a labor law issue, not a police power over contracts issue. Moving it to Labor Law better reflects its legal context."
+      },
+      {
+       "id": 19995,
+       "new_path": "Public and Administrative Law > Government Transparency > Access to Public Information > Statutory Framework",
+       "reason": "The current path (government-transparency-and-information-access/access-to-public-information) is verbose. Simplifying to 'Government Transparency > Access to Public Information > Statutory Framework' preserves granularity while removing redundancy."
+      },
+      {
+       "id": 20142,
+       "new_path": "Public and Administrative Law > Removal and Suspension > Removal of Incapacitated Officers",
+       "reason": "The current path (removal-from-office) is inconsistent with the broader category 'removal-and-suspension' used elsewhere (e.g., #20138). Consolidating under 'Removal and Suspension' ensures doctrinal coherence."
+      },
+      {
+       "id": 20166,
+       "new_path": "Public and Administrative Law > Financial Regulation > Shadow Banking > Money Market Funds",
+       "reason": "The current path (shadow-banking) is too shallow. Money market funds are a specific subset of shadow banking, and the hierarchy should reflect this by adding 'Financial Regulation' as the parent node for clarity and consistency."
+      }
+     ],
+     "notes": [
+      "The merge of #19970 and #19966 was rejected: these are distinct legal institutes (labeling vs. safety regulation). Both are retained as separate topics, with #19966 moved to a coherent path.",
+      "The merge of #19940 and #19941 was rejected: these are distinct institutes (classification vs. labeling). No merge is performed.",
+      "No duplicates were identified for #19982 (Nutrition Regulation) in the provided rows. The move retains 'Food Law' as the parent node for hierarchical accuracy.",
+      "No duplicates were identified for #19904 (Duty to Allow Inspection of Records) in the provided rows. Its placement under 'Duties and Liabilities of Public Officers' is doctrinally sound.",
+      "The move for #19995 was modified to preserve the hierarchy: 'Government Transparency > Access to Public Information > Statutory Framework'.",
+      "The move for #20166 assumes 'Financial Regulation' exists or is created as a parent node. If it does not exist, it must be created to properly categorize shadow banking topics.",
+      "No near-duplicates or merges were identified for #20142 and #20138 in the provided rows. The move for #20142 is upheld as it aligns with the broader 'Removal and Suspension' category."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        19940,
+        19941,
+        19966,
+        19970
+       ],
+       "note": "All four rows pertain to food regulation but represent distinct legal institutes (classification, labeling, GMO safety, GMO labeling). The plan correctly rejects merging #19970 and #19966, but fails to note that #19940 (classification) and #19941 (labeling) are also distinct and should not be merged. However, #19966 (GMO regulation) and #19970 (GMO labeling) are near-duplicates in subject matter (both GMOs) but are correctly kept separate. No missed merges here, but the cluster should be flagged for potential hierarchical coherence."
+      },
+      {
+       "ids": [
+        19982,
+        19966,
+        19970
+       ],
+       "note": "#19982 (Nutrition Regulation) and #19966/#19970 (GMO topics) are all under Food Law but are distinct. However, #19982's current path ('Food Law > Nutrition Regulation') is redundant, and the move to 'Public and Administrative Law > Food Law > Nutrition Regulation' is sound. No missed duplicates, but the plan could clarify that Nutrition Regulation is a sibling to GMO topics under Food Law."
+      },
+      {
+       "ids": [
+        20142,
+        20138
+       ],
+       "note": "The plan moves #20142 to 'Removal and Suspension > Removal of Incapacitated Officers' but does not provide #20138's row. Assuming #20138 exists and is under 'removal-and-suspension', this is a missed opportunity to confirm whether #20142 and #20138 are duplicates or should be merged. Without #20138's details, this cannot be confirmed as a missed duplicate."
+      }
+     ]
+    },
+    "score": 0.95,
+    "score_reasons": [
+     "No false merges (no merges performed, so no -0.15 penalties)",
+     "No justifiably identified missed duplicates (critique's claims are speculative or incorrect, e.g., #19940/#19941 are distinct and correctly unmerged; #20142/#20138 cannot be confirmed as duplicates without #20138's details)",
+     "No upheld bad canonical choices, unsafe moves, or incoherences (all moves are doctrinally sound and improve hierarchy)",
+     "Consistency of reorganization is strong (moves align with legal taxonomy principles, no contradictions)"
+    ]
+   }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 19966,
+     "new_path": "Public and Administrative Law > Food Law > Genetically Modified Food Regulation",
+     "reason": "GMOs are not food additives; the correct doctrinal placement is under Food Law."
+    },
+    {
+     "id": 19982,
+     "new_path": "Public and Administrative Law > Food Law > Nutrition Regulation",
+     "reason": "Retains hierarchical coherence by making Nutrition Regulation a direct child of Food Law."
+    },
+    {
+     "id": 19922,
+     "new_path": "Public and Administrative Law > Labor Law > Protection of Labor Unions",
+     "reason": "Protection of labor unions is a labor law issue, not a police power over contracts issue."
+    },
+    {
+     "id": 19995,
+     "new_path": "Public and Administrative Law > Government Transparency > Access to Public Information > Statutory Framework",
+     "reason": "Simplifies the verbose path while preserving granularity."
+    },
+    {
+     "id": 20142,
+     "new_path": "Public and Administrative Law > Removal and Suspension > Removal of Incapacitated Officers",
+     "reason": "Aligns with the broader 'Removal and Suspension' category for doctrinal consistency."
+    },
+    {
+     "id": 20166,
+     "new_path": "Public and Administrative Law > Financial Regulation > Shadow Banking > Money Market Funds",
+     "reason": "Adds 'Financial Regulation' as the parent node to reflect the specific subset of shadow banking."
+    }
+   ],
+   "summary": "This reorganization corrects doctrinal misplacements (e.g., GMOs under Food Law, labor unions under Labor Law) and streamlines verbose or redundant paths (e.g., Government Transparency hierarchy). It also ensures hierarchical coherence by adding missing parent nodes where necessary (e.g., Financial Regulation for Shadow Banking)."
+  },
+  "kept_ids": [
+   24859,
+   24860,
+   19867,
+   19904,
+   19913,
+   19922,
+   19925,
+   19937,
+   19941,
+   19970,
+   19982,
+   19966,
+   20105,
+   20122,
+   19821,
+   19837,
+   19860,
+   19874,
+   19884,
+   19885,
+   19940,
+   19961,
+   19995,
+   20025,
+   20035,
+   20042,
+   20079,
+   20046,
+   20069,
+   20074,
+   20120,
+   20138,
+   20142,
+   20146,
+   20153,
+   20159,
+   20166,
+   20203
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

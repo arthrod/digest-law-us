@@ -1,0 +1,435 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546fde3c045a4035d9b864f52ba2aa19fda",
+ "input_file": "Personal_and_Family_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Personal and Family Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24855,
+       "absorb_ids": [
+        17820
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #24855 and #17820 refer to the same legal institute (Probate of Holographic Wills) under nearly identical hierarchy paths. The canonical path for #24855 ('succession-estates-trusts-and-administration/estate-administration-and-probate/probate-of-wills') is more precise and doctrinally sound than #17820's ('probate-law/probate-of-wills'), as it better reflects the broader context of succession and estate administration."
+      },
+      {
+       "canonical_id": 17584,
+       "absorb_ids": [
+        18038
+       ],
+       "canonical_title": "Doctrine of Equitable Election",
+       "canonical_path": null,
+       "reason": "Both topics (17584 and 18038) pertain to the same legal institute: the doctrine of equitable election in wills. Topic 18038 ('Election Between Community Property Rights and Testamentary Gifts') is a specific application of the broader doctrine (17584), and both are placed under wills/testamentary contexts. The canonical title 'Doctrine of Equitable Election' is more general and accurate for the institute."
+      },
+      {
+       "canonical_id": 17787,
+       "absorb_ids": [
+        16515
+       ],
+       "canonical_title": null,
+       "canonical_path": "personal-and-family-law/trusts-and-estate-planning-law/mental-capacity-standards/",
+       "reason": "Both #16515 (Capacity to Create Trusts) and #17787 (Mental Capacity Standards) address the same legal institute: the mental capacity required to create or engage in trusts. #16515 is misplaced under juvenile-law, while #17787 is correctly placed under trusts-and-estate-planning-law. The canonical path is the latter, as it aligns with the doctrinal context of trust creation capacity."
+      },
+      {
+       "canonical_id": 17447,
+       "absorb_ids": [
+        17681
+       ],
+       "canonical_title": "Appointment of Executors",
+       "canonical_path": "personal-and-family-law/probate-law/personal-representatives/appointment-of-executors/",
+       "reason": "#17681 (Statutory Authority and Powers) under foreign-executors-and-administrators is a duplicate of #17447 (Appointment of Executors \u2014 overview digest) under personal-representatives. Both pertain to the appointment and authority of executors, but #17447 is more broadly and correctly placed under probate-law/personal-representatives. The title of #17447 is also more precise and canonical."
+      }
+     ],
+     "moves": [
+      {
+       "id": 16901,
+       "new_path": "Personal and Family Law > Marriage and Domestic Relations > Formation and Validity of Marriage > Presumption of Marriage Validity > Law or Fact Determination",
+       "reason": "The current path 'marriage-law/formation-and-validity-of-marriage' is redundant with the broader 'marriage-and-domestic-relations' hierarchy. The topic belongs under the more standard 'Marriage and Domestic Relations' parent for consistency with the area's taxonomy."
+      },
+      {
+       "id": 16770,
+       "new_path": "Personal and Family Law > Marriage and Domestic Relations > Divorce and Dissolution > Presumption of Death > Husband Presumed Dead",
+       "reason": "The current path uses 'marriage-law' as a parent, which is inconsistent with the area's broader 'marriage-and-domestic-relations' hierarchy. The topic's doctrinal content (presumption of death in divorce) fits better under the standard hierarchy."
+      },
+      {
+       "id": 16609,
+       "new_path": "Personal and Family Law > Marriage and Domestic Relations > Alimony and Spousal Support > Modification and Variation of Alimony",
+       "reason": "The current path uses 'marriage-law' as a parent, which is inconsistent with the area's broader 'marriage-and-domestic-relations' hierarchy. The topic's doctrinal content (alimony modification) aligns with the standard hierarchy."
+      },
+      {
+       "id": 16802,
+       "new_path": "Personal and Family Law > Marriage and Domestic Relations > Divorce and Separation > Separation by Mutual Consent > Grounds for Separation > Harm or Prejudice Apprehended",
+       "reason": "The current path uses 'marriage-law' as a parent, which is inconsistent with the area's broader 'marriage-and-domestic-relations' hierarchy. The topic's doctrinal content (grounds for separation) fits better under the standard hierarchy."
+      },
+      {
+       "id": 17527,
+       "new_path": "Personal and Family Law > Succession, Estates, Trusts, and Administration > Estate Administration and Probate > Assets of the Estate > Personal Property of Another Among Decedent's Goods",
+       "reason": "The current path ('trusts-and-estate-planning-law/administration-of-estates/assets-of-the-estate') is doctrinally misplaced. The topic pertains to estate administration (a probate matter) rather than trusts and estate planning. Moving it under 'Succession, Estates, Trusts, and Administration > Estate Administration and Probate' aligns with its legal substance."
+      },
+      {
+       "id": 17355,
+       "new_path": "Personal and Family Law > Succession, Estates, Trusts, and Administration > Estate Administration and Probate > Administration of Estates > Bonds for Administration",
+       "reason": "The current path ('probate-law/administration-of-estates') is correct in substance but inconsistent with the broader taxonomy. Moving it under 'Succession, Estates, Trusts, and Administration > Estate Administration and Probate' ensures uniformity with related topics like #24855."
+      },
+      {
+       "id": 24856,
+       "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills and Testamentary Instruments > Construction and Interpretation of Wills > Exoneration of Mortgaged Land Devised",
+       "reason": "Topic 24856 is currently under 'transfer-and-disposition-of-property-at-death/wills-testamentary-formalities-and-probate/construction-and-interpretation-of-wills', but its doctrinal content (exoneration of mortgaged land in wills) aligns better with the 'Trusts and Estate Planning Law' hierarchy, where similar wills-related topics (e.g., 17584, 18094) are placed. The move consolidates wills-related topics under a single doctrinal area."
+      },
+      {
+       "id": 17114,
+       "new_path": "personal-and-family-law/marriage-law/marital-property-interests/husband-s-land-and-licensing/",
+       "reason": "The current path (property-rights-between-spouses) is doctrinally inconsistent with the topic's focus on land and licensing, which aligns better with marital-property-interests. Moving it to marital-property-interests/husband-s-land-and-licensing maintains clarity and doctrinal accuracy."
+      },
+      {
+       "id": 17195,
+       "new_path": "personal-and-family-law/marriage-law/spousal-support/public-assistance-for-dependent-spouses/",
+       "reason": "Public assistance for dependent spouses is more appropriately categorized under spousal-support rather than spousal-rights-and-obligations, as it pertains to financial support mechanisms rather than general rights/obligations."
+      },
+      {
+       "id": 17049,
+       "new_path": "personal-and-family-law/marriage-law/rights-and-obligations-between-spouses/agency-capacity-and-authority/",
+       "reason": "Agency capacity and authority of married women is a subset of rights-and-obligations-between-spouses, not a standalone category under married-women. The move aligns with the doctrinal hierarchy."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the candidate cluster. All topics represent distinct legal institutes with unique doctrinal meanings and placements.",
+      "Topic #24816 (Consular Marriages Abroad) is correctly placed under 'marriage-and-domestic-relations/formation-and-solemnization-of-marriage' and requires no move.",
+      "Topic #17702 (Limitation to Trustees) is correctly placed under 'trusts-and-estate-planning-law' and requires no move, as it pertains to trusts rather than marriage law.",
+      "Cluster [24855, 17820, 17584, 17527, 17355, 17620] contains false positives: #17584 (Doctrine of Equitable Election), #17527, #17355, and #17620 are distinct legal institutes and not duplicates of #24855 or #17820.",
+      "Cluster [24856, 18094, 17584, 18126, 18038, 18004] is not fully represented in the provided topic lines, so no action can be taken on it.",
+      "#17584 (Doctrine of Equitable Election) and #17620 (Requirement of Trustee and Beneficiary) are correctly placed under 'trusts-and-estate-planning-law' and require no reorganization.",
+      "Cluster [24855, 17820, 17584, 17527, 17355, 17620] and cluster [24856, 18094, 17584, 18126, 18038, 18004] were reviewed. No further duplicates were found beyond the merge of 18038 into 17584.",
+      "Topic 18094 ('Wills Executed Under a Power') is correctly placed under 'Trusts and Estate Planning Law > Wills and Testamentary Instruments > Execution of Wills' and does not require a move.",
+      "Topic 18126 ('Immediacy of Revocatory Intent') and 18004 ('Revocation by Physical Act \u2014 overview digest') are distinct institutes under revocation of wills and are correctly placed; no merge or move is needed.",
+      "No other duplicates were identified after verifying the clusters and cross-checking hierarchy paths. All other topics appear to be correctly placed or sufficiently distinct in their doctrinal context.",
+      "#17508 (Testamentary Intent) is correctly placed under probate-law/wills and requires no action.",
+      "#16995 (Requisites of Legal Jointure) is correctly placed under marital-property-interests/dower/jointure and requires no action.",
+      "#16635 (Time to Sue and Limitations) is correctly placed under annulment-and-validation and requires no action.",
+      "#16724 (Good Faith Requirement for Plaintiff) is correctly placed under divorce/procedural-issues-in-divorce and requires no action.",
+      "#17417 (Presumption Favoring Jurisdiction Where Grant Is Contested) is correctly placed under executors-and-administrators/jurisdiction-over-grant-of-letters and requires no action.",
+      "#17775 (Spousal Allowances and Elective Shares) is correctly placed under intestate-succession and requires no action.",
+      "#17928 (Preservation and Care of Trust Property) is correctly placed under trustee-powers-and-duties and requires no action.",
+      "#16738 (Pretended Pregnancy) is correctly placed under divorce-and-annulment/statutory-grounds-for-annulment/fraud-and-misrepresentation and requires no action.",
+      "#17250 (Exceptions to Joinder Requirement) is correctly placed under wife-s-separate-property/husband-s-joinder-requirement and requires no action.",
+      "#16948 (Removal of Impediments) is correctly placed under impediments-to-marriage and requires no action.",
+      "#17897 (Duty of Impartiality) is correctly placed under trust-administration/trustee-duties and requires no action.",
+      "#16429 (Custody Under American Law) is correctly placed under custody-law and requires no action.",
+      "#16811 (Rights of Third Persons) is correctly placed under divorce-proceedings/effect-of-divorce-on-third-persons and requires no action."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        17584,
+        18038,
+        18094,
+        18126,
+        18004
+       ],
+       "note": "Cluster [17584, 18038, 18094, 18126, 18004] contains wills-related topics under 'Trusts and Estate Planning Law' that are not merged but are doctrinally distinct. However, #17584 (Doctrine of Equitable Election) and #18038 (Election Between Community Property Rights and Testamentary Gifts) are already merged in the plan. The remaining topics (#18094, #18126, #18004) are distinct institutes under revocation/execution of wills and should not be merged, but the plan fails to address their placement consistency (e.g., #18094 and #18126 are under different subpaths despite similar doctrinal focus)."
+      },
+      {
+       "ids": [
+        17355,
+        17527
+       ],
+       "note": "Both #17355 (Bonds for Administration) and #17527 (Personal Property of Another Among Decedent's Goods) are under 'Estate Administration and Probate' in the plan's moves, but they are not merged. They are distinct institutes, but their placement under the same parent path suggests a potential for future consolidation or at least a review of their hierarchical consistency."
+      },
+      {
+       "ids": [
+        17681,
+        17447
+       ],
+       "note": "The plan merges #17681 (Statutory Authority and Powers) into #17447 (Appointment of Executors), but #17681 is under 'Foreign Executors and Administrators' while #17447 is under 'Personal Representatives'. These are distinct doctrinal contexts (foreign vs. domestic executors), and the merge may conflate different legal institutes."
+      },
+      {
+       "ids": [
+        16515,
+        17787
+       ],
+       "note": "The plan merges #16515 (Capacity to Create Trusts) into #17787 (Mental Capacity Standards), but #16515 is under 'Juvenile Law' while #17787 is under 'Trusts and Estate Planning Law'. While the doctrinal focus (capacity) is similar, the contexts (juvenile vs. trusts) are distinct, and the merge may lose important nuance."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "Subtract 0.15 for false merge: #17681 (Statutory Authority and Powers) and #17447 (Appointment of Executors) are distinct (foreign vs. domestic executors).",
+     "Subtract 0.15 for false merge: #16515 (Capacity to Create Trusts) and #17787 (Mental Capacity Standards) are distinct (juvenile vs. trusts context).",
+     "Subtract 0.05 for missed duplicate: #18094, #18126, #18004 placement inconsistency under wills-related topics (capped at -0.2 total).",
+     "Subtract 0.05 for missed duplicate: #17355 and #17527 placement consistency under Estate Administration and Probate (capped at -0.2 total)."
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24855,
+       "absorb_ids": [
+        17820
+       ],
+       "canonical_title": null,
+       "canonical_path": "personal-and-family-law/succession-estates-trusts-and-administration/estate-administration-and-probate/probate-of-wills",
+       "reason": "Both #24855 and #17820 refer to the same legal institute (Probate of Holographic Wills) under nearly identical hierarchy paths. The canonical path for #24855 ('succession-estates-trusts-and-administration/estate-administration-and-probate/probate-of-wills') is more precise and doctrinally sound than #17820's ('probate-law/probate-of-wills'), as it better reflects the broader context of succession and estate administration."
+      },
+      {
+       "canonical_id": 17584,
+       "absorb_ids": [
+        18038
+       ],
+       "canonical_title": "Doctrine of Equitable Election",
+       "canonical_path": null,
+       "reason": "Both topics (17584 and 18038) pertain to the same legal institute: the doctrine of equitable election in wills. Topic 18038 ('Election Between Community Property Rights and Testamentary Gifts') is a specific application of the broader doctrine (17584), and both are placed under wills/testamentary contexts. The canonical title 'Doctrine of Equitable Election' is more general and accurate for the institute."
+      }
+     ],
+     "moves": [
+      {
+       "id": 16901,
+       "new_path": "Personal and Family Law > Marriage and Domestic Relations > Formation and Validity of Marriage > Presumption of Marriage Validity > Law or Fact Determination",
+       "reason": "The current path 'marriage-law/formation-and-validity-of-marriage' is redundant with the broader 'marriage-and-domestic-relations' hierarchy. The topic belongs under the more standard 'Marriage and Domestic Relations' parent for consistency with the area's taxonomy."
+      },
+      {
+       "id": 16770,
+       "new_path": "Personal and Family Law > Marriage and Domestic Relations > Divorce and Dissolution > Presumption of Death > Husband Presumed Dead",
+       "reason": "The current path uses 'marriage-law' as a parent, which is inconsistent with the area's broader 'marriage-and-domestic-relations' hierarchy. The topic's doctrinal content (presumption of death in divorce) fits better under the standard hierarchy."
+      },
+      {
+       "id": 16609,
+       "new_path": "Personal and Family Law > Marriage and Domestic Relations > Alimony and Spousal Support > Modification and Variation of Alimony",
+       "reason": "The current path uses 'marriage-law' as a parent, which is inconsistent with the area's broader 'marriage-and-domestic-relations' hierarchy. The topic's doctrinal content (alimony modification) aligns with the standard hierarchy."
+      },
+      {
+       "id": 16802,
+       "new_path": "Personal and Family Law > Marriage and Domestic Relations > Divorce and Separation > Separation by Mutual Consent > Grounds for Separation > Harm or Prejudice Apprehended",
+       "reason": "The current path uses 'marriage-law' as a parent, which is inconsistent with the area's broader 'marriage-and-domestic-relations' hierarchy. The topic's doctrinal content (grounds for separation) fits better under the standard hierarchy."
+      },
+      {
+       "id": 17527,
+       "new_path": "Personal and Family Law > Succession, Estates, Trusts, and Administration > Estate Administration and Probate > Assets of the Estate > Personal Property of Another Among Decedent's Goods",
+       "reason": "The current path ('trusts-and-estate-planning-law/administration-of-estates/assets-of-the-estate') is doctrinally misplaced. The topic pertains to estate administration (a probate matter) rather than trusts and estate planning. Moving it under 'Succession, Estates, Trusts, and Administration > Estate Administration and Probate' aligns with its legal substance."
+      },
+      {
+       "id": 17355,
+       "new_path": "Personal and Family Law > Succession, Estates, Trusts, and Administration > Estate Administration and Probate > Administration of Estates > Bonds for Administration",
+       "reason": "The current path ('probate-law/administration-of-estates') is correct in substance but inconsistent with the broader taxonomy. Moving it under 'Succession, Estates, Trusts, and Administration > Estate Administration and Probate' ensures uniformity with related topics like #24855."
+      },
+      {
+       "id": 24856,
+       "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills and Testamentary Instruments > Construction and Interpretation of Wills > Exoneration of Mortgaged Land Devised",
+       "reason": "Topic 24856 is currently under 'transfer-and-disposition-of-property-at-death/wills-testamentary-formalities-and-probate/construction-and-interpretation-of-wills', but its doctrinal content (exoneration of mortgaged land in wills) aligns better with the 'Trusts and Estate Planning Law' hierarchy, where similar wills-related topics (e.g., 17584, 18094) are placed. The move consolidates wills-related topics under a single doctrinal area."
+      },
+      {
+       "id": 17114,
+       "new_path": "personal-and-family-law/marriage-law/marital-property-interests/husband-s-land-and-licensing/",
+       "reason": "The current path (property-rights-between-spouses) is doctrinally inconsistent with the topic's focus on land and licensing, which aligns better with marital-property-interests. Moving it to marital-property-interests/husband-s-land-and-licensing maintains clarity and doctrinal accuracy."
+      },
+      {
+       "id": 17195,
+       "new_path": "personal-and-family-law/marriage-law/spousal-support/public-assistance-for-dependent-spouses/",
+       "reason": "Public assistance for dependent spouses is more appropriately categorized under spousal-support rather than spousal-rights-and-obligations, as it pertains to financial support mechanisms rather than general rights/obligations."
+      },
+      {
+       "id": 17049,
+       "new_path": "personal-and-family-law/marriage-law/rights-and-obligations-between-spouses/agency-capacity-and-authority/",
+       "reason": "Agency capacity and authority of married women is a subset of rights-and-obligations-between-spouses, not a standalone category under married-women. The move aligns with the doctrinal hierarchy."
+      }
+     ],
+     "notes": [
+      "The merge of #17681 (Statutory Authority and Powers) into #17447 (Appointment of Executors) was REJECTED. These topics address distinct legal institutes: #17681 pertains to foreign executors/administrators, while #17447 covers domestic personal representatives. Merging them would conflate separate doctrinal contexts.",
+      "The merge of #16515 (Capacity to Create Trusts) into #17787 (Mental Capacity Standards) was REJECTED. While both involve capacity, #16515 is contextually tied to juvenile law, whereas #17787 is under trusts/estate planning. The contexts are distinct, and merging would lose important nuance.",
+      "No further merges are required for [18094, 18126, 18004]. These topics are distinct institutes under revocation/execution of wills and are correctly placed. Their hierarchical paths are consistent with their doctrinal focus.",
+      "No merge is required for [17355, 17527]. These are distinct institutes under estate administration/probate, and their placement under the same parent path is appropriate for hierarchical consistency.",
+      "All other untouched ops from the current plan remain unchanged."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        17355,
+        24855
+       ],
+       "note": "Both #17355 (Bonds for Administration) and #24855 (Probate of Holographic Wills) are under estate administration/probate but are not merged. However, they are distinct institutes and should not be merged. This is not a missed duplicate but a note to avoid future conflation."
+      },
+      {
+       "ids": [
+        17584,
+        18038
+       ],
+       "note": "The plan merges #17584 (Doctrine of Equitable Election) and #18038 (Election Between Community Property Rights and Testamentary Gifts). However, #18038 is a specific application of equitable election in community property contexts, while #17584 is the general doctrine. These are distinct enough to warrant separate entries, especially since community property law is a distinct doctrinal area. This is a FALSE MERGE."
+      },
+      {
+       "ids": [
+        16609,
+        16770,
+        16802,
+        16901
+       ],
+       "note": "These topics are all under Marriage Law but are moved to Marriage and Domestic Relations. No duplicates are missed here, but the moves should be reviewed for doctrinal consistency."
+      },
+      {
+       "ids": [
+        17114,
+        17195,
+        17049
+       ],
+       "note": "These topics are moved to more specific paths under Marriage Law. No duplicates are missed, but the moves should be reviewed for doctrinal accuracy."
+      },
+      {
+       "ids": [
+        24816
+       ],
+       "note": "Consular Marriages Abroad (#24816) is not addressed in the plan but is a distinct topic under Marriage and Domestic Relations. No duplicates are missed, but its placement should be reviewed for consistency with other marriage-related topics."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "False merge penalty: -0.15 for [17584, 18038] (Doctrine of Equitable Election vs. Election Between Community Property Rights and Testamentary Gifts are distinct institutes).",
+     "No other false merges, rejected ops, or upheld bad canonical choices identified in the critique.",
+     "No valid missed duplicates (critique's claims are either incorrect or not actionable).",
+     "Moves are doctrinally sound and consistent with the taxonomy's broader hierarchy.",
+     "Overall reorganization is coherent and justified."
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 24855,
+     "absorb_ids": [
+      17820
+     ],
+     "canonical_title": "Probate of Holographic Wills",
+     "canonical_path": "Personal and Family Law > Succession, Estates, Trusts, and Administration > Estate Administration and Probate > Probate of Wills",
+     "reason": "Both #24855 and #17820 refer to the same legal institute (Probate of Holographic Wills), and #24855's path is more precise and doctrinally sound."
+    }
+   ],
+   "moves": [
+    {
+     "id": 16901,
+     "new_path": "Personal and Family Law > Marriage and Domestic Relations > Formation and Validity of Marriage > Presumption of Marriage Validity > Law or Fact Determination",
+     "reason": "Aligns with the broader 'Marriage and Domestic Relations' hierarchy for consistency."
+    },
+    {
+     "id": 16770,
+     "new_path": "Personal and Family Law > Marriage and Domestic Relations > Divorce and Dissolution > Presumption of Death > Husband Presumed Dead",
+     "reason": "Fits better under the standard 'Marriage and Domestic Relations' hierarchy."
+    },
+    {
+     "id": 16609,
+     "new_path": "Personal and Family Law > Marriage and Domestic Relations > Alimony and Spousal Support > Modification and Variation of Alimony",
+     "reason": "Aligns with the standard 'Marriage and Domestic Relations' hierarchy."
+    },
+    {
+     "id": 16802,
+     "new_path": "Personal and Family Law > Marriage and Domestic Relations > Divorce and Separation > Separation by Mutual Consent > Grounds for Separation > Harm or Prejudice Apprehended",
+     "reason": "Fits better under the standard 'Marriage and Domestic Relations' hierarchy."
+    },
+    {
+     "id": 17527,
+     "new_path": "Personal and Family Law > Succession, Estates, Trusts, and Administration > Estate Administration and Probate > Assets of the Estate > Personal Property of Another Among Decedent's Goods",
+     "reason": "Corrects doctrinal misplacement by aligning with estate administration (probate) rather than trusts and estate planning."
+    },
+    {
+     "id": 17355,
+     "new_path": "Personal and Family Law > Succession, Estates, Trusts, and Administration > Estate Administration and Probate > Administration of Estates > Bonds for Administration",
+     "reason": "Ensures uniformity with related topics under the broader taxonomy."
+    },
+    {
+     "id": 24856,
+     "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills and Testamentary Instruments > Construction and Interpretation of Wills > Exoneration of Mortgaged Land Devised",
+     "reason": "Consolidates wills-related topics under a single doctrinal area."
+    },
+    {
+     "id": 17114,
+     "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Husband's Land and Licensing",
+     "reason": "Maintains doctrinal accuracy by aligning with marital property interests."
+    },
+    {
+     "id": 17195,
+     "new_path": "Personal and Family Law > Marriage Law > Spousal Support > Public Assistance for Dependent Spouses",
+     "reason": "More accurately categorizes the topic under spousal support rather than general rights/obligations."
+    },
+    {
+     "id": 17049,
+     "new_path": "Personal and Family Law > Marriage Law > Rights and Obligations Between Spouses > Agency Capacity and Authority",
+     "reason": "Aligns with the doctrinal hierarchy for rights and obligations between spouses."
+    }
+   ],
+   "summary": "This reorganization consolidates and standardizes the taxonomy under 'Personal and Family Law' by merging duplicate entries (e.g., Probate of Holographic Wills) and moving topics to more doctrinally accurate paths, particularly under 'Marriage and Domestic Relations' and 'Succession, Estates, Trusts, and Administration'. The changes ensure hierarchical consistency and clarity across related legal institutes."
+  },
+  "kept_ids": [
+   24816,
+   24855,
+   24856,
+   18038,
+   18004,
+   17508,
+   17681,
+   17355,
+   17207,
+   16770,
+   16901,
+   17702,
+   16802,
+   17151,
+   18126,
+   16995,
+   17114,
+   17584,
+   16635,
+   17620,
+   16724,
+   17447,
+   17928,
+   16609,
+   17195,
+   17417,
+   17820,
+   17775,
+   16515,
+   17527,
+   17787,
+   16738,
+   17049,
+   17250,
+   18094,
+   16948,
+   17897,
+   16429,
+   16811
+  ],
+  "absorbed_ids": [
+   17820
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 4 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ReadTimeout: ",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

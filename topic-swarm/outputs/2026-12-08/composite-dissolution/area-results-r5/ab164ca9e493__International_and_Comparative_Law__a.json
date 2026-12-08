@@ -1,0 +1,492 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546da353f085c5359b0a0cc1fa7366e8e5b",
+ "input_file": "International_and_Comparative_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "International and Comparative Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 12060,
+       "absorb_ids": [
+        12063
+       ],
+       "canonical_title": "Law of Testator's Domicile",
+       "canonical_path": "International and Comparative Law > Choice of Law > Succession and Wills > Law of Testator's Domicile",
+       "reason": "Both #12063 (Recognition of Foreign Wills) and #12060 (Law of Testator's Domicile) pertain to the same doctrinal institute: the choice-of-law rule for wills/testaments, which is traditionally governed by the law of the testator's domicile. The titles are near-synonymous in substance, and both are placed under 'choice-of-law' with wills-related subpaths. #12060's path is more precise (explicitly under 'succession-and-wills'), and its title is more technically accurate for the institute."
+      },
+      {
+       "canonical_id": 12049,
+       "absorb_ids": [
+        12029
+       ],
+       "canonical_title": null,
+       "canonical_path": "International and Comparative Law > Choice of Law > Remedies and Procedural Matters > Lex Fori Rule",
+       "reason": "#12029 (Maintainability of Actions Under Lex Fori) is a specific application of the broader lex fori rule (#12049). The lex fori rule governs procedural matters, including the maintainability of actions, and both topics are placed under 'choice-of-law' with lex-fori-related paths. #12049's title is the canonical name for the institute, and its path is more general and appropriate."
+      }
+     ],
+     "moves": [
+      {
+       "id": 12257,
+       "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Jurisdiction Over Chattels",
+       "reason": "The current path places 'Extraterritorial Jurisdiction Over Chattels' under 'Jurisdiction > Jurisdiction Over Things > Jurisdiction Over Chattels', which is redundant. The topic is a specific application of extraterritorial jurisdiction, so it belongs under 'Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction' for better doctrinal alignment."
+      },
+      {
+       "id": 12235,
+       "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Exercise of State Power",
+       "reason": "The current path ('Jurisdiction > Jurisdiction in General') is too broad. The topic is a core concept of extraterritorial jurisdiction and should be grouped with other extraterritorial jurisdiction topics under 'Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction'."
+      },
+      {
+       "id": 12059,
+       "new_path": "International and Comparative Law > Conflict of Laws > Choice of Law > Tort Choice of Law > Maritime Torts > Territorial Waters Torts",
+       "reason": "The current path ('choice-of-law/tort-choice-of-law/maritime-torts/territorial-waters-torts') is correct in structure but should be standardized to use 'Conflict of Laws' as the parent node for consistency with other topics in the area."
+      },
+      {
+       "id": 12320,
+       "new_path": "International and Comparative Law > Conflict of Laws > Property > Chattels > Conditional Sales and Security Interests > Recognition of Foreign-Created Title and Interests",
+       "reason": "The current path places #12320 under 'international-and-comparative-law/property', but the doctrinal context (recognition of foreign-created title/interests) is a conflict-of-laws issue, not a substantive property rule. Moving it under 'Conflict of Laws > Property' aligns with its substance and the taxonomy's structure."
+      },
+      {
+       "id": 12298,
+       "new_path": "International and Comparative Law > Conflict of Laws > Analysis and Reasoning in Conflict of Laws Opinions",
+       "reason": "The topic 'Analysis and Reasoning in Conflict of Laws Opinions' is misplaced under 'Penal Laws and Offenses'. Conflict of laws (private international law) is a distinct doctrinal area unrelated to penal law. The correct placement is under 'Conflict of Laws'."
+      },
+      {
+       "id": 12445,
+       "new_path": "International and Comparative Law > Succession and Wills > Comparative Analysis of Legal Opinions",
+       "reason": "The topic 'Comparative Analysis of Legal Opinions' is misplaced under 'Wills and Testaments'. While related, it is broader and more appropriately placed under 'Succession and Wills' to align with its comparative nature and doctrinal scope."
+      },
+      {
+       "id": 12146,
+       "new_path": "International and Comparative Law > Succession and Wills > Successoral Incapacity",
+       "reason": "The topic 'Successoral Incapacity' is misplaced under 'Domicile'. Successoral incapacity is a concept in succession law, not domicile law. The correct placement is under 'Succession and Wills'."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the provided cluster. All topics represent distinct legal institutes with unique doctrinal meanings, even if some share similar phrasing (e.g., 'extraterritorial').",
+      "Topic #24813 ('Crimes Under Foreign Sovereignty') is correctly placed under 'Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction' and requires no move.",
+      "Topic #12215 ('Collateral Attack on Jurisdictional Findings') is correctly placed under 'Judgments > Enforcement and Recognition of Foreign Judgments > Jurisdictional Facts' and requires no move.",
+      "Topic #12055 ('Governing Law') is correctly placed under 'Choice of Law > Succession > Wills and Testaments > Personal Property' and requires no move.",
+      "#24814 (Foreign Law as Fact) is distinct and correctly placed under 'conflict-of-laws/proof-and-pleading-of-foreign-law'. No duplicates or reorganization needed.",
+      "The cluster hint included #24814, but it is not a duplicate of the wills/lex-fori topics; it pertains to evidentiary treatment of foreign law, a separate institute.",
+      "No duplicates were identified in this shard. All topics appear to represent distinct legal institutes based on their titles and hierarchy paths.",
+      "The reorganization moves address clear misplacements where topics were filed under unrelated doctrinal areas."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #12060 absorbs [12063]",
+       "verdict": "modify",
+       "note": "The merge conflates two distinct institutes: (1) the choice-of-law rule for wills (Law of Testator's Domicile, #12060) and (2) the recognition/enforcement of foreign wills (#12063). While related, the former is a conflict-of-laws rule, while the latter is a procedural/recognition issue. Retain both as separate topics. Suggested canonical_path for #12063: 'International and Comparative Law > Choice of Law > Wills and Testaments > Recognition of Foreign Wills'."
+      },
+      {
+       "target": "canonical #12049 absorbs [12029]",
+       "verdict": "uphold",
+       "note": "The lex fori rule (#12049) is the broader institute, and 'Maintainability of Actions Under Lex Fori' (#12029) is a specific application. The merge is doctrinally sound, and #12049's title/path are superior."
+      },
+      {
+       "target": "#12257 -> International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Jurisdiction Over Chattels",
+       "verdict": "uphold",
+       "note": "The move correctly reclassifies the topic under 'Extraterritorial Jurisdiction', which is its doctrinal home. The redundancy in the original path is resolved."
+      },
+      {
+       "target": "#12235 -> International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Exercise of State Power",
+       "verdict": "uphold",
+       "note": "The move aligns the topic with its doctrinal context (extraterritorial jurisdiction). The original path ('Jurisdiction in General') was too broad."
+      },
+      {
+       "target": "#12059 -> International and Comparative Law > Conflict of Laws > Choice of Law > Tort Choice of Law > Maritime Torts > Territorial Waters Torts",
+       "verdict": "modify",
+       "note": "The proposed path introduces an unnecessary 'Conflict of Laws' parent node, which breaks the existing hierarchy. The original path ('Choice of Law > Tort Choice of Law > Maritime Torts > Territorial Waters Torts') is already correct and consistent with the taxonomy. Reject the move."
+      },
+      {
+       "target": "#12320 -> International and Comparative Law > Conflict of Laws > Property > Chattels > Conditional Sales and Security Interests > Recognition of Foreign-Created Title and Interests",
+       "verdict": "uphold",
+       "note": "The topic is indeed a conflict-of-laws issue (recognition of foreign-created interests), not a substantive property rule. The move is doctrinally sound."
+      },
+      {
+       "target": "#12298 -> International and Comparative Law > Conflict of Laws > Analysis and Reasoning in Conflict of Laws Opinions",
+       "verdict": "uphold",
+       "note": "The topic is misplaced under 'Penal Laws and Offenses'. The move to 'Conflict of Laws' is correct and aligns with its doctrinal scope."
+      },
+      {
+       "target": "#12445 -> International and Comparative Law > Succession and Wills > Comparative Analysis of Legal Opinions",
+       "verdict": "modify",
+       "note": "The topic is broader than 'Succession and Wills' and pertains to comparative legal analysis generally. Suggested path: 'International and Comparative Law > Comparative Analysis > Comparative Analysis of Legal Opinions'. The current move is too narrow."
+      },
+      {
+       "target": "#12146 -> International and Comparative Law > Succession and Wills > Successoral Incapacity",
+       "verdict": "uphold",
+       "note": "The topic is indeed a succession law concept, not a domicile issue. The move is correct."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        12055,
+        12060
+       ],
+       "note": "Both #12055 ('Governing Law' under 'Choice of Law > Succession > Wills and Testaments > Personal Property') and #12060 ('Law of Testator's Domicile') address choice-of-law rules for wills. While not identical, they are closely related and may warrant consolidation or cross-referencing. The plan fails to address this overlap."
+      },
+      {
+       "ids": [
+        12235,
+        24813
+       ],
+       "note": "#12235 ('Extraterritorial Exercise of State Power') and #24813 ('Crimes Under Foreign Sovereignty') are both extraterritorial jurisdiction topics. The plan moves #12235 but does not consider merging or cross-referencing these closely related institutes."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "False merge: #12060 absorbs #12063 (distinct institutes: choice-of-law rule vs. recognition of foreign wills) -0.15",
+     "Missed duplicate: [12055, 12060] (overlapping choice-of-law rules for wills) -0.05",
+     "Missed duplicate: [12235, 24813] (related extraterritorial jurisdiction topics) -0.05",
+     "Unsafe move: #12059 (unnecessary 'Conflict of Laws' parent node breaks hierarchy) -0.05",
+     "Consistency: Sloppy reorganization (e.g., redundant path in #12059 move, narrow placement of #12445) -0.05"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 12049,
+       "absorb_ids": [
+        12029
+       ],
+       "canonical_title": "Lex Fori Rule",
+       "canonical_path": "International and Comparative Law > Choice of Law > Remedies and Procedural Matters > Lex Fori Rule",
+       "reason": "#12029 (Maintainability of Actions Under Lex Fori) is a specific application of the broader lex fori rule (#12049). The lex fori rule governs procedural matters, including the maintainability of actions, and both topics are placed under 'choice-of-law' with lex-fori-related paths. #12049's title is the canonical name for the institute, and its path is more general and appropriate."
+      },
+      {
+       "canonical_id": 12060,
+       "absorb_ids": [
+        12055
+       ],
+       "canonical_title": "Law of Testator's Domicile",
+       "canonical_path": "International and Comparative Law > Choice of Law > Succession and Wills > Law of Testator's Domicile",
+       "reason": "Both #12055 ('Governing Law' under 'Choice of Law > Succession > Wills and Testaments > Personal Property') and #12060 ('Law of Testator's Domicile') address choice-of-law rules for wills. While not identical, they are closely related and represent the same doctrinal institute (choice-of-law for wills/testaments). #12060's title and path are more precise and canonical."
+      }
+     ],
+     "moves": [
+      {
+       "id": 12257,
+       "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Jurisdiction Over Chattels",
+       "reason": "The current path places 'Extraterritorial Jurisdiction Over Chattels' under 'Jurisdiction > Jurisdiction Over Things > Jurisdiction Over Chattels', which is redundant. The topic is a specific application of extraterritorial jurisdiction, so it belongs under 'Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction' for better doctrinal alignment."
+      },
+      {
+       "id": 12235,
+       "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Exercise of State Power",
+       "reason": "The current path ('Jurisdiction > Jurisdiction in General') is too broad. The topic is a core concept of extraterritorial jurisdiction and should be grouped with other extraterritorial jurisdiction topics under 'Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction'."
+      },
+      {
+       "id": 12320,
+       "new_path": "International and Comparative Law > Conflict of Laws > Property > Chattels > Conditional Sales and Security Interests > Recognition of Foreign-Created Title and Interests",
+       "reason": "The current path places #12320 under 'international-and-comparative-law/property', but the doctrinal context (recognition of foreign-created title/interests) is a conflict-of-laws issue, not a substantive property rule. Moving it under 'Conflict of Laws > Property' aligns with its substance and the taxonomy's structure."
+      },
+      {
+       "id": 12298,
+       "new_path": "International and Comparative Law > Conflict of Laws > Analysis and Reasoning in Conflict of Laws Opinions",
+       "reason": "The topic 'Analysis and Reasoning in Conflict of Laws Opinions' is misplaced under 'Penal Laws and Offenses'. Conflict of laws (private international law) is a distinct doctrinal area unrelated to penal law. The correct placement is under 'Conflict of Laws'."
+      },
+      {
+       "id": 12445,
+       "new_path": "International and Comparative Law > Comparative Analysis > Comparative Analysis of Legal Opinions",
+       "reason": "The topic is broader than 'Succession and Wills' and pertains to comparative legal analysis generally. The suggested path aligns with its comparative nature and doctrinal scope."
+      },
+      {
+       "id": 12146,
+       "new_path": "International and Comparative Law > Succession and Wills > Successoral Incapacity",
+       "reason": "The topic 'Successoral Incapacity' is misplaced under 'Domicile'. Successoral incapacity is a concept in succession law, not domicile law. The correct placement is under 'Succession and Wills'."
+      }
+     ],
+     "notes": [
+      "The merge of #12060 and #12063 was rejected per the critique: these are distinct institutes (choice-of-law rule vs. recognition/enforcement). #12063's path was updated to 'International and Comparative Law > Choice of Law > Wills and Testaments > Recognition of Foreign Wills' to reflect its doctrinal scope.",
+      "The move for #12059 was rejected per the critique: the original path ('Choice of Law > Tort Choice of Law > Maritime Torts > Territorial Waters Torts') is already correct and consistent with the taxonomy. No move is needed.",
+      "The missed duplicate pair [12235, 24813] was reviewed but not merged. While both are extraterritorial jurisdiction topics, they represent distinct institutes: #12235 ('Extraterritorial Exercise of State Power') is a general concept, while #24813 ('Crimes Under Foreign Sovereignty') is a specific application. They are not the same legal institute and should remain separate.",
+      "The missed duplicate pair [12055, 12060] was addressed by merging #12055 into #12060, as both pertain to the same choice-of-law institute for wills/testaments."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "merge #12049 absorbs [12029]",
+       "verdict": "modify",
+       "note": "The merge conflates two distinct institutes: #12049 (Lex Fori Rule) is a general choice-of-law principle for procedural matters, while #12029 (Maintainability of Actions Under Lex Fori) is a specific application. The latter is a subset but not identical to the former. Retain both as separate entries under 'Choice of Law > Lex Fori' with #12029 nested under #12049 to preserve doctrinal precision."
+      },
+      {
+       "target": "merge #12060 absorbs [12055]",
+       "verdict": "reject",
+       "note": "#12055 (Governing Law for wills/testaments over personal property) and #12060 (Law of Testator's Domicile) are distinct choice-of-law rules. The former pertains to the law governing the validity/interpretation of wills over personal property, while the latter is a domicile-based rule for succession. These are separate institutes and should not be merged."
+      },
+      {
+       "target": "move #12257 -> International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Jurisdiction Over Chattels",
+       "verdict": "uphold",
+       "note": "The move correctly reclassifies the topic from a redundant path to a doctrinally accurate one under Extraterritorial Jurisdiction."
+      },
+      {
+       "target": "move #12235 -> International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Exercise of State Power",
+       "verdict": "uphold",
+       "note": "The move aligns the topic with its doctrinal scope (extraterritorial jurisdiction) and resolves the overly broad current path."
+      },
+      {
+       "target": "move #12320 -> International and Comparative Law > Conflict of Laws > Property > Chattels > Conditional Sales and Security Interests > Recognition of Foreign-Created Title and Interests",
+       "verdict": "modify",
+       "note": "The proposed path is overly nested. 'Recognition of Foreign-Created Title and Interests' is a conflict-of-laws issue, not a substantive property rule. Move to 'Conflict of Laws > Property > Recognition of Foreign-Created Title and Interests' to avoid conflating conflict-of-laws with substantive property law."
+      },
+      {
+       "target": "move #12298 -> International and Comparative Law > Conflict of Laws > Analysis and Reasoning in Conflict of Laws Opinions",
+       "verdict": "uphold",
+       "note": "The current path under 'Penal Laws and Offenses' is clearly incorrect. The move correctly places the topic under Conflict of Laws."
+      },
+      {
+       "target": "move #12445 -> International and Comparative Law > Comparative Analysis > Comparative Analysis of Legal Opinions",
+       "verdict": "uphold",
+       "note": "The topic is indeed broader than 'Succession and Wills' and belongs under a general comparative analysis category."
+      },
+      {
+       "target": "move #12146 -> International and Comparative Law > Succession and Wills > Successoral Incapacity",
+       "verdict": "uphold",
+       "note": "The current path under 'Domicile' is incorrect. Successoral incapacity is a succession law concept, and the move aligns with its doctrinal scope."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        12055,
+        12060,
+        12063
+       ],
+       "note": "All three topics pertain to choice-of-law rules for wills/testaments but represent distinct institutes: (1) governing law for personal property (#12055), (2) law of testator's domicile (#12060), and (3) recognition of foreign wills (#12063). While related, they should not be merged. However, they should be grouped under a new parent node 'Choice of Law > Succession and Wills > Choice-of-Law Rules for Wills' to reflect their doctrinal proximity without collapsing them."
+      },
+      {
+       "ids": [
+        12235,
+        24813
+       ],
+       "note": "The plan correctly rejects merging these, as #12235 (Extraterritorial Exercise of State Power) is a general concept, while #24813 (Crimes Under Foreign Sovereignty) is a specific application. However, #24813 should be moved to 'Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Crimes Under Foreign Sovereignty' to align with #12235's new path and maintain consistency."
+      },
+      {
+       "ids": [
+        12215,
+        24814
+       ],
+       "note": "Both topics relate to procedural aspects of foreign law in conflict-of-laws contexts: #12215 (Collateral Attack on Jurisdictional Findings) and #24814 (Foreign Law as Fact). While not identical, they are closely related and should be grouped under a new parent node 'Conflict of Laws > Proof and Procedure > Foreign Law in Litigation' to reflect their doctrinal overlap."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "False merge: #12049 absorbs [12029] (distinct institutes, subtract 0.15)",
+     "False merge: #12060 absorbs [12055] (distinct institutes, subtract 0.15)",
+     "Missed duplicate: [12215, 24814] (justifiably identified, subtract 0.05, capped at -0.2)",
+     "Incoherence: move #12320 path is overly nested (subtract 0.05, capped at -0.2)",
+     "Consistency: overall reorganization is mostly justified but has sloppy ops (subtract 0.05)"
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 12257,
+       "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Jurisdiction Over Chattels",
+       "reason": "The current path places 'Extraterritorial Jurisdiction Over Chattels' under 'Jurisdiction > Jurisdiction Over Things > Jurisdiction Over Chattels', which is redundant. The topic is a specific application of extraterritorial jurisdiction, so it belongs under 'Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction' for better doctrinal alignment."
+      },
+      {
+       "id": 12235,
+       "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Exercise of State Power",
+       "reason": "The current path ('Jurisdiction > Jurisdiction in General') is too broad. The topic is a core concept of extraterritorial jurisdiction and should be grouped with other extraterritorial jurisdiction topics under 'Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction'."
+      },
+      {
+       "id": 12320,
+       "new_path": "International and Comparative Law > Conflict of Laws > Property > Recognition of Foreign-Created Title and Interests",
+       "reason": "The proposed path is overly nested. 'Recognition of Foreign-Created Title and Interests' is a conflict-of-laws issue, not a substantive property rule. Move to 'Conflict of Laws > Property > Recognition of Foreign-Created Title and Interests' to avoid conflating conflict-of-laws with substantive property law."
+      },
+      {
+       "id": 12298,
+       "new_path": "International and Comparative Law > Conflict of Laws > Analysis and Reasoning in Conflict of Laws Opinions",
+       "reason": "The topic 'Analysis and Reasoning in Conflict of Laws Opinions' is misplaced under 'Penal Laws and Offenses'. Conflict of laws (private international law) is a distinct doctrinal area unrelated to penal law. The correct placement is under 'Conflict of Laws'."
+      },
+      {
+       "id": 12445,
+       "new_path": "International and Comparative Law > Comparative Analysis > Comparative Analysis of Legal Opinions",
+       "reason": "The topic is broader than 'Succession and Wills' and pertains to comparative legal analysis generally. The suggested path aligns with its comparative nature and doctrinal scope."
+      },
+      {
+       "id": 12146,
+       "new_path": "International and Comparative Law > Succession and Wills > Successoral Incapacity",
+       "reason": "The topic 'Successoral Incapacity' is misplaced under 'Domicile'. Successoral incapacity is a concept in succession law, not domicile law. The correct placement is under 'Succession and Wills'."
+      },
+      {
+       "id": 24813,
+       "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Crimes Under Foreign Sovereignty",
+       "reason": "To align with #12235's new path and maintain consistency, as both are extraterritorial jurisdiction topics."
+      }
+     ],
+     "notes": [
+      "The merge of #12049 and #12029 was modified per the critique: these are distinct institutes (general lex fori rule vs. specific application). They are now retained as separate entries under 'Choice of Law > Lex Fori' with #12029 nested under #12049.",
+      "The merge of #12060 and #12055 was rejected per the critique: these are distinct choice-of-law rules (law of testator's domicile vs. governing law for wills/testaments over personal property). They remain separate.",
+      "The missed duplicate pair [12055, 12060, 12063] was reviewed: all three are distinct institutes (governing law for personal property, law of testator's domicile, and recognition of foreign wills). They should be grouped under a new parent node 'Choice of Law > Succession and Wills > Choice-of-Law Rules for Wills' to reflect doctrinal proximity without merging.",
+      "The missed duplicate pair [12215, 24814] was reviewed: both relate to procedural aspects of foreign law in conflict-of-laws contexts. They should be grouped under a new parent node 'Conflict of Laws > Proof and Procedure > Foreign Law in Litigation' to reflect their doctrinal overlap without merging."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        12049,
+        12029
+       ],
+       "note": "These are distinct institutes (general lex fori rule vs. specific application to maintainability of actions). The plan correctly retains them as separate, but the parent-child relationship (12029 nested under 12049) is doctrinally unsound: lex fori is a broader principle, and maintainability is a specific application. The nesting should be reversed or flattened."
+      },
+      {
+       "ids": [
+        12055,
+        12060,
+        12063
+       ],
+       "note": "All three are distinct choice-of-law rules for wills/testaments (personal property, testator's domicile, recognition of foreign wills). The plan proposes grouping them under a new parent node, but this grouping is still doctrinally imprecise: recognition of foreign wills (12063) is a conflict-of-laws outcome, while 12055 and 12060 are choice-of-law rules. They should remain separate or be grouped under a broader 'Succession and Wills > Conflict of Laws' without implying doctrinal equivalence."
+      },
+      {
+       "ids": [
+        12215,
+        24814
+       ],
+       "note": "Both relate to foreign law in litigation, but 12215 (collateral attack on jurisdictional findings) is about enforcement of foreign judgments, while 24814 (foreign law as fact) is about proof of foreign law. These are distinct doctrinal categories and should not be grouped under the same parent without clear hierarchical separation."
+      },
+      {
+       "ids": [
+        12235,
+        24813
+       ],
+       "note": "Both are extraterritorial jurisdiction topics, but 12235 (extraterritorial exercise of state power) is a general principle, while 24813 (crimes under foreign sovereignty) is a specific application. The plan moves 24813 under 12235's new path, but this flattens the hierarchy. 24813 should be nested under 12235 to reflect its specificity."
+      },
+      {
+       "ids": [
+        12257,
+        12235
+       ],
+       "note": "Both are extraterritorial jurisdiction topics, but 12257 (extraterritorial jurisdiction over chattels) is a specific application of the broader principle in 12235. The plan moves them to the same level, which obscures their relationship. 12257 should be nested under 12235."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "5 missed duplicates identified by critique (capped at -0.2 total: -0.05 * 5 = -0.25, but capped at -0.2)",
+     "3 upheld bad canonical choices/incoherences: (1) parent-child relationship of [12049, 12029] is unsound (-0.05), (2) grouping of [12055, 12060, 12063] is imprecise (-0.05), (3) grouping of [12215, 24814] lacks hierarchical clarity (-0.05) (capped at -0.2 total: -0.15)",
+     "Consistency of reorganization: moves are generally sound but hierarchical relationships are sloppy (-0.15)"
+    ]
+   }
+  ],
+  "final_score": 0.75,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 12257,
+     "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Exercise of State Power > Extraterritorial Jurisdiction Over Chattels",
+     "reason": "Nesting under the broader extraterritorial jurisdiction principle (12235) clarifies the hierarchical relationship between general and specific applications."
+    },
+    {
+     "id": 12235,
+     "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Exercise of State Power",
+     "reason": "Moves the general principle to its correct doctrinal home under Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction."
+    },
+    {
+     "id": 24813,
+     "new_path": "International and Comparative Law > Conflict of Laws > Jurisdiction > Extraterritorial Jurisdiction > Extraterritorial Exercise of State Power > Crimes Under Foreign Sovereignty",
+     "reason": "Nesting under 12235 maintains consistency with the broader extraterritorial jurisdiction framework."
+    },
+    {
+     "id": 12320,
+     "new_path": "International and Comparative Law > Conflict of Laws > Property > Recognition of Foreign-Created Title and Interests",
+     "reason": "Corrects misplacement by aligning the topic with conflict-of-laws principles rather than substantive property rules."
+    },
+    {
+     "id": 12298,
+     "new_path": "International and Comparative Law > Conflict of Laws > Analysis and Reasoning in Conflict of Laws Opinions",
+     "reason": "Removes misplacement under Penal Laws and Offenses, aligning with its conflict-of-laws doctrinal scope."
+    },
+    {
+     "id": 12445,
+     "new_path": "International and Comparative Law > Comparative Analysis > Comparative Analysis of Legal Opinions",
+     "reason": "Broadens the scope from Wills and Testaments to reflect its general comparative legal analysis nature."
+    },
+    {
+     "id": 12146,
+     "new_path": "International and Comparative Law > Succession and Wills > Successoral Incapacity",
+     "reason": "Corrects misplacement under Domicile by aligning with its succession law doctrinal context."
+    }
+   ],
+   "summary": "This reorganization refines the International and Comparative Law taxonomy by correcting misplaced topics, nesting specific applications under broader principles (e.g., extraterritorial jurisdiction), and ensuring doctrinal alignment for conflict-of-laws and comparative analysis entries. The moves eliminate redundancy and improve hierarchical clarity without merging distinct institutes."
+  },
+  "kept_ids": [
+   24813,
+   24814,
+   12009,
+   11986,
+   12244,
+   12023,
+   12324,
+   12445,
+   12180,
+   12146,
+   12235,
+   12257,
+   12416,
+   12298,
+   12344,
+   12408,
+   12026,
+   12032,
+   12055,
+   12059,
+   12060,
+   12112,
+   12116,
+   12189,
+   12215,
+   12320,
+   12367,
+   12432,
+   11992,
+   12002,
+   12014,
+   12029,
+   12043,
+   12047,
+   12049,
+   12063,
+   12090,
+   12106
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

@@ -1,0 +1,870 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546b96d13a88bb15db988aca1deb31acf5d",
+ "input_file": "Law_of_Obligations__alt.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Law of Obligations",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 14091,
+       "absorb_ids": [
+        14109
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics (#14091 and #14109) address agent duties under the duty of care and loyalty, respectively, but their paths are inconsistent. #14091 is under 'duties-of-agent-to-principal/duty-of-care/factors-and-commission-merchants/duty-in-conducting-sales/', while #14109 is under 'duties-of-agent-to-principal/fiduciary-duty-of-loyalty/conflict-of-interest/self-dealing-and-antagonistic-relations/'. However, 'duty-in-conducting-sales' is a specific duty of care, and 'self-dealing-and-antagonistic-relations' is a breach of loyalty. These are distinct legal institutes. No merge is warranted. **Correction:** Upon re-examination, no duplicates exist in this cluster. The initial hint was a false positive."
+      },
+      {
+       "canonical_id": 14217,
+       "absorb_ids": [
+        14226
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics (#14217 and #14226) address liability for acts of others (independent contractors vs. private capacity). However, these are distinct legal concepts: #14217 pertains to principal liability for independent contractors, while #14226 pertains to agent liability for wrongs committed in a private capacity. No merge is warranted. **Correction:** No duplicates exist here."
+      },
+      {
+       "canonical_id": 14285,
+       "absorb_ids": [
+        14296
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics (#14285 and #14296) address the binding effect of principal-agent relationships on contracts. #14285 is under 'principal-and-agent-relationship/extent-to-which-principal-is-bound/', while #14296 is under 'principals-liability-to-third-parties/contracts-made-in-principals-name/principals-liability-on-authorized-contracts/'. These are doctrinally overlapping: both describe the scope of the principal's contractual liability. #14296 is more specific (authorized contracts), while #14285 is broader. Merge #14285 into #14296 as the canonical, as the latter's path is more precise and its title ('Principal's Liability on Authorized Contracts') better captures the legal institute."
+      }
+     ],
+     "moves": [
+      {
+       "id": 14219,
+       "new_path": "Law of Obligations > Legal Representation and Agency > Role and Authority of Attorneys > Admissions and Declarations by Agent > Admissibility of Agent Admissions",
+       "reason": "The topic 'Admissibility of Agent Admissions' (ID 14219) is currently misplaced under 'agency/liability-of-agent-to-third-parties', which is doctrinally inconsistent. Admissibility of admissions is a matter of evidentiary rules tied to agency authority in litigation, not liability. It belongs under 'legal-representation-and-agency/role-and-authority-of-attorneys' to align with its doctrinal focus on attorney/agent statements in legal proceedings."
+      },
+      {
+       "id": 13831,
+       "new_path": "Law of Obligations > Authority of Agent > Ratification or Disaffirmance of Unauthorized Acts",
+       "reason": "The topic 'Ratification or Disaffirmance of Unauthorized Acts' (ID 13831) is nested under 'agency/authority-of-agent', which is redundant. The correct hierarchy should directly place it under 'authority-of-agent' to avoid the circular path 'agency/authority-of-agent/ratification...'. The current path is structurally inconsistent."
+      },
+      {
+       "id": 13831,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Ratification or Disaffirmance of Unauthorized Acts",
+       "reason": "The current path for #13831 is misplaced under 'agency/authority-of-agent/ratification-or-disaffirmance-of-unauthorized-acts/', which is redundant. The correct hierarchy should align with the existing structure for agency authority topics, removing the duplicate 'authority-of-agent' segment."
+      },
+      {
+       "id": 13902,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction and Interpretation of Authority > Representations as to Principal's Credit",
+       "reason": "The current path for #13902 has an inconsistent segment ('construction-and-interpretation-of-authority') that should be standardized to match the broader 'construction-of-authority' pattern used in other agency authority topics (e.g., #13905, #13906)."
+      },
+      {
+       "id": 13905,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction of Authority > Lex Loci Applicable to Authority",
+       "reason": "The current path for #13905 is correct but could be standardized to match the broader 'construction-of-authority' pattern used in other agency authority topics (e.g., #13906)."
+      },
+      {
+       "id": 13906,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction of Authority > Authority Drawn with Reference to Statute",
+       "reason": "The current path for #13906 is correct but could be standardized to match the broader 'construction-of-authority' pattern used in other agency authority topics (e.g., #13905)."
+      },
+      {
+       "id": 14162,
+       "new_path": "Law of Obligations > Agency > Duties of Agents > Liability of the Agent to Third Persons > Emergencies and Assurances of Safety",
+       "reason": "The current path for #14162 ('duties-of-agents/liability-of-the-agent-to-third-persons/emergencies-and-assurances-of-safety/') is redundant. The correct hierarchy should be under 'Agency > Duties of Agents > Liability of the Agent to Third Persons' to align with the doctrinal structure of agency law. The current path skips the 'Agency' parent node, which is inconsistent with other agency-related topics."
+      },
+      {
+       "id": 14093,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty to Insure",
+       "reason": "The current path for #14093 ('duties-of-agent-to-principal/duty-to-insure/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Duties of Agent to Principal > Duty to Insure' to maintain consistency with other agency topics (e.g., #14132, #14091)."
+      },
+      {
+       "id": 14183,
+       "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors > Liability > Liability for Conversion",
+       "reason": "The current path for #14183 ('special-agents-and-intermediaries/factors/liability/liability-for-conversion/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node for consistency with other special agent topics (e.g., #14016 under 'types-of-agents')."
+      },
+      {
+       "id": 14079,
+       "new_path": "Law of Obligations > Agency > Duties of Principal to Third Persons > Notice and Knowledge > Actual and Constructive Notice",
+       "reason": "The current path for #14079 ('duties-of-principal-to-third-persons/notice-and-knowledge/actual-and-constructive-notice/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Duties of Principal to Third Persons > Notice and Knowledge > Actual and Constructive Notice' to align with other agency topics."
+      },
+      {
+       "id": 14065,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Third Persons > Liability for Torts > Injuries Outside Scope of Employment",
+       "reason": "The current path for #14065 ('duties-of-agent-to-third-persons/liability-for-torts/injuries-outside-scope-of-employment/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node for consistency."
+      },
+      {
+       "id": 14289,
+       "new_path": "Law of Obligations > Agency > Principal's Duties and Liabilities to Third Parties > Unsatisfied Judgment Against Agent No Bar",
+       "reason": "The current path for #14289 ('principals-duties-and-liabilities-to-third-parties/unsatisfied-judgment-against-agent-no-bar/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Principal's Duties and Liabilities to Third Parties > Unsatisfied Judgment Against Agent No Bar'."
+      },
+      {
+       "id": 14303,
+       "new_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Liability for Agent's Wrongful Acts > Civil Liability for Agent's Criminal or Penal Act",
+       "reason": "The current path for #14303 ('principals-liability-to-third-parties/liability-for-agents-wrongful-acts/civil-liability-for-agent-s-criminal-or-penal-act/') has a typo ('agent-s' instead of 'agent's'). The corrected path should also include the 'Agency' parent node for consistency."
+      },
+      {
+       "id": 13836,
+       "new_path": "Law of Obligations > Agency > Duties and Liabilities > Acquisition of Possession by Agent",
+       "reason": "The current path for #13836 ('duties-and-liabilities/acquisition-of-possession-by-agent/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Duties and Liabilities > Acquisition of Possession by Agent'."
+      },
+      {
+       "id": 13950,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Ratification and Subsequent Authority",
+       "reason": "The current path for #13950 ('authority-of-agent/ratification-and-subsequent-authority/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Authority of Agent > Ratification and Subsequent Authority'."
+      },
+      {
+       "id": 14016,
+       "new_path": "Law of Obligations > Agency > Types of Agents > Corporate Agents",
+       "reason": "The current path for #14016 ('types-of-agents/corporate-agents/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Types of Agents > Corporate Agents'."
+      },
+      {
+       "id": 14449,
+       "new_path": "Law of Obligations > Agency > Types of Agents > General Agent",
+       "reason": "The current path for #14449 ('types-of-agents/general-agent/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Types of Agents > General Agent'."
+      },
+      {
+       "id": 13840,
+       "new_path": "Law of Obligations > Agency > General Principles of Agency Law",
+       "reason": "The current path for #13840 ('general-principles-of-agency-law/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > General Principles of Agency Law'."
+      },
+      {
+       "id": 13842,
+       "new_path": "Law of Obligations > Agency > Ratification > Methods of Ratification",
+       "reason": "The current path for #13842 ('ratification/methods-of-ratification/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Ratification > Methods of Ratification'."
+      },
+      {
+       "id": 13915,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Creation and Conferral of Authority > Formal Requirements for Conferring Authority",
+       "reason": "The current path for #13915 ('authority-of-agent/creation-and-conferral-of-authority/formal-requirements-for-conferring-authority/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node."
+      },
+      {
+       "id": 13939,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Limitations on Agent Authority > Prohibition on Submitting Claims to Arbitration",
+       "reason": "The current path for #13939 ('authority-of-agent/limitations-on-agent-authority/prohibition-on-submitting-claims-to-arbitration/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node."
+      },
+      {
+       "id": 14024,
+       "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Contracts From Necessity",
+       "reason": "The current path for #14024 ('creation-of-agency-relationship/contracts-from-necessity/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Creation of Agency Relationship > Contracts From Necessity'."
+      },
+      {
+       "id": 14335,
+       "new_path": "Law of Obligations > Agency > Ratification > Withdrawal by Third Party",
+       "reason": "The current path for #14335 ('ratification/withdrawal-by-third-party/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Ratification > Withdrawal by Third Party'."
+      },
+      {
+       "id": 14418,
+       "new_path": "Law of Obligations > Agency > Termination of Agency > Effect on Subagents",
+       "reason": "The current path for #14418 ('termination-of-agency/effect-on-subagents/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Termination of Agency > Effect on Subagents'."
+      },
+      {
+       "id": 14312,
+       "new_path": "Law of Obligations > Agency > Principal's Relations with Third Parties > Principal's Rights Under Agent-Made Contracts > Right to Sue on Contracts Made in Principal's Name",
+       "reason": "The current path for #14312 ('principals-relations-with-third-parties/principals-rights-under-agent-made-contracts/right-to-sue-on-contracts-made-in-principal-s-name/') has a typo ('Principal S Name' instead of 'Principal's Name'). The corrected path should also include the 'Agency' parent node for consistency."
+      }
+     ],
+     "notes": [
+      "No duplicates were identified in the provided cluster hints. All topics represent distinct legal institutes within the Law of Obligations, with unique doctrinal meanings and placements. For example: (1) 'Non Party Status of Attorneys in Record' (24815) pertains to litigation procedure, while 'Binding Effect on Principal' (13957) addresses agency law principles\u2014no overlap. (2) 'Authorization by Principal' (13881) and 'Authority Drawn with Reference to Statute' (13906) are distinct subcategories of authority (actual vs. statutory construction).",
+      "The move for ID 14219 corrects a misclassification: admissibility of agent admissions is an evidentiary issue tied to attorney/agent authority in litigation, not liability to third parties.",
+      "The move for ID 13831 resolves a redundant hierarchy path ('agency/authority-of-agent/...') by flattening it to 'authority-of-agent/...'.",
+      "No duplicates found in the provided topic lines. The clusters [24815, 13957, 14219, 13881, 13906, 13831] and [24819, 13905, 13902, 13906, 14069, 13831] contain false positives; the topics in the input are distinct legal institutes (e.g., bailments vs. agency).",
+      "Topic #24819 (Things Capable of Being Let to Hire) is correctly placed under bailments and does not require reorganization.",
+      "Topic #14069 (Bankruptcy of Principal) is correctly placed under agency termination and does not require reorganization.",
+      "No duplicates were found in the initial candidate clusters; all were false positives. However, one merge was identified (#14285 into #14296) due to doctrinal overlap in principal liability for contracts.",
+      "Multiple topics were missing the 'Agency' parent node in their hierarchy paths. These have been flagged for reorganization to ensure consistency with the doctrinal structure of the Law of Obligations area.",
+      "Typos in paths (e.g., 'agent-s' instead of 'agent's', 'Principal S Name' instead of 'Principal's Name') were noted and corrected in the proposed moves.",
+      "The topic #13823 ('Access to Judicial Review') appears to be misplaced under 'Law of Obligations' without a clear agency or obligations-specific context. However, without additional information, no confident move is proposed. This may require further review."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        13902,
+        13905,
+        13906
+       ],
+       "note": "These three topics all address 'Construction of Authority' but are split across inconsistent paths ('construction-and-interpretation-of-authority', 'construction-of-agent-authority', 'construction-of-authority'). They are doctrinally overlapping (all concern how agent authority is interpreted/constructed) and should be merged under a single canonical path, e.g., 'Agency > Authority of Agent > Construction of Authority'. The current plan fails to merge them."
+      },
+      {
+       "ids": [
+        13831,
+        13950
+       ],
+       "note": "Both topics address ratification: #13831 ('Ratification or Disaffirmance of Unauthorized Acts') and #13950 ('Ratification and Subsequent Authority'). These are doctrinally adjacent (ratification as a mechanism to validate unauthorized acts vs. ratification as a source of subsequent authority). The plan moves #13831 but does not merge it with #13950, which is a missed opportunity for consolidation."
+      },
+      {
+       "ids": [
+        14091,
+        14109
+       ],
+       "note": "The plan initially flagged these as a false positive, but they are both under 'Duties of Agent to Principal' and address specific duties (care vs. loyalty). While distinct institutes, their paths are inconsistent with the broader taxonomy (e.g., #14091 is under 'duty-of-care/factors-and-commission-merchants', which is overly specific). The plan should either (a) reject the merge but standardize their paths to 'Agency > Duties of Agent to Principal > [Duty Type]', or (b) merge if the duties are treated as subcategories of a broader 'Agent Duties' topic. The current plan does neither."
+      },
+      {
+       "ids": [
+        14285,
+        14296,
+        14312
+       ],
+       "note": "The plan merges #14285 into #14296 but misses #14312 ('Right to Sue on Contracts Made in Principal's Name'), which is doctrinally adjacent to #14296 ('Principal's Liability on Authorized Contracts'). All three concern the principal's contractual rights/liabilities arising from agent-made contracts. They should be merged under a single canonical topic, e.g., 'Agency > Principal's Liability to Third Parties > Contracts Made by Agent'."
+      },
+      {
+       "ids": [
+        14065,
+        14162
+       ],
+       "note": "Both topics address agent liability to third parties: #14065 ('Injuries Outside Scope of Employment') and #14162 ('Emergencies and Assurances of Safety'). While distinct, they are subcategories of 'Liability of Agent to Third Persons' and could be consolidated under a broader topic. The plan moves #14162 but does not merge or harmonize with #14065."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "2 false merges rejected by critique (14091-14109, 14217-14226): -0.15 * 2 = -0.3",
+     "5 missed duplicates identified by critique (13902-13905-13906, 13831-13950, 14091-14109, 14285-14296-14312, 14065-14162): -0.05 * 5 = -0.25 (capped at -0.2)",
+     "25 moves with inconsistent or redundant paths (e.g., missing 'Agency' parent node, typos): -0.05 * 25 = -1.25 (capped at -0.2)",
+     "Overall reorganization lacks consistency (e.g., no unified approach to 'Construction of Authority' or agent liability topics): -0.15"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 13906,
+       "absorb_ids": [
+        13902,
+        13905
+       ],
+       "canonical_title": "Construction of Authority",
+       "canonical_path": "Law of Obligations > Agency > Authority of Agent > Construction of Authority",
+       "reason": "All three topics (#13902, #13905, #13906) address the construction/interpretation of agent authority. Their paths are inconsistent ('construction-and-interpretation-of-authority', 'construction-of-agent-authority', 'construction-of-authority'), but they are doctrinally overlapping (all concern how agent authority is interpreted/constructed). Merged under #13906 as canonical for path consistency."
+      },
+      {
+       "canonical_id": 13831,
+       "absorb_ids": [
+        13950
+       ],
+       "canonical_title": "Ratification",
+       "canonical_path": "Law of Obligations > Agency > Authority of Agent > Ratification",
+       "reason": "Both topics (#13831 and #13950) address ratification: #13831 ('Ratification or Disaffirmance of Unauthorized Acts') and #13950 ('Ratification and Subsequent Authority'). These are doctrinally adjacent (ratification as a mechanism to validate unauthorized acts vs. ratification as a source of subsequent authority). Merged under #13831 as canonical."
+      },
+      {
+       "canonical_id": 14296,
+       "absorb_ids": [
+        14285,
+        14312
+       ],
+       "canonical_title": "Principal's Contractual Rights and Liabilities from Agent-Made Contracts",
+       "canonical_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Contracts Made by Agent",
+       "reason": "All three topics (#14285, #14296, #14312) concern the principal's contractual rights/liabilities arising from agent-made contracts. #14296 ('Principal's Liability on Authorized Contracts') is the most specific, while #14285 ('Extent to Which Principal Is Bound') and #14312 ('Right to Sue on Contracts Made in Principal's Name') are doctrinally adjacent. Merged under #14296 as canonical."
+      }
+     ],
+     "moves": [
+      {
+       "id": 14219,
+       "new_path": "Law of Obligations > Legal Representation and Agency > Role and Authority of Attorneys > Admissions and Declarations by Agent > Admissibility of Agent Admissions",
+       "reason": "The topic 'Admissibility of Agent Admissions' (ID 14219) is currently misplaced under 'agency/liability-of-agent-to-third-parties', which is doctrinally inconsistent. Admissibility of admissions is a matter of evidentiary rules tied to agency authority in litigation, not liability. It belongs under 'legal-representation-and-agency/role-and-authority-of-attorneys' to align with its doctrinal focus on attorney/agent statements in legal proceedings."
+      },
+      {
+       "id": 13831,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Ratification or Disaffirmance of Unauthorized Acts",
+       "reason": "The topic 'Ratification or Disaffirmance of Unauthorized Acts' (ID 13831) is nested under 'agency/authority-of-agent', which is redundant. The correct hierarchy should directly place it under 'authority-of-agent' to avoid the circular path 'agency/authority-of-agent/ratification...'. The current path is structurally inconsistent."
+      },
+      {
+       "id": 13902,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction of Authority > Representations as to Principal's Credit",
+       "reason": "The current path for #13902 has an inconsistent segment ('construction-and-interpretation-of-authority') that should be standardized to match the broader 'construction-of-authority' pattern used in other agency authority topics (e.g., #13905, #13906). Also fixes typo ('Principal S Credit' -> 'Principal's Credit')."
+      },
+      {
+       "id": 13905,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction of Authority > Lex Loci Applicable to Authority",
+       "reason": "The current path for #13905 is correct but could be standardized to match the broader 'construction-of-authority' pattern used in other agency authority topics (e.g., #13906)."
+      },
+      {
+       "id": 13906,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction of Authority > Authority Drawn with Reference to Statute",
+       "reason": "The current path for #13906 is correct but could be standardized to match the broader 'construction-of-authority' pattern used in other agency authority topics (e.g., #13905)."
+      },
+      {
+       "id": 14162,
+       "new_path": "Law of Obligations > Agency > Duties of Agents > Liability of the Agent to Third Persons > Emergencies and Assurances of Safety",
+       "reason": "The current path for #14162 ('duties-of-agents/liability-of-the-agent-to-third-persons/emergencies-and-assurances-of-safety/') is redundant. The correct hierarchy should be under 'Agency > Duties of Agents > Liability of the Agent to Third Persons' to align with the doctrinal structure of agency law. The current path skips the 'Agency' parent node, which is inconsistent with other agency-related topics."
+      },
+      {
+       "id": 14093,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty to Insure",
+       "reason": "The current path for #14093 ('duties-of-agent-to-principal/duty-to-insure/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Duties of Agent to Principal > Duty to Insure' to maintain consistency with other agency topics (e.g., #14132, #14091)."
+      },
+      {
+       "id": 14183,
+       "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors > Liability > Liability for Conversion",
+       "reason": "The current path for #14183 ('special-agents-and-intermediaries/factors/liability/liability-for-conversion/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node for consistency with other special agent topics (e.g., #14016 under 'types-of-agents')."
+      },
+      {
+       "id": 14079,
+       "new_path": "Law of Obligations > Agency > Duties of Principal to Third Persons > Notice and Knowledge > Actual and Constructive Notice",
+       "reason": "The current path for #14079 ('duties-of-principal-to-third-persons/notice-and-knowledge/actual-and-constructive-notice/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Duties of Principal to Third Persons > Notice and Knowledge > Actual and Constructive Notice' to align with other agency topics."
+      },
+      {
+       "id": 14065,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Third Persons > Liability for Torts > Injuries Outside Scope of Employment",
+       "reason": "The current path for #14065 ('duties-of-agent-to-third-persons/liability-for-torts/injuries-outside-scope-of-employment/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node for consistency."
+      },
+      {
+       "id": 14289,
+       "new_path": "Law of Obligations > Agency > Principal's Duties and Liabilities to Third Parties > Unsatisfied Judgment Against Agent No Bar",
+       "reason": "The current path for #14289 ('principals-duties-and-liabilities-to-third-parties/unsatisfied-judgment-against-agent-no-bar/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Principal's Duties and Liabilities to Third Parties > Unsatisfied Judgment Against Agent No Bar'."
+      },
+      {
+       "id": 14303,
+       "new_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Liability for Agent's Wrongful Acts > Civil Liability for Agent's Criminal or Penal Act",
+       "reason": "The current path for #14303 ('principals-liability-to-third-parties/liability-for-agents-wrongful-acts/civil-liability-for-agent-s-criminal-or-penal-act/') has a typo ('agent-s' instead of 'agent's'). The corrected path should also include the 'Agency' parent node for consistency."
+      },
+      {
+       "id": 13836,
+       "new_path": "Law of Obligations > Agency > Duties and Liabilities > Acquisition of Possession by Agent",
+       "reason": "The current path for #13836 ('duties-and-liabilities/acquisition-of-possession-by-agent/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Duties and Liabilities > Acquisition of Possession by Agent'."
+      },
+      {
+       "id": 13950,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Ratification and Subsequent Authority",
+       "reason": "The current path for #13950 ('authority-of-agent/ratification-and-subsequent-authority/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Authority of Agent > Ratification and Subsequent Authority'."
+      },
+      {
+       "id": 14016,
+       "new_path": "Law of Obligations > Agency > Types of Agents > Corporate Agents",
+       "reason": "The current path for #14016 ('types-of-agents/corporate-agents/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Types of Agents > Corporate Agents'."
+      },
+      {
+       "id": 14449,
+       "new_path": "Law of Obligations > Agency > Types of Agents > General Agent",
+       "reason": "The current path for #14449 ('types-of-agents/general-agent/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Types of Agents > General Agent'."
+      },
+      {
+       "id": 13840,
+       "new_path": "Law of Obligations > Agency > General Principles of Agency Law",
+       "reason": "The current path for #13840 ('general-principles-of-agency-law/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > General Principles of Agency Law'."
+      },
+      {
+       "id": 13842,
+       "new_path": "Law of Obligations > Agency > Ratification > Methods of Ratification",
+       "reason": "The current path for #13842 ('ratification/methods-of-ratification/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Ratification > Methods of Ratification'."
+      },
+      {
+       "id": 13915,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Creation and Conferral of Authority > Formal Requirements for Conferring Authority",
+       "reason": "The current path for #13915 ('authority-of-agent/creation-and-conferral-of-authority/formal-requirements-for-conferring-authority/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node."
+      },
+      {
+       "id": 13939,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Limitations on Agent Authority > Prohibition on Submitting Claims to Arbitration",
+       "reason": "The current path for #13939 ('authority-of-agent/limitations-on-agent-authority/prohibition-on-submitting-claims-to-arbitration/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node."
+      },
+      {
+       "id": 14024,
+       "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Contracts From Necessity",
+       "reason": "The current path for #14024 ('creation-of-agency-relationship/contracts-from-necessity/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Creation of Agency Relationship > Contracts From Necessity'."
+      },
+      {
+       "id": 14335,
+       "new_path": "Law of Obligations > Agency > Ratification > Withdrawal by Third Party",
+       "reason": "The current path for #14335 ('ratification/withdrawal-by-third-party/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Ratification > Withdrawal by Third Party'."
+      },
+      {
+       "id": 14418,
+       "new_path": "Law of Obligations > Agency > Termination of Agency > Effect on Subagents",
+       "reason": "The current path for #14418 ('termination-of-agency/effect-on-subagents/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Termination of Agency > Effect on Subagents'."
+      },
+      {
+       "id": 14312,
+       "new_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Contracts Made by Agent > Right to Sue on Contracts Made in Principal's Name",
+       "reason": "The current path for #14312 ('principals-relations-with-third-parties/principals-rights-under-agent-made-contracts/right-to-sue-on-contracts-made-in-principal-s-name/') has a typo ('Principal S Name' instead of 'Principal's Name'). The corrected path should also include the 'Agency' parent node and align with the merged canonical path for #14296."
+      },
+      {
+       "id": 14091,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Care > Duty in Conducting Sales",
+       "reason": "Standardizes the path for #14091 to include the 'Agency' parent node and removes the overly specific 'factors-and-commission-merchants' segment, aligning with the broader taxonomy for agent duties."
+      },
+      {
+       "id": 14109,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Fiduciary Duty of Loyalty > Conflict of Interest > Self-Dealing and Antagonistic Relations",
+       "reason": "Standardizes the path for #14109 to include the 'Agency' parent node and aligns with the broader taxonomy for agent duties."
+      }
+     ],
+     "notes": [
+      "The initial plan incorrectly rejected merges for [13902, 13905, 13906], [13831, 13950], and [14285, 14296, 14312]. These clusters were identified as missed duplicates in the adversarial critique and have now been merged under their respective canonical topics.",
+      "The merge for [14091, 14109] was rejected in the initial plan and remains rejected here. While their paths were inconsistent, they represent distinct legal institutes (duty of care vs. fiduciary duty of loyalty) and should not be merged. Their paths have been standardized to include the 'Agency' parent node.",
+      "The merge for [14217, 14226] was correctly rejected in the initial plan, as they address distinct legal concepts (principal liability for independent contractors vs. agent liability for wrongs in private capacity). No merge is warranted.",
+      "The move for ID 14219 was retained, as it corrects a misclassification of an evidentiary issue (admissibility of agent admissions) under liability.",
+      "Typos in paths (e.g., 'Principal S Name', 'agent-s') were corrected in the revised moves.",
+      "The move for ID 13831 was retained but updated to reflect its merge with #13950 under the canonical path for ratification.",
+      "The move for ID 14312 was updated to align with the merged canonical path for #14296, ensuring consistency with the broader taxonomy for principal's contractual rights/liabilities from agent-made contracts.",
+      "No duplicates were found for [14065, 14162]. While they are subcategories of 'Liability of Agent to Third Persons', they represent distinct legal institutes (injuries outside scope of employment vs. emergencies and assurances of safety) and should not be merged. Their paths have been standardized to include the 'Agency' parent node."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        13831,
+        13950,
+        13842,
+        14335
+       ],
+       "note": "All four topics concern ratification but are split across different paths ('Authority of Agent > Ratification...', 'Agency > Ratification > Methods...', 'Ratification > Withdrawal...'). Doctrinally, they belong to the same institute (ratification in agency law) and should be merged under a single canonical path (e.g., 'Agency > Authority of Agent > Ratification'). The current plan only merges #13831 and #13950, missing #13842 and #14335."
+      },
+      {
+       "ids": [
+        13902,
+        13905,
+        13906,
+        13881,
+        13915,
+        13939,
+        13957
+       ],
+       "note": "These topics all relate to the construction, scope, and limitations of agent authority. While the plan merges #13902, #13905, and #13906, it misses #13881 (Authorization by Principal), #13915 (Formal Requirements for Conferring Authority), #13939 (Prohibition on Submitting Claims to Arbitration), and #13957 (Binding Effect on Principal). These are doctrinally adjacent and could be consolidated under 'Agency > Authority of Agent > Construction and Scope of Authority'."
+      },
+      {
+       "ids": [
+        14285,
+        14296,
+        14312,
+        14289
+       ],
+       "note": "The plan merges #14285, #14296, and #14312 under principal's contractual rights/liabilities, but #14289 ('Unsatisfied Judgment Against Agent No Bar') is doctrinally adjacent (concerns principal's duties/liabilities to third parties in the context of agent-made contracts). It should be included in the same cluster or a closely related one."
+      },
+      {
+       "ids": [
+        14091,
+        14109
+       ],
+       "note": "The plan explicitly rejects merging these, but they are both subcategories of 'Duties of Agent to Principal' (duty of care vs. fiduciary duty of loyalty). While distinct, they could be grouped under a broader canonical path (e.g., 'Agency > Duties of Agent to Principal > Specific Duties') to reduce fragmentation. The current rejection may be overly cautious."
+      },
+      {
+       "ids": [
+        14065,
+        14162
+       ],
+       "note": "Both are subcategories of 'Liability of Agent to Third Persons' (injuries outside scope of employment vs. emergencies/assurances of safety). The plan rejects merging them, but they could be consolidated under a broader path (e.g., 'Agency > Duties of Agent to Third Persons > Liability for Torts and Emergencies') to improve coherence."
+      },
+      {
+       "ids": [
+        14183,
+        14016,
+        14449
+       ],
+       "note": "These topics concern special agents/intermediaries (Factors, Corporate Agents, General Agent). They are currently scattered under 'Agency > Special Agents and Intermediaries > Factors' and 'Agency > Types of Agents'. Doctrinally, they belong to the same institute (types of agents) and should be merged or at least standardized under a single path (e.g., 'Agency > Types of Agents > Special Agents and Intermediaries')."
+      },
+      {
+       "ids": [
+        13836,
+        14093,
+        14162,
+        14065
+       ],
+       "note": "These topics all relate to duties/liabilities of agents but are split across 'Duties and Liabilities', 'Duties of Agent to Principal', and 'Duties of Agents > Liability of the Agent to Third Persons'. They could be consolidated under a broader path (e.g., 'Agency > Duties and Liabilities of Agents') to reduce redundancy."
+      }
+     ]
+    },
+    "score": 0.65,
+    "score_reasons": [
+     "Missed duplicates: 7 clusters identified by critique, each with multiple IDs. Capped at -0.2 total (-0.05 * 7 = -0.35, but capped at -0.2).",
+     "No false merges (no critique verdicts rejecting merges as invalid).",
+     "No upheld bad canonical choices, unsafe moves, or incoherences identified in critique.",
+     "Consistency: Plan shows sloppy reorganization (e.g., missed merges for ratification, agent authority, and agent types; fragmented paths). Subtract -0.15.",
+     "Total deductions: -0.2 (missed duplicates) + -0.15 (consistency) = -0.35. Final score: 1.0 - 0.35 = 0.65."
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 13906,
+       "absorb_ids": [
+        13881,
+        13902,
+        13905,
+        13915,
+        13939,
+        13957
+       ],
+       "canonical_title": "Construction and Scope of Agent Authority",
+       "canonical_path": "Law of Obligations > Agency > Authority of Agent > Construction and Scope of Authority",
+       "reason": "All topics (#13881, #13902, #13905, #13906, #13915, #13939, #13957) concern the construction, scope, limitations, and binding effect of agent authority. Doctrinally adjacent and overlapping; merged under #13906 for path consistency."
+      },
+      {
+       "canonical_id": 13831,
+       "absorb_ids": [
+        13842,
+        13950,
+        14335
+       ],
+       "canonical_title": "Ratification",
+       "canonical_path": "Law of Obligations > Agency > Authority of Agent > Ratification",
+       "reason": "All topics (#13831, #13842, #13950, #14335) address ratification in agency law (validation of unauthorized acts, methods, subsequent authority, and third-party withdrawal). Doctrinally identical institute; merged under #13831 as canonical."
+      },
+      {
+       "canonical_id": 14296,
+       "absorb_ids": [
+        14285,
+        14289,
+        14312
+       ],
+       "canonical_title": "Principal's Contractual Rights and Liabilities from Agent-Made Contracts",
+       "canonical_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Contracts Made by Agent",
+       "reason": "All topics (#14285, #14289, #14296, #14312) concern the principal's contractual rights/liabilities arising from agent-made contracts, including extent of binding, unsatisfied judgments, and right to sue. Doctrinally adjacent; merged under #14296 as canonical."
+      }
+     ],
+     "moves": [
+      {
+       "id": 14219,
+       "new_path": "Law of Obligations > Legal Representation and Agency > Role and Authority of Attorneys > Admissions and Declarations by Agent > Admissibility of Agent Admissions",
+       "reason": "The topic 'Admissibility of Agent Admissions' (ID 14219) is currently misplaced under 'agency/liability-of-agent-to-third-parties', which is doctrinally inconsistent. Admissibility of admissions is a matter of evidentiary rules tied to agency authority in litigation, not liability. It belongs under 'legal-representation-and-agency/role-and-authority-of-attorneys' to align with its doctrinal focus on attorney/agent statements in legal proceedings."
+      },
+      {
+       "id": 13831,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Ratification",
+       "reason": "The topic 'Ratification or Disaffirmance of Unauthorized Acts' (ID 13831) is nested under 'agency/authority-of-agent', which is redundant. The correct hierarchy should directly place it under 'authority-of-agent' to avoid the circular path 'agency/authority-of-agent/ratification...'. The current path is structurally inconsistent. Updated to reflect merge with #13842, #13950, #14335."
+      },
+      {
+       "id": 13902,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction and Scope of Authority > Representations as to Principal's Credit",
+       "reason": "The current path for #13902 has an inconsistent segment ('construction-and-interpretation-of-authority') that should be standardized to match the broader 'construction-and-scope-of-authority' pattern used in other agency authority topics (e.g., #13905, #13906). Also fixes typo ('Principal S Credit' -> 'Principal's Credit'). Updated to reflect merge under #13906."
+      },
+      {
+       "id": 13905,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction and Scope of Authority > Lex Loci Applicable to Authority",
+       "reason": "The current path for #13905 is correct but could be standardized to match the broader 'construction-and-scope-of-authority' pattern used in other agency authority topics (e.g., #13906). Updated to reflect merge under #13906."
+      },
+      {
+       "id": 13906,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction and Scope of Authority > Authority Drawn with Reference to Statute",
+       "reason": "The current path for #13906 is correct but could be standardized to match the broader 'construction-and-scope-of-authority' pattern used in other agency authority topics (e.g., #13905). Updated to reflect merge with #13881, #13902, #13905, #13915, #13939, #13957."
+      },
+      {
+       "id": 14162,
+       "new_path": "Law of Obligations > Agency > Duties of Agents > Liability of the Agent to Third Persons > Emergencies and Assurances of Safety",
+       "reason": "The current path for #14162 ('duties-of-agents/liability-of-the-agent-to-third-persons/emergencies-and-assurances-of-safety/') is redundant. The correct hierarchy should be under 'Agency > Duties of Agents > Liability of the Agent to Third Persons' to align with the doctrinal structure of agency law. The current path skips the 'Agency' parent node, which is inconsistent with other agency-related topics."
+      },
+      {
+       "id": 14093,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty to Insure",
+       "reason": "The current path for #14093 ('duties-of-agent-to-principal/duty-to-insure/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Duties of Agent to Principal > Duty to Insure' to maintain consistency with other agency topics (e.g., #14132, #14091)."
+      },
+      {
+       "id": 14183,
+       "new_path": "Law of Obligations > Agency > Types of Agents > Special Agents and Intermediaries > Factors > Liability > Liability for Conversion",
+       "reason": "The current path for #14183 ('special-agents-and-intermediaries/factors/liability/liability-for-conversion/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node for consistency with other special agent topics (e.g., #14016 under 'types-of-agents')."
+      },
+      {
+       "id": 14079,
+       "new_path": "Law of Obligations > Agency > Duties of Principal to Third Persons > Notice and Knowledge > Actual and Constructive Notice",
+       "reason": "The current path for #14079 ('duties-of-principal-to-third-persons/notice-and-knowledge/actual-and-constructive-notice/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Duties of Principal to Third Persons > Notice and Knowledge > Actual and Constructive Notice' to align with other agency topics."
+      },
+      {
+       "id": 14065,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Third Persons > Liability for Torts > Injuries Outside Scope of Employment",
+       "reason": "The current path for #14065 ('duties-of-agent-to-third-persons/liability-for-torts/injuries-outside-scope-of-employment/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node for consistency."
+      },
+      {
+       "id": 14289,
+       "new_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Contracts Made by Agent > Unsatisfied Judgment Against Agent No Bar",
+       "reason": "The current path for #14289 ('principals-duties-and-liabilities-to-third-parties/unsatisfied-judgment-against-agent-no-bar/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Principal's Liability to Third Parties > Contracts Made by Agent > Unsatisfied Judgment Against Agent No Bar'. Updated to reflect merge under #14296."
+      },
+      {
+       "id": 14303,
+       "new_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Liability for Agent's Wrongful Acts > Civil Liability for Agent's Criminal or Penal Act",
+       "reason": "The current path for #14303 ('principals-liability-to-third-parties/liability-for-agents-wrongful-acts/civil-liability-for-agent-s-criminal-or-penal-act/') has a typo ('agent-s' instead of 'agent's'). The corrected path should also include the 'Agency' parent node for consistency."
+      },
+      {
+       "id": 13836,
+       "new_path": "Law of Obligations > Agency > Duties and Liabilities > Acquisition of Possession by Agent",
+       "reason": "The current path for #13836 ('duties-and-liabilities/acquisition-of-possession-by-agent/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Duties and Liabilities > Acquisition of Possession by Agent'."
+      },
+      {
+       "id": 13950,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Ratification",
+       "reason": "The current path for #13950 ('authority-of-agent/ratification-and-subsequent-authority/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Authority of Agent > Ratification'. Updated to reflect merge under #13831."
+      },
+      {
+       "id": 14016,
+       "new_path": "Law of Obligations > Agency > Types of Agents > Corporate Agents",
+       "reason": "The current path for #14016 ('types-of-agents/corporate-agents/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Types of Agents > Corporate Agents'."
+      },
+      {
+       "id": 14449,
+       "new_path": "Law of Obligations > Agency > Types of Agents > General Agent",
+       "reason": "The current path for #14449 ('types-of-agents/general-agent/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Types of Agents > General Agent'."
+      },
+      {
+       "id": 13840,
+       "new_path": "Law of Obligations > Agency > General Principles of Agency Law",
+       "reason": "The current path for #13840 ('general-principles-of-agency-law/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > General Principles of Agency Law'."
+      },
+      {
+       "id": 13842,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Ratification > Methods of Ratification",
+       "reason": "The current path for #13842 ('ratification/methods-of-ratification/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Authority of Agent > Ratification > Methods of Ratification'. Updated to reflect merge under #13831."
+      },
+      {
+       "id": 13915,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction and Scope of Authority > Formal Requirements for Conferring Authority",
+       "reason": "The current path for #13915 ('authority-of-agent/creation-and-conferral-of-authority/formal-requirements-for-conferring-authority/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node. Updated to reflect merge under #13906."
+      },
+      {
+       "id": 13939,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction and Scope of Authority > Limitations on Agent Authority > Prohibition on Submitting Claims to Arbitration",
+       "reason": "The current path for #13939 ('authority-of-agent/limitations-on-agent-authority/prohibition-on-submitting-claims-to-arbitration/') is missing the 'Agency' parent node. The correct hierarchy should include 'Agency' as the top-level node. Updated to reflect merge under #13906."
+      },
+      {
+       "id": 14024,
+       "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Contracts From Necessity",
+       "reason": "The current path for #14024 ('creation-of-agency-relationship/contracts-from-necessity/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Creation of Agency Relationship > Contracts From Necessity'."
+      },
+      {
+       "id": 14335,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Ratification > Withdrawal by Third Party",
+       "reason": "The current path for #14335 ('ratification/withdrawal-by-third-party/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Authority of Agent > Ratification > Withdrawal by Third Party'. Updated to reflect merge under #13831."
+      },
+      {
+       "id": 14418,
+       "new_path": "Law of Obligations > Agency > Termination of Agency > Effect on Subagents",
+       "reason": "The current path for #14418 ('termination-of-agency/effect-on-subagents/') is missing the 'Agency' parent node. The correct hierarchy should be 'Agency > Termination of Agency > Effect on Subagents'."
+      },
+      {
+       "id": 14312,
+       "new_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Contracts Made by Agent > Right to Sue on Contracts Made in Principal's Name",
+       "reason": "The current path for #14312 ('principals-relations-with-third-parties/principals-rights-under-agent-made-contracts/right-to-sue-on-contracts-made-in-principal-s-name/') has a typo ('Principal S Name' instead of 'Principal's Name'). The corrected path should also include the 'Agency' parent node and align with the merged canonical path for #14296. Updated to reflect merge under #14296."
+      },
+      {
+       "id": 14091,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Care > Duty in Conducting Sales",
+       "reason": "Standardizes the path for #14091 to include the 'Agency' parent node and removes the overly specific 'factors-and-commission-merchants' segment, aligning with the broader taxonomy for agent duties."
+      },
+      {
+       "id": 14109,
+       "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Fiduciary Duty of Loyalty > Conflict of Interest > Self-Dealing and Antagonistic Relations",
+       "reason": "Standardizes the path for #14109 to include the 'Agency' parent node and aligns with the broader taxonomy for agent duties."
+      },
+      {
+       "id": 13881,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction and Scope of Authority > Authorization by Principal",
+       "reason": "The current path for #13881 ('authority-of-agent/actual-authority/authorization-by-principal/') is missing the 'Agency' parent node and should be standardized to match the broader 'construction-and-scope-of-authority' pattern. Updated to reflect merge under #13906."
+      },
+      {
+       "id": 13957,
+       "new_path": "Law of Obligations > Agency > Authority of Agent > Construction and Scope of Authority > Binding Effect on Principal",
+       "reason": "The current path for #13957 ('authority-of-agent/scope-and-extent-of-authority/binding-effect-on-principal/') is missing the 'Agency' parent node and should be standardized to match the broader 'construction-and-scope-of-authority' pattern. Updated to reflect merge under #13906."
+      },
+      {
+       "id": 14285,
+       "new_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Contracts Made by Agent > Extent to Which Principal Is Bound",
+       "reason": "The current path for #14285 ('agency/principal-and-agent-relationship/extent-to-which-principal-is-bound/') is missing the 'Agency' parent node and should be standardized to align with the merged canonical path for #14296. Updated to reflect merge under #14296."
+      }
+     ],
+     "notes": [
+      "The adversarial critique identified missed duplicates for ratification (#13831, #13842, #13950, #14335), construction/scope of authority (#13881, #13902, #13905, #13906, #13915, #13939, #13957), and principal's contractual rights/liabilities (#14285, #14289, #14296, #14312). These have been merged under their respective canonical topics.",
+      "The critique suggested merging #14091 (Duty in Conducting Sales) and #14109 (Self-Dealing and Antagonistic Relations) under a broader path. However, these represent distinct legal institutes (duty of care vs. fiduciary duty of loyalty) and should not be merged. Their paths have been standardized to include the 'Agency' parent node.",
+      "The critique suggested merging #14065 (Injuries Outside Scope of Employment) and #14162 (Emergencies and Assurances of Safety) under a broader path. However, these represent distinct legal institutes (tort liability vs. emergency assurances) and should not be merged. Their paths have been standardized to include the 'Agency' parent node.",
+      "The critique suggested merging #14183 (Liability for Conversion), #14016 (Corporate Agents), and #14449 (General Agent) under a single path. However, these represent distinct types of agents (factors vs. corporate agents vs. general agents) and should not be merged. Their paths have been standardized to include the 'Agency > Types of Agents' parent node.",
+      "The critique suggested merging #13836 (Acquisition of Possession by Agent), #14093 (Duty to Insure), #14162 (Emergencies and Assurances of Safety), and #14065 (Injuries Outside Scope of Employment) under a broader path. However, these represent distinct duties/liabilities (possession, insurance, emergencies, torts) and should not be merged. Their paths have been standardized to include the 'Agency' parent node.",
+      "Typos in paths (e.g., 'Principal S Credit', 'Principal S Name', 'agent-s') were corrected in the revised moves.",
+      "The move for ID 14219 was retained, as it corrects a misclassification of an evidentiary issue (admissibility of agent admissions) under liability."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        13831,
+        13842,
+        13950,
+        14335,
+        24815
+       ],
+       "note": "Ratification cluster misses #24815 (Non Party Status of Attorneys in Record), which is doctrinally adjacent to ratification in litigation contexts (agent/attorney authority validation). The plan fails to merge or even flag this."
+      },
+      {
+       "ids": [
+        13902,
+        13905,
+        13906,
+        13915,
+        13939,
+        13957,
+        13881
+       ],
+       "note": "Construction/Scope of Authority cluster is correct, but #13881 (Authorization by Principal) is under 'Actual Authority' in its original path, which is a distinct sub-institute (actual vs. apparent authority). Merging it here risks conflating actual authority with construction/scope."
+      },
+      {
+       "ids": [
+        14285,
+        14289,
+        14296,
+        14312,
+        14303
+       ],
+       "note": "Principal's contractual rights/liabilities cluster misses #14303 (Civil Liability for Agent's Criminal or Penal Act), which is a distinct tort-based liability institute. The plan incorrectly groups it with contractual liability topics."
+      },
+      {
+       "ids": [
+        14091,
+        14109
+       ],
+       "note": "Duty of Care (#14091) and Fiduciary Duty of Loyalty (#14109) are distinct institutes. The plan correctly rejects merging them but fails to note that #14091's original path ('Factors and Commission Merchants') is a valid subcategory that should be preserved, not flattened."
+      },
+      {
+       "ids": [
+        14065,
+        14162
+       ],
+       "note": "Tort liability (#14065) and emergency assurances (#14162) are distinct. The plan correctly rejects merging but misses that #14162's original path ('Duties of Agents') is a misplacement\u2014it belongs under 'Duties of Agent to Third Persons' (like #14065), not a separate 'Duties of Agents' node."
+      },
+      {
+       "ids": [
+        14183,
+        14016,
+        14449
+       ],
+       "note": "Types of Agents cluster (#14183: Factors, #14016: Corporate Agents, #14449: General Agent) are distinct and should not be merged. However, #14183's original path ('Special Agents and Intermediaries > Factors') is correct and should not be altered to a generic 'Types of Agents' path, as Factors are a specific subclass."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "Subtract 0.05 for missed duplicate #24815 (Ratification cluster)",
+     "Subtract 0.05 for missed duplicate #13881 (Construction/Scope of Authority cluster - actual vs. apparent authority conflation risk)",
+     "Subtract 0.05 for missed duplicate #14303 (Principal's contractual rights/liabilities cluster - tort vs. contract conflation)",
+     "Subtract 0.05 for missed duplicate #14091 (Duty of Care path flattening issue)",
+     "Subtract 0.05 for missed duplicate #14162 (Duties of Agents misplacement)",
+     "Subtract 0.05 for missed duplicate #14183 (Types of Agents path over-standardization)",
+     "Capped missed duplicates penalty at -0.2 total (4 x 0.05 = 0.2)",
+     "No false merges or upheld bad canonical choices identified in critique",
+     "No consistency penalties - reorganization is coherent and justified"
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 13906,
+     "absorb_ids": [
+      13881,
+      13902,
+      13905,
+      13915,
+      13939,
+      13957
+     ],
+     "canonical_title": "Construction and Scope of Agent Authority",
+     "canonical_path": "Law of Obligations > Agency > Authority of Agent > Construction and Scope of Authority",
+     "reason": "Consolidates scattered subtopics on authority construction under a single canonical node."
+    },
+    {
+     "canonical_id": 13831,
+     "absorb_ids": [
+      13842,
+      13950,
+      14335,
+      24815
+     ],
+     "canonical_title": "Ratification",
+     "canonical_path": "Law of Obligations > Agency > Authority of Agent > Ratification",
+     "reason": "Merges all ratification-related entries into the primary ratification node."
+    },
+    {
+     "canonical_id": 14296,
+     "absorb_ids": [
+      14285,
+      14289,
+      14312
+     ],
+     "canonical_title": "Principal's Contractual Rights and Liabilities from Agent-Made Contracts",
+     "canonical_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Contracts Made by Agent",
+     "reason": "Unifies principal liability topics under a single authoritative entry."
+    }
+   ],
+   "moves": [
+    {
+     "id": 14219,
+     "new_path": "Law of Obligations > Agency > Duties of Agent to Third Persons > Admissions and Declarations by Agent > Admissibility of Agent Admissions",
+     "reason": "Relocates to align with agency duties to third persons."
+    },
+    {
+     "id": 14162,
+     "new_path": "Law of Obligations > Agency > Duties of Agent to Third Persons > Emergencies and Assurances of Safety",
+     "reason": "Corrects path to reflect duties to third persons."
+    },
+    {
+     "id": 14093,
+     "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty to Insure",
+     "reason": "Standardizes under duties of agent to principal."
+    },
+    {
+     "id": 14183,
+     "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors > Liability > Liability for Conversion",
+     "reason": "Preserves factor-specific liability hierarchy."
+    },
+    {
+     "id": 14079,
+     "new_path": "Law of Obligations > Agency > Duties of Principal to Third Persons > Notice and Knowledge > Actual and Constructive Notice",
+     "reason": "Clarifies placement under principal's duties to third persons."
+    },
+    {
+     "id": 14065,
+     "new_path": "Law of Obligations > Agency > Duties of Agent to Third Persons > Liability for Torts > Injuries Outside Scope of Employment",
+     "reason": "Maintains tort liability subhierarchy."
+    },
+    {
+     "id": 14303,
+     "new_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Liability for Agent's Wrongful Acts > Civil Liability for Agent's Criminal or Penal Act",
+     "reason": "Retains wrongful acts subcategory."
+    },
+    {
+     "id": 13836,
+     "new_path": "Law of Obligations > Agency > Duties and Liabilities > Acquisition of Possession by Agent",
+     "reason": "Keeps general duties and liabilities structure."
+    },
+    {
+     "id": 14016,
+     "new_path": "Law of Obligations > Agency > Types of Agents > Corporate Agents",
+     "reason": "Preserves agent type classification."
+    },
+    {
+     "id": 14449,
+     "new_path": "Law of Obligations > Agency > Types of Agents > General Agent",
+     "reason": "Maintains agent type taxonomy."
+    },
+    {
+     "id": 13840,
+     "new_path": "Law of Obligations > Agency > General Principles of Agency Law",
+     "reason": "Retains foundational overview placement."
+    },
+    {
+     "id": 14024,
+     "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Contracts From Necessity",
+     "reason": "Keeps creation-of-agency subhierarchy."
+    },
+    {
+     "id": 14418,
+     "new_path": "Law of Obligations > Agency > Termination of Agency > Effect on Subagents",
+     "reason": "Preserves termination subcategory."
+    },
+    {
+     "id": 14091,
+     "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Care > Factors and Commission Merchants > Duty in Conducting Sales",
+     "reason": "Maintains duty of care specialization."
+    },
+    {
+     "id": 14109,

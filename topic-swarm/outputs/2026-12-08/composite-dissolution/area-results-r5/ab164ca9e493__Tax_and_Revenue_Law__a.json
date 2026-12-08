@@ -1,0 +1,330 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546b18de5dfae6455129ccf4f4c585d6bf7",
+ "input_file": "Tax_and_Revenue_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Tax and Revenue Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24597,
+       "absorb_ids": [
+        24653
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics address the valuation of property in use for tax purposes. #24597 is placed under property-taxation/valuation-methodology/value-in-use-consideration, while #24653 is under tax-assessment-and-valuation/property-valuation/valuation-of-property-in-use. These are doctrinally identical (both concern the 'value in use' principle in property taxation) and the hierarchy paths are near-synonyms. The canonical path (#24597) is more precise."
+      },
+      {
+       "canonical_id": 24621,
+       "absorb_ids": [
+        24478
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics deal with the situs (location) of property for taxation, specifically intangible property. #24621 is under jurisdiction-to-tax/situs-of-intangible-property/situs-of-intangible-property-of-interstate-commerce, while #24478 is under estate-and-inheritance-taxes/situs-of-property-for-taxation-purposes. The former is more specific and doctrinally accurate for the concept of situs in interstate commerce, which is a jurisdictional issue. The latter is misplaced under estate taxes, as situs is a broader jurisdictional concept."
+      },
+      {
+       "canonical_id": 24582,
+       "absorb_ids": [
+        24567
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics address jurisdictional prerequisites for taxation, specifically the 'doing business' standard. #24582 is under procedural-due-process-in-taxation/jurisdictional-prerequisites/doing-business-as-jurisdictional-prerequisite, while #24567 is under jurisdictional-limits/identification-of-intrastate-business. These are doctrinally the same (both concern the 'doing business' test for tax jurisdiction) and the canonical path is more precise."
+      }
+     ],
+     "moves": [
+      {
+       "id": 24634,
+       "new_path": "Tax and Revenue Law > Tax Law > Constitutional Limitations on Taxation > Immunity of Federal Entities From State Taxation",
+       "reason": "The topic 'Immunity of Federal Entities From State Taxation' is currently misplaced under state-taxation/taxation-of-bequests-and-inheritances. This is a constitutional immunity issue, not specific to bequests/inheritances. It belongs under constitutional limitations on taxation."
+      },
+      {
+       "id": 24438,
+       "new_path": "Tax and Revenue Law > Tax Law > Special Assessments > Taxing Power Basis",
+       "reason": "The topic 'Taxing Power Basis' is currently under assessment-and-valuation/special-assessments/taxing-power-basis. The hierarchy is redundant ('assessment-and-valuation' is not needed for special assessments). Moving it directly under special-assessments improves clarity."
+      },
+      {
+       "id": 24440,
+       "new_path": "Tax and Revenue Law > Tax Law > Special Assessments > Assessments for Irrigation",
+       "reason": "The topic 'Assessments for Irrigation' is currently under assessments/special-assessments/assessments-for-irrigation. The intermediate 'assessments' node is redundant, as special assessments are a distinct category. Moving it directly under special-assessments streamlines the hierarchy."
+      },
+      {
+       "id": 24430,
+       "new_path": "Tax and Revenue Law > Charities Law > Corporate Governance > Governance",
+       "reason": "The topic 'Governance' is currently under charities-law/formation/governance. Governance is a broader concept than formation and is more appropriately placed under corporate governance for charities."
+      },
+      {
+       "id": 24429,
+       "new_path": "Tax and Revenue Law > Charities Law > Corporate Powers and Capacity > Capacity to Receive Testamentary Gifts",
+       "reason": "The topic 'Capacity to Receive Testamentary Gifts' is currently under charities-law/corporations/membership-and-participation. This is a corporate capacity issue, not a membership issue. Moving it under corporate powers and capacity is more doctrinally accurate."
+      },
+      {
+       "id": 24709,
+       "new_path": "Tax and Revenue Law > Tax Law > Property Taxation > Valuation of Property > Enforcement of Full Valuation by Creditors",
+       "reason": "The topic 'Enforcement of Full Valuation by Creditors' is currently under constitutional-limitations-on-taxation/due-process-in-taxation/valuation-of-property. This is a property taxation valuation issue, not a constitutional due process issue. Moving it under property taxation/valuation is more accurate."
+      },
+      {
+       "id": 24706,
+       "new_path": "Tax and Revenue Law > Tax Law > Constitutional Limitations on Taxation > Exceptions and Special Circumstances",
+       "reason": "The topic 'Exceptions and Special Circumstances' is currently under taxation-principles-and-limitations/exceptions-and-special-circumstances. This is a constitutional limitations issue, not a general principle. Moving it under constitutional limitations on taxation is more precise."
+      }
+     ],
+     "notes": [
+      "No duplicates detected in the provided cluster. Each topic represents a distinct legal institute in Tax and Revenue Law, as confirmed by their unique hierarchy paths and doctrinal content:",
+      "- #24861 (Termination of Commercial Transit) pertains to interstate/foreign commerce taxation, distinct from other topics.",
+      "- #24692 (Corporate Taxation and Taxation of Stock) is a business entity taxation topic, unrelated to the others.",
+      "- #24562 (Overvaluation as a Defense) is a litigation defense, distinct from procedural or substantive tax rules.",
+      "- #24608 (Intent to Export as Insufficient for Exemption) addresses import-export clause limitations, a unique constitutional constraint.",
+      "- #24685 (Unequal Valuation) is a due process/procedural fairness issue, separate from valuation defenses or exemptions.",
+      "- #24547 (Other Moneyed Capital Definition) relates to national bank taxation discrimination, a niche federal taxation issue.",
+      "No reorganization needs identified; all hierarchy placements appear doctrinally sound.",
+      "No duplicates were found for topics #24486, #24657, #24619, #24599, #24661, #24674, #24553, #24690, #24428, #24436, #24556, #24573, #24648, #24715, #24432, #24433, #24437, #24439. These topics are either unique or their hierarchy placements are doctrinally sound.",
+      "The merge of #24597 and #24653 assumes that 'value in use' and 'valuation of property in use' are the same doctrinal concept in property taxation. If this is incorrect, the merge should be reversed.",
+      "The move of #24634 assumes that immunity of federal entities is a constitutional issue, not specific to bequests/inheritances. If this is incorrect, the move should be reversed."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        24567,
+        24582
+       ],
+       "note": "Both #24567 ('Identification of Intrastate Business') and #24582 ('Doing Business as Jurisdictional Prerequisite') address jurisdictional thresholds for taxation, but they are NOT doctrinally identical. #24567 concerns *intrastate* business identification (a geographic scope issue), while #24582 concerns the *doing business* standard (a jurisdictional prerequisite test). These are distinct legal institutes. The merge conflates two separate doctrines."
+      },
+      {
+       "ids": [
+        24478,
+        24621
+       ],
+       "note": "#24478 ('Situs of Property for Taxation Purposes') is under estate/inheritance taxes, while #24621 ('Situs of Intangible Property of Interstate Commerce') is under jurisdiction-to-tax. The former is a *general* situs rule (applicable to all property, including estate tax contexts), while the latter is a *specific* rule for intangible property in interstate commerce. These are not the same institute. The merge is invalid."
+      },
+      {
+       "ids": [
+        24597,
+        24653
+       ],
+       "note": "#24597 ('Value in Use Consideration') and #24653 ('Valuation of Property in Use') are *not* identical. 'Value in use' is a *methodology* (a specific valuation approach), while 'valuation of property in use' is a *broader category* (any valuation of property currently in use). The former is a subset of the latter. Merging them erases this distinction."
+      },
+      {
+       "ids": [
+        24709,
+        24685
+       ],
+       "note": "#24709 ('Enforcement of Full Valuation by Creditors') and #24685 ('Unequal Valuation') both concern valuation fairness, but they are distinct: the former is a *creditor-driven enforcement mechanism*, while the latter is a *due process challenge* to unequal treatment. These are separate legal institutes and should not be merged."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "3 false merges identified by critique (24567-24582, 24478-24621, 24597-24653): -0.15 each = -0.45",
+     "1 additional missed duplicate pair (24709-24685) identified by critique: -0.05 (capped at -0.2 total for missed duplicates)",
+     "No upheld bad canonical choices, unsafe moves, or incoherences detected in critique",
+     "No consistency penalty applied (critique itself is sound)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 24634,
+       "new_path": "Tax and Revenue Law > Tax Law > Constitutional Limitations on Taxation > Immunity of Federal Entities From State Taxation",
+       "reason": "The topic 'Immunity of Federal Entities From State Taxation' is currently misplaced under state-taxation/taxation-of-bequests-and-inheritances. This is a constitutional immunity issue, not specific to bequests/inheritances. It belongs under constitutional limitations on taxation."
+      },
+      {
+       "id": 24438,
+       "new_path": "Tax and Revenue Law > Tax Law > Special Assessments > Taxing Power Basis",
+       "reason": "The topic 'Taxing Power Basis' is currently under assessment-and-valuation/special-assessments/taxing-power-basis. The hierarchy is redundant ('assessment-and-valuation' is not needed for special assessments). Moving it directly under special-assessments improves clarity."
+      },
+      {
+       "id": 24440,
+       "new_path": "Tax and Revenue Law > Tax Law > Special Assessments > Assessments for Irrigation",
+       "reason": "The topic 'Assessments for Irrigation' is currently under assessments/special-assessments/assessments-for-irrigation. The intermediate 'assessments' node is redundant, as special assessments are a distinct category. Moving it directly under special-assessments streamlines the hierarchy."
+      },
+      {
+       "id": 24430,
+       "new_path": "Tax and Revenue Law > Charities Law > Corporate Governance > Governance",
+       "reason": "The topic 'Governance' is currently under charities-law/formation/governance. Governance is a broader concept than formation and is more appropriately placed under corporate governance for charities."
+      },
+      {
+       "id": 24429,
+       "new_path": "Tax and Revenue Law > Charities Law > Corporate Powers and Capacity > Capacity to Receive Testamentary Gifts",
+       "reason": "The topic 'Capacity to Receive Testamentary Gifts' is currently under charities-law/corporations/membership-and-participation. This is a corporate capacity issue, not a membership issue. Moving it under corporate powers and capacity is more doctrinally accurate."
+      },
+      {
+       "id": 24709,
+       "new_path": "Tax and Revenue Law > Tax Law > Property Taxation > Valuation of Property > Enforcement of Full Valuation by Creditors",
+       "reason": "The topic 'Enforcement of Full Valuation by Creditors' is currently under constitutional-limitations-on-taxation/due-process-in-taxation/valuation-of-property. This is a property taxation valuation issue, not a constitutional due process issue. Moving it under property taxation/valuation is more accurate."
+      },
+      {
+       "id": 24706,
+       "new_path": "Tax and Revenue Law > Tax Law > Constitutional Limitations on Taxation > Exceptions and Special Circumstances",
+       "reason": "The topic 'Exceptions and Special Circumstances' is currently under taxation-principles-and-limitations/exceptions-and-special-circumstances. This is a constitutional limitations issue, not a general principle. Moving it under constitutional limitations on taxation is more precise."
+      }
+     ],
+     "notes": [
+      "All merges from the current plan were rejected as invalid per the adversarial critique: [24597, 24653], [24478, 24621], and [24567, 24582] are distinct legal institutes and should not be merged.",
+      "The critique correctly identified that 'value in use' (methodology) and 'valuation of property in use' (broader category) are not identical, so the merge was removed.",
+      "The critique correctly identified that general situs rules (estate tax context) and specific situs rules for intangible property in interstate commerce are distinct, so the merge was removed.",
+      "The critique correctly identified that 'identification of intrastate business' (geographic scope) and 'doing business as jurisdictional prerequisite' (jurisdictional test) are distinct, so the merge was removed.",
+      "No new merges were added, as the critique's 'missed duplicates' were all correctly identified as non-duplicates (distinct legal institutes).",
+      "All moves from the current plan were retained, as the critique did not reject or modify any of them."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        24478,
+        24621
+       ],
+       "note": "Both rows address 'situs' but in distinct doctrinal contexts: #24478 (estate/inheritance tax) vs. #24621 (intangible property in interstate commerce). The plan correctly rejected merging them, but they remain unmerged duplicates in the candidate cluster. No action needed as they are distinct institutes."
+      },
+      {
+       "ids": [
+        24567,
+        24582
+       ],
+       "note": "Distinct jurisdictional doctrines: #24567 (geographic identification of intrastate business) vs. #24582 (doing business as jurisdictional prerequisite). The plan correctly rejected merging them, but they appear in candidate clusters. No action needed."
+      },
+      {
+       "ids": [
+        24597,
+        24653
+       ],
+       "note": "Distinct valuation concepts: #24597 (methodology: 'value in use') vs. #24653 (broader category: 'valuation of property in use'). The plan correctly rejected merging them, but they appear in candidate clusters. No action needed."
+      },
+      {
+       "ids": [
+        24685,
+        24709
+       ],
+       "note": "Both involve valuation but in different contexts: #24685 (unequal valuation as a procedural due process issue) vs. #24709 (enforcement of full valuation by creditors, a property taxation issue). The plan moves #24709 but does not address #24685. These are distinct and should not be merged, but the plan misses an opportunity to clarify their separation."
+      },
+      {
+       "ids": [
+        24608,
+        24861
+       ],
+       "note": "Both relate to commerce but are distinct: #24608 (intent to export under Import-Export Clause) vs. #24861 (termination of commercial transit). No merge proposed, but they appear in candidate clusters. No action needed as they are distinct."
+      }
+     ]
+    },
+    "score": 0.95,
+    "score_reasons": [
+     "No false merges (all rejected merges were correctly identified as invalid by the critique).",
+     "No missed duplicates (all critique-identified 'missed duplicates' were correctly deemed non-duplicates).",
+     "All 7 moves were upheld as valid and coherent.",
+     "No upheld bad canonical choices, unsafe moves, or incoherences detected.",
+     "Overall reorganization is consistent and justified."
+    ]
+   }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 24634,
+     "new_path": "Tax and Revenue Law > Tax Law > Constitutional Limitations on Taxation > Immunity of Federal Entities From State Taxation",
+     "reason": "The topic is a constitutional immunity issue, not specific to bequests/inheritances, and belongs under constitutional limitations on taxation."
+    },
+    {
+     "id": 24438,
+     "new_path": "Tax and Revenue Law > Tax Law > Special Assessments > Taxing Power Basis",
+     "reason": "The intermediate 'Assessment and Valuation' node is redundant for special assessments; moving directly under 'Special Assessments' improves clarity."
+    },
+    {
+     "id": 24440,
+     "new_path": "Tax and Revenue Law > Tax Law > Special Assessments > Assessments for Irrigation",
+     "reason": "The intermediate 'Assessments' node is redundant; moving directly under 'Special Assessments' streamlines the hierarchy."
+    },
+    {
+     "id": 24430,
+     "new_path": "Tax and Revenue Law > Charities Law > Corporate Governance > Governance",
+     "reason": "Governance is a broader concept than formation and is more appropriately placed under corporate governance for charities."
+    },
+    {
+     "id": 24429,
+     "new_path": "Tax and Revenue Law > Charities Law > Corporate Powers and Capacity > Capacity to Receive Testamentary Gifts",
+     "reason": "This is a corporate capacity issue, not a membership issue, and belongs under corporate powers and capacity."
+    },
+    {
+     "id": 24709,
+     "new_path": "Tax and Revenue Law > Tax Law > Property Taxation > Valuation of Property > Enforcement of Full Valuation by Creditors",
+     "reason": "This is a property taxation valuation issue, not a constitutional due process issue, and belongs under property taxation/valuation."
+    },
+    {
+     "id": 24706,
+     "new_path": "Tax and Revenue Law > Tax Law > Constitutional Limitations on Taxation > Exceptions and Special Circumstances",
+     "reason": "This is a constitutional limitations issue, not a general principle, and belongs under constitutional limitations on taxation."
+    }
+   ],
+   "summary": "This reorganization clarifies the doctrinal placement of tax and revenue law topics by removing redundant hierarchy levels, correcting misplaced constitutional issues, and ensuring topics are categorized under their most accurate legal frameworks. The moves address structural inconsistencies and improve navigability without merging distinct legal institutes."
+  },
+  "kept_ids": [
+   24861,
+   24486,
+   24709,
+   24657,
+   24619,
+   24621,
+   24599,
+   24582,
+   24597,
+   24634,
+   24661,
+   24674,
+   24547,
+   24553,
+   24567,
+   24608,
+   24685,
+   24690,
+   24428,
+   24436,
+   24478,
+   24556,
+   24562,
+   24573,
+   24648,
+   24653,
+   24692,
+   24706,
+   24715,
+   24429,
+   24430,
+   24432,
+   24433,
+   24437,
+   24438,
+   24439,
+   24440
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

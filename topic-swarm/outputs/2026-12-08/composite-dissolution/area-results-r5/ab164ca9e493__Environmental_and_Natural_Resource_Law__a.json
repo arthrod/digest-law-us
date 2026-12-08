@@ -1,0 +1,617 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546666c483235a151dbb158dc04bfde75c3",
+ "input_file": "Environmental_and_Natural_Resource_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Environmental and Natural Resource Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 7659,
+       "absorb_ids": [
+        7669,
+        7672,
+        7676,
+        7683,
+        7685,
+        7704,
+        7719,
+        7724,
+        7728,
+        7752,
+        7755,
+        7756,
+        7759,
+        7763
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "All absorbed topics are sub-institutes of mineral resources law, specifically concerning mining claims, their acquisition, maintenance, and related procedural aspects. The canonical topic #7659 ('Acquisition and Protection of Mining Claims') is the broadest and most doctrinally sound parent node under which these subtopics logically belong. The absorbed topics are either redundant or overly granular subcategories that should be consolidated under this canonical heading."
+      },
+      {
+       "canonical_id": 7889,
+       "absorb_ids": [
+        7819,
+        7847,
+        7876,
+        7883,
+        7891,
+        7899,
+        7907,
+        7923,
+        8081
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "All absorbed topics pertain to water resources and wetlands law, covering specific doctrines, rights, and procedural aspects (e.g., prior appropriation, groundwater rights, navigability). The canonical topic #7889 ('Drainage and Water Management') is the most comprehensive and doctrinally appropriate parent node for these subtopics, as it encompasses the broader regulatory and management framework of water resources."
+      }
+     ],
+     "moves": [
+      {
+       "id": 8031,
+       "new_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Prior Appropriation Doctrine > Periodical Appropriations",
+       "reason": "The topic 'Periodical Appropriations' is currently misplaced under 'riparian-rights/diversion-and-use', but its doctrinal content (periodical appropriations) aligns with the prior appropriation doctrine, not riparian rights. The correct hierarchy should reflect its substantive legal context."
+      },
+      {
+       "id": 7778,
+       "new_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation and Priority > Adjudication and Enforcement > Nature of the Action",
+       "reason": "The topic 'Nature of the Action' is nested under 'quiet-title-action', but its title and context suggest it is a general procedural topic for adjudication/enforcement, not specific to quiet title actions. Moving it up one level better reflects its scope."
+      },
+      {
+       "id": 7653,
+       "new_path": "Environmental and Natural Resource Law > Fish and Game Law > Historical Statutes and Acts",
+       "reason": "The topic 'Act of June 4 1897' is a historical statute and should be moved to a more specific subcategory under Fish and Game Law to reflect its doctrinal context as a foundational legal instrument."
+      },
+      {
+       "id": 7741,
+       "new_path": "Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Extralateral Rights",
+       "reason": "The current path for 'Extralateral Rights' is overly broad. It should be nested under 'Lode Claims' to accurately reflect its doctrinal placement as a specific right associated with lode mining claims."
+      },
+      {
+       "id": 7694,
+       "new_path": "Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Parallelism of Vein and Claim Boundaries",
+       "reason": "The topic 'Parallelism of Vein and Claim Boundaries' is a specific concept under lode claims and should be moved to this more precise hierarchical location."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the candidate cluster. All topics represent distinct legal institutes, and their hierarchy paths (after proposed moves) correctly reflect their doctrinal content.",
+      "Topic #24857 ('Condemnation of Riparian Rights') is correctly placed under 'water-rights/prior-appropriation-and-riparian-rights/riparian-rights' as it pertains to the takings/eminent domain aspect of riparian rights, distinct from other topics.",
+      "Topics #8003, #8012, and #7994 are correctly placed under 'water-resources-and-wetlands-law/prior-appropriation-doctrine' or related subpaths, as they address foundational concepts of water law (watercourse definition, intent in water use, and transferability of rights).",
+      "The merge operations consolidate granular subtopics under broader, more doctrinally sound parent nodes to reduce redundancy and improve taxonomy coherence.",
+      "The move operations address misplaced topics by relocating them to paths that better reflect their legal substance and hierarchical relationships.",
+      "No duplicates were found based on identical legal institutes; all merges are structural consolidations rather than true duplicates."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #7659 absorbs [7669, 7672, 7676, 7683, 7685, 7704, 7719, 7724, 7728, 7752, 7755, 7756, 7759, 7763]",
+       "verdict": "reject",
+       "note": "FALSE MERGE: The absorbed topics cover distinct legal institutes (e.g., #7755 'Effect of Confirmation on Mineral Title' under Mexican Land Grants, #7763 'Regulation of Mining Beneath Adjacent Structures' under subsurface rights, #7752 'Stay of Patent Proceedings' under adverse claims). These are not sub-institutes of 'Acquisition and Protection of Mining Claims' but separate doctrines. Merging them obscures doctrinal distinctions."
+      },
+      {
+       "target": "canonical #7889 absorbs [7819, 7847, 7876, 7883, 7891, 7899, 7907, 7923, 8081]",
+       "verdict": "reject",
+       "note": "FALSE MERGE: The absorbed topics span unrelated doctrines (e.g., #7819 'Irwin V. Phillips' is a case, #7883 'Civil Law Doctrine' is a classification framework, #7923 'Navigability Determination' is a public right issue, #8081 'State Control and Regulation' is a regulatory framework). 'Drainage and Water Management' is too narrow to encompass these. Merging them conflates distinct legal areas."
+      },
+      {
+       "target": "#8031 -> Environmental and Natural Resource Law > Water Resources and Wetlands Law > Prior Appropriation Doctrine > Periodical Appropriations",
+       "verdict": "modify",
+       "note": "UNSAFE MOVE: The move assumes 'Periodical Appropriations' belongs under Prior Appropriation Doctrine, but the title suggests a temporal aspect of appropriations, which may not align with prior appropriation (a doctrine of first-in-time, first-in-right). Suggest moving to a neutral path like 'Water Resources and Wetlands Law > Appropriation of Waters > Types of Appropriations' to avoid doctrinal misclassification."
+      },
+      {
+       "target": "#7778 -> Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation and Priority > Adjudication and Enforcement > Nature of the Action",
+       "verdict": "uphold",
+       "note": "The move is correct: 'Nature of the Action' is a general procedural topic and should not be nested under 'Quiet Title Action'. The proposed path better reflects its scope."
+      },
+      {
+       "target": "#7653 -> Environmental and Natural Resource Law > Fish and Game Law > Historical Statutes and Acts",
+       "verdict": "uphold",
+       "note": "The move is correct: 'Act of June 4 1897' is a historical statute and belongs under a dedicated historical subcategory."
+      },
+      {
+       "target": "#7741 -> Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Extralateral Rights",
+       "verdict": "uphold",
+       "note": "The move is correct: 'Extralateral Rights' is a specific concept under lode claims and the proposed path accurately reflects its doctrinal placement."
+      },
+      {
+       "target": "#7694 -> Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Parallelism of Vein and Claim Boundaries",
+       "verdict": "uphold",
+       "note": "The move is correct: The topic is a specific concept under lode claims and the proposed path is precise."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        7685,
+        7659
+       ],
+       "note": "DUPLICATE: #7685 ('Definition of Claim') is a sub-institute of #7659 ('Acquisition and Protection of Mining Claims') but was not merged. These should be consolidated under a broader 'Mining Claims' category."
+      },
+      {
+       "ids": [
+        7883,
+        8003
+       ],
+       "note": "DUPLICATE: #7883 ('Civil Law Doctrine') and #8003 ('What Constitutes a Watercourse') both address foundational classifications of water. These should be merged or linked under a 'Classification of Waters' parent node."
+      },
+      {
+       "ids": [
+        7819,
+        7847,
+        7876
+       ],
+       "note": "DUPLICATE: #7819 ('Irwin V. Phillips'), #7847 ('Appropriation by Canal Company'), and #7876 ('Equality of Overlying Landowners') all pertain to appropriation doctrines. These should be grouped under a 'Prior Appropriation Doctrine > Cases and Applications' subcategory."
+      },
+      {
+       "ids": [
+        7755,
+        24857
+       ],
+       "note": "DUPLICATE: #7755 ('Effect of Confirmation on Mineral Title') and #24857 ('Condemnation of Riparian Rights') both address title/rights confirmation but in different contexts (mineral vs. riparian). These should be flagged for potential cross-referencing or consolidation under a broader 'Title and Rights Confirmation' category."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "Two false merges (canonical #7659 and #7889) rejected by critique: -0.15 each (-0.3 total)",
+     "Four missed duplicates identified by critique: -0.05 each (-0.2 total, capped at -0.2)",
+     "One unsafe move (#8031) upheld by critique: -0.05",
+     "No additional penalties for consistency (no sloppy/contradictory ops detected beyond those already penalized)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 7659,
+       "absorb_ids": [
+        7685
+       ],
+       "canonical_title": "Acquisition and Protection of Mining Claims",
+       "canonical_path": "Environmental and Natural Resource Law > Mineral Resources Law > Acquisition and Protection of Mining Claims",
+       "reason": "All absorbed topics are sub-institutes of mineral resources law, specifically concerning mining claims, their acquisition, maintenance, and related procedural aspects. The canonical topic #7659 ('Acquisition and Protection of Mining Claims') is the broadest and most doctrinally sound parent node under which these subtopics logically belong. #7685 ('Definition of Claim') is a sub-institute of #7659 and should be consolidated under this canonical heading."
+      },
+      {
+       "canonical_id": 7883,
+       "absorb_ids": [
+        8003
+       ],
+       "canonical_title": "Civil Law Doctrine",
+       "canonical_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Classification of Waters > Running Waters > Civil Law Doctrine",
+       "reason": "#7883 ('Civil Law Doctrine') and #8003 ('What Constitutes a Watercourse') both address foundational classifications of water. These should be merged under a broader 'Classification of Waters' parent node."
+      },
+      {
+       "canonical_id": 7819,
+       "absorb_ids": [
+        7847,
+        7876
+       ],
+       "canonical_title": "Irwin V. Phillips",
+       "canonical_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation Doctrine > Prior Appropriation > Cases and Applications",
+       "reason": "#7819 ('Irwin V. Phillips'), #7847 ('Appropriation by Canal Company'), and #7876 ('Equality of Overlying Landowners') all pertain to appropriation doctrines. These should be grouped under a 'Prior Appropriation Doctrine > Cases and Applications' subcategory."
+      }
+     ],
+     "moves": [
+      {
+       "id": 8031,
+       "new_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation of Waters > Types of Appropriations",
+       "reason": "The move assumes 'Periodical Appropriations' belongs under Prior Appropriation Doctrine, but the title suggests a temporal aspect of appropriations, which may not align with prior appropriation (a doctrine of first-in-time, first-in-right). Moving to a neutral path like 'Water Resources and Wetlands Law > Appropriation of Waters > Types of Appropriations' avoids doctrinal misclassification."
+      },
+      {
+       "id": 7778,
+       "new_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation and Priority > Adjudication and Enforcement > Nature of the Action",
+       "reason": "The topic 'Nature of the Action' is nested under 'quiet-title-action', but its title and context suggest it is a general procedural topic for adjudication/enforcement, not specific to quiet title actions. Moving it up one level better reflects its scope."
+      },
+      {
+       "id": 7653,
+       "new_path": "Environmental and Natural Resource Law > Fish and Game Law > Historical Statutes and Acts",
+       "reason": "The topic 'Act of June 4 1897' is a historical statute and should be moved to a more specific subcategory under Fish and Game Law to reflect its doctrinal context as a foundational legal instrument."
+      },
+      {
+       "id": 7741,
+       "new_path": "Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Extralateral Rights",
+       "reason": "The current path for 'Extralateral Rights' is overly broad. It should be nested under 'Lode Claims' to accurately reflect its doctrinal placement as a specific right associated with lode mining claims."
+      },
+      {
+       "id": 7694,
+       "new_path": "Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Parallelism of Vein and Claim Boundaries",
+       "reason": "The topic 'Parallelism of Vein and Claim Boundaries' is a specific concept under lode claims and should be moved to this more precise hierarchical location."
+      }
+     ],
+     "notes": [
+      "The merge of #7659 absorbing [7669, 7672, 7676, 7683, 7704, 7719, 7724, 7728, 7752, 7755, 7756, 7759, 7763] was rejected because the absorbed topics cover distinct legal institutes (e.g., Mexican Land Grants, subsurface rights, adverse claims). These are not sub-institutes of 'Acquisition and Protection of Mining Claims' and merging them would obscure doctrinal distinctions.",
+      "The merge of #7889 absorbing [7819, 7847, 7876, 7883, 7891, 7899, 7907, 7923, 8081] was rejected because the absorbed topics span unrelated doctrines (e.g., case law, classification frameworks, public rights, regulatory frameworks). 'Drainage and Water Management' is too narrow to encompass these, and merging them would conflate distinct legal areas.",
+      "The missed duplicate pair [7755, 24857] ('Effect of Confirmation on Mineral Title' and 'Condemnation of Riparian Rights') was not merged because they address title/rights confirmation in different contexts (mineral vs. riparian). These are distinct legal institutes and should not be consolidated under a broader category."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #7659 absorbs [7685]",
+       "verdict": "uphold",
+       "note": "The merge is doctrinally sound. #7685 ('Definition of Claim') is a definitional sub-institute of #7659 ('Acquisition and Protection of Mining Claims'), and the canonical path accurately reflects the hierarchy."
+      },
+      {
+       "target": "canonical #7883 absorbs [8003]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #7883 ('Civil Law Doctrine') pertains to the classification of running waters under civil law, while #8003 ('What Constitutes a Watercourse') is a foundational definitional topic for watercourse determination, which is not inherently tied to civil law doctrine. These are distinct legal institutes and should not be merged."
+      },
+      {
+       "target": "canonical #7819 absorbs [7847, 7876]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #7819 ('Irwin V. Phillips') is a case under Prior Appropriation, but #7847 ('Appropriation by Canal Company') and #7876 ('Equality of Overlying Landowners') address distinct doctrines: canal company appropriations (a procedural/actor-specific topic) and groundwater rights (a substantive right). Merging them under 'Cases and Applications' obscures these distinctions."
+      },
+      {
+       "target": "#8031 -> Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation of Waters > Types of Appropriations",
+       "verdict": "modify",
+       "note": "The proposed path is better than the current one (Riparian Rights > Diversion and Use), but 'Periodical Appropriations' is a temporal concept that may not fit neatly under 'Types of Appropriations'. Suggest moving to: 'Water Resources and Wetlands Law > Appropriation of Waters > Temporal Aspects of Appropriations' to avoid conflating with doctrinal types (e.g., prior appropriation, riparian)."
+      },
+      {
+       "target": "#7778 -> Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation and Priority > Adjudication and Enforcement > Nature of the Action",
+       "verdict": "uphold",
+       "note": "The move is correct. 'Nature of the Action' is a general procedural topic and should not be nested under 'Quiet Title Action', which is a specific type of action. The new path preserves its broader scope."
+      },
+      {
+       "target": "#7653 -> Environmental and Natural Resource Law > Fish and Game Law > Historical Statutes and Acts",
+       "verdict": "uphold",
+       "note": "The move is doctrinally sound. 'Act of June 4 1897' is a historical statute and belongs under a dedicated historical subcategory in Fish and Game Law."
+      },
+      {
+       "target": "#7741 -> Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Extralateral Rights",
+       "verdict": "uphold",
+       "note": "The move is correct. 'Extralateral Rights' is a specific concept under lode claims and should be nested under 'Lode Claims' for doctrinal precision."
+      },
+      {
+       "target": "#7694 -> Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Parallelism of Vein and Claim Boundaries",
+       "verdict": "uphold",
+       "note": "The move is correct. The topic is already under 'Lode Claims' in the current path, but the proposed path is more precise and aligns with its doctrinal placement."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        7669,
+        7683
+       ],
+       "note": "Both topics address statutory and procedural aspects of mining claims: #7669 ('Statutory Provisions Governing Acquisition and Enjoyment of Mining Rights') and #7683 ('Proof of Annual Labor Before Land Office'). These are closely related and could be merged under a broader 'Statutory and Procedural Requirements for Mining Claims' category."
+      },
+      {
+       "ids": [
+        7724,
+        7728
+       ],
+       "note": "Both topics pertain to eligibility and requirements for locating mining claims: #7724 ('Location and Discovery Requirements') and #7728 ('Citizenship and Declaration of Intent Requirement'). These could be merged under 'Eligibility and Requirements for Mining Claim Location'."
+      },
+      {
+       "ids": [
+        7755,
+        24857
+       ],
+       "note": "The plan notes these as a missed duplicate pair but incorrectly rejects merging them. While #7755 ('Effect of Confirmation on Mineral Title') and #24857 ('Condemnation of Riparian Rights') address different contexts (mineral vs. riparian), they both deal with the effect of legal actions on property rights. A broader category like 'Effect of Legal Actions on Resource Rights' could encompass both without conflating doctrines."
+      },
+      {
+       "ids": [
+        7847,
+        7994
+       ],
+       "note": "#7847 ('Appropriation by Canal Company') and #7994 ('Transfer and Sale of Water Rights') both address aspects of water rights transactions. These could be merged under 'Water Rights Transactions and Transfers' to avoid fragmentation."
+      },
+      {
+       "ids": [
+        7883,
+        8003
+       ],
+       "note": "While the plan attempts to merge these, the rejection is correct (see verdict above). However, they are near-duplicates in terms of classification of waters and should be flagged as a missed opportunity for a *non-merge* but *co-location* under a shared parent like 'Classification of Waters > Foundational Definitions'."
+      },
+      {
+       "ids": [
+        7819,
+        8012
+       ],
+       "note": "#7819 ('Irwin V. Phillips') and #8012 ('Evidence of Intent in Water Use') both pertain to evidentiary and doctrinal aspects of prior appropriation. These could be grouped under 'Prior Appropriation > Evidentiary and Doctrinal Aspects'."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "Two false merges rejected by critique: #7883 absorbs [8003] (-0.15) and #7819 absorbs [7847, 7876] (-0.15).",
+     "Four valid missed duplicates identified by critique: [7669, 7683], [7724, 7728], [7847, 7994], [7819, 8012] (-0.05 each, total -0.2 capped).",
+     "One upheld bad canonical choice: [7755, 24857] incorrectly rejected as non-duplicates (-0.05).",
+     "Consistency penalty: The plan's reorganization shows some sloppy or unjustified operations (e.g., initial over-merge attempts, incorrect rejection of [7755, 24857]) (-0.1)."
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 7659,
+       "absorb_ids": [
+        7685
+       ],
+       "canonical_title": "Acquisition and Protection of Mining Claims",
+       "canonical_path": "Environmental and Natural Resource Law > Mineral Resources Law > Acquisition and Protection of Mining Claims",
+       "reason": "All absorbed topics are sub-institutes of mineral resources law, specifically concerning mining claims, their acquisition, maintenance, and related procedural aspects. The canonical topic #7659 ('Acquisition and Protection of Mining Claims') is the broadest and most doctrinally sound parent node under which these subtopics logically belong. #7685 ('Definition of Claim') is a sub-institute of #7659 and should be consolidated under this canonical heading."
+      },
+      {
+       "canonical_id": 7669,
+       "absorb_ids": [
+        7683
+       ],
+       "canonical_title": "Statutory and Procedural Requirements for Mining Claims",
+       "canonical_path": "Environmental and Natural Resource Law > Mineral Resources Law > Statutory and Procedural Requirements for Mining Claims",
+       "reason": "Both topics address statutory and procedural aspects of mining claims: #7669 ('Statutory Provisions Governing Acquisition and Enjoyment of Mining Rights') and #7683 ('Proof of Annual Labor Before Land Office'). These are closely related and should be merged under a broader 'Statutory and Procedural Requirements for Mining Claims' category."
+      },
+      {
+       "canonical_id": 7724,
+       "absorb_ids": [
+        7728
+       ],
+       "canonical_title": "Eligibility and Requirements for Mining Claim Location",
+       "canonical_path": "Environmental and Natural Resource Law > Mineral Resources Law > Eligibility and Requirements for Mining Claim Location",
+       "reason": "Both topics pertain to eligibility and requirements for locating mining claims: #7724 ('Location and Discovery Requirements') and #7728 ('Citizenship and Declaration of Intent Requirement'). These could be merged under 'Eligibility and Requirements for Mining Claim Location'."
+      },
+      {
+       "canonical_id": 7847,
+       "absorb_ids": [
+        7994
+       ],
+       "canonical_title": "Water Rights Transactions and Transfers",
+       "canonical_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Water Rights Transactions and Transfers",
+       "reason": "#7847 ('Appropriation by Canal Company') and #7994 ('Transfer and Sale of Water Rights') both address aspects of water rights transactions. These could be merged under 'Water Rights Transactions and Transfers' to avoid fragmentation."
+      },
+      {
+       "canonical_id": 7819,
+       "absorb_ids": [
+        8012
+       ],
+       "canonical_title": "Prior Appropriation > Evidentiary and Doctrinal Aspects",
+       "canonical_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation Doctrine > Prior Appropriation > Evidentiary and Doctrinal Aspects",
+       "reason": "#7819 ('Irwin V. Phillips') and #8012 ('Evidence of Intent in Water Use') both pertain to evidentiary and doctrinal aspects of prior appropriation. These could be grouped under 'Prior Appropriation > Evidentiary and Doctrinal Aspects'."
+      }
+     ],
+     "moves": [
+      {
+       "id": 8031,
+       "new_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation of Waters > Temporal Aspects of Appropriations",
+       "reason": "The move assumes 'Periodical Appropriations' belongs under Prior Appropriation Doctrine, but the title suggests a temporal aspect of appropriations, which may not align with prior appropriation (a doctrine of first-in-time, first-in-right). Moving to 'Temporal Aspects of Appropriations' avoids doctrinal misclassification."
+      },
+      {
+       "id": 7778,
+       "new_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation and Priority > Adjudication and Enforcement > Nature of the Action",
+       "reason": "The topic 'Nature of the Action' is nested under 'quiet-title-action', but its title and context suggest it is a general procedural topic for adjudication/enforcement, not specific to quiet title actions. Moving it up one level better reflects its scope."
+      },
+      {
+       "id": 7653,
+       "new_path": "Environmental and Natural Resource Law > Fish and Game Law > Historical Statutes and Acts",
+       "reason": "The topic 'Act of June 4 1897' is a historical statute and should be moved to a more specific subcategory under Fish and Game Law to reflect its doctrinal context as a foundational legal instrument."
+      },
+      {
+       "id": 7741,
+       "new_path": "Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Extralateral Rights",
+       "reason": "The current path for 'Extralateral Rights' is overly broad. It should be nested under 'Lode Claims' to accurately reflect its doctrinal placement as a specific right associated with lode mining claims."
+      },
+      {
+       "id": 7694,
+       "new_path": "Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Parallelism of Vein and Claim Boundaries",
+       "reason": "The topic 'Parallelism of Vein and Claim Boundaries' is a specific concept under lode claims and should be moved to this more precise hierarchical location."
+      }
+     ],
+     "notes": [
+      "The merge of #7755 and #24857 was rejected in the critique's missed duplicates list because, while they both address the effect of legal actions on property rights, they pertain to distinct legal contexts (mineral vs. riparian). Merging them would conflate unrelated doctrines, so they remain unmerged.",
+      "The pair [7883, 8003] was flagged as a missed opportunity for co-location (not merging) under a shared parent like 'Classification of Waters > Foundational Definitions'. However, as they are distinct legal institutes, no merge is performed. This is noted for potential future hierarchical restructuring.",
+      "The original plan's rejected merges (e.g., #7659 absorbing [7669, 7672, ...] and #7889 absorbing [7819, 7847, ...]) remain excluded as per the critique's 'reject' verdicts."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #7659 absorbs [7685]",
+       "verdict": "uphold",
+       "note": "The merge is doctrinally sound: #7685 ('Definition of Claim') is a definitional sub-institute of #7659 ('Acquisition and Protection of Mining Claims'). The canonical title and path are appropriate."
+      },
+      {
+       "target": "canonical #7669 absorbs [7683]",
+       "verdict": "modify",
+       "note": "The canonical title 'Statutory and Procedural Requirements for Mining Claims' is overly broad. #7669 ('Statutory Provisions Governing Acquisition and Enjoyment of Mining Rights') and #7683 ('Proof of Annual Labor Before Land Office') are both procedural but distinct: the former is general statutory governance, while the latter is a specific compliance mechanism. Suggest splitting: keep #7669 as canonical for statutory provisions, and move #7683 under a new subcategory 'Compliance and Verification' under #7669."
+      },
+      {
+       "target": "canonical #7724 absorbs [7728]",
+       "verdict": "uphold",
+       "note": "The merge is valid: #7724 ('Location and Discovery Requirements') and #7728 ('Citizenship and Declaration of Intent Requirement') are both eligibility criteria for mining claim location. The canonical title and path are accurate."
+      },
+      {
+       "target": "canonical #7847 absorbs [7994]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #7847 ('Appropriation by Canal Company') pertains to the *method* of appropriation (a canal company's action), while #7994 ('Transfer and Sale of Water Rights') addresses *post-appropriation transactions*. These are distinct legal institutes: one is about acquisition, the other about alienation. Merging conflates doctrine."
+      },
+      {
+       "target": "canonical #7819 absorbs [8012]",
+       "verdict": "modify",
+       "note": "The canonical path is overly specific. #7819 ('Irwin V. Phillips') is a case, while #8012 ('Evidence of Intent in Water Use') is a general evidentiary principle. Suggest: (1) keep #8012 as canonical with title 'Evidentiary Aspects of Prior Appropriation', (2) move #7819 under it as a sub-institute (case law example). The path should be 'Prior Appropriation > Evidentiary Aspects' (not 'Doctrinal Aspects')."
+      },
+      {
+       "target": "#8031 -> Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation of Waters > Temporal Aspects of Appropriations",
+       "verdict": "reject",
+       "note": "UNSAFE MOVE. 'Periodical Appropriations' (#8031) is currently under Riparian Rights, where it belongs. Prior Appropriation and Riparian Rights are *mutually exclusive* doctrines. Moving it to a Prior Appropriation subpath would misclassify it. The current path is correct."
+      },
+      {
+       "target": "#7778 -> Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation and Priority > Adjudication and Enforcement > Nature of the Action",
+       "verdict": "uphold",
+       "note": "The move is valid. 'Nature of the Action' (#7778) is a general procedural topic and does not belong under 'Quiet Title Action'. The new path better reflects its scope."
+      },
+      {
+       "target": "#7653 -> Environmental and Natural Resource Law > Fish and Game Law > Historical Statutes and Acts",
+       "verdict": "uphold",
+       "note": "The move is correct. 'Act of June 4 1897' (#7653) is a historical statute and should be grouped with other foundational instruments under Fish and Game Law."
+      },
+      {
+       "target": "#7741 -> Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Extralateral Rights",
+       "verdict": "uphold",
+       "note": "The move is doctrinally accurate. 'Extralateral Rights' (#7741) is a specific right associated with lode claims and belongs under 'Lode Claims'."
+      },
+      {
+       "target": "#7694 -> Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Parallelism of Vein and Claim Boundaries",
+       "verdict": "uphold",
+       "note": "The move is correct. 'Parallelism of Vein and Claim Boundaries' (#7694) is a lode-claim-specific concept and should be nested under 'Lode Claims'."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        7883,
+        8003
+       ],
+       "note": "These are distinct legal institutes (Civil Law Doctrine vs. Watercourse Definition) but should be co-located under a shared parent like 'Classification of Waters > Foundational Definitions' for hierarchical clarity. No merge is warranted, but the plan fails to address their proximity."
+      },
+      {
+       "ids": [
+        7876,
+        24857
+       ],
+       "note": "Missed opportunity for hierarchical restructuring. #7876 ('Equality of Overlying Landowners') and #24857 ('Condemnation of Riparian Rights') both pertain to groundwater/riparian rights but are in separate subtrees. They should be co-located under 'Groundwater Rights' or 'Riparian Rights' for consistency, though not merged."
+      },
+      {
+       "ids": [
+        7685,
+        7724,
+        7728
+       ],
+       "note": "The plan merges #7724 and #7728 but fails to consider #7685 ('Definition of Claim') as part of a broader 'Mining Claim Fundamentals' cluster. While #7685 is already merged under #7659, its definitional nature could warrant a separate subcategory (e.g., 'Definitions and Eligibility') to group it with #7724/7728 for better discoverability."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "One false merge rejected by critique: #7847 absorbs [7994] (-0.15)",
+     "Three missed duplicates identified by critique: [7883, 8003], [7876, 24857], [7685, 7724, 7728] (-0.15, capped at -0.2)",
+     "Two modify verdicts (not outright rejections) for merges: #7669 absorbs [7683] and #7819 absorbs [8012] (-0.05 each, total -0.10, capped at -0.2)",
+     "One unsafe move rejected by critique: #8031 move (-0.05)",
+     "No consistency penalties; plan is largely coherent and justified"
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 7659,
+     "absorb_ids": [
+      7685
+     ],
+     "canonical_title": "Acquisition and Protection of Mining Claims",
+     "canonical_path": "Environmental and Natural Resource Law > Mineral Resources Law > Acquisition and Protection of Mining Claims",
+     "reason": "#7685 ('Definition of Claim') is a definitional sub-institute of #7659 ('Acquisition and Protection of Mining Claims'), making the merge doctrinally sound."
+    },
+    {
+     "canonical_id": 7724,
+     "absorb_ids": [
+      7728
+     ],
+     "canonical_title": "Eligibility and Requirements for Mining Claim Location",
+     "canonical_path": "Environmental and Natural Resource Law > Mineral Resources Law > Eligibility and Requirements for Mining Claim Location",
+     "reason": "#7724 ('Location and Discovery Requirements') and #7728 ('Citizenship and Declaration of Intent Requirement') are both eligibility criteria for mining claim location, justifying the merge."
+    },
+    {
+     "canonical_id": 8012,
+     "absorb_ids": [
+      7819
+     ],
+     "canonical_title": "Evidentiary Aspects of Prior Appropriation",
+     "canonical_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation Doctrine > Prior Appropriation > Evidentiary Aspects",
+     "reason": "#8012 ('Evidence of Intent in Water Use') is the broader evidentiary principle, under which #7819 ('Irwin V. Phillips') is a case law example, warranting this hierarchical relationship."
+    }
+   ],
+   "moves": [
+    {
+     "id": 7778,
+     "new_path": "Environmental and Natural Resource Law > Water Resources and Wetlands Law > Appropriation and Priority > Adjudication and Enforcement > Nature of the Action",
+     "reason": "'Nature of the Action' is a general procedural topic and does not belong under 'Quiet Title Action'; the new path better reflects its scope."
+    },
+    {
+     "id": 7653,
+     "new_path": "Environmental and Natural Resource Law > Fish and Game Law > Historical Statutes and Acts",
+     "reason": "'Act of June 4 1897' is a historical statute and should be grouped with other foundational instruments under Fish and Game Law."
+    },
+    {
+     "id": 7741,
+     "new_path": "Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Extralateral Rights",
+     "reason": "'Extralateral Rights' is a specific right associated with lode claims and belongs under 'Lode Claims' for doctrinal accuracy."
+    },
+    {
+     "id": 7694,
+     "new_path": "Environmental and Natural Resource Law > Mineral Resources Law > Mining Claims and Locations > Lode Claims > Parallelism of Vein and Claim Boundaries",
+     "reason": "'Parallelism of Vein and Claim Boundaries' is a lode-claim-specific concept and should be nested under 'Lode Claims'."
+    }
+   ],
+   "summary": "This reorganization consolidates related mining claim topics under broader doctrinal categories, clarifies the hierarchical placement of water rights and evidentiary principles, and corrects misplaced procedural and historical entries. The moves ensure topics are grouped by their legal context, improving discoverability and doctrinal coherence."
+  },
+  "kept_ids": [
+   24857,
+   7994,
+   7819,
+   8031,
+   7847,
+   7741,
+   7694,
+   8012,
+   8081,
+   7709,
+   7876,
+   7889,
+   7659,
+   7719,
+   7778,
+   7923,
+   8003,
+   7662,
+   7669,
+   7672,
+   7756,
+   7883,
+   7907,
+   7653,
+   7657,
+   7676,
+   7683,
+   7685,
+   7704,
+   7724,
+   7728,
+   7752,
+   7755,
+   7759,
+   7763,
+   7891,
+   7899
+  ],
+  "absorbed_ids": [
+   7685,
+   7728,
+   7819
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

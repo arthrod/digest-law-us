@@ -1,0 +1,193 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d10587854640605087fdae5ffaa0ff0a05789b7be3",
+ "input_file": "Finance_and_Lending_Law__alt.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Finance and Lending Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 10140,
+       "new_path": "Finance and Lending Law > Commercial Finance Law > Suretyship > Distinctions Between Sureties and Guarantors",
+       "reason": "The topic 'Distinctions Between Sureties and Guarantors' is currently misplaced at the top level of Commercial Finance Law. Doctrinally, it belongs under Suretyship, as it concerns the differentiation between two key parties in suretyship law. Moving it to a dedicated 'Suretyship' node (or under an existing suretyship-related hierarchy) aligns with its legal substance."
+      },
+      {
+       "id": 9994,
+       "new_path": "Finance and Lending Law > Commercial Finance Law > Common-Law and Statutory Liens > Agricultural Liens > Liens on Animals Damage Feasant",
+       "reason": "The current path places 'Liens on Animals Damage Feasant' under 'Agricultural and Livestock Liens', but the doctrinal context suggests it is a specific type of agricultural lien. The proposed path clarifies its placement under 'Agricultural Liens' as a subcategory, improving hierarchical consistency."
+      },
+      {
+       "id": 10061,
+       "new_path": "Finance and Lending Law > Commercial Finance Law > Common-Law Liens > Innkeepers' Liens > Distinction Between Innkeeper and Lodging House Keeper",
+       "reason": "The topic is currently under 'Common-Law Liens > Innkeepers Liens', but the title suggests it is a subtopic of innkeepers' liens. Moving it one level deeper under 'Innkeepers' Liens' better reflects its doctrinal specificity."
+      },
+      {
+       "id": 9847,
+       "new_path": "Finance and Lending Law > Commercial Finance Law > Carriers' Liens > Rights and Obligations of Carriers",
+       "reason": "The current path is correct, but the title 'Rights and Obligations of Carriers' is a general topic that should be explicitly nested under 'Carriers' Liens' to avoid ambiguity with other carrier-related doctrines (e.g., transportation law). No structural change is needed, but the path is confirmed as correct."
+      },
+      {
+       "id": 9990,
+       "new_path": "Finance and Lending Law > Commercial Finance Law > Common-Law and Equitable Liens > Scope and Limitations of Lien Rights > Non-Lienable Services > Superintendence of Construction",
+       "reason": "The current path is correct, but the title 'Superintendence of Construction' is a subtopic of non-lienable services. The proposed path explicitly reflects its placement under 'Non-Lienable Services' for clarity."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the provided cluster. All topics represent distinct legal institutes with unique doctrinal meanings and proper hierarchy placements (e.g., subrogation in bankruptcy vs. lienholder contexts, surety defenses, evidentiary rules, and discharge mechanisms).",
+      "No reorganization needed: each topic's hierarchy path aligns with its legal substance (e.g., 'Subrogation to Workmen's Priority Claims' correctly under Bankruptcy > Priority of Claims; surety-related topics under Commercial Finance Law > Surety sub-hierarchies).",
+      "No duplicates were identified in this shard. All topics appear to represent distinct legal institutes, and their hierarchy paths (while sometimes suboptimal) do not indicate true duplication.",
+      "The 'Distinctions Between Sureties and Guarantors' (ID 10140) is the most critical reorganization candidate, as its current placement is too broad and obscures its doctrinal focus.",
+      "Topics like 'Rights and Obligations of Carriers' (ID 9847) and 'Superintendence of Construction' (ID 9990) are correctly placed but could benefit from more explicit hierarchical nesting for clarity.",
+      "No merges were proposed because no two topics denote the same legal institute. String similarities (e.g., 'Liens on Animals Damage Feasant' and 'Statutory Artisan Lien') are false positives due to distinct doctrinal contexts."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        10866,
+        10924,
+        11102
+       ],
+       "note": "These three rows all concern surety discharge/defenses but are split across different paths ('Rights and Defenses of Surety', 'Rights and Liabilities of Sureties', and 'Surety S Defenses and Discharge'). They represent overlapping doctrinal areas (discharge mechanisms) and should be merged or at least consolidated under a single 'Discharge of Surety' hierarchy."
+      },
+      {
+       "ids": [
+        10364,
+        10895
+       ],
+       "note": "Both involve subrogation and evidentiary rules in surety contexts. While not identical, their doctrinal proximity (subrogation and admissibility in surety law) suggests they may belong under a unified 'Surety Rights and Remedies' hierarchy."
+      },
+      {
+       "ids": [
+        9847,
+        10061
+       ],
+       "note": "Both are lien-related but under different subcategories ('Carriers Liens' vs. 'Innkeepers Liens'). If the taxonomy treats all common-law liens uniformly, these could be consolidated under a broader 'Common-Law Liens' node with subtopics."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "No false merges (no merges proposed, so no -0.15 penalty)",
+     "3 missed duplicates identified by critique: -0.05 each, capped at -0.15 (3 * 0.05 = 0.15, within cap)",
+     "No upheld bad canonical choices, unsafe moves, or incoherences (no critique verdicts rejecting moves)",
+     "Consistency of reorganization: no penalty (moves are doctrinally sound and justified)"
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 10924,
+     "absorb_ids": [
+      10866,
+      11102
+     ],
+     "canonical_title": "Discharge of Surety",
+     "canonical_path": "Finance and Lending Law > Commercial Finance Law > Suretyship > Discharge of Surety",
+     "reason": "Rows 10866, 10924, and 11102 all address surety discharge mechanisms and defenses, which are doctrinally overlapping and belong under a unified 'Discharge of Surety' hierarchy."
+    },
+    {
+     "canonical_id": 10364,
+     "absorb_ids": [
+      10895
+     ],
+     "canonical_title": "Subrogation and Evidentiary Rules in Surety Contexts",
+     "canonical_path": "Finance and Lending Law > Commercial Finance Law > Suretyship > Surety Rights and Remedies",
+     "reason": "Rows 10364 and 10895 both concern subrogation and evidentiary rules in surety law, warranting consolidation under a 'Surety Rights and Remedies' hierarchy."
+    }
+   ],
+   "moves": [
+    {
+     "id": 10140,
+     "new_path": "Finance and Lending Law > Commercial Finance Law > Suretyship > Distinctions Between Sureties and Guarantors",
+     "reason": "The topic is doctrinally a suretyship subtopic and belongs under 'Suretyship' for clarity."
+    },
+    {
+     "id": 9994,
+     "new_path": "Finance and Lending Law > Commercial Finance Law > Common-Law and Statutory Liens > Agricultural Liens > Liens on Animals Damage Feasant",
+     "reason": "Clarifies its placement as a specific type of agricultural lien under 'Agricultural Liens'."
+    },
+    {
+     "id": 10061,
+     "new_path": "Finance and Lending Law > Commercial Finance Law > Common-Law Liens > Innkeepers' Liens > Distinction Between Innkeeper and Lodging House Keeper",
+     "reason": "Reflects its doctrinal specificity as a subtopic of innkeepers' liens."
+    },
+    {
+     "id": 9847,
+     "new_path": "Finance and Lending Law > Commercial Finance Law > Common-Law Liens > Carriers' Liens > Rights and Obligations of Carriers",
+     "reason": "Explicitly nests the topic under 'Carriers' Liens' to avoid ambiguity with other carrier-related doctrines."
+    },
+    {
+     "id": 9990,
+     "new_path": "Finance and Lending Law > Commercial Finance Law > Common-Law and Equitable Liens > Scope and Limitations of Lien Rights > Non-Lienable Services > Superintendence of Construction",
+     "reason": "Confirms its placement under 'Non-Lienable Services' for hierarchical clarity."
+    }
+   ],
+   "summary": "This reorganization consolidates overlapping surety discharge and subrogation topics under unified hierarchies, and relocates misplaced or ambiguously nested lien-related topics to their doctrinally accurate paths. The moves and merges improve taxonomic precision and eliminate redundancy in Finance and Lending Law."
+  },
+  "kept_ids": [
+   24802,
+   9753,
+   9994,
+   10924,
+   9907,
+   10439,
+   10551,
+   10493,
+   10301,
+   10364,
+   9967,
+   10866,
+   10391,
+   9724,
+   11002,
+   10683,
+   10116,
+   10755,
+   10735,
+   11146,
+   10267,
+   10895,
+   10636,
+   10814,
+   10192,
+   9847,
+   10140,
+   10661,
+   10242,
+   10525,
+   11078,
+   11143,
+   10061,
+   9668,
+   11102,
+   9925,
+   9990
+  ],
+  "absorbed_ids": [
+   10866,
+   10895,
+   11102
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

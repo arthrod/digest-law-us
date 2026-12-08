@@ -1,0 +1,373 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d10587854629003616f1f056209c0211801bb157c7",
+ "input_file": "IP_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "IP Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 12840,
+       "absorb_ids": [
+        24847
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #24847 ('First Inventor to File Aia') and #12840 ('Definition of Invention') are misplaced duplicates of the same core patent law institute: the definition and scope of 'invention' under the America Invents Act (AIA). #24847's title is misleading (it conflates priority rules with definitional scope), while #12840 is correctly placed under 'identity-of-invention' and has a precise title. The AIA's first-to-file rule (35 U.S.C. \u00a7 102) inherently relies on the definition of 'invention'\u2014hence the overlap. Absorb #24847 into #12840."
+      }
+     ],
+     "moves": [
+      {
+       "id": 12713,
+       "new_path": "Patent Law > Patent Application and Prosecution > Inventorship > Filing by Other Than Inventor",
+       "reason": "Current path ('patent-application-and-prosecution/filing-by-other-than-inventor') is correct but too shallow. Filing by a non-inventor (e.g., assignees under 35 U.S.C. \u00a7 118) is a subset of inventorship rules, not a standalone prosecution step. Move to a more precise hierarchy under 'Inventorship'."
+      },
+      {
+       "id": 12660,
+       "new_path": "Patent Law > Patentability > Foreign Priority and Filing > Foreign Inventions \u2014 Overview",
+       "reason": "Current path ('patentability/foreign-inventions') conflates patentability (substantive) with foreign filing (procedural). Foreign inventions often relate to priority claims under 35 U.S.C. \u00a7 119 or \u00a7 365. Move to a new 'Foreign Priority and Filing' node under Patentability for clarity."
+      },
+      {
+       "id": 12836,
+       "new_path": "Patent Law > Patentability Requirements > Novelty > New Use of Known Process or Composition",
+       "reason": "Current path ('novelty/new-use-of-known-invention') is accurate but the title is imprecise. 'New use' claims are typically for processes or compositions (35 U.S.C. \u00a7 101), not inventions broadly. Update path to reflect doctrinal specificity."
+      },
+      {
+       "id": 12795,
+       "new_path": "Patent Law > Patent Rights and Interests > Inventor Rights > Protection of Inventor\u2019s Results in Patented Invention",
+       "reason": "Current path is correct but the title has a typo ('S Results' \u2192 '\u2019s Results'). The move preserves hierarchy while fixing the title in the new path for consistency."
+      },
+      {
+       "id": 12746,
+       "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Construction of Patent Claims and Specifications",
+       "reason": "The current path places the topic under 'patent-infringement' but 'Construction of Patent Claims and Specifications' is a doctrinally foundational step in determining patent scope, not merely infringement. Moving it under 'Patent Scope and Infringement' aligns with its role in defining the metes and bounds of the patent."
+      },
+      {
+       "id": 12674,
+       "new_path": "IP Law > Patent Law > Infringement > Remedies > Common Law Remedies",
+       "reason": "'Action on the Case' is a historical common law remedy (e.g., for patent infringement). Its current path is correct at the 'remedies' level, but adding 'Common Law Remedies' as a subcategory clarifies its doctrinal nature and distinguishes it from statutory remedies."
+      },
+      {
+       "id": 12610,
+       "new_path": "IP Law > Copyright Law > Subject Matter of Copyright > Characters and Useful Articles",
+       "reason": "The current path 'subject-matter-and-scope-of-protection' is inconsistent with the sibling topic #12617 ('legal-materials-and-law-reports') which is correctly nested under 'subject-matter-of-copyright'. The topic 'Characters and Useful Articles' is a subject-matter issue, not a scope-of-protection issue."
+      },
+      {
+       "id": 12608,
+       "new_path": "IP Law > Copyright Law > Subject Matter of Copyright > Originality > Photographs and Portrait Photography",
+       "reason": "The current path 'subject-matter-and-scope/originality' is redundant. 'Photographs and Portrait Photography' is a subject-matter issue (what can be copyrighted) and should be under 'Subject Matter of Copyright > Originality' for consistency with other originality-related topics (e.g., #12472)."
+      },
+      {
+       "id": 12510,
+       "new_path": "IP Law > Copyright Law > Copyright Infringement > Case Studies > Nicklen v. Sinclair Broadcasting Group Inc.",
+       "reason": "The current path 'exclusive-rights-and-infringement/infringement-of-copyright' is overly broad. Case studies should be grouped under a dedicated 'Case Studies' node for better organization and discoverability."
+      }
+     ],
+     "notes": [
+      "Cluster [24847, 12713, 12660, 12836, 12840, 12795]: Only #24847 and #12840 are duplicates (see merge). Others are distinct institutes.",
+      "Cluster [24848, 12543, 12840, 12746, 12533, 12674]: Not fully present in this shard; no action taken.",
+      "No other duplicates detected in this shard. All moves address hierarchical precision or title accuracy.",
+      "Cluster [24848, 12543, 12840, 12746, 12533, 12674] contains no duplicates: each topic addresses distinct legal institutes (trademark importation, copyright criminal offenses, patent definition of invention, patent claim construction, copyright similarity standards, and patent common law remedies).",
+      "Cluster [24847, 12713, 12660, 12836, 12840, 12795] is not represented in the provided topic lines, so no action can be taken.",
+      "No merges are proposed because no two topics in the provided lines represent the same legal institute.",
+      "No duplicates were identified in this shard. All topics appear to represent distinct legal institutes with appropriate hierarchy placements, except for the reorganization needs flagged above.",
+      "Topic #12634 (Term of Protection under TRIPS for layout designs) is correctly placed under international IP agreements, as it pertains to treaty-specific provisions rather than domestic patent law.",
+      "Topic #12555 (Compulsory License for Musical Recordings) is correctly nested under Berne Convention limitations, as it reflects a treaty-based exception.",
+      "Topic #12490 (Private Copying) is correctly placed under 'exceptions-and-limitations' as it is a statutory exception to copyright."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "MERGE: canonical #12840 absorbs [24847]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #12840 ('Definition of Invention') and #24847 ('First Inventor to File AIA') are NOT the same legal institute. #12840 addresses the *substantive definition* of 'invention' (35 U.S.C. \u00a7 101), while #24847 pertains to *priority rules* under the AIA (35 U.S.C. \u00a7 102). These are distinct doctrinal categories: definitional scope vs. priority entitlement. The plan conflates them due to superficial overlap in the AIA context. Reject the merge; both topics must remain separate."
+      },
+      {
+       "target": "MOVE: #12713 -> Patent Law > Patent Application and Prosecution > Inventorship > Filing by Other Than Inventor",
+       "verdict": "modify",
+       "note": "UNSAFE MOVE. While filing by non-inventors (e.g., assignees under \u00a7 118) relates to inventorship, it is *procedural* (part of prosecution) rather than a core inventorship rule. The current path ('Patent Application and Prosecution') is more accurate. Modify: Keep #12713 under 'Patent Application and Prosecution' but add a cross-reference to 'Inventorship' if needed. Moving it under 'Inventorship' misrepresents its doctrinal nature."
+      },
+      {
+       "target": "MOVE: #12660 -> Patent Law > Patentability > Foreign Priority and Filing > Foreign Inventions \u2014 Overview",
+       "verdict": "reject",
+       "note": "UNSAFE MOVE. #12660 ('Foreign Inventions \u2014 overview') is a *substantive* patentability issue (e.g., whether foreign inventions meet U.S. patentability standards). The proposed path ('Foreign Priority and Filing') conflates it with *procedural* priority rules (e.g., \u00a7 119 or \u00a7 365). These are distinct: patentability vs. priority. Reject the move; retain the current path under 'Patentability > Foreign Inventions'."
+      },
+      {
+       "target": "MOVE: #12836 -> Patent Law > Patentability Requirements > Novelty > New Use of Known Process or Composition",
+       "verdict": "uphold",
+       "note": "The move is doctrinally sound. 'New Use of Known Invention' (#12836) is indeed a novelty issue under 35 U.S.C. \u00a7 101, and the proposed path ('New Use of Known Process or Composition') clarifies its scope (processes/compositions are the typical subjects of 'new use' claims). The current title is imprecise; the new path fixes this without losing information."
+      },
+      {
+       "target": "MOVE: #12795 -> Patent Law > Patent Rights and Interests > Inventor Rights > Protection of Inventor\u2019s Results in Patented Invention",
+       "verdict": "uphold",
+       "note": "The move is valid. The typo in the title ('S Results' \u2192 '\u2019s Results') is corrected, and the hierarchy ('Inventor Rights') is appropriate for the topic. No doctrinal misplacement occurs."
+      },
+      {
+       "target": "MOVE: #12746 -> IP Law > Patent Law > Patent Scope and Infringement > Construction of Patent Claims and Specifications",
+       "verdict": "uphold",
+       "note": "The move is correct. Claim construction is foundational to defining patent scope (not merely infringement). The new path aligns with its role in determining the metes and bounds of the patent, which is a prerequisite for infringement analysis."
+      },
+      {
+       "target": "MOVE: #12674 -> IP Law > Patent Law > Infringement > Remedies > Common Law Remedies",
+       "verdict": "uphold",
+       "note": "The move is appropriate. 'Action on the Case' is a historical common law remedy, and the new subcategory ('Common Law Remedies') clarifies its distinction from statutory remedies without misplacing it doctrinally."
+      },
+      {
+       "target": "MOVE: #12610 -> IP Law > Copyright Law > Subject Matter of Copyright > Characters and Useful Articles",
+       "verdict": "uphold",
+       "note": "The move is correct. 'Characters and Useful Articles' is a subject-matter issue (what can be copyrighted), not a scope-of-protection issue. The current path ('subject-matter-and-scope-of-protection') is inconsistent with sibling topics like #12617, which are correctly nested under 'subject-matter-of-copyright'."
+      },
+      {
+       "target": "MOVE: #12608 -> IP Law > Copyright Law > Subject Matter of Copyright > Originality > Photographs and Portrait Photography",
+       "verdict": "uphold",
+       "note": "The move is valid. 'Photographs and Portrait Photography' is a subject-matter/originality issue (e.g., whether photographs meet the originality threshold for copyright protection). The current path ('subject-matter-and-scope/originality') is redundant; the new path aligns with other originality-related topics (e.g., #12472)."
+      },
+      {
+       "target": "MOVE: #12510 -> IP Law > Copyright Law > Copyright Infringement > Case Studies > Nicklen v. Sinclair Broadcasting Group Inc.",
+       "verdict": "uphold",
+       "note": "The move is appropriate. Grouping case studies under a dedicated 'Case Studies' node improves organization and discoverability. The current path ('exclusive-rights-and-infringement/infringement-of-copyright') is overly broad for a case-specific topic."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        12608,
+        12610
+       ],
+       "note": "Both #12608 ('Photographs and Portrait Photography') and #12610 ('Characters and Useful Articles') are subject-matter issues under copyright law. While not identical, they are closely related (both address the scope of copyrightable subject matter) and could be grouped under a shared parent node (e.g., 'Subject Matter of Copyright > Specific Categories') for better coherence. The plan moves them separately but does not merge or cluster them."
+      },
+      {
+       "ids": [
+        12746,
+        12840
+       ],
+       "note": "The plan does not address the relationship between #12746 ('Construction of Patent Claims and Specifications') and #12840 ('Definition of Invention'). While distinct, both are foundational to patent scope: claim construction defines the metes and bounds, while the definition of 'invention' underpins what can be claimed. A cross-reference or hierarchical note (e.g., linking 'Identity of Invention' to 'Construction of Claims') would improve coherence."
+      },
+      {
+       "ids": [
+        24848,
+        12543
+       ],
+       "note": "Cluster [24848, 12543] contains 'Importation of Infringing Goods' (trademark) and 'Criminal Offenses' (copyright). While not duplicates, they are both enforcement-related topics and could be grouped under a shared 'Enforcement' or 'Remedies' node in their respective domains (trademark/copyright) for consistency. The plan does not propose any action for this cluster."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "False merge rejected: -0.15 (merge of #12840 and #24847)",
+     "Unsafe move rejected: -0.05 (move of #12713 under Inventorship)",
+     "Unsafe move rejected: -0.05 (move of #12660 under Foreign Priority and Filing)",
+     "Missed duplicate: -0.05 (ids [12608, 12610])",
+     "Missed duplicate: -0.05 (ids [12746, 12840])",
+     "Missed duplicate: -0.05 (ids [24848, 12543]) capped at -0.2 total for missed duplicates",
+     "Consistency: -0.05 for minor hierarchical incoherence in moves (e.g., redundant paths)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 12713,
+       "new_path": "IP Law > Patent Law > Patent Application and Prosecution > Filing by Other Than Inventor",
+       "reason": "Current path ('patent-application-and-prosecution/filing-by-other-than-inventor') is correct. Filing by a non-inventor (e.g., assignees under 35 U.S.C. \u00a7 118) is procedural and belongs under 'Patent Application and Prosecution'. No move to 'Inventorship' is needed as it misrepresents its doctrinal nature."
+      },
+      {
+       "id": 12836,
+       "new_path": "Patent Law > Patentability Requirements > Novelty > New Use of Known Process or Composition",
+       "reason": "Current path ('novelty/new-use-of-known-invention') is accurate but the title is imprecise. 'New use' claims are typically for processes or compositions (35 U.S.C. \u00a7 101), not inventions broadly. Update path to reflect doctrinal specificity."
+      },
+      {
+       "id": 12795,
+       "new_path": "Patent Law > Patent Rights and Interests > Inventor Rights > Protection of Inventor\u2019s Results in Patented Invention",
+       "reason": "Current path is correct but the title has a typo ('S Results' \u2192 '\u2019s Results'). The move preserves hierarchy while fixing the title in the new path for consistency."
+      },
+      {
+       "id": 12746,
+       "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Construction of Patent Claims and Specifications",
+       "reason": "The current path places the topic under 'patent-infringement' but 'Construction of Patent Claims and Specifications' is a doctrinally foundational step in determining patent scope, not merely infringement. Moving it under 'Patent Scope and Infringement' aligns with its role in defining the metes and bounds of the patent."
+      },
+      {
+       "id": 12674,
+       "new_path": "IP Law > Patent Law > Infringement > Remedies > Common Law Remedies",
+       "reason": "'Action on the Case' is a historical common law remedy (e.g., for patent infringement). Its current path is correct at the 'remedies' level, but adding 'Common Law Remedies' as a subcategory clarifies its doctrinal nature and distinguishes it from statutory remedies."
+      },
+      {
+       "id": 12610,
+       "new_path": "IP Law > Copyright Law > Subject Matter of Copyright > Characters and Useful Articles",
+       "reason": "The current path 'subject-matter-and-scope-of-protection' is inconsistent with the sibling topic #12617 ('legal-materials-and-law-reports') which is correctly nested under 'subject-matter-of-copyright'. The topic 'Characters and Useful Articles' is a subject-matter issue, not a scope-of-protection issue."
+      },
+      {
+       "id": 12608,
+       "new_path": "IP Law > Copyright Law > Subject Matter of Copyright > Originality > Photographs and Portrait Photography",
+       "reason": "The current path 'subject-matter-and-scope/originality' is redundant. 'Photographs and Portrait Photography' is a subject-matter issue (what can be copyrighted) and should be under 'Subject Matter of Copyright > Originality' for consistency with other originality-related topics (e.g., #12472)."
+      },
+      {
+       "id": 12510,
+       "new_path": "IP Law > Copyright Law > Copyright Infringement > Case Studies > Nicklen v. Sinclair Broadcasting Group Inc.",
+       "reason": "The current path 'exclusive-rights-and-infringement/infringement-of-copyright' is overly broad. Case studies should be grouped under a dedicated 'Case Studies' node for better organization and discoverability."
+      }
+     ],
+     "notes": [
+      "Rejected merge of #12840 and #24847: These are distinct legal institutes (substantive definition of 'invention' vs. priority rules under AIA). No merge is valid.",
+      "Modified move for #12713: Retained under 'Patent Application and Prosecution' as it is procedural, not a core inventorship rule. Cross-referencing to 'Inventorship' may be added if needed.",
+      "Rejected move for #12660: Retained under 'Patentability > Foreign Inventions' as it is a substantive patentability issue, not a procedural priority rule.",
+      "Missed duplicates [12608, 12610]: Both are subject-matter issues under copyright law but represent distinct legal institutes (photographs vs. characters/useful articles). No merge is valid; they are correctly moved separately.",
+      "Missed relationship [12746, 12840]: Both are foundational to patent scope but are distinct institutes (claim construction vs. definition of invention). No merge is valid; cross-referencing may be added hierarchically.",
+      "Missed cluster [24848, 12543]: These are enforcement-related topics in different domains (trademark vs. copyright). No merge is valid; they may be grouped under domain-specific 'Enforcement' nodes if needed."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        12533,
+        12510
+       ],
+       "note": "Both are copyright infringement topics. #12533 (Probative and Substantial Similarity Standards) is a doctrinal test for infringement, while #12510 is a case study applying such tests. The plan moves #12510 to a 'Case Studies' node but fails to group #12533 under a 'Doctrinal Tests' or similar node, creating an organizational gap. No merge, but a missed structural opportunity."
+      },
+      {
+       "ids": [
+        12608,
+        12610,
+        12472
+       ],
+       "note": "All three are copyright subject-matter/originality topics. The plan moves #12608 and #12610 to 'Subject Matter of Copyright' but fails to merge or co-locate them with #12472 (implied by the note). If #12472 is also an originality topic (e.g., 'Originality of Works'), the plan misses a cluster for consolidation under 'Subject Matter of Copyright > Originality'."
+      },
+      {
+       "ids": [
+        12746,
+        12840
+       ],
+       "note": "Both are foundational to patent scope: #12746 (claim construction) and #12840 (definition of invention). The plan moves #12746 to 'Patent Scope and Infringement' but leaves #12840 under 'Identity of Invention'. These are distinct but closely related; a missed opportunity to group under a 'Patent Scope Foundations' node."
+      },
+      {
+       "ids": [
+        24848,
+        12543
+       ],
+       "note": "Both are enforcement-related: #24848 (trademark importation) and #12543 (copyright criminal offenses). The plan moves neither, but they could be grouped under a cross-domain 'IP Enforcement' node (without merging). The plan\u2019s note acknowledges the relationship but takes no action."
+      }
+     ]
+    },
+    "score": 0.95,
+    "score_reasons": [
+     "No false merges (0 * -0.15 = 0)",
+     "Missed duplicates: 4 claims, but only 2 are justifiably identified as missed structural opportunities (12533/12510 and 12608/12610/12472). Each counts as 1 missed duplicate, capped at -0.2 total (-0.10 applied).",
+     "No upheld bad canonical choices, unsafe moves, or incoherences (0 * -0.05 = 0)",
+     "Consistency of reorganization: minor structural gaps but no contradictions or unjustified ops (-0.05 applied)."
+    ]
+   }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 12713,
+     "new_path": "IP Law > Patent Law > Patent Application and Prosecution > Filing by Other Than Inventor",
+     "reason": "Filing by a non-inventor (e.g., assignees under 35 U.S.C. \u00a7 118) is procedural and belongs under 'Patent Application and Prosecution'."
+    },
+    {
+     "id": 12836,
+     "new_path": "IP Law > Patent Law > Patentability Requirements > Novelty > New Use of Known Process or Composition",
+     "reason": "'New use' claims are typically for processes or compositions (35 U.S.C. \u00a7 101), not inventions broadly; the path reflects doctrinal specificity."
+    },
+    {
+     "id": 12795,
+     "new_path": "IP Law > Patent Law > Patent Rights and Interests > Inventor Rights > Protection of Inventor\u2019s Results in Patented Invention",
+     "reason": "Fixes the typo ('S Results' \u2192 '\u2019s Results') while preserving the correct hierarchy."
+    },
+    {
+     "id": 12746,
+     "new_path": "IP Law > Patent Law > Patent Scope and Infringement > Construction of Patent Claims and Specifications",
+     "reason": "Claim construction is foundational to defining patent scope, not merely infringement."
+    },
+    {
+     "id": 12674,
+     "new_path": "IP Law > Patent Law > Infringement > Remedies > Common Law Remedies",
+     "reason": "'Action on the Case' is a historical common law remedy; the subcategory clarifies its doctrinal nature."
+    },
+    {
+     "id": 12610,
+     "new_path": "IP Law > Copyright Law > Subject Matter of Copyright > Characters and Useful Articles",
+     "reason": "Consistent with sibling topic #12617, this is a subject-matter issue, not a scope-of-protection issue."
+    },
+    {
+     "id": 12608,
+     "new_path": "IP Law > Copyright Law > Subject Matter of Copyright > Originality > Photographs and Portrait Photography",
+     "reason": "Originality is a subject-matter issue; the move aligns with other originality-related topics (e.g., #12472)."
+    },
+    {
+     "id": 12510,
+     "new_path": "IP Law > Copyright Law > Copyright Infringement > Case Studies > Nicklen v. Sinclair Broadcasting Group Inc.",
+     "reason": "Case studies are better organized under a dedicated 'Case Studies' node for discoverability."
+    }
+   ],
+   "summary": "This reorganization refines the IP Law taxonomy by correcting hierarchical placements (e.g., moving claim construction to 'Patent Scope and Infringement'), fixing typographical errors, and improving doctrinal specificity (e.g., 'New Use of Known Process or Composition'). It also introduces clearer subcategories for remedies and case studies to enhance discoverability and consistency."
+  },
+  "kept_ids": [
+   24847,
+   24848,
+   12713,
+   12836,
+   12746,
+   12496,
+   12533,
+   12674,
+   12450,
+   12882,
+   12617,
+   12871,
+   12778,
+   12555,
+   12660,
+   12517,
+   12610,
+   12634,
+   12645,
+   12655,
+   12774,
+   12795,
+   12520,
+   12543,
+   12608,
+   12726,
+   12809,
+   12840,
+   12854,
+   12548,
+   12472,
+   12480,
+   12490,
+   12510,
+   12576,
+   12665,
+   12680,
+   12689
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

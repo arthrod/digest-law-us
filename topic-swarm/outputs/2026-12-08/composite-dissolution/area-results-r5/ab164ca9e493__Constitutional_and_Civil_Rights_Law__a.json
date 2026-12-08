@@ -1,0 +1,196 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d1058785462b54d112f197566c9095f30ae43ad8bb",
+ "input_file": "Constitutional_and_Civil_Rights_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Constitutional and Civil Rights Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 1708,
+       "new_path": "Federalism > State and Federal Powers > Relation to State Police Power",
+       "reason": "The topic 'Relation to State Police Power' is currently misplaced under 'Federal Taxing Power'. Doctrinally, the relationship between federal powers (including taxation) and state police power is a federalism issue, not a taxation-specific one. Moving it under 'Federalism > State and Federal Powers' aligns with its substantive legal context."
+      },
+      {
+       "id": 1532,
+       "new_path": "Constitutional and Civil Rights Law > Contracts Clause > Impairment of Contract > Public Franchises and Contracts > Impairment by Making Franchise Subject to Right",
+       "reason": "The current path for #1532 ('impairment-of-contract-obligations') is inconsistent with the rest of the Contracts Clause hierarchy (e.g., #1529 uses 'impairment-of-contract'). The correct placement should align with the existing structure under 'impairment-of-contract' for doctrinal coherence."
+      },
+      {
+       "id": 1901,
+       "new_path": "Constitutional and Civil Rights Law > Individual Rights Law > Freedom of Speech and Expression > Public Accommodations",
+       "reason": "Public accommodations are more doctrinally aligned with individual rights (e.g., First Amendment speech contexts in public forums) than as a standalone category. Current placement is too broad and lacks hierarchical precision."
+      },
+      {
+       "id": 1635,
+       "new_path": "Constitutional and Civil Rights Law > Federal Government Powers > Sovereign Immunity > Eleventh Amendment Doctrine",
+       "reason": "Eleventh Amendment Doctrine is a subset of sovereign immunity, which is a federal government power. Current placement as a top-level node under Constitutional and Civil Rights Law is inconsistent with its doctrinal classification."
+      },
+      {
+       "id": 1747,
+       "new_path": "Constitutional and Civil Rights Law > Fundamental Rights > Implied Fundamental Rights",
+       "reason": "The current path lacks the 'Fundamental Rights' parent node, which is the standard hierarchical placement for implied rights. This move aligns with the existing structure (e.g., #1732 under 'Fundamental Rights')."
+      },
+      {
+       "id": 1767,
+       "new_path": "Constitutional and Civil Rights Law > Individual Rights Law > Free Exercise Clause > Neutral Laws of General Applicability > Hostility Toward Religion as Free Exercise Violation",
+       "reason": "The current path uses 'Free Exercise of Religion' instead of 'Free Exercise Clause', which is inconsistent with the existing hierarchy (e.g., #1765 uses 'Free Exercise Clause'). Standardizing the parent node improves doctrinal clarity."
+      },
+      {
+       "id": 1683,
+       "new_path": "Constitutional and Civil Rights Law > Federal Government Powers > Enumerated Congressional Powers > Commerce Clause > Scope of the Commerce Power",
+       "reason": "The current path uses 'Commerce Power' instead of 'Commerce Clause', which is the standard doctrinal term. Aligning with 'Commerce Clause' (as seen in #1503) ensures consistency."
+      }
+     ],
+     "notes": [
+      "Cluster [24858, 1712, 1585, 1770, 1735, 1708] contains no duplicates: each topic represents a distinct legal institute (e.g., partisan gerrymandering, taxation limits, segregation doctrine, free speech regulation, constitutional construction, and federal-state power relations).",
+      "No merges are warranted as all topics are doctrinally unique and correctly placed except for #1708, which is flagged for reorganization.",
+      "Cluster [24859, 1630, 1529, 1572, 1698, 1532] contains no duplicates: all topics represent distinct legal institutes (e.g., quo warranto, Eighth Amendment, Contracts Clause, affirmative action, Confederate debt, and franchise impairment).",
+      "No merges are justified as no two rows denote the same legal institute.",
+      "#1532's path is corrected to match the existing Contracts Clause hierarchy (replacing 'impairment-of-contract-obligations' with 'impairment-of-contract').",
+      "No duplicates detected. All topics represent distinct legal institutes with unique doctrinal placements or contexts.",
+      "Topic #1618 (Procedural Due Process in Bankruptcy Proceedings) is correctly placed under Due Process, as bankruptcy-specific due process is a recognized subcategory.",
+      "Topic #1617 (Procedural Due Process Claims Under \u00a7 1983) is correctly placed under Procedural Due Process, as \u00a7 1983 claims are a procedural mechanism for enforcing constitutional rights.",
+      "Topic #1592 (Federal Defense of Marriage Act (DOMA) Challenge) is correctly placed under Sexual Orientation Discrimination, as DOMA challenges are a subset of equal protection/anti-discrimination jurisprudence.",
+      "Topic #1740 (Japanese Americans During World War II) is correctly nested under Wartime Internment and Exclusion, reflecting its historical and doctrinal context."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        1529,
+        1532
+       ],
+       "note": "Both #1529 ('Public Land Contracts') and #1532 ('Impairment by Making Franchise Subject to Right') are subtopics of the Contracts Clause's 'Impairment of Contract' doctrine. While their titles differ, they address the same legal institute (Contracts Clause impairment) and should be merged under a unified hierarchy. The plan fails to recognize this doctrinal overlap."
+      },
+      {
+       "ids": [
+        1683,
+        1712
+       ],
+       "note": "#1683 ('Scope of the Commerce Power') and #1712 ('Constitutional Limits on Taxation') both address federal power constraints but are doctrinally distinct. However, #1683's current path ('Commerce Power') and proposed path ('Commerce Clause') are inconsistent with #1712's placement under 'Federalism > State and Federal Powers'. If #1683 is moved to 'Commerce Clause', it should be checked for potential overlap with other Commerce Clause topics (e.g., #1503, not listed here). No direct duplicate, but the plan misses an opportunity to harmonize related federal power topics."
+      }
+     ]
+    },
+    "score": 0.9,
+    "score_reasons": [
+     "No false merges (no merges proposed, so no penalty).",
+     "Missed duplicate: [1529, 1532] (Contracts Clause impairment) - subtract 0.05.",
+     "Missed duplicate claim [1683, 1712] is unjustified (doctrinally distinct), so no penalty.",
+     "No upheld bad canonical choices, unsafe moves, or incoherences identified in critique.",
+     "Consistency of reorganization is strong (moves are doctrinally justified and coherent)."
+    ]
+   }
+  ],
+  "final_score": 0.9,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 1529,
+     "absorb_ids": [
+      1532
+     ],
+     "canonical_title": "Public Land Contracts",
+     "canonical_path": "Constitutional and Civil Rights Law > Contracts Clause > Impairment of Contract",
+     "reason": "Row #1532's topic (franchise impairment) is a specific instance of contract impairment, better consolidated under the broader #1529."
+    }
+   ],
+   "moves": [
+    {
+     "id": 1708,
+     "new_path": "Constitutional and Civil Rights Law > Federalism > State and Federal Powers > Relation to State Police Power",
+     "reason": "Relocates #1708 from Federal Taxing Power to its correct hierarchical context under Federalism."
+    },
+    {
+     "id": 1635,
+     "new_path": "Constitutional and Civil Rights Law > Federal Government Powers > Sovereign Immunity > Eleventh Amendment Doctrine",
+     "reason": "Moves #1635 from root-level Eleventh Amendment Doctrine to its proper nested path under Sovereign Immunity."
+    },
+    {
+     "id": 1683,
+     "new_path": "Constitutional and Civil Rights Law > Federal Government Powers > Enumerated Congressional Powers > Commerce Clause > Scope of the Commerce Power",
+     "reason": "Relocates #1683 from Federal Government Powers > Commerce Power to the full Commerce Clause hierarchy."
+    },
+    {
+     "id": 1747,
+     "new_path": "Constitutional and Civil Rights Law > Fundamental Rights > Implied Fundamental Rights",
+     "reason": "Moves #1747 from root-level Implied Fundamental Rights to its correct nested path under Fundamental Rights."
+    },
+    {
+     "id": 1767,
+     "new_path": "Constitutional and Civil Rights Law > Individual Rights Law > Free Exercise Clause > Neutral Laws of General Applicability > Hostility Toward Religion as Free Exercise Violation",
+     "reason": "Relocates #1767 from Free Exercise of Religion to the precise Free Exercise Clause hierarchy."
+    },
+    {
+     "id": 1901,
+     "new_path": "Constitutional and Civil Rights Law > Individual Rights Law > Freedom of Speech and Expression > Public Accommodations",
+     "reason": "Moves #1901 from Individual Rights Law root to its correct path under Freedom of Speech and Expression."
+    }
+   ],
+   "summary": "This reorganization consolidates redundant entries (e.g., #1532 into #1529) and corrects hierarchical misplacements for 6 rows, ensuring all topics are nested under their proper constitutional or civil rights subcategories. The merge and moves eliminate orphaned nodes and align paths with the taxonomy's logical structure."
+  },
+  "kept_ids": [
+   24858,
+   24859,
+   1772,
+   1735,
+   1529,
+   1563,
+   1572,
+   1611,
+   1782,
+   1797,
+   1532,
+   1582,
+   1708,
+   1712,
+   1540,
+   1592,
+   1618,
+   1648,
+   1727,
+   1732,
+   1901,
+   1503,
+   1537,
+   1585,
+   1617,
+   1630,
+   1635,
+   1639,
+   1655,
+   1665,
+   1664,
+   1683,
+   1698,
+   1740,
+   1747,
+   1765,
+   1767,
+   1770
+  ],
+  "absorbed_ids": [
+   1532
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

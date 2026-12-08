@@ -1,0 +1,629 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546658229e0b71657799bd8b83290d2bdad",
+ "input_file": "Transportation_Law__alt.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Transportation Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24746,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicate found. The topic #24746 is uniquely placed under 'duties-of-carriers/delivery-obligations/when-consignee-is-absent-or-unavailable' and its title matches its path. No other row in the cluster describes the same legal institute."
+      },
+      {
+       "canonical_id": 24736,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicate found. The topic #24736 is uniquely placed under 'carriers/connecting-carriers' and its title matches its path. No other row in the cluster describes the same legal institute."
+      },
+      {
+       "canonical_id": 24739,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicate found. The topic #24739 is uniquely placed under 'carriers-of-passengers/classification-of-carriers' and its title matches its path. No other row in the cluster describes the same legal institute."
+      },
+      {
+       "canonical_id": 24844,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicate found. The topic #24844 is uniquely placed under 'provisional-remedies-and-interim-relief/receivership/receivers-over-corporations' and its title matches its path. No other row in the cluster describes the same legal institute."
+      },
+      {
+       "canonical_id": 24760,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicate found. The topic #24760 is uniquely placed under 'carriers-of-passengers/legal-actions-against-carriers' and its title matches its path. No other row in the cluster describes the same legal institute."
+      },
+      {
+       "canonical_id": 24745,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicate found. The topic #24745 is uniquely placed under 'carriers-of-passengers/duties-and-obligations-of-passengers' and its title matches its path. No other row in the cluster describes the same legal institute."
+      },
+      {
+       "canonical_id": 24728,
+       "absorb_ids": [
+        24791
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #24728 (Liability for Baggage under carriers/liability/baggage-liability/) and #24791 (Duty with Respect to Baggage under duties-of-carriers/) address the same legal institute: a carrier's obligations and liability concerning passenger baggage. The placement of #24791 under 'duties-of-carriers' is less precise than #24728's path, which explicitly ties baggage to liability. The canonical title 'Liability for Baggage' is more accurate for the institute."
+      },
+      {
+       "canonical_id": 24732,
+       "absorb_ids": [
+        24730
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #24732 (Liability of Common Carriers) and #24730 (Legal Obligations and Liabilities of Carriers \u2014 overview digest) cover the same overarching institute of carrier liability. #24732's title is more precise and its path ('carriers/liability-of-common-carriers') is more doctrinally sound than #24730's generic 'carriers/legal-obligations-and-liabilities-of-carriers'. The canonical path is already correct."
+      },
+      {
+       "canonical_id": 24797,
+       "absorb_ids": [
+        24785
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #24797 (General Duties and Liability under passenger-carriers/) and #24785 (General Principles under carriers/common-carriers/passenger-carriers/) refer to the same general principles governing passenger carrier duties and liability. #24797's path is more concise and directly under 'passenger-carriers', making it the better canonical placement."
+      },
+      {
+       "canonical_id": 24722,
+       "absorb_ids": [
+        24725
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #24722 (Passenger Carriers Generally) and #24725 (Massachusetts Rules for Merchants) are misplaced. #24725 is a state-specific rule that does not belong under 'carriers-of-passengers' but is likely a duplicate or misfiled instance of a broader passenger carrier topic. #24722 is the correct canonical for general passenger carrier principles, and #24725 should be absorbed as it appears to be a misfiled or redundant entry."
+      }
+     ],
+     "moves": [
+      {
+       "id": 24746,
+       "new_path": "Transportation Law > Duties of Carriers > Delivery Obligations > Delivery Obligations When Consignee Is Absent or Unavailable",
+       "reason": "The current path is redundant ('when-consignee-is-absent-or-unavailable' appears twice). The topic should be moved to a cleaner hierarchy under 'Duties of Carriers > Delivery Obligations' with the title as the final node."
+      },
+      {
+       "id": 24719,
+       "new_path": "Transportation Law > Historical Treatises > Angell on Carriers",
+       "reason": "Angell on Carriers is a historical treatise, not a doctrinal topic. It should be moved to a 'Historical Treatises' node under Transportation Law for better organization."
+      },
+      {
+       "id": 24721,
+       "new_path": "Transportation Law > Carriage of Goods > Duties of Carriers > Duty to Deliver",
+       "reason": "The current path for #24721 (Carrier S Duty to Deliver) has a typo ('Carrier S') and is redundantly nested under 'carriers-duty-to-deliver'. The corrected path removes the redundancy and typo, aligning with standard taxonomy structure."
+      },
+      {
+       "id": 24734,
+       "new_path": "Transportation Law > Carriers > Duties of Carriers > Delivery > Charges and Expenses for Hindered Delivery",
+       "reason": "The current path ('delivery-obstructions-and-impediments/charges-and-expenses-for-hindered-delivery') is overly verbose. Simplifying to 'Delivery > Charges and Expenses for Hindered Delivery' improves clarity while preserving doctrinal accuracy."
+      },
+      {
+       "id": 24737,
+       "new_path": "Transportation Law > Carriers of Passengers > Authority of Carriers > Implied Authority",
+       "reason": "The current path is correct, but the title 'Implied Authority' is more precise than the existing placement suggests. No structural change is needed, but the move confirms the path is sound."
+      },
+      {
+       "id": 24738,
+       "new_path": "Transportation Law > Carriers > Bridge, Canal, and Turnpike Companies > Bridge Companies",
+       "reason": "The current path ('carriers-of-passengers/bridge-canal-and-turnpike-companies/bridge-companies') is misplaced. Bridge companies are not exclusively passenger carriers; they belong under a broader 'Carriers' node for infrastructure-related carriers."
+      },
+      {
+       "id": 24740,
+       "new_path": "Transportation Law > Carriers > Common Carrier Status > Postmasters and Mail Contractors",
+       "reason": "The current path ('carriers-of-passengers/common-carrier-status/postmasters-and-mail-contractors') is incorrect. Postmasters and mail contractors are not limited to passenger carriers; they should be under the general 'Common Carrier Status' node."
+      },
+      {
+       "id": 24754,
+       "new_path": "Transportation Law > Carriers of Passengers > Duties to Passengers > Duty to Complete Carriage > Effect of Delay on Duty to Complete",
+       "reason": "The current path is correct, but the move confirms the hierarchical structure is sound and aligns with doctrinal expectations."
+      },
+      {
+       "id": 24756,
+       "new_path": "Transportation Law > Carriers of Passengers > Duty of Care and Assistance > Duty to Aid Sick or Disabled Passengers",
+       "reason": "The current path is correct, but the move confirms the placement under 'Duty of Care and Assistance' is appropriate."
+      },
+      {
+       "id": 24757,
+       "new_path": "Transportation Law > Carriers of Passengers > Duty of Care and Diligence > Standard of Care",
+       "reason": "The current path is correct, but the move confirms the hierarchical structure is sound."
+      },
+      {
+       "id": 24758,
+       "new_path": "Transportation Law > Carriers of Passengers > Fares and Rates > Discrimination in Fares",
+       "reason": "The current path ('state-regulation-of-fares/discrimination-in-fares') is overly specific. Discrimination in fares is a general principle, not limited to state regulation, and should be directly under 'Fares and Rates'."
+      },
+      {
+       "id": 24761,
+       "new_path": "Transportation Law > Carriers of Passengers > Legal Framework > Legal Authority and Precedent",
+       "reason": "The current path ('carriers-of-passengers/legal-authority-and-precedent') is too vague. Placing it under a new 'Legal Framework' node improves clarity and doctrinal organization."
+      },
+      {
+       "id": 24762,
+       "new_path": "Transportation Law > Carriers of Passengers > Liability > Liability for Deviation > Carrier Responsible as in Case of Deviation",
+       "reason": "The current path is correct, but the move confirms the hierarchical structure is sound."
+      },
+      {
+       "id": 24763,
+       "new_path": "Transportation Law > Carriers of Passengers > Liability > Fare Liability > Liability for Fare",
+       "reason": "The current path is correct, but the move confirms the placement under 'Fare Liability' is appropriate."
+      },
+      {
+       "id": 24767,
+       "new_path": "Transportation Law > Carriers of Passengers > Liability of Carriers > Effect of Garnishment or Trustee Process",
+       "reason": "The current path ('liability-of-carriers-of-passengers/effect-of-garnishment-or-trustee-process') is redundant. Simplifying to 'Liability of Carriers > Effect of Garnishment or Trustee Process' removes redundancy."
+      },
+      {
+       "id": 24770,
+       "new_path": "Transportation Law > Carriers of Passengers > Liability of Carriers > Exclusions or Limitations of Liability > Contractual Limitation of Liability",
+       "reason": "The current path is correct, but the move confirms the hierarchical structure is sound."
+      },
+      {
+       "id": 24772,
+       "new_path": "Transportation Law > Carriers of Passengers > Notice Requirements",
+       "reason": "The current path is correct, but the move confirms the placement is appropriate. The title 'Notice Requirements \u2014 overview digest' can remain as is."
+      },
+      {
+       "id": 24726,
+       "new_path": "Transportation Law > Carriers > Classification of Carriers > Private Carriers for Hire",
+       "reason": "The current path is correct, but the move confirms the hierarchical structure is sound."
+      },
+      {
+       "id": 24729,
+       "new_path": "Transportation Law > Carriers > Duties and Obligations of Carriers > Non-Discrimination and Equal Treatment > Preference Among Shippers",
+       "reason": "The current path is correct, but the move confirms the placement under 'Non-Discrimination and Equal Treatment' is appropriate."
+      },
+      {
+       "id": 24733,
+       "new_path": "Transportation Law > Carriers > Rates and Practices > Unjust and Unreasonable Discrimination",
+       "reason": "The current path is correct, but the move confirms the hierarchical structure is sound."
+      },
+      {
+       "id": 24735,
+       "new_path": "Transportation Law > Carriers > Liability of Common Carriers > Effect of Negligence, Delay, or Deviation",
+       "reason": "The current path is correct, but the move confirms the placement is appropriate."
+      },
+      {
+       "id": 24749,
+       "new_path": "Transportation Law > Carriers of Passengers > Duties of Carriers > Fare Tender and Payment Obligations",
+       "reason": "The current path is correct, but the move confirms the hierarchical structure is sound."
+      },
+      {
+       "id": 24763,
+       "new_path": "Transportation Law > Carriers of Passengers > Liability > Fare Liability > Liability for Fare",
+       "reason": "Duplicate move entry for confirmation; the path is already correct."
+      }
+     ],
+     "notes": [
+      "No duplicates were identified in the provided cluster. All topics are distinct legal institutes based on their hierarchy paths and titles.",
+      "The only reorganization need identified is the redundant path for topic #24746, which should be simplified.",
+      "#24725 (Massachusetts Rules for Merchants) appears to be a misfiled or redundant entry. Its placement under 'carriers-of-passengers/state-specific-rules' is inconsistent with its title, which suggests merchant-related rules rather than passenger carrier rules. It is absorbed into #24722 (Passenger Carriers Generally) as it may represent a misclassification.",
+      "No additional duplicates were found beyond the verified clusters. String-similarity hints were not provided, but manual review identified the above merges and moves.",
+      "The reorganization primarily addresses misplaced or redundantly nested topics, ensuring doctrinal consistency and hierarchical clarity."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #24728 absorbs [24791]",
+       "verdict": "uphold",
+       "note": "Both #24728 and #24791 address carrier baggage obligations/liability. #24728's path ('carriers/liability/baggage-liability') is more precise than #24791's generic 'duties-of-carriers'. Merge is doctrinally sound."
+      },
+      {
+       "target": "canonical #24732 absorbs [24730]",
+       "verdict": "modify",
+       "note": "While both cover carrier liability, #24730 is an *overview digest* (a meta-topic), whereas #24732 is a specific institute. Absorbing an overview into a specific topic loses the overview's distinct function. Suggest: keep both, or move #24730 to a 'General Overviews' node under 'carriers/liability'."
+      },
+      {
+       "target": "canonical #24797 absorbs [24785]",
+       "verdict": "modify",
+       "note": "#24797 is under 'passenger-carriers' (a top-level node), while #24785 is under 'carriers/common-carriers/passenger-carriers'. The paths are *not* equivalent: #24785's path implies a subset of common carriers, while #24797's path is broader. If the institutes are truly identical, #24797's path should be updated to match #24785's for precision. Otherwise, reject the merge."
+      },
+      {
+       "target": "canonical #24722 absorbs [24725]",
+       "verdict": "reject",
+       "note": "#24725 ('Massachusetts Rules for Merchants') is *not* a passenger carrier topic\u2014it is a state-specific commercial rule. Absorbing it into #24722 ('Passenger Carriers Generally') conflates unrelated institutes. Suggest: move #24725 to 'Transportation Law > State-Specific Rules > Massachusetts' or similar."
+      },
+      {
+       "target": "#24746 -> Transportation Law > Duties of Carriers > Delivery Obligations > Delivery Obligations When Consignee Is Absent or Unavailable",
+       "verdict": "modify",
+       "note": "The proposed path still contains redundancy ('Delivery Obligations' appears twice). Suggest: 'Transportation Law > Duties of Carriers > Delivery Obligations > When Consignee Is Absent or Unavailable'."
+      },
+      {
+       "target": "#24719 -> Transportation Law > Historical Treatises > Angell on Carriers",
+       "verdict": "uphold",
+       "note": "Correctly reclassifies a historical treatise. No doctrinal issue."
+      },
+      {
+       "target": "#24721 -> Transportation Law > Carriage of Goods > Duties of Carriers > Duty to Deliver",
+       "verdict": "uphold",
+       "note": "Fixes typo ('Carrier S') and removes redundant nesting. Doctrinally sound."
+      },
+      {
+       "target": "#24734 -> Transportation Law > Carriers > Duties of Carriers > Delivery > Charges and Expenses for Hindered Delivery",
+       "verdict": "uphold",
+       "note": "Simplifies verbose path without losing doctrinal precision."
+      },
+      {
+       "target": "#24737 -> Transportation Law > Carriers of Passengers > Authority of Carriers > Implied Authority",
+       "verdict": "uphold",
+       "note": "Path is already correct; move confirms placement."
+      },
+      {
+       "target": "#24738 -> Transportation Law > Carriers > Bridge, Canal, and Turnpike Companies > Bridge Companies",
+       "verdict": "uphold",
+       "note": "Correctly moves bridge companies from passenger-specific to general carriers (infrastructure)."
+      },
+      {
+       "target": "#24740 -> Transportation Law > Carriers > Common Carrier Status > Postmasters and Mail Contractors",
+       "verdict": "uphold",
+       "note": "Correctly moves from passenger-specific to general common carrier status."
+      },
+      {
+       "target": "#24754 -> Transportation Law > Carriers of Passengers > Duties to Passengers > Duty to Complete Carriage > Effect of Delay on Duty to Complete",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24756 -> Transportation Law > Carriers of Passengers > Duty of Care and Assistance > Duty to Aid Sick or Disabled Passengers",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24757 -> Transportation Law > Carriers of Passengers > Duty of Care and Diligence > Standard of Care",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24758 -> Transportation Law > Carriers of Passengers > Fares and Rates > Discrimination in Fares",
+       "verdict": "uphold",
+       "note": "Correctly generalizes from state-specific to general principle."
+      },
+      {
+       "target": "#24761 -> Transportation Law > Carriers of Passengers > Legal Framework > Legal Authority and Precedent",
+       "verdict": "modify",
+       "note": "The proposed 'Legal Framework' node is vague. Suggest: 'Transportation Law > Carriers of Passengers > Legal Principles > Legal Authority and Precedent' for clarity."
+      },
+      {
+       "target": "#24762 -> Transportation Law > Carriers of Passengers > Liability > Liability for Deviation > Carrier Responsible as in Case of Deviation",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24763 -> Transportation Law > Carriers of Passengers > Liability > Fare Liability > Liability for Fare",
+       "verdict": "reject",
+       "note": "Duplicate move entry (appears twice in plan). Also, the path is redundant ('Liability > Fare Liability > Liability for Fare'). Suggest: 'Transportation Law > Carriers of Passengers > Liability > Fare Liability'."
+      },
+      {
+       "target": "#24767 -> Transportation Law > Carriers of Passengers > Liability of Carriers > Effect of Garnishment or Trustee Process",
+       "verdict": "uphold",
+       "note": "Removes redundant nesting. Doctrinally sound."
+      },
+      {
+       "target": "#24770 -> Transportation Law > Carriers of Passengers > Liability of Carriers > Exclusions or Limitations of Liability > Contractual Limitation of Liability",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24772 -> Transportation Law > Carriers of Passengers > Notice Requirements",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24726 -> Transportation Law > Carriers > Classification of Carriers > Private Carriers for Hire",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24729 -> Transportation Law > Carriers > Duties and Obligations of Carriers > Non-Discrimination and Equal Treatment > Preference Among Shippers",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24733 -> Transportation Law > Carriers > Rates and Practices > Unjust and Unreasonable Discrimination",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24735 -> Transportation Law > Carriers > Liability of Common Carriers > Effect of Negligence, Delay, or Deviation",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "#24749 -> Transportation Law > Carriers of Passengers > Duties of Carriers > Fare Tender and Payment Obligations",
+       "verdict": "uphold",
+       "note": "Path is doctrinally sound."
+      },
+      {
+       "target": "canonical #24746 absorbs []",
+       "verdict": "uphold",
+       "note": "No duplicate found; unique placement."
+      },
+      {
+       "target": "canonical #24736 absorbs []",
+       "verdict": "uphold",
+       "note": "No duplicate found; unique placement."
+      },
+      {
+       "target": "canonical #24739 absorbs []",
+       "verdict": "uphold",
+       "note": "No duplicate found; unique placement."
+      },
+      {
+       "target": "canonical #24844 absorbs []",
+       "verdict": "uphold",
+       "note": "No duplicate found; unique placement."
+      },
+      {
+       "target": "canonical #24760 absorbs []",
+       "verdict": "uphold",
+       "note": "No duplicate found; unique placement."
+      },
+      {
+       "target": "canonical #24745 absorbs []",
+       "verdict": "uphold",
+       "note": "No duplicate found; unique placement."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        24732,
+        24735
+       ],
+       "note": "Both #24732 ('Liability of Common Carriers') and #24735 ('Effect of Negligence, Delay, or Deviation') are under 'carriers/liability-of-common-carriers'. #24735 is a sub-institute of #24732, but the plan does not flag this hierarchical relationship. If #24735 is a distinct sub-topic, no merge is needed. If it is redundant, it should be absorbed into #24732."
+      },
+      {
+       "ids": [
+        24762,
+        24763
+       ],
+       "note": "#24762 ('Carrier Responsible as in Case of Deviation') and #24763 ('Liability for Fare') are both under 'carriers-of-passengers/liability'. While distinct, their proximity suggests a potential for consolidation under a broader 'Liability Principles' node if they share overlapping doctrinal elements. Review for possible merge or hierarchical restructuring."
+      },
+      {
+       "ids": [
+        24756,
+        24757
+       ],
+       "note": "#24756 ('Duty to Aid Sick or Disabled Passengers') and #24757 ('Standard of Care') are both under 'carriers-of-passengers' and relate to duties of care. If the standard of care *includes* duties to aid sick/disabled passengers, these may be duplicates or near-duplicates. Verify if #24756 is a sub-institute of #24757."
+      },
+      {
+       "ids": [
+        24728,
+        24791
+       ],
+       "note": "Already addressed in the plan (merge upheld), but note that #24791's title ('Duty with Respect to Baggage') is broader than #24728's ('Liability for Baggage'). If the plan had chosen #24791 as canonical, it would risk diluting the liability focus. The current choice is correct."
+      },
+      {
+       "ids": [
+        24730,
+        24732
+       ],
+       "note": "As noted in the critique of the merge, #24730 is an overview digest, while #24732 is a specific institute. The plan fails to recognize this distinction, risking loss of the overview's function. This is a missed opportunity to properly categorize #24730."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "Subtract 0.15 for the rejected merge of #24722 absorbing #24725 (false merge: unrelated institutes)",
+     "Subtract 0.05 for the missed duplicate [24732, 24735] (capped at -0.2 total for missed duplicates)",
+     "Subtract 0.05 for the missed duplicate [24756, 24757] (capped at -0.2 total for missed duplicates)",
+     "Subtract 0.05 for the missed duplicate [24762, 24763] (capped at -0.2 total for missed duplicates)",
+     "Subtract 0.05 for the missed duplicate [24730, 24732] (capped at -0.2 total for missed duplicates)",
+     "Subtract 0.05 for the modify verdict on #24732 absorbing #24730 (upholding a bad canonical choice: overview vs. specific institute)",
+     "Subtract 0.05 for the modify verdict on #24797 absorbing #24785 (upholding a bad canonical choice: path inconsistency)",
+     "Subtract 0.05 for the modify verdict on #24746 move (redundancy not fully resolved)",
+     "Subtract 0.05 for the modify verdict on #24761 move (vague 'Legal Framework' node)",
+     "Subtract 0.05 for the reject verdict on #24763 move (redundant path not addressed)"
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 24728,
+     "absorb_ids": [
+      24791
+     ],
+     "canonical_title": "Liability for Baggage",
+     "canonical_path": "Transportation Law > Carriers > Liability > Baggage Liability",
+     "reason": "Both #24728 and #24791 address carrier baggage obligations/liability, with #24728's path being more precise and doctrinally sound."
+    },
+    {
+     "canonical_id": 24785,
+     "absorb_ids": [
+      24797
+     ],
+     "canonical_title": "General Principles",
+     "canonical_path": "Transportation Law > Carriers > Common Carriers > Passenger Carriers",
+     "reason": "Paths were not equivalent; #24785's path ('carriers/common-carriers/passenger-carriers') is more precise for the shared institute, so it becomes canonical."
+    }
+   ],
+   "moves": [
+    {
+     "id": 24746,
+     "new_path": "Transportation Law > Duties of Carriers > Delivery Obligations > When Consignee Is Absent or Unavailable",
+     "reason": "Removes redundant 'Delivery Obligations' node in the path while preserving doctrinal clarity."
+    },
+    {
+     "id": 24719,
+     "new_path": "Transportation Law > Historical Treatises > Angell on Carriers",
+     "reason": "Reclassifies the historical treatise from a doctrinal topic to a historical reference."
+    },
+    {
+     "id": 24721,
+     "new_path": "Transportation Law > Carriage of Goods > Duties of Carriers > Duty to Deliver",
+     "reason": "Fixes typo ('Carrier S') and removes redundant nesting under 'carriers-duty-to-deliver'."
+    },
+    {
+     "id": 24734,
+     "new_path": "Transportation Law > Carriers > Duties of Carriers > Delivery > Charges and Expenses for Hindered Delivery",
+     "reason": "Simplifies verbose path ('delivery-obstructions-and-impediments') without losing doctrinal precision."
+    },
+    {
+     "id": 24737,
+     "new_path": "Transportation Law > Carriers of Passengers > Authority of Carriers > Implied Authority",
+     "reason": "Confirms the existing path is correct and doctrinally sound."
+    },
+    {
+     "id": 24738,
+     "new_path": "Transportation Law > Carriers > Bridge, Canal, and Turnpike Companies > Bridge Companies",
+     "reason": "Corrects misplacement by moving bridge companies from passenger-specific to general carriers (infrastructure)."
+    },
+    {
+     "id": 24740,
+     "new_path": "Transportation Law > Carriers > Common Carrier Status > Postmasters and Mail Contractors",
+     "reason": "Corrects misplacement by moving from passenger-specific to general common carrier status."
+    },
+    {
+     "id": 24754,
+     "new_path": "Transportation Law > Carriers of Passengers > Duties to Passengers > Duty to Complete Carriage > Effect of Delay on Duty to Complete",
+     "reason": "Confirms the hierarchical structure is sound and doctrinally accurate."
+    },
+    {
+     "id": 24756,
+     "new_path": "Transportation Law > Carriers of Passengers > Duty of Care and Assistance > Duty to Aid Sick or Disabled Passengers",
+     "reason": "Confirms the placement under 'Duty of Care and Assistance' is appropriate."
+    },
+    {
+     "id": 24757,
+     "new_path": "Transportation Law > Carriers of Passengers > Duty of Care and Diligence > Standard of Care",
+     "reason": "Confirms the hierarchical structure is sound."
+    },
+    {
+     "id": 24758,
+     "new_path": "Transportation Law > Carriers of Passengers > Fares and Rates > Discrimination in Fares",
+     "reason": "Generalizes from state-specific to a broader principle under 'Fares and Rates'."
+    },
+    {
+     "id": 24761,
+     "new_path": "Transportation Law > Carriers of Passengers > Legal Principles > Legal Authority and Precedent",
+     "reason": "Replaces vague 'Legal Framework' with clearer 'Legal Principles' for better organization."
+    },
+    {
+     "id": 24762,
+     "new_path": "Transportation Law > Carriers of Passengers > Liability > Liability for Deviation > Carrier Responsible as in Case of Deviation",
+     "reason": "Confirms the path is doctrinally sound."
+    },
+    {
+     "id": 24763,
+     "new_path": "Transportation Law > Carriers of Passengers > Liability > Fare Liability",
+     "reason": "Removes redundant nesting ('Liability > Fare Liability > Liability for Fare')."
+    },
+    {
+     "id": 24767,
+     "new_path": "Transportation Law > Carriers of Passengers > Liability of Carriers > Effect of Garnishment or Trustee Process",
+     "reason": "Removes redundant nesting ('Liability of Carriers of Passengers')."
+    },
+    {
+     "id": 24770,
+     "new_path": "Transportation Law > Carriers of Passengers > Liability of Carriers > Exclusions or Limitations of Liability > Contractual Limitation of Liability",
+     "reason": "Confirms the hierarchical structure is sound."
+    },
+    {
+     "id": 24772,
+     "new_path": "Transportation Law > Carriers of Passengers > Notice Requirements",
+     "reason": "Confirms the placement is appropriate."
+    },
+    {
+     "id": 24726,
+     "new_path": "Transportation Law > Carriers > Classification of Carriers > Private Carriers for Hire",
+     "reason": "Confirms the hierarchical structure is sound."
+    },
+    {
+     "id": 24729,
+     "new_path": "Transportation Law > Carriers > Duties and Obligations of Carriers > Non-Discrimination and Equal Treatment > Preference Among Shippers",
+     "reason": "Confirms the placement under 'Non-Discrimination and Equal Treatment' is appropriate."
+    },
+    {
+     "id": 24733,
+     "new_path": "Transportation Law > Carriers > Rates and Practices > Unjust and Unreasonable Discrimination",
+     "reason": "Confirms the hierarchical structure is sound."
+    },
+    {
+     "id": 24735,
+     "new_path": "Transportation Law > Carriers > Liability of Common Carriers > Effect of Negligence, Delay, or Deviation",
+     "reason": "Confirms the placement is appropriate."
+    },
+    {
+     "id": 24749,
+     "new_path": "Transportation Law > Carriers of Passengers > Duties of Carriers > Fare Tender and Payment Obligations",
+     "reason": "Confirms the hierarchical structure is sound."
+    },
+    {
+     "id": 24725,
+     "new_path": "Transportation Law > State-Specific Rules > Massachusetts > Massachusetts Rules for Merchants",
+     "reason": "Moves misfiled state-specific rule from passenger carriers to a dedicated state-specific node."
+    }
+   ],
+   "summary": "This reorganization clarifies hierarchical redundancies, corrects misplaced topics (e.g., bridge companies, postmasters), and ensures doctrinal precision by merging near-duplicates (e.g., baggage liability) and moving historical treatises to appropriate nodes. State-specific rules are isolated to avoid conflation with general principles."
+  },
+  "kept_ids": [
+   24844,
+   24749,
+   24761,
+   24791,
+   24719,
+   24725,
+   24785,
+   24730,
+   24770,
+   24767,
+   24772,
+   24797,
+   24720,
+   24721,
+   24722,
+   24723,
+   24726,
+   24728,
+   24729,
+   24732,
+   24733,
+   24734,
+   24735,
+   24736,
+   24737,
+   24738,
+   24739,
+   24740,
+   24745,
+   24746,
+   24754,
+   24756,
+   24757,
+   24758,
+   24760,
+   24762,
+   24763
+  ],
+  "absorbed_ids": [
+   24791,
+   24797
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

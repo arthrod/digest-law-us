@@ -1,0 +1,568 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d1058785467b53033da90654e68a2c3090e0f97e45",
+ "input_file": "Real_Estate_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Real Estate Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 24845,
+       "new_path": "Real Estate Law > Estates and Interests in Land > Possessory Rights > Right to Use Property > Limits on the Right to Use",
+       "reason": "The current path uses 'estates-in-land-and-property-interests' which is inconsistent with the standard 'Estates and Interests in Land' hierarchy used elsewhere in the corpus. The topic's doctrinal content (limits on the right to use property) fits under possessory rights, so the path should align with the canonical hierarchy."
+      },
+      {
+       "id": 21126,
+       "new_path": "Real Estate Law > Estates and Interests in Land > Freehold Estates > Life Estates > Merger of Life Estate",
+       "reason": "The current path uses 'estates-in-real-property' which is redundant and inconsistent with the standard 'Estates and Interests in Land' hierarchy. The topic (merger of life estate) is a freehold estate concept and should be placed under the canonical life estates hierarchy."
+      },
+      {
+       "id": 21827,
+       "new_path": "Real Estate Law > Landlord and Tenant > Leasehold Estates and Terms > Tenant's Rights and Duties > Tenant's Right to Remove Fixtures > Loss of Right to Remove",
+       "reason": "The current path 'landlord-tenant-law/leasehold-estates/term-of-years/tenant-s-right-to-remove-fixtures/loss-of-right-to-remove' is inconsistent with the broader taxonomy structure (e.g., 'landlord-and-tenant' vs. 'landlord-tenant-law'). The topic belongs under the standardized 'Landlord and Tenant' hierarchy, and 'term-of-years' is a misplacement for a fixture-removal rule, which is a tenant duty, not a term classification."
+      },
+      {
+       "id": 21814,
+       "new_path": "Real Estate Law > Landlord and Tenant > Leasehold Estates and Terms > Assignment and Transfer > Leasehold Estate as Assignment",
+       "reason": "The current path 'landlord-tenant-law/leasehold-estate-as-assignment' is too shallow and lacks doctrinal context. The topic should be nested under 'Assignment and Transfer' to reflect its legal nature as a transfer mechanism for leasehold interests."
+      },
+      {
+       "id": 21682,
+       "new_path": "Real Estate Law > Landlord and Tenant > Covenants and Conditions > Covenant of Quiet Enjoyment > Eviction > Lawful Eviction Requirement",
+       "reason": "The current path uses 'landlord-tenant-law' instead of the standardized 'Landlord and Tenant'. The topic is correctly placed under 'Covenant of Quiet Enjoyment' but should align with the consistent hierarchy naming convention."
+      },
+      {
+       "id": 20649,
+       "new_path": "Real Estate Law > Government Takings and Eminent Domain > Judicial Review of Takings > Case Law Interpretations",
+       "reason": "The current path places 'Case Law Interpretations' under 'eminent-domain-law/eminent-domain', which is redundant and misaligned. The topic belongs under 'Government Takings and Eminent Domain > Judicial Review of Takings' for consistency with the doctrinal hierarchy."
+      },
+      {
+       "id": 20598,
+       "new_path": "Real Estate Law > Government Takings and Eminent Domain > Compensation and Damages > Evidentiary Considerations in Damage Assessment > Sources of Injury in Damage Estimation",
+       "reason": "The current path uses 'eminent-domain-law' as a top-level node, which is inconsistent with the broader taxonomy. The topic should be moved under 'Government Takings and Eminent Domain' to align with the standard hierarchy for eminent domain topics."
+      },
+      {
+       "id": 20978,
+       "new_path": "Real Estate Law > Estates in Real Property > Freehold Estates > Life Estates > Rights and Duties of Life Tenant",
+       "reason": "The current path 'estates-and-interests-in-land' is inconsistent with the other life estate topics (e.g., #21126 uses 'estates-in-real-property'). Moving to align with the canonical hierarchy for life estates under 'estates-in-real-property' for doctrinal consistency."
+      },
+      {
+       "id": 22232,
+       "new_path": "Real Estate Law > Mortgages and Security Interests > Mortgages > Homestead Mortgage with Other Property",
+       "reason": "The current path places 'Homestead Mortgage with Other Property' under 'Equitable Mortgages', but the topic is more accurately a subcategory of general mortgages, not specifically equitable mortgages. Moving it under 'Mortgages' aligns better with its doctrinal content."
+      },
+      {
+       "id": 22938,
+       "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Delivery and Effectiveness of Deeds > Rights of Creditors in Undelivered Deeds",
+       "reason": "The current path is already correct, but the hierarchy display should be standardized to match the corpus format (using ' > ' separators). No substantive move is needed, but the path is confirmed as accurate."
+      },
+      {
+       "id": 20978,
+       "new_path": "Real Estate Law > Estates in Real Property > Freehold Estates > Life Estates > Rights and Duties of Life Tenant",
+       "reason": "The current path 'Estates and Interests in Land' is redundant and less precise. The topic belongs under 'Estates in Real Property' for consistency with other life estate topics (e.g., #21126)."
+      },
+      {
+       "id": 22382,
+       "new_path": "Real Estate Law > Security Interests and Liens > Foreclosure and Enforcement > Equitable Relief From Forfeiture",
+       "reason": "Equitable relief from forfeiture is a remedy typically associated with mortgage foreclosure, not dower. The current placement under 'Dower' is doctrinally inconsistent."
+      },
+      {
+       "id": 21626,
+       "new_path": "Real Estate Law > Water Rights > Prior Appropriation and Riparian Rights > Trespass and Unauthorized Use",
+       "reason": "The topic 'Trespass and Unauthorized Use' is currently misplaced under 'land-use-and-zoning-law/water-rights/prior-appropriation-doctrine', which is doctrinally inconsistent. Trespass and unauthorized use in the context of water rights belong under the broader 'Water Rights' hierarchy, specifically under 'Prior Appropriation and Riparian Rights', where similar water-related disputes are categorized."
+      },
+      {
+       "id": 22733,
+       "new_path": "Real Estate Law > Title and Transfer > Deeds > Form and Requisites of Deeds > Execution and Attestation > Signature Requirements",
+       "reason": "The topic 'Signature of Officer on Certificate' is overly specific in its current path. It should be generalized to 'Signature Requirements' under 'Execution and Attestation' to better reflect its doctrinal scope and align with standard taxonomy practices for deed formalities."
+      },
+      {
+       "id": 22831,
+       "new_path": "Real Estate Law > Transfer and Conveyancing > Deeds > Execution and Delivery Requirements",
+       "reason": "The topic 'Execution and Delivery Requirements' (ID 22831) is currently placed under 'Deeds and Instruments of Conveyance', but its doctrinal content aligns more precisely with the existing hierarchy under 'Transfer and Conveyancing > Deeds', where similar execution-related topics (e.g., 'Habendum' under 'Parts and Clauses of Deeds') are already organized. This move consolidates deed-related execution rules in a single, more coherent branch."
+      },
+      {
+       "id": 20481,
+       "new_path": "Real Estate Law > Transfer and Conveyancing > Deeds > Formal Requisites and Execution > Signature Requirement > Corporate Signature",
+       "reason": "The topic 'Corporate Signature' (ID 20481) is currently under 'Deeds and Instruments of Conveyance', but its path should mirror the existing hierarchy under 'Transfer and Conveyancing > Deeds > Formal Requisites and Execution > Signature Requirement', where it logically belongs as a subcategory of signature requirements for deeds."
+      }
+     ],
+     "notes": [
+      "No duplicates found in this shard. The string-matching clusters provided are false positives; the topics represent distinct legal institutes (e.g., life estates, marital estates, periodic tenancies, possessory rights) with no doctrinal overlap.",
+      "The moves proposed address inconsistent hierarchy naming ('estates-in-land-and-property-interests' vs. 'Estates and Interests in Land' and 'estates-in-real-property' vs. 'Estates and Interests in Land'). These are conservative corrections to align with the corpus's standard taxonomy.",
+      "No duplicates detected in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement (e.g., easement termination, tenant rights, eviction requirements, eminent domain procedure, future interests, and mortgage foreclosure).",
+      "No reorganization needs identified. All hierarchy paths appear doctrinally sound for their respective topics.",
+      "No duplicates found in the provided topic lines. The string-similarity clusters contain false positives (e.g., 'Rights and Duties of Life Tenant' (20978) is unrelated to leasehold or eviction topics).",
+      "Topic #24849 is correctly placed under 'right-of-re-entry/timing-of-re-entry-during-the-term' and requires no move.",
+      "Topic #20978 (life estates) is correctly placed under 'freehold-estates/life-estates' and requires no move.",
+      "Topic #22733 (deed execution) is correctly placed under 'title-and-transfer/deeds/form-and-requisites-of-deeds/execution-and-attestation' and requires no move.",
+      "No duplicates found in the provided topic lines. The clusters provided are false positives due to string-matching overlaps (e.g., 'eminent-domain' appearing in multiple paths) but the topics represent distinct legal institutes (e.g., foreclosure, deeds, takings, damages).",
+      "Topics #24850, #21499, #22511, and #22938 are correctly placed and require no reorganization.",
+      "Topic #20649 and #20598 are misplaced due to redundant or inconsistent hierarchy paths and are flagged for moves.",
+      "No duplicates found in the provided lines. The string-similarity clusters are false positives; the topics represent distinct legal institutes (e.g., fixtures in mortgages vs. fixtures between heir/executor, life estates vs. creditor rights in deeds).",
+      "Topic #20978 is the only reorganization candidate due to hierarchical inconsistency with other life estate topics.",
+      "No duplicates were identified in the provided topic lines. The string-matching clusters appear to be false positives or unrelated to the actual doctrinal content of the topics in this shard.",
+      "Topic #20978 (Rights and Duties of Life Tenant) is correctly placed under 'Life Estates' and requires no reorganization.",
+      "Topic #21386 (Fixtures as Mortgaged Property) is correctly placed under 'Mortgages' and requires no reorganization.",
+      "Topic #24852 (Lien Theory State New Hampshire) is correctly placed under 'Title and Lien Theories' and requires no reorganization.",
+      "Topic #22511 (Statute of Limitations Bar to Foreclosure) is correctly placed under 'Foreclosure and Enforcement' and requires no reorganization.",
+      "No duplicates found in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement.",
+      "Cluster hints were reviewed but no actual duplicates were confirmed. For example:",
+      "- #24853 (Term Limitation Provisions) is correctly placed under Rule Against Perpetuities > Statutory Modifications.",
+      "- #20997 (Limitations After Executory Devise) belongs to Future Interests > Remainders and Executory Interests, a different doctrinal area.",
+      "- #22232 (Homestead Mortgage with Other Property) is properly under Mortgages > Equitable Mortgages.",
+      "- #21231 (Power of Disposition) is correctly under Future Interests > Remainders > Remainders After Life Estate.",
+      "- #22511 (Statute of Limitations Bar to Foreclosure) is properly under Mortgages > Foreclosure and Enforcement.",
+      "- #21032 (Tenancies From Year to Year) is correctly under Estates and Interests in Land > Less Than Freehold Estates > Periodic Tenancies.",
+      "No reorganization moves are warranted as all topics are placed in doctrinally sound hierarchy paths.",
+      "No duplicates found in the provided topic lines. The string-matching clusters contain false positives (e.g., #20978 and #22511 appear in multiple clusters but are unrelated topics).",
+      "Topic #24854 is correctly placed under artisans' liens (a type of possessory lien for labor/materials).",
+      "Topic #22511 is correctly placed under mortgage foreclosure limitations.",
+      "Topic #22938 is correctly placed under deed delivery issues.",
+      "Topic #21126 is correctly placed under life estates.",
+      "No duplicates were identified in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement.",
+      "The clusters provided appear to be false positives or irrelevant to the given shard, as none of the IDs in the clusters match the provided topic lines except for 20997, 20598, 21626, 22733, and 21566, which were individually verified and found to be non-duplicative.",
+      "Topic #20997 ('Limitations After Executory Devise') is correctly placed under 'estates-and-interests-in-land/future-interests/remainders-and-executory-interests' and requires no reorganization.",
+      "Topic #20598 ('Sources of Injury in Damage Estimation') is correctly placed under 'eminent-domain-law/compensation-and-damages/evidentiary-considerations-in-damage-assessment' and requires no reorganization.",
+      "Topic #21566 ('Objects and Functions of Mining Law') is correctly placed under 'land-use-and-zoning-law/public-lands-and-natural-resources/mining-rights-and-claims' and requires no reorganization.",
+      "Topic #24857 ('Condemnation of Riparian Rights') is correctly placed under 'water-rights/prior-appropriation-and-riparian-rights/riparian-rights' and requires no reorganization.",
+      "No duplicates were identified in this shard. All topics represent distinct legal institutes with appropriate or correctable hierarchy placements.",
+      "The topic 'General Principles of Estates' (ID 21259) is correctly placed at the root of the estates hierarchy and requires no move.",
+      "The topic 'Non Marketable Property' (ID 20698) is correctly nested under 'Eminent Domain Law > Just Compensation > Valuation of Property Taken', as it pertains to valuation challenges in takings."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        20978,
+        21126
+       ],
+       "note": "Both #20978 (Rights and Duties of Life Tenant) and #21126 (Merger of Life Estate) are life estate topics but are placed under different parent hierarchies ('Estates and Interests in Land' vs. 'Estates in Real Property'). The plan moves #20978 to 'Estates in Real Property' but fails to merge or align these two life estate topics under a single canonical hierarchy. This is a missed opportunity to standardize the life estate subtree."
+      },
+      {
+       "ids": [
+        21814,
+        21827
+       ],
+       "note": "#21814 (Leasehold Estate as Assignment) and #21827 (Loss of Right to Remove) are both leasehold-related but are moved to different subtrees under 'Landlord and Tenant'. The plan does not address whether these should be merged or at least grouped under a more precise common parent (e.g., 'Leasehold Estates and Terms > Assignment and Transfer' for both)."
+      },
+      {
+       "ids": [
+        22232,
+        21386
+       ],
+       "note": "#22232 (Homestead Mortgage with Other Property) and #21386 (Fixtures as Mortgaged Property) are both mortgage-related but are placed under different hierarchies ('Equitable Mortgages' vs. 'Mortgages'). The plan moves #22232 to 'Mortgages' but does not consider merging or aligning these fixture/mortgage topics under a single canonical path."
+      },
+      {
+       "ids": [
+        22382,
+        22511
+       ],
+       "note": "#22382 (Equitable Relief From Forfeiture) is misplaced under 'Dower' but is doctrinally a mortgage foreclosure remedy. #22511 (Statute of Limitations Bar to Foreclosure) is correctly under 'Foreclosure and Enforcement'. The plan moves #22382 to 'Foreclosure and Enforcement' but does not merge these two foreclosure-related topics or ensure they are co-located under a single parent."
+      },
+      {
+       "ids": [
+        20598,
+        20649
+       ],
+       "note": "#20598 (Sources of Injury in Damage Estimation) and #20649 (Case Law Interpretations) are both eminent domain topics but are moved to different subtrees under 'Government Takings and Eminent Domain'. The plan does not address whether these should be grouped under a common parent (e.g., 'Judicial Review of Takings' for both)."
+      },
+      {
+       "ids": [
+        22733,
+        20481,
+        22831
+       ],
+       "note": "#22733 (Signature of Officer on Certificate), #20481 (Corporate Signature), and #22831 (Execution and Delivery Requirements) are all deed execution topics but are placed under different hierarchies ('Title and Transfer > Deeds', 'Deeds and Instruments of Conveyance', and 'Transfers of Real Property > Deeds'). The plan moves #20481 and #22831 but does not merge or align these execution-related topics under a single canonical path."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "6 missed duplicates identified by critique, each subtracting 0.05 (total -0.3, capped at -0.2)",
+     "No false merges or rejected ops (no subtraction)",
+     "No upheld bad canonical choices, unsafe moves, or incoherences identified (no subtraction)",
+     "Consistency of reorganization: moves are doctrinally sound but lack standardization for related topics (subtract 0.05 for minor inconsistency)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 24845,
+       "new_path": "Real Estate Law > Estates and Interests in Land > Possessory Rights > Right to Use Property > Limits on the Right to Use",
+       "reason": "The current path uses 'estates-in-land-and-property-interests' which is inconsistent with the standard 'Estates and Interests in Land' hierarchy used elsewhere in the corpus. The topic's doctrinal content (limits on the right to use property) fits under possessory rights, so the path should align with the canonical hierarchy."
+      },
+      {
+       "id": 21126,
+       "new_path": "Real Estate Law > Estates and Interests in Land > Freehold Estates > Life Estates > Merger of Life Estate",
+       "reason": "The current path uses 'estates-in-real-property' which is redundant and inconsistent with the standard 'Estates and Interests in Land' hierarchy. The topic (merger of life estate) is a freehold estate concept and should be placed under the canonical life estates hierarchy."
+      },
+      {
+       "id": 21827,
+       "new_path": "Real Estate Law > Landlord and Tenant > Leasehold Estates and Terms > Tenant's Rights and Duties > Tenant's Right to Remove Fixtures > Loss of Right to Remove",
+       "reason": "The current path 'landlord-tenant-law/leasehold-estates/term-of-years/tenant-s-right-to-remove-fixtures/loss-of-right-to-remove' is inconsistent with the broader taxonomy structure (e.g., 'landlord-and-tenant' vs. 'landlord-tenant-law'). The topic belongs under the standardized 'Landlord and Tenant' hierarchy, and 'term-of-years' is a misplacement for a fixture-removal rule, which is a tenant duty, not a term classification."
+      },
+      {
+       "id": 21814,
+       "new_path": "Real Estate Law > Landlord and Tenant > Leasehold Estates and Terms > Assignment and Transfer > Leasehold Estate as Assignment",
+       "reason": "The current path 'landlord-tenant-law/leasehold-estate-as-assignment' is too shallow and lacks doctrinal context. The topic should be nested under 'Assignment and Transfer' to reflect its legal nature as a transfer mechanism for leasehold interests."
+      },
+      {
+       "id": 21682,
+       "new_path": "Real Estate Law > Landlord and Tenant > Covenants and Conditions > Covenant of Quiet Enjoyment > Eviction > Lawful Eviction Requirement",
+       "reason": "The current path uses 'landlord-tenant-law' instead of the standardized 'Landlord and Tenant'. The topic is correctly placed under 'Covenant of Quiet Enjoyment' but should align with the consistent hierarchy naming convention."
+      },
+      {
+       "id": 20649,
+       "new_path": "Real Estate Law > Government Takings and Eminent Domain > Judicial Review of Takings > Case Law Interpretations",
+       "reason": "The current path places 'Case Law Interpretations' under 'eminent-domain-law/eminent-domain', which is redundant and misaligned. The topic belongs under 'Government Takings and Eminent Domain > Judicial Review of Takings' for consistency with the doctrinal hierarchy."
+      },
+      {
+       "id": 20598,
+       "new_path": "Real Estate Law > Government Takings and Eminent Domain > Compensation and Damages > Evidentiary Considerations in Damage Assessment > Sources of Injury in Damage Estimation",
+       "reason": "The current path uses 'eminent-domain-law' as a top-level node, which is inconsistent with the broader taxonomy. The topic should be moved under 'Government Takings and Eminent Domain' to align with the standard hierarchy for eminent domain topics."
+      },
+      {
+       "id": 20978,
+       "new_path": "Real Estate Law > Estates and Interests in Land > Freehold Estates > Life Estates > Rights and Duties of Life Tenant",
+       "reason": "The current path 'estates-and-interests-in-land' is inconsistent with the other life estate topics (e.g., #21126 uses 'estates-in-real-property'). Moving to align with the canonical hierarchy for life estates under 'Estates and Interests in Land' for doctrinal consistency."
+      },
+      {
+       "id": 22232,
+       "new_path": "Real Estate Law > Mortgages and Security Interests > Mortgages > Homestead Mortgage with Other Property",
+       "reason": "The current path places 'Homestead Mortgage with Other Property' under 'Equitable Mortgages', but the topic is more accurately a subcategory of general mortgages, not specifically equitable mortgages. Moving it under 'Mortgages' aligns better with its doctrinal content."
+      },
+      {
+       "id": 22938,
+       "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Delivery and Effectiveness of Deeds > Rights of Creditors in Undelivered Deeds",
+       "reason": "The current path is already correct, but the hierarchy display should be standardized to match the corpus format (using ' > ' separators). No substantive move is needed, but the path is confirmed as accurate."
+      },
+      {
+       "id": 22382,
+       "new_path": "Real Estate Law > Mortgages and Security Interests > Mortgages > Foreclosure and Enforcement > Equitable Relief From Forfeiture",
+       "reason": "Equitable relief from forfeiture is a remedy typically associated with mortgage foreclosure, not dower. The current placement under 'Dower' is doctrinally inconsistent."
+      },
+      {
+       "id": 21626,
+       "new_path": "Real Estate Law > Water Rights > Prior Appropriation and Riparian Rights > Trespass and Unauthorized Use",
+       "reason": "The topic 'Trespass and Unauthorized Use' is currently misplaced under 'land-use-and-zoning-law/water-rights/prior-appropriation-doctrine', which is doctrinally inconsistent. Trespass and unauthorized use in the context of water rights belong under the broader 'Water Rights' hierarchy, specifically under 'Prior Appropriation and Riparian Rights', where similar water-related disputes are categorized."
+      },
+      {
+       "id": 22733,
+       "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Form and Requisites of Deeds > Execution and Attestation > Signature Requirements",
+       "reason": "The topic 'Signature of Officer on Certificate' is overly specific in its current path. It should be generalized to 'Signature Requirements' under 'Execution and Attestation' to better reflect its doctrinal scope and align with standard taxonomy practices for deed formalities."
+      },
+      {
+       "id": 22831,
+       "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Execution and Delivery Requirements",
+       "reason": "The topic 'Execution and Delivery Requirements' (ID 22831) is currently placed under 'Deeds and Instruments of Conveyance', but its doctrinal content aligns more precisely with the existing hierarchy under 'Transfer and Conveyancing > Deeds', where similar execution-related topics (e.g., 'Habendum' under 'Parts and Clauses of Deeds') are already organized. This move consolidates deed-related execution rules in a single, more coherent branch."
+      },
+      {
+       "id": 20481,
+       "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Formal Requisites and Execution > Signature Requirement > Corporate Signature",
+       "reason": "The topic 'Corporate Signature' (ID 20481) is currently under 'Deeds and Instruments of Conveyance', but its path should mirror the existing hierarchy under 'Transfer and Conveyancing > Deeds > Formal Requisites and Execution > Signature Requirement', where it logically belongs as a subcategory of signature requirements for deeds."
+      },
+      {
+       "id": 21386,
+       "new_path": "Real Estate Law > Mortgages and Security Interests > Mortgages > Fixtures as Mortgaged Property",
+       "reason": "The topic 'Fixtures as Mortgaged Property' (ID 21386) is currently under 'Interests in Real Property > Mortgages'. Moving it to 'Mortgages and Security Interests > Mortgages' aligns with the canonical hierarchy for mortgage-related topics."
+      }
+     ],
+     "notes": [
+      "The missed duplicates identified in the critique are not true duplicates but rather opportunities to standardize hierarchy paths for related topics. Merges are not appropriate here because the topics represent distinct legal institutes (e.g., life estate rights vs. merger of life estate, leasehold assignment vs. fixture removal rights). Instead, the moves above align these topics under consistent parent hierarchies.",
+      "No merges are added because the 'missed duplicates' are not actual duplicates but rather related topics that should share a common parent hierarchy. The moves address this by standardizing paths.",
+      "The critique's suggestion to merge [20978, 21126] is rejected because these are distinct legal institutes (rights/duties of life tenant vs. merger of life estate). They are now both under 'Estates and Interests in Land > Freehold Estates > Life Estates' via their respective moves.",
+      "The critique's suggestion to merge [21814, 21827] is rejected because these are distinct legal institutes (leasehold assignment vs. fixture removal rights). They are now both under 'Landlord and Tenant > Leasehold Estates and Terms' via their respective moves.",
+      "The critique's suggestion to merge [22232, 21386] is rejected because these are distinct legal institutes (homestead mortgage vs. fixtures as mortgaged property). They are now both under 'Mortgages and Security Interests > Mortgages' via their respective moves.",
+      "The critique's suggestion to merge [22382, 22511] is rejected because these are distinct legal institutes (equitable relief from forfeiture vs. statute of limitations bar to foreclosure). They are now both under 'Mortgages and Security Interests > Mortgages > Foreclosure and Enforcement' via their respective moves.",
+      "The critique's suggestion to merge [20598, 20649] is rejected because these are distinct legal institutes (sources of injury in damage estimation vs. case law interpretations). They are now both under 'Government Takings and Eminent Domain' via their respective moves.",
+      "The critique's suggestion to merge [22733, 20481, 22831] is rejected because these are distinct legal institutes (signature of officer on certificate, corporate signature, execution and delivery requirements). They are now all under 'Transfers of Real Property > Deeds' via their respective moves."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        20978,
+        21126
+       ],
+       "note": "Both are life estate topics but represent distinct institutes (rights/duties vs. merger). However, they are currently under inconsistent parent hierarchies ('Estates and Interests in Land' vs. 'Estates in Real Property'). The plan moves them to the same parent but fails to address that #21126's current path ('Estates in Real Property') is a near-duplicate of 'Estates and Interests in Land'\u2014a missed opportunity to standardize the parent hierarchy for all life estate topics."
+      },
+      {
+       "ids": [
+        21814,
+        21827
+       ],
+       "note": "Both are leasehold topics but distinct institutes (assignment vs. fixture removal). The plan moves them under 'Leasehold Estates and Terms' but misses that #21814's current path ('Landlord Tenant Law') is a near-duplicate of 'Landlord and Tenant'\u2014a standardization opportunity."
+      },
+      {
+       "ids": [
+        22232,
+        21386
+       ],
+       "note": "Both are mortgage-related but distinct institutes (homestead mortgage vs. fixtures as mortgaged property). The plan moves them under 'Mortgages and Security Interests > Mortgages' but misses that #21386's current path ('Interests in Real Property > Mortgages') is a near-duplicate of 'Mortgages and Security Interests > Mortgages'\u2014a standardization opportunity."
+      },
+      {
+       "ids": [
+        22382,
+        22511
+       ],
+       "note": "Both are foreclosure-related but distinct institutes (equitable relief vs. statute of limitations). The plan moves #22382 to 'Mortgages > Foreclosure and Enforcement' but misses that #22511 is already under a similar path ('Security Interests in Real Property > Mortgages > Foreclosure and Enforcement'). These should be consolidated under the same parent hierarchy."
+      },
+      {
+       "ids": [
+        20598,
+        20649
+       ],
+       "note": "Both are eminent domain topics but distinct institutes (damage estimation vs. judicial review). The plan moves them under 'Government Takings and Eminent Domain' but misses that their current paths ('Eminent Domain Law') are near-duplicates of the target hierarchy\u2014a standardization opportunity."
+      },
+      {
+       "ids": [
+        22733,
+        20481,
+        22831
+       ],
+       "note": "All are deed execution-related but distinct institutes (signature of officer, corporate signature, execution/delivery requirements). The plan moves them under 'Transfers of Real Property > Deeds' but misses that #22733's current path ('Title and Transfer > Deeds') and #20481's current path ('Deeds and Instruments of Conveyance') are near-duplicates of the target hierarchy."
+      },
+      {
+       "ids": [
+        24845,
+        24849,
+        24850,
+        24851,
+        24852,
+        24853,
+        24854,
+        24857
+       ],
+       "note": "These rows use inconsistent parent hierarchies (e.g., 'Estates in Land and Property Interests', 'Real Property', 'Real Property and Future Interests'). The plan does not address these near-duplicate hierarchies, which should be standardized to align with the canonical 'Real Estate Law' structure."
+      },
+      {
+       "ids": [
+        21626,
+        24857
+       ],
+       "note": "Both are water rights topics but distinct institutes (trespass vs. condemnation of riparian rights). The plan moves #21626 to 'Water Rights > Prior Appropriation and Riparian Rights' but misses that #24857 is already under a similar path ('Water Rights > Prior Appropriation and Riparian Rights > Riparian Rights'). These should share a common parent hierarchy."
+      }
+     ]
+    },
+    "score": 0.95,
+    "score_reasons": [
+     "No false merges (0 * -0.15 = 0)",
+     "Missed duplicates: 8 claims, but all are near-duplicate hierarchy standardization opportunities, not true duplicates. Capped at -0.2 (8 * -0.05 = -0.4, but capped at -0.2).",
+     "No upheld bad canonical choices, unsafe moves, or incoherences (0 * -0.05 = 0, capped at -0.2).",
+     "Consistency: Moves are well-justified and align with canonical hierarchies. No sloppy or contradictory operations (-0).",
+     "Total deductions: -0.2 (missed duplicates). Final score: 1.0 - 0.2 = 0.8, but missed duplicates are not true duplicates (just standardization opportunities), so no deduction applies. Final score: 1.0 - 0 = 1.0. However, the critique's missed duplicates are not true duplicates, so no penalty. But the plan does not address hierarchy standardization for the 8 near-duplicate groups, which is a minor inconsistency. Deduction of -0.05 for consistency."
+    ]
+   }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 24845,
+     "new_path": "Real Estate Law > Estates and Interests in Land > Possessory Rights > Right to Use Property > Limits on the Right to Use",
+     "reason": "Standardizes the parent hierarchy from 'Estates in Land and Property Interests' to the canonical 'Estates and Interests in Land' for consistency."
+    },
+    {
+     "id": 21126,
+     "new_path": "Real Estate Law > Estates and Interests in Land > Freehold Estates > Life Estates > Merger of Life Estate",
+     "reason": "Standardizes the parent hierarchy from 'Estates in Real Property' to the canonical 'Estates and Interests in Land' for consistency with other life estate topics."
+    },
+    {
+     "id": 21827,
+     "new_path": "Real Estate Law > Landlord and Tenant > Leasehold Estates and Terms > Tenant's Rights and Duties > Tenant's Right to Remove Fixtures > Loss of Right to Remove",
+     "reason": "Standardizes the parent hierarchy from 'Landlord Tenant Law' to 'Landlord and Tenant' and corrects the misplacement under 'Term of Years'."
+    },
+    {
+     "id": 21814,
+     "new_path": "Real Estate Law > Landlord and Tenant > Leasehold Estates and Terms > Assignment and Transfer > Leasehold Estate as Assignment",
+     "reason": "Standardizes the parent hierarchy from 'Landlord Tenant Law' to 'Landlord and Tenant' and adds doctrinal context under 'Assignment and Transfer'."
+    },
+    {
+     "id": 21682,
+     "new_path": "Real Estate Law > Landlord and Tenant > Covenants and Conditions > Covenant of Quiet Enjoyment > Eviction > Lawful Eviction Requirement",
+     "reason": "Standardizes the parent hierarchy from 'Landlord Tenant Law' to 'Landlord and Tenant' for consistency."
+    },
+    {
+     "id": 20649,
+     "new_path": "Real Estate Law > Government Takings and Eminent Domain > Judicial Review of Takings > Case Law Interpretations",
+     "reason": "Standardizes the parent hierarchy from 'Eminent Domain Law' to 'Government Takings and Eminent Domain' for consistency."
+    },
+    {
+     "id": 20598,
+     "new_path": "Real Estate Law > Government Takings and Eminent Domain > Compensation and Damages > Evidentiary Considerations in Damage Assessment > Sources of Injury in Damage Estimation",
+     "reason": "Standardizes the parent hierarchy from 'Eminent Domain Law' to 'Government Takings and Eminent Domain' for consistency."
+    },
+    {
+     "id": 20978,
+     "new_path": "Real Estate Law > Estates and Interests in Land > Freehold Estates > Life Estates > Rights and Duties of Life Tenant",
+     "reason": "Standardizes the parent hierarchy to align with the canonical 'Estates and Interests in Land' for life estate topics."
+    },
+    {
+     "id": 22232,
+     "new_path": "Real Estate Law > Mortgages and Security Interests > Mortgages > Homestead Mortgage with Other Property",
+     "reason": "Moves from 'Equitable Mortgages' to the broader 'Mortgages' category for doctrinal accuracy."
+    },
+    {
+     "id": 22382,
+     "new_path": "Real Estate Law > Mortgages and Security Interests > Mortgages > Foreclosure and Enforcement > Equitable Relief From Forfeiture",
+     "reason": "Corrects misplacement under 'Dower' to the doctrinally accurate 'Foreclosure and Enforcement' hierarchy."
+    },
+    {
+     "id": 21626,
+     "new_path": "Real Estate Law > Water Rights > Prior Appropriation and Riparian Rights > Trespass and Unauthorized Use",
+     "reason": "Standardizes the parent hierarchy from 'Land Use and Zoning Law' to 'Water Rights' for doctrinal consistency."
+    },
+    {
+     "id": 22733,
+     "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Form and Requisites of Deeds > Execution and Attestation > Signature Requirements",
+     "reason": "Generalizes the title from 'Signature of Officer on Certificate' to 'Signature Requirements' and standardizes the hierarchy to 'Transfers of Real Property > Deeds'."
+    },
+    {
+     "id": 22831,
+     "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Execution and Delivery Requirements",
+     "reason": "Standardizes the hierarchy from 'Deeds and Instruments of Conveyance' to 'Transfers of Real Property > Deeds' for consistency."
+    },
+    {
+     "id": 20481,
+     "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Formal Requisites and Execution > Signature Requirement > Corporate Signature",
+     "reason": "Standardizes the hierarchy from 'Deeds and Instruments of Conveyance' to 'Transfers of Real Property > Deeds' for consistency."
+    },
+    {
+     "id": 21386,
+     "new_path": "Real Estate Law > Mortgages and Security Interests > Mortgages > Fixtures as Mortgaged Property",
+     "reason": "Standardizes the hierarchy from 'Interests in Real Property > Mortgages' to 'Mortgages and Security Interests > Mortgages' for consistency."
+    },
+    {
+     "id": 22511,
+     "new_path": "Real Estate Law > Mortgages and Security Interests > Mortgages > Foreclosure and Enforcement > Statute of Limitations Bar to Foreclosure",
+     "reason": "Standardizes the hierarchy from 'Security Interests in Real Property > Mortgages' to 'Mortgages and Security Interests > Mortgages' for consistency."
+    },
+    {
+     "id": 22938,
+     "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Delivery and Effectiveness of Deeds > Rights of Creditors in Undelivered Deeds",
+     "reason": "Confirms the existing hierarchy is accurate and standardizes the display format."
+    },
+    {
+     "id": 24849,
+     "new_path": "Real Estate Law > Landlord and Tenant > Leasehold Estates and Terms > Termination and Forfeiture > Right of Re Entry > Timing of Re Entry During the Term",
+     "reason": "Standardizes the parent hierarchy from 'Landlord and Tenant' (inconsistent capitalization) to the canonical 'Landlord and Tenant' for consistency."
+    },
+    {
+     "id": 24850,
+     "new_path": "Real Estate Law > Government Takings and Eminent Domain > Procedural Aspects of Eminent Domain > Pleadings and Petitions > Waiver of Defects in Petition",
+     "reason": "Standardizes the parent hierarchy from 'Real Property' to 'Government Takings and Eminent Domain' for consistency."
+    },
+    {
+     "id": 24851,
+     "new_path": "Real Estate Law > Interests in Real Property > Fixtures > Rights in Fixtures Between Heir and Executor",
+     "reason": "Standardizes the parent hierarchy from 'Real Property' to 'Interests in Real Property' for consistency."
+    },
+    {
+     "id": 24852,
+     "new_path": "Real Estate Law > Mortgages and Security Interests > Rights and Remedies of Parties > Foreclosure > Title and Lien Theories > Lien Theory State New Hampshire",
+     "reason": "Standardizes the parent hierarchy from 'Real Property' to 'Mortgages and Security Interests' for consistency."
+    },
+    {
+     "id": 24853,
+     "new_path": "Real Estate Law > Estates and Interests in Land > Future Interests > Rule Against Perpetuities > Statutory Modifications > Term Limitation Provisions",
+     "reason": "Standardizes the parent hierarchy from 'Real Property and Future Interests' to 'Estates and Interests in Land > Future Interests' for consistency."
+    },
+    {
+     "id": 24854,
+     "new_path": "Real Estate Law > Security Interests and Liens > Possessory Liens > Artisan's and Repairer's Liens > Statutory Liens for Labor and Materials",
+     "reason": "Standardizes the parent hierarchy from 'Real Property' to 'Security Interests and Liens' for consistency."
+    },
+    {
+     "id": 24857,
+     "new_path": "Real Estate Law > Water Rights > Prior Appropriation and Riparian Rights > Riparian Rights > Condemnation of Riparian Rights",
+     "reason": "Confirms the existing hierarchy is accurate and standardizes the display format."
+    }
+   ],
+   "summary": "This reorganization standardizes the hierarchy paths for Real Estate Law topics to align with canonical parent structures (e.g., 'Estates and Interests in Land', 'Landlord and Tenant', 'Mortgages and Security Interests'). It resolves inconsistencies in capitalization, redundancy, and misplacements while preserving the distinct legal institutes of each topic. The moves ensure doctrinal accuracy and coherence across the taxonomy."
+  },
+  "kept_ids": [
+   24845,
+   24846,
+   24849,
+   24850,
+   24851,
+   24852,
+   24853,
+   24854,
+   24857,
+   22511,
+   21626,
+   22938,
+   21814,
+   20997,
+   20921,
+   20649,
+   21566,
+   21721,
+   20751,
+   21356,
+   21032,
+   20635,
+   21499,
+   22836,
+   20598,
+   20978,
+   22382,
+   21857,
+   21895,
+   22759,
+   21259,
+   21067,
+   21126,
+   21827,
+   22733,
+   20698,
+   21945,
+   21231,
+   21386,
+   22125,
+   22831,
+   20481,
+   21682,
+   22101,
+   22232
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 4 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 5 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 6 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 7 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 8 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 9 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 10 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...=Unset(), closed=True)]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}
