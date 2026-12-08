@@ -1,0 +1,764 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546f1f54293c58f5a95b5d91d723bd54f0c",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Jurisprudence and Legal Method",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 13350,
+       "absorb_ids": [
+        12956
+       ],
+       "canonical_title": "Codes and Annotated Statutes",
+       "canonical_path": null,
+       "reason": "Both #12956 ('Annotated Statutes') and #13350 ('Codes and Annotated Statutes') refer to the same legal institute (annotated statutory compilations) under the 'Jurisprudence and Legal Method' area. #13350 is more precise and better placed under 'legal-sources/statutory-law', while #12956 is a redundant, less specific entry at the top level."
+      },
+      {
+       "canonical_id": 13353,
+       "absorb_ids": [
+        13093,
+        13352,
+        13575
+       ],
+       "canonical_title": "State Revised Codes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Codes and Compilations > State Revised Codes",
+       "reason": "#13093 ('Historical State Codes'), #13352 ('Historical Codes'), and #13575 ('State Revised Statutes') all describe state-level revised statutory compilations. #13353 ('State Revised Codes') is the most doctrinally accurate and best-placed under 'legal-sources/statutory-law/codes-and-compilations'. The others are duplicates or near-duplicates with less precise titles or misplaced hierarchy."
+      },
+      {
+       "canonical_id": 13524,
+       "absorb_ids": [
+        13554,
+        13564,
+        13628
+       ],
+       "canonical_title": "State Statutes",
+       "canonical_path": "Jurisprudence and Legal Method > Statutory Law > State Statutes",
+       "reason": "#13524 ('Nevada Statutes'), #13554 ('Nebraska Statutes'), #13564 ('Wyoming Revised Statutes'), and #13628 ('Delaware Statutes') all represent state-specific statutory compilations. They are duplicates of the broader category 'State Statutes' and should be merged under a unified path. #13524 is retained as canonical due to its neutral title and correct placement under 'state-statutes'."
+      },
+      {
+       "canonical_id": 13545,
+       "absorb_ids": [
+        13535
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "#13535 ('Sayles S Revision 1897') is a specific historical revision of the Texas Revised Civil Statutes, which is already covered by #13545 ('Texas Revised Civil Statutes'). The latter is the broader, more appropriate canonical entry."
+      },
+      {
+       "canonical_id": 13351,
+       "absorb_ids": [
+        13092,
+        13519,
+        13520,
+        13521,
+        13522,
+        13523,
+        13526,
+        13527,
+        13528,
+        13529,
+        13531,
+        13532,
+        13533,
+        13534
+       ],
+       "canonical_title": "Codes and Compilations",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Codes and Compilations",
+       "reason": "All absorbed entries are state-specific statutory compilations or provisions (e.g., 'Statutory Provisions Governing Executors and Administrators', 'State Specific Statutory Provisions', 'California Civil Code Provisions'). They are subsumed under the broader category 'Codes and Compilations' (#13351), which is the most doctrinally sound and hierarchically appropriate. The absorbed entries are either redundant or overly specific for the 'Jurisprudence and Legal Method' taxonomy."
+      }
+     ],
+     "moves": [
+      {
+       "id": 13348,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Case Law > Foreign Case Law References",
+       "reason": "The current path ('reported-case-law/foreign-case-law-references') is inconsistent with the broader taxonomy. 'Foreign Case Law References' should be moved under 'Case Law' for clarity and doctrinal coherence."
+      },
+      {
+       "id": 13349,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Case Law > Historical Case Reporters",
+       "reason": "Similar to #13348, 'Historical Case Reporters' should be placed under 'Case Law' for consistency with the taxonomy's structure."
+      },
+      {
+       "id": 13518,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > North Dakota Revised Code of 1899 > Insurance Provisions",
+       "reason": "The current path ('state-statutes/codified-laws/north-dakota-revised-code-of-1899/insurance-provisions') is overly nested. Moving it under 'Historical Statutes' aligns better with its doctrinal content as a historical statutory provision."
+      },
+      {
+       "id": 13525,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Trust Law > Rights and Obligations Under Trust Law",
+       "reason": "The current placement under 'state-statutes' is incorrect. 'Rights and Obligations Under Trust Law' is a substantive legal topic and should be moved under 'Trust Law' for doctrinal accuracy."
+      },
+      {
+       "id": 13534,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > Nebraska Compiled Statutes 1903 > Insurance Code Provisions",
+       "reason": "The current path ('state-statutory-compilations/nebraska-compiled-statutes-1903/insurance-code-provisions') is redundant. Moving it under 'Historical Statutes' simplifies the hierarchy while preserving its doctrinal meaning."
+      }
+     ],
+     "notes": [
+      "The cluster [13350, 12956, 13353, 13524, 13532, 13545, 13554, 13564, 13575, 13628] was partially verified. Merges were proposed for entries that clearly represented the same legal institute (e.g., state statutes, revised codes). Entries like #13545 and #13535 were merged as they pertained to the same statutory compilation (Texas Revised Civil Statutes).",
+      "No merges were proposed for entries where the doctrinal meaning was unclear or where the hierarchy placement suggested distinct legal institutes (e.g., #13092 'Statutory Provisions Governing Executors and Administrators' was absorbed into #13351 as it is a subset of 'Codes and Compilations').",
+      "Moves were proposed to correct hierarchical inconsistencies, particularly for entries misplaced under 'state-statutes' or overly nested paths. The goal was to align the taxonomy with doctrinal accuracy and clarity."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #13350 absorbs [12956]",
+       "verdict": "uphold",
+       "note": "Both entries refer to annotated statutory compilations, and #13350's title and placement are superior."
+      },
+      {
+       "target": "canonical #13353 absorbs [13093, 13352, 13575]",
+       "verdict": "modify",
+       "note": "Reject absorption of #13093 ('Historical State Codes') and #13352 ('Historical Codes'). These are distinct from #13353 ('State Revised Codes') as they refer to historical compilations, not necessarily revised codes. Retain #13353 as canonical for 'State Revised Codes' but split #13093 and #13352 into a separate cluster under 'Historical Statutes' or similar. #13575 ('State Revised Statutes') is a valid merge."
+      },
+      {
+       "target": "canonical #13524 absorbs [13554, 13564, 13628]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #13524 ('Nevada Statutes') is a state-specific entry, while #13554 ('Nebraska Statutes'), #13564 ('Wyoming Revised Statutes'), and #13628 ('Delaware Statutes') are distinct state statutory compilations. Merging them under 'State Statutes' (#13524) erases their individual doctrinal identities. These should remain separate or be grouped under a higher-level category like 'State Statutory Compilations' without collapsing them into one."
+      },
+      {
+       "target": "canonical #13545 absorbs [13535]",
+       "verdict": "uphold",
+       "note": "#13535 ('Sayles S Revision 1897') is a specific historical revision of the Texas Revised Civil Statutes, which is accurately subsumed under #13545."
+      },
+      {
+       "target": "canonical #13351 absorbs [13092, 13519, 13520, 13521, 13522, 13523, 13526, 13527, 13528, 13529, 13531, 13532, 13533, 13534]",
+       "verdict": "reject",
+       "note": "FALSE MERGE and BAD CANONICAL CHOICE. Many absorbed entries are not subsumed under 'Codes and Compilations' (#13351). For example: #13521 ('New York Insurance Law') and #13522 ('Compilations and Citations') are substantive or procedural topics, not generic compilations. #13528 ('Compensation of Executors and Administrators') is a probate topic. #13525 ('Rights and Obligations Under Trust Law') is a substantive trust law topic. These should not be merged under #13351. Suggest splitting into doctrinally coherent clusters (e.g., 'State Statutory Codes', 'Insurance Statutes', 'Probate Statutes')."
+      },
+      {
+       "target": "#13348 -> Jurisprudence and Legal Method > Legal Sources > Case Law > Foreign Case Law References",
+       "verdict": "uphold",
+       "note": "The move aligns with doctrinal coherence, as 'Foreign Case Law References' logically belongs under 'Case Law'."
+      },
+      {
+       "target": "#13349 -> Jurisprudence and Legal Method > Legal Sources > Case Law > Historical Case Reporters",
+       "verdict": "uphold",
+       "note": "The move is consistent with the taxonomy's structure and improves clarity."
+      },
+      {
+       "target": "#13518 -> Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > North Dakota Revised Code of 1899 > Insurance Provisions",
+       "verdict": "modify",
+       "note": "The proposed path is overly nested and redundant. Suggest moving to 'Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > North Dakota Revised Code of 1899' (drop 'Insurance Provisions' from the path, as it is already implied by the title)."
+      },
+      {
+       "target": "#13525 -> Jurisprudence and Legal Method > Legal Sources > Statutory Law > Trust Law > Rights and Obligations Under Trust Law",
+       "verdict": "uphold",
+       "note": "The move corrects a misplacement and aligns the topic with its substantive doctrinal area (Trust Law)."
+      },
+      {
+       "target": "#13534 -> Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > Nebraska Compiled Statutes 1903 > Insurance Code Provisions",
+       "verdict": "modify",
+       "note": "The proposed path is redundant. Suggest moving to 'Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > Nebraska Compiled Statutes 1903' (drop 'Insurance Code Provisions' from the path, as it is already implied by the title)."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        13521,
+        13522,
+        13527,
+        13529
+       ],
+       "note": "These entries (New York Insurance Law, Compilations and Citations, Insurance Related Statutory Provisions, Section 1286a 5) are all insurance-related statutory topics. They should be merged under a new canonical entry like 'Insurance Statutes' or grouped under a higher-level 'Insurance Law' category."
+      },
+      {
+       "ids": [
+        13523,
+        13528
+       ],
+       "note": "These entries (Historical Statutory Provisions, Compensation of Executors and Administrators) are probate/estate-related. They should be merged or grouped under a 'Probate and Estate Statutes' category, not absorbed into #13351."
+      },
+      {
+       "ids": [
+        13526,
+        13533
+       ],
+       "note": "These entries (State Codes of Civil Procedure, Kansas Code of Civil Procedure) are civil procedure-related. They should be merged under a 'Civil Procedure Codes' category."
+      },
+      {
+       "ids": [
+        13092,
+        13531
+       ],
+       "note": "#13092 ('Statutory Provisions Governing Executors and Administrators') and #13531 ('California Civil Code Provisions') are both state-specific statutory provisions but are not subsumed under #13351. They should be grouped under a 'State Statutory Provisions' category or similar."
+      },
+      {
+       "ids": [
+        13520,
+        13532
+       ],
+       "note": "#13520 ('Digests and Compilations of Statutes') and #13532 ('Idaho Revised Statutes') are both related to statutory compilations but are not properly addressed in the plan. #13520 could be merged with #13351 if its scope is truly generic, but #13532 should remain distinct as a state-specific code."
+      },
+      {
+       "ids": [
+        13350,
+        13351
+       ],
+       "note": "These entries ('Codes and Annotated Statutes' and 'Codes and Compilations — overview digest') are closely related but not merged. They should either be merged under a single canonical entry (e.g., 'Codes and Compilations') or clarified to avoid redundancy."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "False merge: #13524 absorbs [13554, 13564, 13628] (-0.15)",
+     "False merge: #13351 absorbs [13092, 13519, 13520, 13521, 13522, 13523, 13526, 13527, 13528, 13529, 13531, 13532, 13533, 13534] (-0.15)",
+     "Bad canonical choice: #13351 as canonical for non-compilation entries (-0.05, capped)",
+     "Missed duplicates: [13521, 13522, 13527, 13529] (-0.05)",
+     "Missed duplicates: [13523, 13528] (-0.05)",
+     "Missed duplicates: [13526, 13533] (-0.05)",
+     "Missed duplicates: [13092, 13531] (-0.05)",
+     "Missed duplicates: [13520, 13532] (-0.05, capped at -0.2 total)",
+     "Missed duplicates: [13350, 13351] (-0.05, capped at -0.2 total)",
+     "Inconsistent reorganization: Overly broad merges and poor canonical choices (-0.15)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 13350,
+       "absorb_ids": [
+        12956,
+        13351
+       ],
+       "canonical_title": "Codes and Compilations",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Codes and Compilations",
+       "reason": "Both #12956 ('Annotated Statutes') and #13350 ('Codes and Annotated Statutes') refer to the same legal institute (annotated statutory compilations). #13351 ('Codes and Compilations — overview digest') is closely related and should be merged under the same canonical entry for clarity and to avoid redundancy."
+      },
+      {
+       "canonical_id": 13353,
+       "absorb_ids": [
+        13575
+       ],
+       "canonical_title": "State Revised Codes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Codes and Compilations > State Revised Codes",
+       "reason": "#13575 ('State Revised Statutes') is a valid merge with #13353 ('State Revised Codes') as they refer to the same legal institute (state-level revised statutory compilations)."
+      },
+      {
+       "canonical_id": 13545,
+       "absorb_ids": [
+        13535
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "#13535 ('Sayles S Revision 1897') is a specific historical revision of the Texas Revised Civil Statutes, which is already covered by #13545 ('Texas Revised Civil Statutes'). The latter is the broader, more appropriate canonical entry."
+      },
+      {
+       "canonical_id": 13521,
+       "absorb_ids": [
+        13522,
+        13527,
+        13529
+       ],
+       "canonical_title": "Insurance Statutes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Insurance Statutes",
+       "reason": "These entries (#13521 'New York Insurance Law', #13522 'Compilations and Citations', #13527 'Insurance Related Statutory Provisions', #13529 'Section 1286a 5') are all insurance-related statutory topics and should be merged under a unified 'Insurance Statutes' category."
+      },
+      {
+       "canonical_id": 13523,
+       "absorb_ids": [
+        13528
+       ],
+       "canonical_title": "Probate and Estate Statutes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Probate and Estate Statutes",
+       "reason": "These entries (#13523 'Historical Statutory Provisions', #13528 'Compensation of Executors and Administrators') are probate/estate-related and should be grouped under a 'Probate and Estate Statutes' category."
+      },
+      {
+       "canonical_id": 13526,
+       "absorb_ids": [
+        13533
+       ],
+       "canonical_title": "Civil Procedure Codes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Civil Procedure Codes",
+       "reason": "These entries (#13526 'State Codes of Civil Procedure', #13533 'Kansas Code of Civil Procedure') are civil procedure-related and should be merged under a 'Civil Procedure Codes' category."
+      },
+      {
+       "canonical_id": 13519,
+       "absorb_ids": [
+        13092,
+        13531
+       ],
+       "canonical_title": "State Statutory Provisions",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > State Statutory Provisions",
+       "reason": "#13092 ('Statutory Provisions Governing Executors and Administrators') and #13531 ('California Civil Code Provisions') are both state-specific statutory provisions and should be grouped under a 'State Statutory Provisions' category."
+      }
+     ],
+     "moves": [
+      {
+       "id": 13348,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Case Law > Foreign Case Law References",
+       "reason": "The current path ('reported-case-law/foreign-case-law-references') is inconsistent with the broader taxonomy. 'Foreign Case Law References' should be moved under 'Case Law' for clarity and doctrinal coherence."
+      },
+      {
+       "id": 13349,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Case Law > Historical Case Reporters",
+       "reason": "Similar to #13348, 'Historical Case Reporters' should be placed under 'Case Law' for consistency with the taxonomy's structure."
+      },
+      {
+       "id": 13518,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > North Dakota Revised Code of 1899",
+       "reason": "The proposed path was overly nested. Moving to 'Historical Statutes > North Dakota Revised Code of 1899' aligns with doctrinal content without redundancy."
+      },
+      {
+       "id": 13525,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Trust Law > Rights and Obligations Under Trust Law",
+       "reason": "The current placement under 'state-statutes' is incorrect. 'Rights and Obligations Under Trust Law' is a substantive legal topic and should be moved under 'Trust Law' for doctrinal accuracy."
+      },
+      {
+       "id": 13534,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > Nebraska Compiled Statutes 1903",
+       "reason": "The proposed path was redundant. Moving to 'Historical Statutes > Nebraska Compiled Statutes 1903' simplifies the hierarchy while preserving its doctrinal meaning."
+      }
+     ],
+     "notes": [
+      "Rejected the merge of #13353 absorbing [13093, 13352] as these are distinct historical compilations, not revised codes. They should remain separate or grouped under 'Historical Statutes'.",
+      "Rejected the merge of #13524 absorbing [13554, 13564, 13628] as these are distinct state statutory compilations and should not be collapsed into one.",
+      "Rejected the merge of #13351 absorbing [13092, 13519, 13520, 13521, 13522, 13523, 13526, 13527, 13528, 13529, 13531, 13532, 13533, 13534] as many absorbed entries are not subsumed under 'Codes and Compilations'. These were split into doctrinally coherent clusters.",
+      "Added merges for missed duplicates: insurance statutes, probate and estate statutes, civil procedure codes, and state statutory provisions.",
+      "Merged #13350 and #13351 under 'Codes and Compilations' to avoid redundancy, as they are closely related.",
+      "Retained #13520 ('Digests and Compilations of Statutes') as a distinct entry, as its scope is not fully addressed by other merges. #13532 ('Idaho Revised Statutes') remains separate as a state-specific code."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        13520,
+        13351
+       ],
+       "note": "#13520 ('Digests and Compilations of Statutes') and #13351 ('Codes and Compilations — overview digest') are near-identical in scope and should have been merged under a unified 'Statutory Digests and Compilations' category. The plan fails to address this."
+      },
+      {
+       "ids": [
+        13534,
+        13529,
+        13522,
+        13527,
+        13521
+       ],
+       "note": "All are insurance-related statutory provisions. The plan merges some (e.g., #13521 absorbs [13522, 13527, 13529]) but misses #13534 ('Insurance Code Provisions' under Nebraska Compiled Statutes 1903), which is doctrinally identical to the others."
+      },
+      {
+       "ids": [
+        13532,
+        13533,
+        13526
+       ],
+       "note": "#13532 ('Idaho Revised Statutes'), #13533 ('Kansas Code of Civil Procedure'), and #13526 ('State Codes of Civil Procedure') are all state-level civil procedure codes. The plan merges #13526 and #13533 but leaves #13532 unmerged, despite its doctrinal alignment."
+      },
+      {
+       "ids": [
+        13093,
+        13352
+       ],
+       "note": "#13093 ('Historical State Codes') and #13352 ('Historical Codes') are identical in substance and should be merged. The plan explicitly rejected this merge, but the rejection is unjustified as they refer to the same legal institute."
+      },
+      {
+       "ids": [
+        13554,
+        13564,
+        13628,
+        13524
+       ],
+       "note": "These are all state-specific statutory compilations (Nebraska, Wyoming, Delaware, Nevada). The plan rejected merging #13524 with [13554, 13564, 13628], but they are doctrinally identical and should be grouped under a 'State Statutory Compilations' category."
+      },
+      {
+       "ids": [
+        13518,
+        13534
+       ],
+       "note": "#13518 ('Insurance Provisions' under North Dakota Revised Code of 1899) and #13534 ('Insurance Code Provisions' under Nebraska Compiled Statutes 1903) are both historical insurance-related statutory provisions. The plan moves #13518 but fails to merge it with #13534."
+      }
+     ]
+    },
+    "score": 0.65,
+    "score_reasons": [
+     "6 missed duplicates identified by critique (capped at -0.2 total: -0.2)",
+     "No false merges rejected by critique (0 * -0.15 = 0)",
+     "No upheld bad canonical choices, unsafe moves, or incoherences identified by critique (0 * -0.05 = 0)",
+     "Consistency penalty: -0.15 for sloppy or unjustified operations (e.g., rejecting valid merges like [13093, 13352] and [13554, 13564, 13628, 13524])",
+     "Total deductions: -0.2 (missed duplicates) + -0.15 (consistency) = -0.35",
+     "Final score: 1.0 - 0.35 = 0.65"
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 13350,
+       "absorb_ids": [
+        12956,
+        13351,
+        13520
+       ],
+       "canonical_title": "Codes and Compilations",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Codes and Compilations",
+       "reason": "Both #12956 ('Annotated Statutes') and #13350 ('Codes and Annotated Statutes') refer to the same legal institute (annotated statutory compilations). #13351 ('Codes and Compilations — overview digest') and #13520 ('Digests and Compilations of Statutes') are near-identical in scope and should be merged under a unified 'Codes and Compilations' category."
+      },
+      {
+       "canonical_id": 13353,
+       "absorb_ids": [
+        13575
+       ],
+       "canonical_title": "State Revised Codes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Codes and Compilations > State Revised Codes",
+       "reason": "#13575 ('State Revised Statutes') is a valid merge with #13353 ('State Revised Codes') as they refer to the same legal institute (state-level revised statutory compilations)."
+      },
+      {
+       "canonical_id": 13545,
+       "absorb_ids": [
+        13535
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "#13535 ('Sayles S Revision 1897') is a specific historical revision of the Texas Revised Civil Statutes, which is already covered by #13545 ('Texas Revised Civil Statutes'). The latter is the broader, more appropriate canonical entry."
+      },
+      {
+       "canonical_id": 13521,
+       "absorb_ids": [
+        13522,
+        13527,
+        13529,
+        13518,
+        13534
+       ],
+       "canonical_title": "Insurance Statutes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Insurance Statutes",
+       "reason": "These entries (#13521 'New York Insurance Law', #13522 'Compilations and Citations', #13527 'Insurance Related Statutory Provisions', #13529 'Section 1286a 5', #13518 'Insurance Provisions', #13534 'Insurance Code Provisions') are all insurance-related statutory topics and should be merged under a unified 'Insurance Statutes' category."
+      },
+      {
+       "canonical_id": 13523,
+       "absorb_ids": [
+        13528
+       ],
+       "canonical_title": "Probate and Estate Statutes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Probate and Estate Statutes",
+       "reason": "These entries (#13523 'Historical Statutory Provisions', #13528 'Compensation of Executors and Administrators') are probate/estate-related and should be grouped under a 'Probate and Estate Statutes' category."
+      },
+      {
+       "canonical_id": 13526,
+       "absorb_ids": [
+        13532,
+        13533
+       ],
+       "canonical_title": "Civil Procedure Codes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Civil Procedure Codes",
+       "reason": "These entries (#13526 'State Codes of Civil Procedure', #13532 'Idaho Revised Statutes', #13533 'Kansas Code of Civil Procedure') are civil procedure-related and should be merged under a 'Civil Procedure Codes' category."
+      },
+      {
+       "canonical_id": 13519,
+       "absorb_ids": [
+        13092,
+        13531
+       ],
+       "canonical_title": "State Statutory Provisions",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > State Statutory Provisions",
+       "reason": "#13092 ('Statutory Provisions Governing Executors and Administrators') and #13531 ('California Civil Code Provisions') are both state-specific statutory provisions and should be grouped under a 'State Statutory Provisions' category."
+      },
+      {
+       "canonical_id": 13093,
+       "absorb_ids": [
+        13352
+       ],
+       "canonical_title": "Historical Codes",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > Historical Codes",
+       "reason": "#13093 ('Historical State Codes') and #13352 ('Historical Codes') are identical in substance and should be merged as they refer to the same legal institute."
+      },
+      {
+       "canonical_id": 13524,
+       "absorb_ids": [
+        13554,
+        13564,
+        13628
+       ],
+       "canonical_title": "State Statutory Compilations",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > State Statutory Compilations",
+       "reason": "These entries (#13524 'Nevada Statutes', #13554 'Nebraska Statutes', #13564 'Wyoming Revised Statutes', #13628 'Delaware Statutes') are all state-specific statutory compilations and should be grouped under a 'State Statutory Compilations' category."
+      }
+     ],
+     "moves": [
+      {
+       "id": 13348,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Case Law > Foreign Case Law References",
+       "reason": "The current path ('reported-case-law/foreign-case-law-references') is inconsistent with the broader taxonomy. 'Foreign Case Law References' should be moved under 'Case Law' for clarity and doctrinal coherence."
+      },
+      {
+       "id": 13349,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Case Law > Historical Case Reporters",
+       "reason": "Similar to #13348, 'Historical Case Reporters' should be placed under 'Case Law' for consistency with the taxonomy's structure."
+      },
+      {
+       "id": 13525,
+       "new_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Trust Law > Rights and Obligations Under Trust Law",
+       "reason": "The current placement under 'state-statutes' is incorrect. 'Rights and Obligations Under Trust Law' is a substantive legal topic and should be moved under 'Trust Law' for doctrinal accuracy."
+      }
+     ],
+     "notes": [
+      "Removed the move for #13518 as it is now merged with #13534 under 'Insurance Statutes'.",
+      "Removed the move for #13534 as it is now merged with #13521 under 'Insurance Statutes'.",
+      "Retained all other untouched ops from the current plan unchanged."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #13350 absorbs [12956, 13351, 13520]",
+       "verdict": "modify",
+       "note": "Reject absorption of #12956 ('Annotated Statutes'). While similar, 'Annotated Statutes' (general concept) and 'Codes and Annotated Statutes' (#13350) are distinct: the former refers to statutes with annotations (a method), while the latter refers to compiled codes (a product). #13351 and #13520 can merge under #13350, but #12956 must remain separate. Proposed fix: remove #12956 from absorption list."
+      },
+      {
+       "target": "canonical #13353 absorbs [13575]",
+       "verdict": "uphold",
+       "note": ""
+      },
+      {
+       "target": "canonical #13545 absorbs [13535]",
+       "verdict": "uphold",
+       "note": ""
+      },
+      {
+       "target": "canonical #13521 absorbs [13522, 13527, 13529, 13518, 13534]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. These entries are not the same legal institute. #13521 ('New York Insurance Law') is jurisdiction-specific, while others are generic (e.g., #13522 'Compilations and Citations') or jurisdiction-specific but unrelated (e.g., #13518 'Insurance Provisions' under North Dakota code). Merging them obscures doctrinal distinctions. Suggest: split into jurisdiction-specific and generic categories."
+      },
+      {
+       "target": "canonical #13523 absorbs [13528]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #13523 ('Historical Statutory Provisions') is a general category, while #13528 ('Compensation of Executors and Administrators') is a specific probate topic. These are not the same institute. Suggest: keep separate or merge #13528 with other executor/administrator topics (e.g., #13092)."
+      },
+      {
+       "target": "canonical #13526 absorbs [13532, 13533]",
+       "verdict": "modify",
+       "note": "BAD CANONICAL CHOICE. #13526 ('State Codes of Civil Procedure') is too narrow for #13532 ('Idaho Revised Statutes') and #13533 ('Kansas Code of Civil Procedure'). The latter are full state codes, not just civil procedure. Proposed fix: use a broader canonical like 'State Statutory Codes' or split into jurisdiction-specific entries."
+      },
+      {
+       "target": "canonical #13519 absorbs [13092, 13531]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #13092 ('Statutory Provisions Governing Executors and Administrators') is probate-specific, while #13531 ('California Civil Code Provisions') is a general civil code topic. These are distinct institutes. Suggest: merge #13092 with #13528 (executor topics) and keep #13531 separate."
+      },
+      {
+       "target": "canonical #13093 absorbs [13352]",
+       "verdict": "uphold",
+       "note": ""
+      },
+      {
+       "target": "canonical #13524 absorbs [13554, 13564, 13628]",
+       "verdict": "modify",
+       "note": "BAD CANONICAL PATH. The proposed path ('State Statutory Compilations') is incorrect for #13524 ('Nevada Statutes'), which is a state statute, not a compilation. Proposed fix: use 'State Statutes' as the canonical path, or split into jurisdiction-specific entries."
+      },
+      {
+       "target": "#13348 -> Jurisprudence and Legal Method > Legal Sources > Case Law > Foreign Case Law References",
+       "verdict": "uphold",
+       "note": ""
+      },
+      {
+       "target": "#13349 -> Jurisprudence and Legal Method > Legal Sources > Case Law > Historical Case Reporters",
+       "verdict": "uphold",
+       "note": ""
+      },
+      {
+       "target": "#13525 -> Jurisprudence and Legal Method > Legal Sources > Statutory Law > Trust Law > Rights and Obligations Under Trust Law",
+       "verdict": "modify",
+       "note": "UNSAFE MOVE. The current path ('State Statutes') is incorrect, but the proposed path is also wrong. 'Rights and Obligations Under Trust Law' is a substantive topic, not a statutory compilation. Proposed fix: move to 'Jurisprudence and Legal Method > Legal Doctrines > Trust Law > Rights and Obligations Under Trust Law'."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        13092,
+        13528
+       ],
+       "note": "Both are executor/administrator-related statutory provisions and should be merged under a 'Probate and Estate Statutes' or 'Executor and Administrator Statutes' category."
+      },
+      {
+       "ids": [
+        13524,
+        13554,
+        13564,
+        13628
+       ],
+       "note": "These are all state-specific statutes and should be grouped under a 'State Statutes' category, not 'State Statutory Compilations'."
+      },
+      {
+       "ids": [
+        13350,
+        13351,
+        13520
+       ],
+       "note": "While #13351 and #13520 can merge under #13350, #12956 ('Annotated Statutes') is a missed duplicate that should be merged with other annotation-related topics (if any exist)."
+      },
+      {
+       "ids": [
+        13532,
+        13533
+       ],
+       "note": "These are full state codes (Idaho, Kansas) and should be merged with other state codes (e.g., #13524, #13554) under a 'State Statutory Codes' category."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "False merges: #13350 absorbs #12956 (0.15), #13521 absorbs [13522,13527,13529,13518,13534] (0.15), #13523 absorbs #13528 (0.15), #13519 absorbs [13092,13531] (0.15) → total -0.6 (capped at -0.6 for 4 false merges)",
+     "Bad canonical choices/unsafe moves: #13526 absorbs [13532,13533] (0.05), #13524 absorbs [13554,13564,13628] (0.05), #13525 move (0.05) → total -0.15 (capped at -0.2)",
+     "Missed duplicates: [13092,13528] (0.05), [13524,13554,13564,13628] (0.05), [13532,13533] (0.05) → total -0.15 (capped at -0.2)",
+     "Consistency: Sloppy reorganization (e.g., mixing jurisdiction-specific and generic topics) → -0.15"
+    ]
+   }
+  ],
+  "final_score": 0.55,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 13350,
+     "absorb_ids": [
+      13351,
+      13520
+     ],
+     "canonical_title": "Codes and Compilations",
+     "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Codes and Compilations",
+     "reason": "#13351 and #13520 are near-identical in scope (compilations/digests of statutes) and merge cleanly under #13350's broader 'Codes and Compilations' title."
+    },
+    {
+     "canonical_id": 13353,
+     "absorb_ids": [
+      13575
+     ],
+     "canonical_title": "State Revised Codes",
+     "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Codes and Compilations > State Revised Codes",
+     "reason": "#13575 ('State Revised Statutes') is substantively identical to #13353 ('State Revised Codes') as both refer to state-level revised statutory compilations."
+    },
+    {
+     "canonical_id": 13545,
+     "absorb_ids": [
+      13535
+     ],
+     "canonical_title": "Texas Revised Civil Statutes",
+     "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > State Statutory Compilations > Texas Revised Civil Statutes",
+     "reason": "#13535 ('Sayles S Revision 1897') is a historical revision of the Texas Revised Civil Statutes, already covered by #13545."
+    },
+    {
+     "canonical_id": 13093,
+     "absorb_ids": [
+      13352
+     ],
+     "canonical_title": "Historical Codes",
+     "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Historical Statutes > Historical Codes",
+     "reason": "#13093 ('Historical State Codes') and #13352 ('Historical Codes') are identical in substance and refer to the same legal institute."
+    },
+    {
+     "canonical_id": 13092,
+     "absorb_ids": [
+      13528
+     ],
+     "canonical_title": "Executor and Administrator Statutes",
+     "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > Probate and Estate Statutes > Executor and Administrator Statutes",
+     "reason": "#13092 and #13528 are both executor/administrator-related statutory provisions and merge under a unified category."
+    },
+    {
+     "canonical_id": 13524,
+     "absorb_ids": [
+      13532,
+      13533,
+      13554,
+      13564,
+      13628
+     ],
+     "canonical_title": "State Statutes",
+     "canonical_path": "Jurisprudence and Legal Method > Legal Sources > Statutory Law > State Statutes",
+     "reason": "These entries are all state-specific statutes (Nevada, Idaho, Kansas, Nebraska, Wyoming, Delaware) and merge under a unified 'State Statutes' category."
+    }
+   ],
+   "moves": [
+    {
+     "id": 13348,
+     "new_path": "Jurisprudence and Legal Method > Legal Sources > Case Law > Foreign Case Law References",
+     "reason": "Aligns 'Foreign Case Law References' with the broader 'Case Law' taxonomy for doctrinal coherence."
+    },
+    {
+     "id": 13349,
+     "new_path": "Jurisprudence and Legal Method > Legal Sources > Case Law > Historical Case Reporters",
+     "reason": "Places 'Historical Case Reporters' under 'Case Law' for consistency with the taxonomy's structure."
+    },
+    {
+     "id": 13525,
+     "new_path": "Jurisprudence and Legal Method > Legal Doctrines > Trust Law > Rights and Obligations Under Trust Law",
+     "reason": "Corrects the placement of 'Rights and Obligations Under Trust Law' as a substantive legal doctrine, not a statutory compilation."
+    }
+   ],
+   "summary": "This reorganization consolidates redundant statutory categories (e.g., state statutes, executor/administrator provisions) and corrects misplaced entries (e.g., trust law doctrines, case law references) to improve doctrinal clarity and taxonomic coherence in the Jurisprudence and Legal Method area."
+  },
+  "kept_ids": [
+   12956,
+   13092,
+   13093,
+   13348,
+   13349,
+   13350,
+   13351,
+   13352,
+   13353,
+   13354,
+   13518,
+   13519,
+   13520,
+   13521,
+   13522,
+   13523,
+   13524,
+   13525,
+   13526,
+   13527,
+   13528,
+   13529,
+   13531,
+   13532,
+   13533,
+   13534,
+   13535,
+   13545,
+   13554,
+   13564,
+   13575,
+   13628
+  ],
+  "absorbed_ids": [
+   13351,
+   13352,
+   13520,
+   13528,
+   13532,
+   13533,
+   13535,
+   13554,
+   13564,
+   13575,
+   13628
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r2 mistral-large-latest: ReadTimeout: ",
+   "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

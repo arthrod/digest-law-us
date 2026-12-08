@@ -1,0 +1,264 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546270ca87f2803581abd396d08109e14f6",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Personal and Family Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 17319,
+       "absorb_ids": [
+        17342
+       ],
+       "canonical_title": "Equitable Relief for Persons with Mental Incapacity",
+       "canonical_path": null,
+       "reason": "Both #17319 ('Idiots and Lunatics') and #17342 ('Equitable Relief for Idiots and Lunatics') refer to the same legal institute: the historical and doctrinal treatment of persons with mental incapacity in personal/family law. The titles use archaic terminology ('idiots and lunatics') for what is now referred to as persons under disability or with mental incapacity. The canonical path for #17319 is more accurate ('legal-capacity-and-disabilities/incapacitated-persons') than #17342's path ('persons-under-disability/incapacity-due-to-mental-condition'), but the latter's title better captures the substantive legal topic (equitable relief). Thus, #17319 is chosen as canonical for its better hierarchy, and its title is updated to modern, precise language."
+      }
+     ],
+     "moves": [
+      {
+       "id": 16463,
+       "new_path": "Personal and Family Law > Immigration Law > Acquisition of Citizenship > Citizenship by Birth > Jus Soli",
+       "reason": "The topic 'Born Within the United States' (#16463) is a direct application of *jus soli* (right of soil) citizenship. Its current path ('citizenship-by-birth/born-within-the-united-states') is redundant and less precise. Moving it under 'Jus Soli' clarifies its doctrinal placement and aligns with the sibling topic #16462 ('Jus Sanguinis and Jus Soli')."
+      },
+      {
+       "id": 16464,
+       "new_path": "Personal and Family Law > Immigration Law > Acquisition of Citizenship > Citizenship by Birth > Jus Soli > Limitations on Birthright Citizenship",
+       "reason": "The topic 'Limitations on Birthright Citizenship' (#16464) is a sub-issue of *jus soli* (e.g., exceptions like diplomatic immunity or children of foreign sovereigns). Its current path is correct but shallow; nesting it under 'Jus Soli' improves hierarchical clarity."
+      },
+      {
+       "id": 16465,
+       "new_path": "Personal and Family Law > Immigration Law > Acquisition of Citizenship > Derivative Citizenship Through Parents > Children Born Out of Wedlock",
+       "reason": "The current path for #16465 ('acquisition-of-citizenship-at-birth/derivative-citizenship-through-parents/children-born-out-of-wedlock') is inconsistent with the parent topic #16462-16464 (which use 'acquisition-of-citizenship'). Standardizing to 'Acquisition of Citizenship' (without '-at-birth') aligns with the broader taxonomy."
+      },
+      {
+       "id": 16466,
+       "new_path": "Personal and Family Law > Immigration Law > Admission and Admissibility > Admissibility Determinations",
+       "reason": "The current path for #16466 is correct, but the hierarchy can be flattened. 'Admission and Admissibility' is redundant with 'Admissibility Determinations'; moving it directly under 'Admission and Admissibility' removes redundancy."
+      },
+      {
+       "id": 16467,
+       "new_path": "Personal and Family Law > Immigration Law > Admission and Admissibility > Inadmissibility Grounds > Statutory Grounds Under INA § 212(a)",
+       "reason": "The current path for #16467 ('inadmissibility-grounds/statutory-grounds-under-ina-212-a') is correct but could be more precise. Adding 'INA § 212(a)' to the path clarifies the statutory basis."
+      },
+      {
+       "id": 16468,
+       "new_path": "Personal and Family Law > Immigration Law > Admission and Admission Categories > Immigrant Preference System > Preference Category Allocation and Statutory Framework",
+       "reason": "The current path for #16468 is correct but uses 'admission-and-admission-categories', which is redundant. Standardizing to 'Admission and Admission Categories' (singular) improves clarity."
+      },
+      {
+       "id": 16469,
+       "new_path": "Personal and Family Law > Immigration Law > Admission and Exclusion > Executive Exclusion Authority > INA Section 212(f)",
+       "reason": "The current path for #16469 ('executive-exclusion-authority/ina-section-212-f') is correct but could be more explicit. Adding 'INA Section 212(f)' to the path aligns with the statutory reference."
+      },
+      {
+       "id": 16470,
+       "new_path": "Personal and Family Law > Immigration Law > Admission and Exclusion of Aliens > Inadmissibility Grounds > National Security Grounds > Presidential Suspension Authority Under Section 212(f) > No Ban Act Proposed Legislation",
+       "reason": "The current path for #16470 is overly nested and inconsistent. Simplifying to 'National Security Grounds > Presidential Suspension Authority Under Section 212(f) > No Ban Act Proposed Legislation' improves readability and doctrinal accuracy."
+      },
+      {
+       "id": 16471,
+       "new_path": "Personal and Family Law > Immigration Law > Admission and Exclusion of Noncitizens > Inadmissibility Grounds > Criminal Activity Grounds",
+       "reason": "The current path for #16471 ('admission-and-exclusion-of-noncitizens/inadmissibility-grounds/criminal-activity-grounds') is correct but could be standardized to match the broader taxonomy (e.g., 'Admission and Exclusion of Aliens' vs. 'Noncitizens'). Using 'Noncitizens' is more precise."
+      },
+      {
+       "id": 16472,
+       "new_path": "Personal and Family Law > Immigration Law > Admission and Inadmissibility > Inadmissibility Grounds Under INA 212(a) > Fraud, Unlawful Presence, and Alien Smuggling",
+       "reason": "The current path for #16472 ('inadmissibility-grounds-under-ina-212-a/fraud-unlawful-presence-and-alien-smuggling') is correct but could be more readable. Adding commas and standardizing the title improves clarity."
+      },
+      {
+       "id": 16477,
+       "new_path": "Personal and Family Law > Immigration Law > National Security and Enforcement > Alien Enemies Act",
+       "reason": "The current path for #16477 ('alien-enemies-act') is too shallow. The Alien Enemies Act is a national security/enforcement statute, not a general immigration law topic. Moving it under 'National Security and Enforcement' better reflects its doctrinal context."
+      },
+      {
+       "id": 16478,
+       "new_path": "Personal and Family Law > Immigration Law > National Security and Enforcement > Alien Enemy Status > Marital Rights and Duties Affected by Alien Enemy Status",
+       "reason": "The current path for #16478 ('alien-enemy-status/marital-rights-and-duties-affected-by-alien-enemy-status') is correct but should be nested under 'National Security and Enforcement' for consistency with #16477."
+      },
+      {
+       "id": 16479,
+       "new_path": "Personal and Family Law > Immigration Law > Historical and Racial Discrimination > Asian Exclusion and Naturalization > Racial Prerequisite Cases > In Re Balsara (1910)",
+       "reason": "The current path for #16479 ('asian-exclusion-and-naturalization/racial-prerequisite-cases/in-re-balsara-1910') is correct but could be more explicit. Adding 'Historical and Racial Discrimination' as a parent node clarifies the doctrinal context."
+      },
+      {
+       "id": 17319,
+       "new_path": "Personal and Family Law > Persons > Legal Capacity and Disabilities > Incapacitated Persons > Persons with Mental Incapacity",
+       "reason": "The current path for #17319 ('legal-capacity-and-disabilities/incapacitated-persons/idiots-and-lunatics') uses archaic terminology. Updating the path to 'Persons with Mental Incapacity' modernizes the taxonomy while preserving the hierarchical structure."
+      }
+     ],
+     "notes": [
+      "Cluster [16422, 16502] was verified: #16422 ('Modification of Support Obligations') and #16502 ('Notice to Appear') are distinct legal institutes (child support modification vs. immigration removal proceedings). No merge is warranted.",
+      "Cluster [17319, 17342] was verified: Both topics address the same historical/doctrinal treatment of persons with mental incapacity. Merged under #17319 with updated title and path.",
+      "No other duplicates were identified in the shard. All other topics are distinct legal institutes with appropriate hierarchy placements or have been addressed via moves."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        16463,
+        16464
+       ],
+       "note": "Both #16463 ('Born Within the United States') and #16464 ('Limitations on Birthright Citizenship') are doctrinally tied to *jus soli* but are not merged. While distinct, their proximity suggests a potential missed cluster for hierarchical consistency. However, they are not duplicates."
+      },
+      {
+       "ids": [
+        16469,
+        16470
+       ],
+       "note": "#16469 ('INA Section 212(f)') and #16470 ('No Ban Act Proposed Legislation') are related (212(f) is the statutory basis for the No Ban Act's target) but are distinct institutes. No merge is warranted, but their paths should be harmonized (e.g., both under 'Executive Exclusion Authority')."
+      },
+      {
+       "ids": [
+        16477,
+        16478
+       ],
+       "note": "#16477 ('Alien Enemies Act') and #16478 ('Marital Rights and Duties Affected by Alien Enemy Status') are distinct but closely related. The plan moves both under 'National Security and Enforcement', which is correct, but they could be grouped under a shared parent (e.g., 'Alien Enemies Act and Status') for better cohesion."
+      }
+     ]
+    },
+    "score": 1,
+    "score_reasons": [
+     "No false merges identified by the critique.",
+     "No upheld bad canonical choices, unsafe moves, or incoherencies identified by the critique.",
+     "No justifiable missed duplicates (critique's claims are not actual duplicates).",
+     "Overall reorganization is consistent and justified."
+    ]
+   }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 17319,
+     "absorb_ids": [
+      17342
+     ],
+     "canonical_title": "Equitable Relief for Persons with Mental Incapacity",
+     "canonical_path": "Personal and Family Law > Persons > Legal Capacity and Disabilities > Incapacitated Persons > Persons with Mental Incapacity",
+     "reason": "Both #17319 and #17342 address the same historical/doctrinal treatment of persons with mental incapacity; the canonical path and modernized title improve clarity."
+    }
+   ],
+   "moves": [
+    {
+     "id": 16463,
+     "new_path": "Personal and Family Law > Immigration Law > Acquisition of Citizenship > Citizenship by Birth > Jus Soli",
+     "reason": "Clarifies doctrinal placement under *jus soli* for 'Born Within the United States'."
+    },
+    {
+     "id": 16464,
+     "new_path": "Personal and Family Law > Immigration Law > Acquisition of Citizenship > Citizenship by Birth > Jus Soli > Limitations on Birthright Citizenship",
+     "reason": "Nests 'Limitations on Birthright Citizenship' under *jus soli* for hierarchical precision."
+    },
+    {
+     "id": 16465,
+     "new_path": "Personal and Family Law > Immigration Law > Acquisition of Citizenship > Derivative Citizenship Through Parents > Children Born Out of Wedlock",
+     "reason": "Standardizes path to 'Acquisition of Citizenship' (without '-at-birth') for consistency."
+    },
+    {
+     "id": 16466,
+     "new_path": "Personal and Family Law > Immigration Law > Admission and Admissibility > Admissibility Determinations",
+     "reason": "Flattens hierarchy by removing redundant nesting."
+    },
+    {
+     "id": 16467,
+     "new_path": "Personal and Family Law > Immigration Law > Admission and Admissibility > Inadmissibility Grounds > Statutory Grounds Under INA § 212(a)",
+     "reason": "Adds explicit statutory reference for clarity."
+    },
+    {
+     "id": 16468,
+     "new_path": "Personal and Family Law > Immigration Law > Admission and Admission Categories > Immigrant Preference System > Preference Category Allocation and Statutory Framework",
+     "reason": "Standardizes to singular 'Admission and Admission Categories' for consistency."
+    },
+    {
+     "id": 16469,
+     "new_path": "Personal and Family Law > Immigration Law > Admission and Exclusion > Executive Exclusion Authority > INA Section 212(f)",
+     "reason": "Explicitly references the statutory basis for 'INA Section 212(f)'."
+    },
+    {
+     "id": 16470,
+     "new_path": "Personal and Family Law > Immigration Law > Admission and Exclusion of Aliens > Inadmissibility Grounds > National Security Grounds > Presidential Suspension Authority Under Section 212(f) > No Ban Act Proposed Legislation",
+     "reason": "Simplifies and clarifies the nested path for doctrinal accuracy."
+    },
+    {
+     "id": 16471,
+     "new_path": "Personal and Family Law > Immigration Law > Admission and Exclusion of Noncitizens > Inadmissibility Grounds > Criminal Activity Grounds",
+     "reason": "Standardizes terminology to 'Noncitizens' for precision."
+    },
+    {
+     "id": 16472,
+     "new_path": "Personal and Family Law > Immigration Law > Admission and Inadmissibility > Inadmissibility Grounds Under INA § 212(a) > Fraud, Unlawful Presence, and Alien Smuggling",
+     "reason": "Improves readability with standardized title and punctuation."
+    },
+    {
+     "id": 16477,
+     "new_path": "Personal and Family Law > Immigration Law > National Security and Enforcement > Alien Enemies Act",
+     "reason": "Reflects the doctrinal context of the Alien Enemies Act as a national security statute."
+    },
+    {
+     "id": 16478,
+     "new_path": "Personal and Family Law > Immigration Law > National Security and Enforcement > Alien Enemy Status > Marital Rights and Duties Affected by Alien Enemy Status",
+     "reason": "Groups under 'National Security and Enforcement' for consistency with #16477."
+    },
+    {
+     "id": 16479,
+     "new_path": "Personal and Family Law > Immigration Law > Historical and Racial Discrimination > Asian Exclusion and Naturalization > Racial Prerequisite Cases > In Re Balsara (1910)",
+     "reason": "Adds 'Historical and Racial Discrimination' as a parent node for contextual clarity."
+    },
+    {
+     "id": 17319,
+     "new_path": "Personal and Family Law > Persons > Legal Capacity and Disabilities > Incapacitated Persons > Persons with Mental Incapacity",
+     "reason": "Modernizes the path by replacing archaic terminology with 'Persons with Mental Incapacity'."
+    }
+   ],
+   "summary": "This reorganization modernizes archaic terminology (e.g., 'Idiots and Lunatics' to 'Persons with Mental Incapacity'), clarifies hierarchical placements (e.g., nesting *jus soli* topics under 'Citizenship by Birth'), and standardizes paths for consistency across immigration law subtopics. All moves and merges preserve doctrinal accuracy while improving readability and taxonomy cohesion."
+  },
+  "kept_ids": [
+   16419,
+   16420,
+   16421,
+   16422,
+   16423,
+   16462,
+   16463,
+   16464,
+   16465,
+   16466,
+   16467,
+   16468,
+   16469,
+   16470,
+   16471,
+   16472,
+   16473,
+   16474,
+   16475,
+   16476,
+   16477,
+   16478,
+   16479,
+   16502,
+   17319,
+   17342
+  ],
+  "absorbed_ids": [
+   17342
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546aa96abda03445249b022886186a6170f",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Contract Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 2402,
+       "absorb_ids": [
+        3603
+       ],
+       "canonical_title": "Effectiveness of Assignment",
+       "canonical_path": "contract-law/assignment/assignment-of-contractual-rights/effectiveness-of-assignment/",
+       "reason": "Both #2402 and #3603 refer to the same legal institute (effectiveness of assignment of contractual rights). #2402 is misplaced at the top level of contract-law, while #3603 is correctly nested under 'assignment-of-contractual-rights'. The canonical title 'Effectiveness of Assignment' is retained, and the canonical path is corrected to reflect the proper hierarchy under assignment of contractual rights."
+      }
+     ],
+     "moves": [
+      {
+       "id": 1995,
+       "new_path": "contract-law/formation-of-contract/duress-and-undue-influence/threats-of-criminal-prosecution-and-imprisonment/",
+       "reason": "The topic 'Threats of Criminal Prosecution and Imprisonment' is misplaced under 'assignment/duress-and-undue-influence'. Duress and undue influence are formation defects, not assignment-specific issues. The correct placement is under 'formation-of-contract/duress-and-undue-influence'."
+      },
+      {
+       "id": 1994,
+       "new_path": "contract-law/capacity-of-parties/married-women/",
+       "reason": "The topic 'Married Women' is misplaced under 'assignment/capacity-of-parties'. Capacity of parties is a general contract law issue, not specific to assignment. The correct placement is under 'contract-law/capacity-of-parties'."
+      },
+      {
+       "id": 1991,
+       "new_path": "contract-law/antenuptial-agreements/wife-s-pin-money/exemption-from-husband-s-debts/",
+       "reason": "The topic 'Exemption From Husband S Debts' is misplaced under 'antenuptial-settlements/wife-s-pin-money'. Antenuptial settlements are a subset of antenuptial agreements, so the correct hierarchy should be 'antenuptial-agreements/wife-s-pin-money/exemption-from-husband-s-debts'."
+      },
+      {
+       "id": 2001,
+       "new_path": "contract-law/assignment/assignment-of-contractual-rights/creditors-as-assignees/",
+       "reason": "The topic 'Creditors as Assignees' is misplaced under 'assignment-and-transfer-of-rights/assignment-of-contractual-rights'. The correct and more precise placement is under 'assignment/assignment-of-contractual-rights' to align with other assignment-related topics."
+      }
+     ],
+     "notes": [
+      "Cluster [2402, 2402, 3603] was verified: #2402 and #3603 are duplicates of the same institute (effectiveness of assignment). The duplicate #2402 (self-reference) is ignored, and #3603 is absorbed into #2402 with a corrected path.",
+      "No other duplicates were found in the provided topic lines. String similarity alone (e.g., 'assignment' in titles) does not indicate duplication without doctrinal and hierarchical verification.",
+      "Topics #1986, #1987, #1988, #1989, #1990, #1992, #1993, and #3619 are correctly placed and require no reorganization."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        2402,
+        3603
+       ],
+       "note": "The plan claims #2402 and #3603 are the same institute, but their titles and paths reveal a critical difference: #2402 is 'Effectiveness of Assignment' (a general doctrine on whether an assignment is valid), while #3603 is 'Interpretation and Effect of Acceptance of Assignment' (a narrower doctrine on the consequences of an offeree's acceptance of an assignment). These are distinct legal institutes and should NOT be merged."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "Adversarial critique justifiably rejects the merge of #2402 and #3603 as a false merge (different legal institutes), subtracting 0.15.",
+     "No other penalties apply: no upheld bad canonical choices, no incoherence, and consistency of reorganization is maintained."
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 1995,
+     "new_path": "Contract Law > Formation of Contract > Duress and Undue Influence > Threats of Criminal Prosecution and Imprisonment",
+     "reason": "Duress and undue influence are formation defects, not assignment-specific issues, so this topic is moved to the correct hierarchical placement under formation of contract."
+    },
+    {
+     "id": 1994,
+     "new_path": "Contract Law > Capacity of Parties > Married Women",
+     "reason": "Capacity of parties is a general contract law issue, not specific to assignment, so this topic is moved to the correct placement under capacity of parties."
+    },
+    {
+     "id": 1991,
+     "new_path": "Contract Law > Antenuptial Agreements > Wife's Pin Money > Exemption From Husband's Debts",
+     "reason": "Antenuptial settlements are a subset of antenuptial agreements, so the hierarchy is corrected to reflect this relationship."
+    },
+    {
+     "id": 2001,
+     "new_path": "Contract Law > Assignment > Assignment of Contractual Rights > Creditors as Assignees",
+     "reason": "The topic is moved to align with other assignment-related topics under the precise hierarchy of assignment of contractual rights."
+    }
+   ],
+   "summary": "This reorganization corrects misplaced topics in Contract Law by moving them to their doctrinally accurate hierarchical paths. Four topics are relocated to reflect proper categorization under formation defects, capacity of parties, antenuptial agreements, and assignment of contractual rights. No merges are performed as the initially proposed merge was rejected due to distinct legal institutes."
+  },
+  "kept_ids": [
+   1986,
+   1987,
+   1988,
+   1989,
+   1990,
+   1991,
+   1992,
+   1993,
+   1994,
+   1995,
+   2001,
+   2402,
+   3603,
+   3619
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}
