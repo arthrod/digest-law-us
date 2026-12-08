@@ -16,6 +16,7 @@ import { crumbsFor, getCorpus } from "@/lib/corpus";
 import { formatBytes, formatDate } from "@/lib/labels";
 import { renderSourceChunk } from "@/lib/render-md";
 import { pageUrl, sourceJsonLd } from "@/lib/skos";
+import { SOURCE_ROBOTS } from "@/lib/source-page";
 
 interface Props {
   part: number;
@@ -100,7 +101,7 @@ const { html } = await renderSourceChunk(meta.relFile, span),
         retained: meta.retained,
       })}
     />
-    {part > 1 && <meta name="robots" content="noindex,follow" />}
+    <meta name="robots" content={SOURCE_ROBOTS} />
   </Fragment>
   <SiteHeader />
 
