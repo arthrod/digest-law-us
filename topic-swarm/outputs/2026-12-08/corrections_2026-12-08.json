@@ -1,0 +1,857 @@
+{
+ "date": "2026-12-08",
+ "purpose": "Round-3 adjudication of PR #531 review comments by topic-dedupe-swarm (19 executions, one per disputed area). Disputed round-2 ops re-adjudicated on small pre-round-2 contexts; verdicts applied to the outputs.",
+ "executions": {
+  "Constitutional_and_Civil_Rights_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546c4615ec8a89a583a98326653e5dd7abf",
+   "final_score": 1,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Capital_Markets_Law": {
+   "execution_id": "ab164ca9e49354318675c4d1058785464c2135b303a957c2887dc42c5debeb1d",
+   "final_score": 0.95,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Law_of_Obligations": {
+   "execution_id": "ab164ca9e49354318675c4d105878546c8aeba78221254689014e2ca47603d4c",
+   "final_score": 0.85,
+   "threshold": 0.8,
+   "rounds": 2
+  },
+  "Public_and_Administrative_Law": {
+   "execution_id": "ab164ca9e49354318675c4d10587854666ebe58f20865195a164755cae8cbd7e",
+   "final_score": 0.95,
+   "threshold": 0.8,
+   "rounds": 3
+  },
+  "Food_and_Drug_Law": {
+   "execution_id": "ab164ca9e49354318675c4d1058785466f2b9fa72e3e5a43ac528c96d6b13e3b",
+   "final_score": 0.85,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Personal_and_Family_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546270ca87f2803581abd396d08109e14f6",
+   "final_score": 1,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Real_Estate_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546093a789e5fc750adb0fe19e03e27a51c",
+   "final_score": 0.85,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Jurisprudence_and_Legal_Method": {
+   "execution_id": "ab164ca9e49354318675c4d105878546f1f54293c58f5a95b5d91d723bd54f0c",
+   "final_score": 0.55,
+   "threshold": 0.8,
+   "rounds": 3
+  },
+  "Evidence_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546e0e71fecd420563d871d0b3a308a85bc",
+   "final_score": 1,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Contract_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546aa96abda03445249b022886186a6170f",
+   "final_score": 0.85,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "International_and_Comparative_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546075d7287c68354caa2b45ccec643ecbb",
+   "final_score": 0.85,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Law_of_Wrongdoing": {
+   "execution_id": "ab164ca9e49354318675c4d105878546c1b0b8c1cb375e65a07b6937b4158b37",
+   "final_score": 1,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Criminal_Law": {
+   "execution_id": "ab164ca9e49354318675c4d1058785469458f01349b25eb18bbff260fabda599",
+   "final_score": 0.9,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Remedies_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546a96a086d329c5548857dec55b1d116f1",
+   "final_score": 0.9,
+   "threshold": 0.8,
+   "rounds": 2
+  },
+  "Procedural_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546934b51286b8e559e81b9e35bd63f7a5f",
+   "final_score": 0.85,
+   "threshold": 0.8,
+   "rounds": 3
+  },
+  "Bankruptcy_Insolvency_and_Restructuring_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546013e0c5d933558e4a6dfb11d62a997fe",
+   "final_score": 0.95,
+   "threshold": 0.8,
+   "rounds": 3
+  },
+  "Corporate_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546f6c1e626fab15ba7b4d862acd8af0594",
+   "final_score": 0.85,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Insurance_Law": {
+   "execution_id": "ab164ca9e49354318675c4d10587854631606c3f895c5868a389bf766db86b01",
+   "final_score": 1,
+   "threshold": 0.8,
+   "rounds": 1
+  },
+  "Finance_and_Lending_Law": {
+   "execution_id": "ab164ca9e49354318675c4d105878546b6aff3df83c45ea6b46786ae6c07f9a9",
+   "final_score": 0.9,
+   "threshold": 0.8,
+   "rounds": 2
+  }
+ },
+ "corrections": [
+  {
+   "op": "restore_row",
+   "id": 1119,
+   "exec": "?",
+   "why": "swarm rejected merge 1072<-[1119,1130]: definitions of calls on unpaid subscriptions is a distinct institute from broker definitions",
+   "fields": {
+    "title": "Definition and Nature of a Call",
+    "area": "Capital Markets Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Shareholder Obligations and Assessments > Calls on Unpaid Subscriptions",
+    "location": "https://digest.law/capital-markets-law/shareholder-obligations-and-assessments/calls-on-unpaid-subscriptions/definition-and-nature-of-a-call/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 1130,
+   "exec": "?",
+   "why": "swarm rejected merge 1072<-[1119,1130]: preferred stock definition is a distinct institute",
+   "fields": {
+    "title": "Definition and Nature of Preferred Stock",
+    "area": "Capital Markets Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Stock and Stockholders > Classes of Stock > Preferred Stock",
+    "location": "https://digest.law/capital-markets-law/stock-and-stockholders/classes-of-stock/preferred-stock/definition-and-nature-of-preferred-stock/"
+   }
+  },
+  {
+   "op": "revert_canonical",
+   "id": 1072,
+   "exec": "?",
+   "why": "merge reverted; canonical title/path restored to pre-round-2",
+   "fields": {
+    "title": "Definition and General Nature of Brokers",
+    "area": "Capital Markets Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "",
+    "location": "https://digest.law/capital-markets-law/definition-and-general-nature-of-brokers/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 1149,
+   "exec": "?",
+   "why": "swarm rejected merge 1139<-[1149]: estoppel by assignment is a distinct institute from assignment mechanics",
+   "fields": {
+    "title": "Estoppel by Assignment of Stock Certificate",
+    "area": "Capital Markets Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Transfer and Registration of Shares",
+    "location": "https://digest.law/capital-markets-law/transfer-and-registration-of-shares/estoppel-by-assignment-of-stock-certificate/"
+   }
+  },
+  {
+   "op": "revert_canonical",
+   "id": 1139,
+   "exec": "?",
+   "why": "merge reverted; canonical restored to pre-round-2",
+   "fields": {
+    "title": "Assignment of Stock Certificates",
+    "area": "Capital Markets Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Stock Certificates",
+    "location": "https://digest.law/capital-markets-law/stock-certificates/assignment-of-stock-certificates/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 14083,
+   "exec": "?",
+   "why": "swarm rejected absorbing \"Obligations of Agent\" into \"Compensation of Agent\" (duty branch vs rights branch)",
+   "fields": {
+    "title": "Obligations of Agent",
+    "area": "Law of Obligations",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Duties and Obligations",
+    "location": "https://digest.law/law-of-obligations/duties-and-obligations/obligations-of-agent/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 14053,
+   "exec": "?",
+   "why": "swarm: \"Liability of Gratuitous Agents\" is a valid canonical for gratuitous-agent obligations",
+   "fields": {
+    "title": "Liability of Gratuitous Agents",
+    "area": "Law of Obligations",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Agency > Duties of Agent to Principal",
+    "location": "https://digest.law/law-of-obligations/agency/duties-of-agent-to-principal/liability-of-gratuitous-agents/"
+   }
+  },
+  {
+   "op": "reabsorb",
+   "id": 14055,
+   "into": 14053,
+   "exec": "?",
+   "why": "swarm: 14055 (Obligations of Gratuitous Agents) is the same institute as 14053 (Liability of Gratuitous Agents), not of 13860"
+  },
+  {
+   "op": "restore_row",
+   "id": 13872,
+   "exec": "?",
+   "why": "swarm rejected absorbing into 13870 \"Contract Liability of Agent\": distinct institutes (principal liability, etc.)",
+   "fields": {
+    "title": "Contract Liability of the Principal",
+    "area": "Law of Obligations",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Authority and Liability",
+    "location": "https://digest.law/law-of-obligations/authority-and-liability/contract-liability-of-the-principal/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13874,
+   "exec": "?",
+   "why": "swarm rejected absorbing into 13870 \"Contract Liability of Agent\": distinct institutes (principal liability, etc.)",
+   "fields": {
+    "title": "Contracts in the Name of the Principal",
+    "area": "Law of Obligations",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Agency > Disclosed Principal",
+    "location": "https://digest.law/law-of-obligations/agency/disclosed-principal/contracts-in-the-name-of-the-principal/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13997,
+   "exec": "?",
+   "why": "swarm rejected absorbing into 13870 \"Contract Liability of Agent\": distinct institutes (principal liability, etc.)",
+   "fields": {
+    "title": "Express Assumption of Contractual Liability",
+    "area": "Law of Obligations",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Contracts Made by Agents > Agent S Personal Liability",
+    "location": "https://digest.law/law-of-obligations/contracts-made-by-agents/agent-s-personal-liability/express-assumption-of-contractual-liability/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 14161,
+   "exec": "?",
+   "why": "swarm rejected absorbing into 13870 \"Contract Liability of Agent\": distinct institutes (principal liability, etc.)",
+   "fields": {
+    "title": "Contracts Entered in Name of Principal",
+    "area": "Law of Obligations",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Duties of Agents > Liability of the Agent to Third Persons",
+    "location": "https://digest.law/law-of-obligations/duties-of-agents/liability-of-the-agent-to-third-persons/contracts-entered-in-name-of-principal/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 19928,
+   "exec": "?",
+   "why": "swarm rejected merge into DSHEA enforcement row: #19928 is the broader FD&C Act EMA enforcement topic",
+   "fields": {
+    "title": "Enforcement",
+    "area": "Public and Administrative Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Federal Food Drug and Cosmetic Act > Adulteration > Economically Motivated Adulteration",
+    "location": "https://digest.law/public-and-administrative-law/federal-food-drug-and-cosmetic-act/adulteration/economically-motivated-adulteration/enforcement/"
+   }
+  },
+  {
+   "op": "revert_canonical",
+   "id": 19895,
+   "exec": "?",
+   "why": "merge reverted; canonical restored",
+   "fields": {
+    "title": "Enforcement",
+    "area": "Public and Administrative Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Dietary Supplement Regulation > Dshea Regulatory Regime",
+    "location": "https://digest.law/public-and-administrative-law/dietary-supplement-regulation/dshea-regulatory-regime/enforcement/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 16502,
+   "exec": "?",
+   "why": "swarm rejected absorbing immigration \"Notice to Appear\" into child-support modification",
+   "fields": {
+    "title": "Notice to Appear",
+    "area": "Personal and Family Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Immigration Law > Removal and Deportation Proceedings > Charging Documents and Initiation",
+    "location": "https://digest.law/personal-and-family-law/immigration-law/removal-and-deportation-proceedings/charging-documents-and-initiation/notice-to-appear/"
+   }
+  },
+  {
+   "op": "revert_canonical",
+   "id": 16422,
+   "exec": "?",
+   "why": "merge reverted; canonical restored",
+   "fields": {
+    "title": "Modification of Support Obligations",
+    "area": "Personal and Family Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Child Support",
+    "location": "https://digest.law/personal-and-family-law/child-support/modification-of-support-obligations/"
+   }
+  },
+  {
+   "op": "revert_fields",
+   "id": 17319,
+   "exec": "?",
+   "why": "swarm: path \"Incapacity of Aliens\" is an immigration path; reverted to incapacitated-persons path (merge 17319<-17342 kept)",
+   "fields": {
+    "title": "Idiots and Lunatics",
+    "area": "Personal and Family Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Persons > Legal Capacity and Disabilities > Incapacitated Persons",
+    "location": "https://digest.law/personal-and-family-law/persons/legal-capacity-and-disabilities/incapacitated-persons/idiots-and-lunatics/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 21397,
+   "exec": "?",
+   "why": "swarm split the 20821 redemption mega-merge; these rows are not \"Mortgagor's Right to Redeem\" topics",
+   "fields": {
+    "title": "Right to Possession",
+    "area": "Real Estate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Interests in Real Property > Possession of Land",
+    "location": "https://digest.law/real-estate-law/interests-in-real-property/possession-of-land/right-to-possession/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 21398,
+   "exec": "?",
+   "why": "swarm split the 20821 redemption mega-merge; these rows are not \"Mortgagor's Right to Redeem\" topics",
+   "fields": {
+    "title": "Parties in Possession",
+    "area": "Real Estate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Interests in Real Property > Possessory Rights and Estates",
+    "location": "https://digest.law/real-estate-law/interests-in-real-property/possessory-rights-and-estates/parties-in-possession/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 21701,
+   "exec": "?",
+   "why": "swarm split the 20821 redemption mega-merge; these rows are not \"Mortgagor's Right to Redeem\" topics",
+   "fields": {
+    "title": "Mortgagee Not in Possession",
+    "area": "Real Estate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Landlord Tenant Law > Covenants in Leases > Covenants of the Lessor > Rights and Obligations of Mortgagees of Leases",
+    "location": "https://digest.law/real-estate-law/landlord-tenant-law/covenants-in-leases/covenants-of-the-lessor/rights-and-obligations-of-mortgagees-of-leases/mortgagee-not-in-possession/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 22193,
+   "exec": "?",
+   "why": "swarm split the 20821 redemption mega-merge; these rows are not \"Mortgagor's Right to Redeem\" topics",
+   "fields": {
+    "title": "Notice by Possession",
+    "area": "Real Estate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Mortgages and Deeds of Trust > Priorities and Recording",
+    "location": "https://digest.law/real-estate-law/mortgages-and-deeds-of-trust/priorities-and-recording/notice-by-possession/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 22566,
+   "exec": "?",
+   "why": "swarm split the 20821 redemption mega-merge; these rows are not \"Mortgagor's Right to Redeem\" topics",
+   "fields": {
+    "title": "Mortgagor S Right to Recover Overpayments",
+    "area": "Real Estate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Security Interests in Real Property > Mortgages > Rights and Obligations of Parties to a Mortgage",
+    "location": "https://digest.law/real-estate-law/security-interests-in-real-property/mortgages/rights-and-obligations-of-parties-to-a-mortgage/mortgagor-s-right-to-recover-overpayments/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 22771,
+   "exec": "?",
+   "why": "swarm split the 20821 redemption mega-merge; these rows are not \"Mortgagor's Right to Redeem\" topics",
+   "fields": {
+    "title": "Notice by Possession",
+    "area": "Real Estate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Title Conveyancing and Recording > Recording and Notice",
+    "location": "https://digest.law/real-estate-law/title-conveyancing-and-recording/recording-and-notice/notice-by-possession/"
+   }
+  },
+  {
+   "op": "reabsorb",
+   "id": 22771,
+   "into": 22193,
+   "exec": "?",
+   "why": "swarm: 22771 (Notice by Possession, recording) is the same institute as 22193 (Notice by Possession, mortgage priorities)"
+  },
+  {
+   "op": "reabsorb",
+   "id": 21398,
+   "into": 21397,
+   "exec": "?",
+   "why": "swarm: 21398 is a possessory-rights row grouped under 21397"
+  },
+  {
+   "op": "reabsorb",
+   "id": 21701,
+   "into": 21397,
+   "exec": "?",
+   "why": "swarm: 21701 is a possessory-rights row grouped under 21397"
+  },
+  {
+   "op": "restore_row",
+   "id": 22341,
+   "exec": "?",
+   "why": "swarm rejected absorbing \"Statutory Life Estates\" into \"Defeasible Fees\"; restored at pre-round-2 path",
+   "fields": {
+    "title": "Statutory Life Estates",
+    "area": "Real Estate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Present Possessory Estates > Life Estates",
+    "location": "https://digest.law/real-estate-law/present-possessory-estates/life-estates/statutory-life-estates/"
+   }
+  },
+  {
+   "op": "revert_canonical",
+   "id": 21110,
+   "exec": "?",
+   "why": "merge reverted; canonical restored",
+   "fields": {
+    "title": "Defeasible Fees",
+    "area": "Real Estate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Estates in Real Property > Fee Simple",
+    "location": "https://digest.law/real-estate-law/estates-in-real-property/fee-simple/defeasible-fees/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 12956,
+   "exec": "?",
+   "why": "swarm (0.55, below threshold) rejected merging state statute topics into generic \"Codes and Annotated Statutes\"; all restored",
+   "fields": {
+    "title": "Annotated Statutes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "",
+    "location": "https://digest.law/jurisprudence-and-legal-method/annotated-statutes/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13353,
+   "exec": "?",
+   "why": "swarm (0.55, below threshold) rejected merging state statute topics into generic \"Codes and Annotated Statutes\"; all restored",
+   "fields": {
+    "title": "State Revised Codes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Legal Sources > Statutory Law > Codes and Compilations",
+    "location": "https://digest.law/jurisprudence-and-legal-method/legal-sources/statutory-law/codes-and-compilations/state-revised-codes/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13524,
+   "exec": "?",
+   "why": "swarm (0.55, below threshold) rejected merging state statute topics into generic \"Codes and Annotated Statutes\"; all restored",
+   "fields": {
+    "title": "Nevada Statutes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "State Statutes",
+    "location": "https://digest.law/jurisprudence-and-legal-method/state-statutes/nevada-statutes/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13532,
+   "exec": "?",
+   "why": "swarm (0.55, below threshold) rejected merging state statute topics into generic \"Codes and Annotated Statutes\"; all restored",
+   "fields": {
+    "title": "Idaho Revised Statutes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "State Statutory Codes",
+    "location": "https://digest.law/jurisprudence-and-legal-method/state-statutory-codes/idaho-revised-statutes/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13545,
+   "exec": "?",
+   "why": "swarm (0.55, below threshold) rejected merging state statute topics into generic \"Codes and Annotated Statutes\"; all restored",
+   "fields": {
+    "title": "Texas Revised Civil Statutes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Statutes and Codes > State Statutory Compilations",
+    "location": "https://digest.law/jurisprudence-and-legal-method/statutes-and-codes/state-statutory-compilations/texas-revised-civil-statutes/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13554,
+   "exec": "?",
+   "why": "swarm (0.55, below threshold) rejected merging state statute topics into generic \"Codes and Annotated Statutes\"; all restored",
+   "fields": {
+    "title": "Nebraska Statutes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Statutes and Legislation > State Statutes",
+    "location": "https://digest.law/jurisprudence-and-legal-method/statutes-and-legislation/state-statutes/nebraska-statutes/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13564,
+   "exec": "?",
+   "why": "swarm (0.55, below threshold) rejected merging state statute topics into generic \"Codes and Annotated Statutes\"; all restored",
+   "fields": {
+    "title": "Wyoming Revised Statutes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Statutes and Legislative Materials > State Statutes",
+    "location": "https://digest.law/jurisprudence-and-legal-method/statutes-and-legislative-materials/state-statutes/wyoming-revised-statutes/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13575,
+   "exec": "?",
+   "why": "swarm (0.55, below threshold) rejected merging state statute topics into generic \"Codes and Annotated Statutes\"; all restored",
+   "fields": {
+    "title": "State Revised Statutes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Statutory Compilations and Annotations",
+    "location": "https://digest.law/jurisprudence-and-legal-method/statutory-compilations-and-annotations/state-revised-statutes/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 13628,
+   "exec": "?",
+   "why": "swarm (0.55, below threshold) rejected merging state statute topics into generic \"Codes and Annotated Statutes\"; all restored",
+   "fields": {
+    "title": "Delaware Statutes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Statutory Law > State Statutes",
+    "location": "https://digest.law/jurisprudence-and-legal-method/statutory-law/state-statutes/delaware-statutes/"
+   }
+  },
+  {
+   "op": "revert_canonical",
+   "id": 13350,
+   "exec": "?",
+   "why": "mega-merge reverted; canonical restored",
+   "fields": {
+    "title": "Codes and Annotated Statutes",
+    "area": "Jurisprudence and Legal Method",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Legal Sources > Statutory Law",
+    "location": "https://digest.law/jurisprudence-and-legal-method/legal-sources/statutory-law/codes-and-annotated-statutes/"
+   }
+  },
+  {
+   "op": "reabsorb",
+   "id": 8170,
+   "into": 8131,
+   "exec": "?",
+   "why": "swarm: \"Declarations of Agents\" is vicarious admissions under FRE 801(d)(2)(C)-(D); correct canonical is 8131, not 8130 \"Declarations of Intention\""
+  },
+  {
+   "op": "revert_fields",
+   "id": 2402,
+   "exec": "?",
+   "why": "swarm proposed no move for 2402 in the assignment context; r2 move to Third Party Beneficiaries reverted to pre-round-2 (area root)",
+   "fields": {
+    "title": "Effectiveness of Assignment",
+    "area": "Contract Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "",
+    "location": "https://digest.law/contract-law/effectiveness-of-assignment/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 15389,
+   "exec": "?",
+   "why": "swarm: 15389 is a valid canonical (Standard of Care), not absorbable into 15291",
+   "fields": {
+    "title": "Standard of Care in Transport",
+    "area": "Law of Wrongdoing",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Personal Property Law > Carriage of Goods > Common Carriers > Duties of Carrier",
+    "location": "https://digest.law/law-of-wrongdoing/personal-property-law/carriage-of-goods/common-carriers/duties-of-carrier/standard-of-care-in-transport/"
+   }
+  },
+  {
+   "op": "reabsorb",
+   "id": 15584,
+   "into": 15389,
+   "exec": "?",
+   "why": "swarm: 15584 (bailee exceptions) belongs with 15389 standard-of-care, not 15291 degree-of-care"
+  },
+  {
+   "op": "restore_row",
+   "id": 23221,
+   "exec": "?",
+   "why": "swarm reversed the merge: 23221 (Appointment of Receivers) is the canonical; 23222 critique upheld as distinct",
+   "fields": {
+    "title": "Appointment of Receivers",
+    "area": "Remedies Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Receivership",
+    "location": "https://digest.law/remedies-law/receivership/appointment-of-receivers/"
+   }
+  },
+  {
+   "op": "reabsorb",
+   "id": 23259,
+   "into": 23221,
+   "exec": "?",
+   "why": "swarm: exact/near duplicate of 23221 \"Appointment of Receivers\" (same institute, same path family)"
+  },
+  {
+   "op": "reabsorb",
+   "id": 23270,
+   "into": 23221,
+   "exec": "?",
+   "why": "swarm: exact/near duplicate of 23221 \"Appointment of Receivers\" (same institute, same path family)"
+  },
+  {
+   "op": "reabsorb",
+   "id": 24077,
+   "into": 23221,
+   "exec": "?",
+   "why": "swarm: exact/near duplicate of 23221 \"Appointment of Receivers\" (same institute, same path family)"
+  },
+  {
+   "op": "revert_canonical",
+   "id": 23222,
+   "exec": "?",
+   "why": "merge reverted; canonical restored",
+   "fields": {
+    "title": "Court Authority to Appoint Receivers",
+    "area": "Remedies Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Receivership > Appointment of Receivers",
+    "location": "https://digest.law/remedies-law/receivership/appointment-of-receivers/court-authority-to-appoint-receivers/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 18860,
+   "exec": "?",
+   "why": "swarm rejected absorbing into 18860 \"Introduction and Basics\"",
+   "fields": {
+    "title": "Introduction and Basics",
+    "area": "Procedural Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "",
+    "location": "https://digest.law/procedural-law/introduction-and-basics/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 18994,
+   "exec": "?",
+   "why": "swarm rejected absorbing into 18860 \"Introduction and Basics\"",
+   "fields": {
+    "title": "Personal Jurisdiction — overview digest",
+    "area": "Procedural Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Jurisdiction and Venue > Personal Jurisdiction",
+    "location": "https://digest.law/procedural-law/jurisdiction-and-venue/personal-jurisdiction/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 19297,
+   "exec": "?",
+   "why": "swarm rejected absorbing into 18860 \"Introduction and Basics\"",
+   "fields": {
+    "title": "General Rules of Pleading — overview digest",
+    "area": "Procedural Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Pleadings > General Rules of Pleading",
+    "location": "https://digest.law/procedural-law/pleadings/general-rules-of-pleading/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 18887,
+   "exec": "?",
+   "why": "swarm: 18887 \"Right to Judgment by Court or Jury\" is the canonical for the judgment topic",
+   "fields": {
+    "title": "Right to Judgment by Court or Jury",
+    "area": "Procedural Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Judgment and Verdict",
+    "location": "https://digest.law/procedural-law/judgment-and-verdict/right-to-judgment-by-court-or-jury/"
+   }
+  },
+  {
+   "op": "reabsorb",
+   "id": 18890,
+   "into": 18887,
+   "exec": "?",
+   "why": "swarm: 18890 \"Judgment by Court or Jury\" is the same institute as 18887, not absorbable into Introduction and Basics"
+  },
+  {
+   "op": "restore_row",
+   "id": 741,
+   "exec": "?",
+   "why": "swarm rejected absorbing stay/judgment rows into 522 \"Nondischargeable Debts\"; only 212 stays absorbed",
+   "fields": {
+    "title": "Non Dischargeable Judgments",
+    "area": "Bankruptcy Insolvency and Restructuring Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Provable Debts > Judgments as Provable Claims",
+    "location": "https://digest.law/bankruptcy-insolvency-and-restructuring-law/provable-debts/judgments-as-provable-claims/non-dischargeable-judgments/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 760,
+   "exec": "?",
+   "why": "swarm rejected absorbing stay/judgment rows into 522 \"Nondischargeable Debts\"; only 212 stays absorbed",
+   "fields": {
+    "title": "Non Dischargeable Judgments for Penal Fines Alimony and Support",
+    "area": "Bankruptcy Insolvency and Restructuring Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Provisional Remedies > Automatic Stay and Exceptions",
+    "location": "https://digest.law/bankruptcy-insolvency-and-restructuring-law/provisional-remedies/automatic-stay-and-exceptions/non-dischargeable-judgments-for-penal-fines-alimony-and-support/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 903,
+   "exec": "?",
+   "why": "swarm rejected absorbing stay/judgment rows into 522 \"Nondischargeable Debts\"; only 212 stays absorbed",
+   "fields": {
+    "title": "Stay of Proceedings on Nondischargeable Debts",
+    "area": "Bankruptcy Insolvency and Restructuring Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Stays and Injunctions",
+    "location": "https://digest.law/bankruptcy-insolvency-and-restructuring-law/stays-and-injunctions/stay-of-proceedings-on-nondischargeable-debts/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 4895,
+   "exec": "?",
+   "why": "swarm rejected merge: \"Pledging Partnership Credit\" is not \"Pleading in Partnership Disputes\"",
+   "fields": {
+    "title": "Pledging Partnership Credit",
+    "area": "Corporate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Business Organizations Law > Partnership Property and Assets",
+    "location": "https://digest.law/corporate-law/business-organizations-law/partnership-property-and-assets/pledging-partnership-credit/"
+   }
+  },
+  {
+   "op": "revert_canonical",
+   "id": 5056,
+   "exec": "?",
+   "why": "merge reverted; canonical restored",
+   "fields": {
+    "title": "Pleading in Partnership Disputes",
+    "area": "Corporate Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Business Organizations Law > Partnerships > Litigation and Dispute Resolution",
+    "location": "https://digest.law/corporate-law/business-organizations-law/partnerships/litigation-and-dispute-resolution/pleading-in-partnership-disputes/"
+   }
+  },
+  {
+   "op": "revert_fields",
+   "id": 11522,
+   "exec": "?",
+   "why": "swarm (1.0) proposed no move under Beneficiaries; general \"Construction and Interpretation\" reverted to Insurance Policies",
+   "fields": {
+    "title": "Construction and Interpretation",
+    "area": "Insurance Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Insurance Policies",
+    "location": "https://digest.law/insurance-law/insurance-policies/construction-and-interpretation/"
+   }
+  },
+  {
+   "op": "restore_row",
+   "id": 9885,
+   "exec": "?",
+   "why": "swarm rejected absorbing 9885 into 11183 despite round-2 critique; restored",
+   "fields": {
+    "title": "Statutory Recording Provisions",
+    "area": "Finance and Lending Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Commercial Finance Law > Chattel Mortgages > Marine Mortgages > Recording and Perfection",
+    "location": "https://digest.law/finance-and-lending-law/commercial-finance-law/chattel-mortgages/marine-mortgages/recording-and-perfection/statutory-recording-provisions/"
+   }
+  },
+  {
+   "op": "revert_canonical",
+   "id": 11183,
+   "exec": "?",
+   "why": "merge reverted; canonical restored",
+   "fields": {
+    "title": "Statutory Waiver Provisions",
+    "area": "Finance and Lending Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Commercial Finance Law > Waiver of Liens",
+    "location": "https://digest.law/finance-and-lending-law/commercial-finance-law/waiver-of-liens/statutory-waiver-provisions/"
+   }
+  },
+  {
+   "op": "revert_fields",
+   "id": 1924,
+   "exec": "?",
+   "why": "swarm agreed Article II does not belong under Articles of Confederation; reverted to pre-round-2 \"Separation of Powers > Executive Power\"",
+   "fields": {
+    "title": "Article Ii",
+    "area": "Constitutional and Civil Rights Law",
+    "area_type": "Doctrinal area",
+    "hierarchy_path": "Separation of Powers > Executive Power",
+    "location": "https://digest.law/constitutional-and-civil-rights-law/separation-of-powers/executive-power/article-ii/"
+   }
+  }
+ ],
+ "row_count_before": 22013,
+ "row_count_after": 22045
+}

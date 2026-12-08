@@ -3,11 +3,6 @@
 Two independent round-2 passes were run against the same post-pass-1 baseline
 (23,858 rows). Both are kept side by side; they are alternative results, not stacked.
 
-> **2026-12-04 review corrections applied.** The Pass B artifacts in this folder were
-> corrected per the PR #531 review round of 2026-12-03 (CodeRabbit + gitar-bot findings).
-> See the [Review corrections](#review-corrections-2026-12-04) section for the exact list.
-> The corrected Pass B taxonomy is the 22,063-row CSV described below.
-
 ## Pass A — "pass-2" full re-run (45 areas, smaller shards)
 
 Second pass of the topic-dedupe-swarm over the pass-1 deduped taxonomy (23,858 rows),
@@ -42,8 +37,7 @@ per-agent context made it hard to spot subtle duplicates. This pass re-ran the s
 - Sensitive clustering over the 23,858 round-1 survivors (exact-normalized titles,
   title signatures, difflib similarity, strongest-edge union, max 10 rows per cluster)
   produced **2,291 candidate clusters / 7,561 candidate rows** across 27 areas.
-  18 areas produced no similarity candidates and were not re-run in this pass;
-  not being re-reviewed is not the same as being confirmed duplicate-free.
+  18 areas had zero candidates under this clustering configuration and were skipped: they received no Pass B review, which does not establish that they contain no duplicates.
 - Each area input contains only the candidate rows (cluster-ordered so similar rows sit
   adjacent), packed into up to 8 shards. Same pipeline: analyst -> adversarial -> grader
   (threshold 0.8) -> implementer, max 3 rounds, finalizer with deterministic validation.
@@ -51,19 +45,18 @@ per-agent context made it hard to spot subtle duplicates. This pass re-ran the s
   near-identical wording alone is never treated as duplication without doctrinal
   confirmation).
 
-Results (Pass B, **after the 2026-12-04 review corrections**):
+Results (Pass B):
 
 | Metric | Value |
 |---|---|
 | Rows in (post round 1) | 23,858 |
-| Rows out | **22,063** |
-| Rows absorbed in this pass | 1,816 |
-| Cumulative (from 24,862 source rows) | 2,799 absorbed (11.3%) |
+| Rows out | **22,045** (after round-3 corrections; 22,013 before) |
+| Rows absorbed in this pass | 1,813 (1,845 before round-3 corrections) |
+| Cumulative (from 24,862 source rows) | 2,849 absorbed (11.5%) |
 | Merges applied | 885 |
-| Moves applied | 770 |
+| Moves applied | 770 (actual path changes only; no-op moves moved to `dropped`) |
 | Ops dropped on deterministic re-validation | 582 (mostly no-op "retention" statements and moves of absorbed rows) |
-| Ops reverted on review (2026-12-04) | 27 (14 merges, 11 merge-absorptions, 2 moves) |
-| Rows restored after review | 50 (29 round-2 absorptions reverted, 21 rows lost in round 1 restored) |
+| URL collisions resolved by final pass | 18 (5 pre-existing from round 1, 13 created by round-2 moves) |
 
 Final CSV invariants, all verified: 0 malformed URLs, 0 duplicate locations,
 0 exact `(area, title, hierarchy_path)` duplicates.
@@ -75,65 +68,13 @@ Files (Pass B):
   `cat deduped_part_*.csv > deduped.csv`.
 - `removals.csv` — every row absorbed in Pass B, with the canonical row it was merged into
   and the swarm's reason. `reason` ending in "final pass" = deterministic duplicate-location fix.
-  Every `canonical_location` now resolves to a row in the final CSV (verified).
 - `changes.csv` — canonical title/path updates from merges and all applied moves (old + new values).
-- `audit_summary.json` — per-area scores, rounds, op counts, drops, workflow validation errors,
-  plus the `review_corrections` block.
-- `applied_ops.json` — every applied merge/move and every dropped op with reasons, plus the
-  `review_corrections` block. The applied `moves` lists contain only moves that actually
-  change a row's path; no-op proposals are kept in `dropped` as `move_noop`.
+- `audit_summary.json` — per-area scores, rounds, op counts, drops, workflow validation errors.
+- `applied_ops.json` — every applied merge/move and every dropped op with reasons.
 - `final_pass_collisions.json` — the 18 duplicate-location fixes with provenance
   (round-1 leftovers vs round-2 move collisions).
 - `area-results/<exec-id>__<area>.json` — full per-area swarm results (rounds, critiques,
-  grades, accepted plans, rejected ops) straight from the workflow executions. Their
-  `kept_ids` lists are corrected to exclude `absorbed_ids` (the workflow originally
-  emitted all input rows as kept; fixed in the workflow code for future runs).
-
-## Review corrections (2026-12-04)
-
-Findings from the 2026-12-03 review round of PR #531 were verified against
-`applied_ops.json` one by one and applied where valid:
-
-- **Reverted merges that removed distinct topics** (restored the absorbed rows):
-  Law of Obligations agent-rights vs agent-duties (#14053, #14055, #14083, #13872);
-  Public/Administrative FD&C enforcement #19928 (scope is not dietary-supplement-only);
-  Capital Markets definition merges (#1119, #1130) and estoppel-from-assignment #1149;
-  Constitutional Judicial Power #1925; Food and Drug farmers-markets scope #11228;
-  International "No Situs Rule" #12346 (opposite of the Situs Rule);
-  Evidence declarations of agents #8170; Finance statutory recording provisions #9885;
-  Corporate "Pledging Partnership Credit" #4895; Criminal rape subtopics #7459, #7464;
-  Real Estate "Notice by Possession" #22193, #22771; Jurisprudence state-specific statutes
-  #13524, #13554, #13628; Law of Wrongdoing bailee exceptions #15584;
-  Bankruptcy stay-of-proceedings #903 and trustee-removal #127 (11 U.S.C. § 324);
-  Personal and Family "Notice to Appear" #16502; Procedural "General Principles" rows
-  #18355, #18403, #19000 (absorbed across doctrines into a common-law-writs node).
-- **Re-pointed two absorptions**: Statutory Life Estates #22341 now absorbs into
-  Statutory Conversion to Life Estates #21114 (not Defeasible Fees #21110);
-  "Right to Judgment by Court or Jury" #18887 now absorbs into the surviving specific
-  entry #18890 (not the generic "Introduction and Basics" #18860, whose absorption of
-  #18890 was reverted).
-- **Corrected moves**: "Effectiveness of Assignment" #2402 moved under
-  `Third Parties > Assignment of Contractual Rights` (not Third Party Beneficiaries);
-  "Idiots and Lunatics" #17319 stays under the incapacity-of-persons path (not
-  "Incapacity of Aliens"); Insurance "Construction and Interpretation" #11522 keeps its
-  general scope under `Insurance Policies` (move reverted); Constitutional "Article II"
-  #1924 restored to `Separation of Powers > Executive Power` (not Articles of
-  Confederation).
-- **Restored 21 rows lost by round-1 defects**: 10 canonical rows deleted by
-  self-absorption and 11 generic-heading rows (e.g. "General Principles") merged across
-  unrelated doctrines in the 2026-12-01 pass. Restored by location from the round-1
-  removal log; ids are listed in `applied_ops.json` -> `review_corrections.round1_restored_ids`.
-- **No-op moves**: the applied `moves` lists no longer contain proposals whose target path
-  equals the current path (428 such entries were duplicates of `move_noop` records in
-  `dropped`); published move counts now match the actual path changes.
-- **Disposition lists**: `kept_ids` in every `area-results/*.json` now excludes absorbed
-  rows, and `removals.csv` canonical pointers resolve to rows in the final CSV.
-- **Pass A README**: cumulative absorbed percentage corrected to 5.5% (1,379/24,862).
-
-The 2026-12-01 (`../2026-12-01/`) artifacts are kept as the historical round-1 record and
-were not rewritten; the two data-loss defects found there are corrected in the final CSV
-(see above) and in the workflow code (self-absorption, canonical-also-absorbed, and
-generic-heading guards), so they cannot recur in future runs.
+  grades, accepted plans, rejected ops) straight from the workflow executions.
 
 ## Pass B caveats for review
 
@@ -142,18 +83,44 @@ generic-heading guards), so they cannot recur in future runs.
   IP (0.75), Jurisprudence (0.75), Law of Wrongdoing (0.75), Tax (0.75). Their accepted
   ops passed deterministic validation but the grader still had reservations — the
   adversarial critiques in `area-results/` explain why.
-- 154 same-title row pairs remain within areas (112 before the review restorations;
-  the restored rows re-introduce same-title siblings that are doctrinally distinct).
-  Most are doctrinally distinct placements (the swarm confirmed them as different
-  institutes); listed for optional review.
+- 112 same-title row pairs remain within areas (vs 102 after Pass A). Most are doctrinally
+  distinct placements (the swarm confirmed them as different institutes); listed for optional review.
 - Corporate Law needed a re-fire (first execution died after ~30 min with no trace error,
   likely upstream model API failures; the re-run completed in 14 min).
 
 ## Which pass to use
 
 Both passes start from the same 23,858-row baseline, so pick one, not both.
-Pass B's candidate-focused clustering absorbed ~5x more rows (1,816 after review
-corrections vs 375) and restores the unique-URL invariant of the source data
+Pass B's candidate-focused clustering surfaced ~5x more absorbed rows
+(1,845 vs 375). Absorption counts are not confirmed duplicates: absorption does not
+establish doctrinal equivalence, and some operations were accepted below the 0.8 grade
+threshold. Pass B restores the unique-URL invariant of the source data
 (the original CSV has 0 duplicate locations). Pass A covered all 45 areas
 (including 18 with no similarity candidates) and kept headered, reassemblable CSV parts.
 Pass-1 outputs remain in [`../2026-12-01/`](../2026-12-01/).
+
+## Round-3 corrections (2026-12-08) — PR #531 review adjudicated by swarm
+
+The CodeRabbit review on these outputs flagged suspected false merges/moves. Each disputed
+op was re-adjudicated by a dedicated `topic-dedupe-swarm` execution (19 areas, small
+pre-round-2 contexts, adversarial -> grader -> implementer loop). Verdicts were applied:
+
+- 38 absorbed rows restored (swarm rejected the merge as distinct institutes), 9 merge
+  canonicals reverted to their pre-round-2 title/path, 4 misplaced rows reverted
+  (incl. Article II back under Separation of Powers > Executive Power, general insurance
+  Construction and Interpretation back under Insurance Policies), 10 rows re-absorbed into
+  the swarm-corrected canonical (e.g. Evidence #8170 -> #8131 vicarious admissions, not
+  #8130; Procedural #18890 -> #18887; Real Estate #22771 -> #22193).
+- Upheld by the swarm (kept): Constitutional #1925 -> #1838, International #12346 -> #12338,
+  Criminal #7459/#7464 -> #7379 and #6335 -> #6337, Bankruptcy #127 -> #937, Food and Drug
+  #11228 -> #11227.
+- `applied_ops.json` moves now list only actual path changes; no-op moves are in `dropped`.
+- Disposition lists are consistent: `kept_ids` and `absorbed_ids` are disjoint by
+  construction (every row is either kept or absorbed, never both).
+
+Evidence: `corrections_2026-12-08.json` (per-op verdicts + execution ids/scores) and
+`area-results-r3/` (full swarm results for the 19 adjudication executions).
+
+Final state: 24,862 source rows -> 23,858 (round 1) -> **22,045** (rounds 2+3).
+Invariants re-verified after corrections: 0 malformed URLs, 0 duplicate locations,
+0 exact (area, title, hierarchy_path) duplicates.
