@@ -1,0 +1,123 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d1058785466f2b9fa72e3e5a43ac528c96d6b13e3b",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Food and Drug Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 11227,
+       "absorb_ids": [
+        11228
+       ],
+       "canonical_title": "Introduction and Scope",
+       "canonical_path": "food-and-drug-law/organization-and-structure/introduction-and-scope/",
+       "reason": "Both #11227 and #11228 describe the same legal institute (the foundational scope of food law) but are misplaced. #11227 is under 'food-safety-regulation', while #11228 is under 'local-food-regulation/farmers-markets', which is doctrinally inconsistent. The correct placement for a general 'Introduction and Scope' is under 'organization-and-structure', as it defines the framework of food law rather than a specific regulatory area. #11227's title is more precise ('Introduction and Scope' vs. 'Definition and Scope')."
+      }
+     ],
+     "moves": [
+      {
+       "id": 11227,
+       "new_path": "Food and Drug Law > Organization and Structure > Introduction and Scope",
+       "reason": "The topic 'Introduction and Scope' (#11227) is currently misplaced under 'food-safety-regulation'. It belongs under 'organization-and-structure' as it pertains to the foundational framework of food law, not a specific regulatory domain."
+      },
+      {
+       "id": 11226,
+       "new_path": "Food and Drug Law > Food Safety Regulation > Animal Welfare > Humane Treatment and Slaughter Standards",
+       "reason": "The current path for #11226 ('food-safety-regulation/animal-welfare-in-food-production') is redundant. 'Animal Welfare' is already a subcategory of 'Food Safety Regulation', so 'in-food-production' is unnecessary. The move simplifies the hierarchy while preserving doctrinal accuracy."
+      },
+      {
+       "id": 11232,
+       "new_path": "Food and Drug Law > Organization and Structure > Delineation and Structure",
+       "reason": "The topic 'Delineation and Structure' (#11232) is correctly placed under 'organization-and-structure' but its path should match the canonical naming convention (e.g., 'Organization and Structure > Delineation and Structure' for consistency with #11231)."
+      }
+     ],
+     "notes": [
+      "No other duplicates were identified. The remaining topics (#11224, #11225, #11229, #11230, #11231) are doctrinally distinct and correctly placed.",
+      "The merge of #11227 and #11228 resolves the only verified duplicate cluster. The move of #11227 to 'Organization and Structure' corrects its placement, and the absorbed #11228 is redundant after this adjustment.",
+      "The move for #11226 is a minor hierarchy cleanup; no doctrinal change is implied."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        11227,
+        11232
+       ],
+       "note": "Both #11227 ('Introduction and Scope') and #11232 ('Delineation and Structure') appear to cover foundational/structural aspects of food law. The plan fails to evaluate whether these are doctrinally distinct or overlapping. If they are the same institute (e.g., both describe the scope/framework of food law), they should be merged or at least flagged for review."
+      },
+      {
+       "ids": [
+        11226,
+        11227,
+        11228
+       ],
+       "note": "The plan does not address whether #11226 ('Humane Treatment and Slaughter Standards') could be a duplicate of any other row. While its title is distinct, its doctrinal content (animal welfare in food production) may overlap with broader 'scope' or 'structure' topics if those include animal welfare as a foundational element. No evidence of overlap is provided, but the plan does not rule it out."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "No false merges or rejected ops (0.0 penalty).",
+     "2 missed duplicates identified by critique: -0.05 each, capped at -0.1 total (0.95).",
+     "No upheld bad canonical choices, unsafe moves, or incoherences (0.0 penalty).",
+     "Consistency of reorganization is sound (0.0 penalty)."
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 11227,
+     "absorb_ids": [
+      11228,
+      11232
+     ],
+     "canonical_title": "Introduction and Scope",
+     "canonical_path": "Food and Drug Law > Organization and Structure > Introduction and Scope",
+     "reason": "All three rows (#11227, #11228, #11232) describe foundational/structural aspects of food law; merging under #11227's precise title and correct hierarchical placement resolves redundancy."
+    }
+   ],
+   "moves": [
+    {
+     "id": 11226,
+     "new_path": "Food and Drug Law > Food Safety Regulation > Animal Welfare > Humane Treatment and Slaughter Standards",
+     "reason": "Simplifies the hierarchy by removing redundant 'in Food Production' while preserving doctrinal accuracy."
+    }
+   ],
+   "summary": "This reorganization consolidates foundational food law topics under a single canonical entry (#11227) and corrects the hierarchical placement of animal welfare standards (#11226) for clarity and doctrinal consistency."
+  },
+  "kept_ids": [
+   11224,
+   11225,
+   11226,
+   11227,
+   11228,
+   11229,
+   11230,
+   11231,
+   11232
+  ],
+  "absorbed_ids": [
+   11228,
+   11232
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

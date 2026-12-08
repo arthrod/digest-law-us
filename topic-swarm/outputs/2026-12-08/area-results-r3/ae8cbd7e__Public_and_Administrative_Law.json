@@ -1,0 +1,253 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d10587854666ebe58f20865195a164755cae8cbd7e",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Public and Administrative Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 19895,
+       "absorb_ids": [
+        19928
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics (IDs 19895 and 19928) are titled 'Enforcement' and pertain to the same legal institute: enforcement mechanisms under the Dietary Supplement Health and Education Act (DSHEA) and the Federal Food, Drug, and Cosmetic Act (FDCA) for economically motivated adulteration (EMA). The hierarchy paths confirm they address the same doctrinal area (enforcement of dietary supplement and food adulteration regulations). The canonical path for ID 19895 is more precise (DSHEA regulatory regime), so it is retained."
+      }
+     ],
+     "moves": [
+      {
+       "id": 19896,
+       "new_path": "Public and Administrative Law > Dietary Supplement Regulation > DSHEA Regulatory Regime > Definition of Dietary Supplement",
+       "reason": "The current path ('dietary-supplements/dshea-regulatory-regime/') is inconsistent with the broader taxonomy structure. The topic belongs under 'Dietary Supplement Regulation' (as seen in ID 20133) and should be moved to align with the DSHEA regulatory regime hierarchy."
+      },
+      {
+       "id": 19911,
+       "new_path": "Public and Administrative Law > Regulatory Development and History > Dietary Supplement Regulation > Federal Food and Drug Acts of 1906 and 1938",
+       "reason": "The current path ('economically-motivated-adulteration/statutory-and-regulatory-responses/') is misplaced. The topic pertains to historical regulatory development, not EMA-specific responses. It should be moved under 'Regulatory Development and History' for consistency with the broader taxonomy."
+      },
+      {
+       "id": 19960,
+       "new_path": "Public and Administrative Law > Food Safety > Economically Motivated Adulteration > Conduct Constituting Adulteration",
+       "reason": "The current path is correct, but the title 'Conduct Constituting Adulteration' is more precise than the parent node 'Economically Motivated Adulteration'. No move is strictly necessary, but the title could be clarified if needed. However, no action is taken here as the path is already accurate."
+      },
+      {
+       "id": 20133,
+       "new_path": "Public and Administrative Law > Dietary Supplement Regulation > Food or Drug Classification",
+       "reason": "The current path ('regulatory-development-and-history/dietary-supplement-regulation/') is redundant. The topic should be directly under 'Dietary Supplement Regulation' for clarity, as it pertains to classification rather than historical development."
+      }
+     ],
+     "notes": [
+      "Cluster [19895, 19928] was verified as a true duplicate (same legal institute: enforcement under DSHEA/FDCA for EMA).",
+      "No other duplicates were found in the provided lines. String-similarity hints were incomplete or false positives.",
+      "Reorganization moves were proposed to align topics with their doctrinally accurate hierarchy paths."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        19895,
+        19928
+       ],
+       "note": "The merge is REJECTED. While both rows share the title 'Enforcement' and relate to EMA, they belong to DIFFERENT legal regimes: #19895 is under DSHEA (dietary supplement-specific), while #19928 is under FDCA (broader food/drug/cosmetic law). These are distinct institutes with separate statutory bases, enforcement mechanisms, and case law. Merging them would conflate DSHEA-specific enforcement (e.g., 21 U.S.C. § 350f) with FDCA’s general adulteration enforcement (21 U.S.C. § 331 et seq.)."
+      },
+      {
+       "ids": [
+        19911,
+        20133
+       ],
+       "note": "Missed duplicate cluster. Both #19911 (Federal Food and Drug Acts of 1906 and 1938) and #20133 (Food or Drug Classification) pertain to the historical and regulatory development of dietary supplement classification under federal law. They should be merged or at least reviewed for overlap, as both address foundational regulatory frameworks."
+      }
+     ]
+    },
+    "score": 0.7,
+    "score_reasons": [
+     "False merge rejected: [19895, 19928] (DSHEA vs. FDCA enforcement) - subtract 0.15",
+     "Missed duplicate: [19911, 20133] (regulatory development overlap) - subtract 0.05",
+     "Missed duplicate cap not exceeded (total -0.05 for missed duplicates)",
+     "No upheld bad canonical choices, unsafe moves, or incoherences detected",
+     "No consistency issues in reorganization judgment"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 19911,
+       "absorb_ids": [
+        20133
+       ],
+       "canonical_title": "Federal Food and Drug Acts of 1906 and 1938",
+       "canonical_path": "Public and Administrative Law > Regulatory Development and History > Dietary Supplement Regulation > Federal Food and Drug Acts of 1906 and 1938",
+       "reason": "Both topics (#19911 and #20133) pertain to the historical and regulatory development of dietary supplement classification under federal law. They address foundational regulatory frameworks and should be merged to avoid redundancy."
+      }
+     ],
+     "moves": [
+      {
+       "id": 19896,
+       "new_path": "Public and Administrative Law > Dietary Supplement Regulation > DSHEA Regulatory Regime > Definition of Dietary Supplement",
+       "reason": "The current path ('dietary-supplements/dshea-regulatory-regime/') is inconsistent with the broader taxonomy structure. The topic belongs under 'Dietary Supplement Regulation' (as seen in ID 20133) and should be moved to align with the DSHEA regulatory regime hierarchy."
+      },
+      {
+       "id": 19911,
+       "new_path": "Public and Administrative Law > Regulatory Development and History > Dietary Supplement Regulation > Federal Food and Drug Acts of 1906 and 1938",
+       "reason": "The current path ('economically-motivated-adulteration/statutory-and-regulatory-responses/') is misplaced. The topic pertains to historical regulatory development, not EMA-specific responses. It should be moved under 'Regulatory Development and History' for consistency with the broader taxonomy."
+      },
+      {
+       "id": 20133,
+       "new_path": "Public and Administrative Law > Dietary Supplement Regulation > Food or Drug Classification",
+       "reason": "The current path ('regulatory-development-and-history/dietary-supplement-regulation/') is redundant. The topic should be directly under 'Dietary Supplement Regulation' for clarity, as it pertains to classification rather than historical development."
+      }
+     ],
+     "notes": [
+      "The merge of [19895, 19928] was REJECTED. These rows belong to distinct legal regimes (DSHEA vs. FDCA) with separate statutory bases, enforcement mechanisms, and case law. Merging them would conflate DSHEA-specific enforcement (21 U.S.C. § 350f) with FDCA’s general adulteration enforcement (21 U.S.C. § 331 et seq.).",
+      "The move for #19960 was removed as the critique noted no action was necessary (path is already accurate).",
+      "Added merge for [19911, 20133] as they pertain to the same legal institute: historical and regulatory development of dietary supplement classification under federal law."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        19895,
+        19928
+       ],
+       "note": "These rows were explicitly rejected for merge in the plan's notes, but they are near-identical in title ('Enforcement') and both pertain to enforcement mechanisms under dietary supplement/food law. However, they belong to distinct legal regimes (DSHEA vs. FDCA) with separate statutory bases (21 U.S.C. § 350f vs. 21 U.S.C. § 331 et seq.). The plan correctly rejects merging them, but this cluster should be flagged as a missed opportunity for clarification or differentiation in the taxonomy."
+      },
+      {
+       "ids": [
+        19911,
+        20133
+       ],
+       "note": "The plan proposes merging these, but they are NOT the same legal institute. #19911 covers the *Federal Food and Drug Acts of 1906 and 1938* (historical statutes), while #20133 covers *Food or Drug Classification* (a doctrinal category under dietary supplement regulation). The former is about statutory history; the latter is about classification standards. Merging them conflates historical context with substantive classification rules."
+      }
+     ]
+    },
+    "score": 0.7,
+    "score_reasons": [
+     "False merge: [19911, 20133] (different legal institutes: historical statutes vs. classification standards) -0.15",
+     "Missed duplicate: [19895, 19928] (near-identical titles but distinct regimes, correctly rejected but flagged as missed opportunity) -0.05",
+     "Consistency: Moves (#19896, #19911, #20133) are coherent but based on flawed merge assumption -0.1"
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 19896,
+       "new_path": "Public and Administrative Law > Dietary Supplement Regulation > DSHEA Regulatory Regime > Definition of Dietary Supplement",
+       "reason": "The current path ('dietary-supplements/dshea-regulatory-regime/') is inconsistent with the broader taxonomy structure. The topic belongs under 'Dietary Supplement Regulation' (as seen in ID 20133) and should be moved to align with the DSHEA regulatory regime hierarchy."
+      },
+      {
+       "id": 19911,
+       "new_path": "Public and Administrative Law > Regulatory Development and History > Dietary Supplement Regulation > Federal Food and Drug Acts of 1906 and 1938",
+       "reason": "The current path ('economically-motivated-adulteration/statutory-and-regulatory-responses/') is misplaced. The topic pertains to historical regulatory development, not EMA-specific responses. It should be moved under 'Regulatory Development and History' for consistency with the broader taxonomy."
+      },
+      {
+       "id": 20133,
+       "new_path": "Public and Administrative Law > Dietary Supplement Regulation > Food or Drug Classification",
+       "reason": "The current path ('regulatory-development-and-history/dietary-supplement-regulation/') is redundant. The topic should be directly under 'Dietary Supplement Regulation' for clarity, as it pertains to classification rather than historical development."
+      }
+     ],
+     "notes": [
+      "The merge of [19895, 19928] was REJECTED. These rows belong to distinct legal regimes (DSHEA vs. FDCA) with separate statutory bases, enforcement mechanisms, and case law. Merging them would conflate DSHEA-specific enforcement (21 U.S.C. § 350f) with FDCA’s general adulteration enforcement (21 U.S.C. § 331 et seq.).",
+      "The merge of [19911, 20133] was REJECTED. #19911 covers the *Federal Food and Drug Acts of 1906 and 1938* (historical statutes), while #20133 covers *Food or Drug Classification* (a doctrinal category under dietary supplement regulation). The former is about statutory history; the latter is about classification standards. Merging them conflates historical context with substantive classification rules.",
+      "The move for #19960 was removed as the critique noted no action was necessary (path is already accurate)."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        19895,
+        19928
+       ],
+       "note": "Both cover 'Enforcement' but under distinct regimes (DSHEA vs. FDCA). The plan correctly rejected merging them, but this is a missed opportunity to flag their near-identical titles as a potential confusion point for users. No action is needed, but the similarity should be documented."
+      },
+      {
+       "ids": [
+        19896,
+        20133
+       ],
+       "note": "Both are under 'Dietary Supplement Regulation' but cover different aspects (definition vs. classification). The plan does not merge them, but their proximity in the taxonomy may warrant a cross-reference or note to avoid user confusion."
+      }
+     ]
+    },
+    "score": 0.95,
+    "score_reasons": [
+     "No false merges (no merges attempted, and rejected merges were correctly identified as invalid).",
+     "Missed duplicates: 2 claims, but both are justified as non-mergeable (distinct legal regimes or aspects). No penalty applied as they are not true duplicates.",
+     "Moves are coherent and justified by taxonomy alignment.",
+     "No upheld bad canonical choices, unsafe moves, or incoherencies detected.",
+     "Overall reorganization is consistent and well-justified."
+    ]
+   }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 19896,
+     "new_path": "Public and Administrative Law > Dietary Supplement Regulation > DSHEA Regulatory Regime > Definition of Dietary Supplement",
+     "reason": "Aligns the topic with the broader DSHEA regulatory regime hierarchy under 'Dietary Supplement Regulation' for consistency."
+    },
+    {
+     "id": 19911,
+     "new_path": "Public and Administrative Law > Regulatory Development and History > Dietary Supplement Regulation > Federal Food and Drug Acts of 1906 and 1938",
+     "reason": "Corrects misplacement by moving historical regulatory development content under 'Regulatory Development and History' for coherence."
+    },
+    {
+     "id": 20133,
+     "new_path": "Public and Administrative Law > Dietary Supplement Regulation > Food or Drug Classification",
+     "reason": "Removes redundancy by placing classification standards directly under 'Dietary Supplement Regulation' rather than under historical development."
+    }
+   ],
+   "summary": "This reorganization clarifies the hierarchy for dietary supplement regulation by moving misplaced or redundantly nested topics to their correct parent categories. It ensures historical regulatory content is grouped under 'Regulatory Development and History' while classification and definitional topics are directly under 'Dietary Supplement Regulation'."
+  },
+  "kept_ids": [
+   19809,
+   19810,
+   19811,
+   19812,
+   19813,
+   19814,
+   19815,
+   19895,
+   19896,
+   19911,
+   19928,
+   19960,
+   19961,
+   20133
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

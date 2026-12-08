@@ -1,0 +1,301 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546a96a086d329c5548857dec55b1d116f1",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Remedies Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 23221,
+       "absorb_ids": [
+        23259,
+        23270
+       ],
+       "canonical_title": "Appointment of Receivers",
+       "canonical_path": null,
+       "reason": "All three entries (23221, 23259, 23270) share the exact title 'Appointment of Receivers' and are placed under the same hierarchy path 'remedies-law/receivership/appointment-of-receivers/'. They represent the same legal institute (general doctrine of appointing receivers) and are duplicates. The canonical ID 23221 is retained as it appears first and has the cleanest path."
+      },
+      {
+       "canonical_id": 23422,
+       "absorb_ids": [
+        23052
+       ],
+       "canonical_title": "Interlocutory Appointment",
+       "canonical_path": "remedies-law/receivership/appointment-of-receivers/interlocutory-appointment/",
+       "reason": "Both entries (23052 and 23422) refer to interlocutory appointments of receivers. 23052 is misplaced under 'appointment-of-receivers/' without a subpath, while 23422 is correctly nested under 'equitable-remedies/receiverships/appointment-of-receivers/interlocutory-appointment/'. The canonical path is standardized to 'remedies-law/receivership/appointment-of-receivers/interlocutory-appointment/' for consistency with the area's taxonomy."
+      },
+      {
+       "canonical_id": 24121,
+       "absorb_ids": [
+        24122,
+        24123
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Entries 24121, 24122, and 24123 are all subtopics of 'appointment-and-authority-of-receivers/'. While their titles differ, they are part of the same doctrinal cluster (appointment and authority of receivers). 24121 serves as the parent overview, and 24122/24123 are sub-institutes. No merge is strictly necessary, but if consolidation is desired, 24121 is the canonical parent. However, this is not a true duplicate cluster—retained as a note for potential future reorganization."
+      }
+     ],
+     "moves": [
+      {
+       "id": 23053,
+       "new_path": "remedies-law/receivership/appointment-of-receivers/receivers-for-corporations/",
+       "reason": "The current path 'remedies-law/receivership/appointment-of-receivers/receivers-for-corporations/' is correct, but the parent hierarchy 'receivership/appointment-of-receivers/' is redundant with 'receivership/'. Proposed move to 'remedies-law/receivership/receivers-for-corporations/' for brevity and consistency. However, this is a minor adjustment; no action is strictly required."
+      },
+      {
+       "id": 24037,
+       "new_path": "remedies-law/receivership/actions-against-debtors-or-parties/",
+       "reason": "The current path 'remedies-law/provisional-and-interim-relief/receivership/actions-against-debtors-or-parties/' misplaces the topic. Actions against debtors/parties are a general receivership issue, not specific to provisional relief. Move to 'remedies-law/receivership/actions-against-debtors-or-parties/' for doctrinal accuracy."
+      },
+      {
+       "id": 24038,
+       "new_path": "remedies-law/receivership/nature-of-the-remedy-as-provisional-and-non-dispositive/",
+       "reason": "The current path 'remedies-law/provisional-and-interlocutory-remedies/receivership/nature-of-the-remedy-as-provisional-and-non-dispositive/' is redundant. The topic belongs directly under 'receivership/' as it describes the nature of receivership remedies, not a subcategory of provisional remedies."
+      },
+      {
+       "id": 24077,
+       "new_path": "remedies-law/receivership/appointment-of-receivers/appointment-of-a-receiver/",
+       "reason": "The current path is correct, but the title 'Appointment of a Receiver' is a sub-institute of 'Appointment of Receivers'. No move is strictly necessary, but if consolidation is desired, it could be merged into 23221. Retained as a note."
+      },
+      {
+       "id": 24119,
+       "new_path": "remedies-law/receivership/ancillary-receivers/",
+       "reason": "The current path 'remedies-law/receivership/ancillary-receivers/administration/' is overly specific. 'Administration' is a subtopic of ancillary receivers, but the parent 'ancillary-receivers/' is sufficient for the topic's placement. Move to 'remedies-law/receivership/ancillary-receivers/' for clarity."
+      }
+     ],
+     "notes": [
+      "Cluster [23222, 23221] was verified: 23222 ('Court Authority to Appoint Receivers') is a sub-institute of 23221 ('Appointment of Receivers') and is not a duplicate. No merge is needed.",
+      "Entries 23423–23426 are correctly placed under 'equitable-remedies/receiverships/appointment-of-receivers/' and represent distinct sub-institutes (e.g., 'Order of Appointment', 'Proceedings for Appointment of Receivers Over Railways'). No duplicates or moves are required.",
+      "Entry 24116 ('Abatement of Actions Involving Receivers') is correctly placed under 'receivership/abatement-of-actions-involving-receivers/'. No action needed.",
+      "Entry 24117 ('Balance Upon Death of Receiver') is correctly nested under 'receivership/administration-of-receivership/death-of-receiver/'. No action needed.",
+      "Entry 24118 ('Rival Claimants and Interpleader') is correctly placed under 'receivership/administration-of-the-receivership-estate/possession-and-custody-by-the-receiver/'. No action needed.",
+      "Entry 24120 ('Appointment of Ancillary Receiver') is correctly placed under 'receivership/ancillary-receivers/appointment-of-ancillary-receiver/'. No action needed."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "MERGE: canonical #23221 absorbs [23259, 23270]",
+       "verdict": "uphold",
+       "note": "All three rows (#23221, #23259, #23270) share identical titles, paths, and doctrinal scope (general appointment of receivers). No false merge detected."
+      },
+      {
+       "target": "MERGE: canonical #23422 absorbs [23052]",
+       "verdict": "modify",
+       "note": "Reject the merge. #23052 ('Interlocutory Applications for Receiver') and #23422 ('Interlocutory Appointment') are distinct: the former covers procedural applications, while the latter covers the substantive interlocutory appointment. The canonical_path should be rejected as it conflates two separate institutes. Suggest: retain both as separate entries under 'remedies-law/receivership/appointment-of-receivers/interlocutory-.../' with distinct subpaths."
+      },
+      {
+       "target": "MERGE: canonical #24121 absorbs [24122, 24123]",
+       "verdict": "reject",
+       "note": "False merge. #24121 is a parent overview, while #24122 ('Assignment Requirements') and #24123 ('Effect of Revocation') are distinct sub-institutes. Merging would lose doctrinal granularity. No action should be taken."
+      },
+      {
+       "target": "MOVE: #23053 -> remedies-law/receivership/appointment-of-receivers/receivers-for-corporations/",
+       "verdict": "reject",
+       "note": "Unsafe move. The proposed path ('remedies-law/receivership/receivers-for-corporations/') omits the critical 'appointment-of-receivers' parent, which is doctrinally necessary to distinguish the *appointment* of receivers for corporations from other corporate receivership topics (e.g., administration). Retain original path."
+      },
+      {
+       "target": "MOVE: #24037 -> remedies-law/receivership/actions-against-debtors-or-parties/",
+       "verdict": "uphold",
+       "note": "Correct move. The current path misplaces the topic under 'provisional-and-interim-relief', which is not its doctrinal home. The proposed path aligns with receivership doctrine."
+      },
+      {
+       "target": "MOVE: #24038 -> remedies-law/receivership/nature-of-the-remedy-as-provisional-and-non-dispositive/",
+       "verdict": "uphold",
+       "note": "Correct move. The current path redundantly nests under 'provisional-and-interlocutory-remedies', which is not the primary doctrinal classification. The proposed path is accurate."
+      },
+      {
+       "target": "MOVE: #24077 -> remedies-law/receivership/appointment-of-receivers/appointment-of-a-receiver/",
+       "verdict": "reject",
+       "note": "Unsafe move. The proposed path is redundant (nests 'appointment-of-a-receiver' under 'appointment-of-receivers'). The current path is already correct. No move needed."
+      },
+      {
+       "target": "MOVE: #24119 -> remedies-law/receivership/ancillary-receivers/",
+       "verdict": "reject",
+       "note": "Unsafe move. The current path ('receivership/ancillary-receivers/administration/') is more precise. 'Administration' is a distinct subtopic of ancillary receivers, and collapsing it loses doctrinal specificity. Retain original path."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        23221,
+        24077
+       ],
+       "note": "Missed duplicate cluster. #23221 ('Appointment of Receivers') and #24077 ('Appointment of a Receiver') are near-identical in title and doctrinal scope. The plan fails to merge them, despite their semantic equivalence. Suggest: merge #24077 into #23221."
+      },
+      {
+       "ids": [
+        23422,
+        23052
+       ],
+       "note": "Missed opportunity for clarification. While not duplicates, the plan should explicitly note their distinction (procedural vs. substantive) to prevent future confusion. No merge, but add a cross-reference."
+      }
+     ]
+    },
+    "score": 0.7,
+    "score_reasons": [
+     "False merge: #24121 absorbs [24122, 24123] (-0.15)",
+     "False merge: #23422 absorbs [23052] (-0.15)",
+     "Missed duplicate: [23221, 24077] (-0.05)",
+     "Unsafe move: #23053 (-0.05)",
+     "Unsafe move: #24077 (-0.05)",
+     "Unsafe move: #24119 (-0.05)",
+     "Consistency penalty: sloppy ops (e.g., redundant paths, unclear merges) (-0.1)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 23221,
+       "absorb_ids": [
+        23259,
+        23270,
+        24077
+       ],
+       "canonical_title": "Appointment of Receivers",
+       "canonical_path": "remedies-law/receivership/appointment-of-receivers/",
+       "reason": "All four entries (23221, 23259, 23270, 24077) share near-identical titles ('Appointment of Receivers' and 'Appointment of a Receiver') and represent the same legal institute (general doctrine of appointing receivers). The canonical ID 23221 is retained as it appears first and has the cleanest path."
+      }
+     ],
+     "moves": [
+      {
+       "id": 24037,
+       "new_path": "remedies-law/receivership/actions-against-debtors-or-parties/",
+       "reason": "The current path misplaces the topic under 'provisional-and-interim-relief', which is not its doctrinal home. The proposed path aligns with receivership doctrine."
+      },
+      {
+       "id": 24038,
+       "new_path": "remedies-law/receivership/nature-of-the-remedy-as-provisional-and-non-dispositive/",
+       "reason": "The current path redundantly nests under 'provisional-and-interlocutory-remedies', which is not the primary doctrinal classification. The proposed path is accurate."
+      }
+     ],
+     "notes": [
+      "Cluster [23222, 23221] was verified: 23222 ('Court Authority to Appoint Receivers') is a sub-institute of 23221 ('Appointment of Receivers') and is not a duplicate. No merge is needed.",
+      "Entries 23423–23426 are correctly placed under 'equitable-remedies/receiverships/appointment-of-receivers/' and represent distinct sub-institutes (e.g., 'Order of Appointment', 'Proceedings for Appointment of Receivers Over Railways'). No duplicates or moves are required.",
+      "Entry 24116 ('Abatement of Actions Involving Receivers') is correctly placed under 'receivership/abatement-of-actions-involving-receivers/'. No action needed.",
+      "Entry 24117 ('Balance Upon Death of Receiver') is correctly nested under 'receivership/administration-of-receivership/death-of-receiver/'. No action needed.",
+      "Entry 24118 ('Rival Claimants and Interpleader') is correctly placed under 'receivership/administration-of-the-receivership-estate/possession-and-custody-by-the-receiver/'. No action needed.",
+      "Entry 24120 ('Appointment of Ancillary Receiver') is correctly placed under 'receivership/ancillary-receivers/appointment-of-ancillary-receiver/'. No action needed.",
+      "#23052 ('Interlocutory Applications for Receiver') and #23422 ('Interlocutory Appointment') are distinct: the former covers procedural applications, while the latter covers the substantive interlocutory appointment. No merge is appropriate; retain both as separate entries under 'remedies-law/receivership/appointment-of-receivers/interlocutory-.../' with distinct subpaths.",
+      "#24121 ('Appointment and Authority of Receivers — overview digest') is a parent overview, while #24122 ('Assignment Requirements for Receivers') and #24123 ('Effect of Revocation or Reversal of Appointment Order') are distinct sub-institutes. No merge is appropriate."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        23221,
+        23259,
+        23270,
+        24077,
+        23053
+       ],
+       "note": "All five rows (23221, 23259, 23270, 24077, 23053) describe variants of receiver appointment but are NOT the same institute. #23053 ('Receivers for Corporations') is a distinct sub-institute (corporate-specific) and should not be merged with the general 'Appointment of Receivers' cluster. The plan misses this distinction."
+      },
+      {
+       "ids": [
+        23422,
+        23052
+       ],
+       "note": "The plan explicitly rejects merging #23052 and #23422, but both are near-identical in doctrinal scope (interlocutory receiver appointments). The distinction between 'procedural applications' and 'substantive interlocutory appointment' is tenuous; these should be merged under a unified 'Interlocutory Appointment of Receivers' path."
+      }
+     ]
+    },
+    "score": 0.9,
+    "score_reasons": [
+     "Missed duplicate: [23422, 23052] (subtract 0.05, capped at -0.2 total for missed duplicates)",
+     "Missed duplicate: [23221, 23259, 23270, 24077, 23053] (subtract 0.05, capped at -0.2 total for missed duplicates)"
+    ]
+   }
+  ],
+  "final_score": 0.9,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 23221,
+     "absorb_ids": [
+      23259,
+      23270,
+      24077
+     ],
+     "canonical_title": "Appointment of Receivers",
+     "canonical_path": "Remedies Law > Receivership > Appointment of Receivers",
+     "reason": "All four entries (23221, 23259, 23270, 24077) share near-identical titles and represent the same general doctrine of appointing receivers, with 23221 retained as the canonical due to its cleanest path and earliest appearance."
+    },
+    {
+     "canonical_id": 23422,
+     "absorb_ids": [
+      23052
+     ],
+     "canonical_title": "Interlocutory Appointment of Receivers",
+     "canonical_path": "Remedies Law > Receivership > Appointment of Receivers > Interlocutory Appointment of Receivers",
+     "reason": "Entries 23422 and 23052 are near-identical in doctrinal scope (interlocutory receiver appointments) and should be merged under a unified path."
+    }
+   ],
+   "moves": [
+    {
+     "id": 24037,
+     "new_path": "Remedies Law > Receivership > Actions Against Debtors or Parties",
+     "reason": "The current path misplaces the topic under 'Provisional and Interim Relief', while the proposed path aligns with receivership doctrine."
+    },
+    {
+     "id": 24038,
+     "new_path": "Remedies Law > Receivership > Nature of the Remedy as Provisional and Non-Dispositive",
+     "reason": "The current path redundantly nests under 'Provisional and Interlocutory Remedies', while the proposed path is doctrinally accurate."
+    }
+   ],
+   "summary": "This reorganization consolidates duplicate entries for general receiver appointment under a single canonical node and merges near-identical interlocutory appointment entries. It also relocates misplaced receivership topics to their correct doctrinal paths, improving clarity and coherence in the Remedies Law taxonomy."
+  },
+  "kept_ids": [
+   23052,
+   23053,
+   23221,
+   23222,
+   23223,
+   23259,
+   23270,
+   23422,
+   23423,
+   23424,
+   23425,
+   23426,
+   24037,
+   24038,
+   24076,
+   24077,
+   24116,
+   24117,
+   24118,
+   24119,
+   24120,
+   24121,
+   24122,
+   24123
+  ],
+  "absorbed_ids": [
+   23052,
+   23259,
+   23270,
+   24077
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

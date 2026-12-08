@@ -1,0 +1,114 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546f6c1e626fab15ba7b4d862acd8af0594",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Corporate Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 3693,
+       "new_path": "Family Law > Marriage > Breach of Promise to Marry > Judicial Knowledge and Authority",
+       "reason": "Topic #3693 (Judicial Knowledge and Authority) is misplaced under Corporate Law > Business Organizations Law > Agreements to Marry. The doctrinal content (breach of promise to marry) belongs to Family Law, not Corporate Law. The hierarchy path should reflect this."
+      },
+      {
+       "id": 3697,
+       "new_path": "Bankruptcy Law > Partnerships > Partnership and Individual Interests",
+       "reason": "Topic #3697 (Partnership and Individual Interests) is under Corporate Law > Business Organizations Law > Bankruptcy and Insolvency. While related, bankruptcy law is a distinct doctrinal area. The topic should be moved to Bankruptcy Law for better alignment with its legal context."
+      },
+      {
+       "id": 3698,
+       "new_path": "Bankruptcy Law > Preferences and Voidable Transfers > Insolvent Firm Preferential Transfer as Act of Bankruptcy",
+       "reason": "Topic #3698 (Insolvent Firm Preferential Transfer as Act of Bankruptcy) is under Corporate Law > Business Organizations Law > Bankruptcy and Insolvency. This topic is more appropriately placed under Bankruptcy Law, as it deals with core bankruptcy concepts."
+      }
+     ],
+     "notes": [
+      "Cluster [5056, 4895] was verified: #5056 (Pleading in Partnership Disputes) and #4895 (Pledging Partnership Credit) are distinct legal institutes. The former pertains to litigation procedures in partnership disputes, while the latter concerns the use of partnership credit as collateral. No merge is warranted.",
+      "No duplicates were found in the provided topic lines. All other topics appear to be correctly placed under Corporate Law > Business Organizations Law, with their hierarchy paths reflecting their doctrinal content."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        3697,
+        3698
+       ],
+       "note": "Both #3697 (Partnership and Individual Interests) and #3698 (Insolvent Firm Preferential Transfer as Act of Bankruptcy) are currently under Corporate Law > Business Organizations Law > Bankruptcy and Insolvency. The plan moves them to Bankruptcy Law, but they are distinct institutes: #3697 concerns partnership property rights, while #3698 deals with voidable transfers. However, the plan fails to address that #3697 is *not* a bankruptcy topic—it belongs under Partnership Law, not Bankruptcy Law. The move for #3697 is unsafe and doctrinally incorrect."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "Unsafe move for #3697 (Partnership and Individual Interests) to Bankruptcy Law; should be under Partnership Law (-0.05)",
+     "No other justifiable critique verdicts (no false merges, no additional missed duplicates, no upheld bad canonical choices or incoherence)",
+     "Consistency of reorganization is otherwise sound (no deduction for sloppy/contradictory ops)"
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 3693,
+     "new_path": "Family Law > Marriage > Breach of Promise to Marry > Judicial Knowledge and Authority",
+     "reason": "Topic #3693 (Judicial Knowledge and Authority) is misplaced under Corporate Law; its doctrinal content (breach of promise to marry) belongs to Family Law."
+    },
+    {
+     "id": 3697,
+     "new_path": "Business Organizations Law > Partnerships > Partnership and Individual Interests",
+     "reason": "Topic #3697 (Partnership and Individual Interests) is not a bankruptcy topic; it belongs under Partnership Law, not Bankruptcy Law."
+    },
+    {
+     "id": 3698,
+     "new_path": "Bankruptcy Law > Preferences and Voidable Transfers > Insolvent Firm Preferential Transfer as Act of Bankruptcy",
+     "reason": "Topic #3698 (Insolvent Firm Preferential Transfer as Act of Bankruptcy) is a core bankruptcy concept and should be moved to Bankruptcy Law."
+    }
+   ],
+   "summary": "This reorganization corrects the misplacement of #3693 to Family Law, reassigns #3697 to its proper Partnership Law hierarchy, and moves #3698 to Bankruptcy Law where its doctrinal content aligns. The changes ensure topics are classified under their accurate legal domains."
+  },
+  "kept_ids": [
+   3691,
+   3692,
+   3693,
+   3694,
+   3695,
+   3696,
+   3697,
+   3698,
+   3700,
+   3701,
+   3702,
+   3703,
+   3704,
+   3705,
+   3706,
+   3707,
+   3708,
+   3709,
+   3710,
+   3711,
+   3712,
+   3713,
+   4895,
+   5056
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546c4615ec8a89a583a98326653e5dd7abf",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Constitutional and Civil Rights Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 1838,
+       "absorb_ids": [
+        1925
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #1838 ('Prohibition on Non Judicial Exercise of Judicial Power') and #1925 ('Judicial Power') refer to the same constitutional doctrine: the prohibition on non-judicial branches exercising judicial power, a core aspect of separation of powers. #1838 is more specific and better placed under 'judicial-power/exercise-by-other-departments', while #1925 is a redundant, higher-level placeholder under 'separation-of-powers/judicial-power'. The canonical title and path of #1838 are superior."
+      },
+      {
+       "canonical_id": 1924,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicate found for #1924 ('Article Ii'). The cluster hint [1924, 1924] is a false positive (self-reference)."
+      }
+     ],
+     "moves": [
+      {
+       "id": 1924,
+       "new_path": "Constitutional and Civil Rights Law > Executive Power > Article II",
+       "reason": "#1924 ('Article Ii') is misplaced under 'separation-of-powers/executive-power/article-ii'. Article II of the U.S. Constitution pertains to the Executive Branch, so it belongs under 'Executive Power' rather than as a sub-node of 'separation-of-powers'. The correct hierarchy is 'Executive Power > Article II'."
+      },
+      {
+       "id": 1925,
+       "new_path": "Constitutional and Civil Rights Law > Judicial Power > Exercise by Other Departments > Prohibition on Non-Judicial Exercise of Judicial Power",
+       "reason": "If not merged, #1925 ('Judicial Power') should be moved to align with #1838's hierarchy, as it represents the same doctrine. However, since it is being merged into #1838, this move is redundant but included for clarity in case the merge is not executed."
+      }
+     ],
+     "notes": [
+      "Cluster [1838, 1925] verified as true duplicates: both address the prohibition on non-judicial exercise of judicial power, a separation-of-powers doctrine.",
+      "Cluster [1924, 1924] is a false positive (self-reference) and requires no action.",
+      "#1924 ('Article Ii') is misplaced and should be moved to 'Executive Power > Article II' for doctrinal accuracy.",
+      "#1666 ('Pardon and Clemency Power') and #1660 ('Effect of Pardon on Legal Rights and Disqualifications') are related but distinct: no merge needed.",
+      "#1657 ('Presidential Appointment of Officers') and #1658 ('Independent Agencies') are distinct subtopics of executive power; no merge needed."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        1666,
+        1660
+       ],
+       "note": "While the plan notes these are distinct, #1666 ('Pardon and Clemency Power') and #1660 ('Effect of Pardon on Legal Rights and Disqualifications') may still warrant review for potential partial overlap or hierarchical relationship. However, no merge is strictly required as they address different aspects of pardon doctrine."
+      }
+     ]
+    },
+    "score": 1,
+    "score_reasons": [
+     "No justifiably rejected false merges (0 * -0.15 = 0)",
+     "No justifiably identified missed duplicates (0 * -0.05 = 0, capped at -0.2)",
+     "No upheld bad canonical choices, unsafe moves, or incoherences (0 * -0.05 = 0, capped at -0.2)",
+     "Consistent and justified reorganization (0 * -0.15 = 0)",
+     "Adversarial critique does not identify valid flaws in the plan"
+    ]
+   }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 1838,
+     "absorb_ids": [
+      1925
+     ],
+     "canonical_title": "Prohibition on Non Judicial Exercise of Judicial Power",
+     "canonical_path": "Judicial Power > Exercise by Other Departments",
+     "reason": "Both #1838 and #1925 address the same constitutional doctrine (prohibition on non-judicial exercise of judicial power), with #1838 providing a more specific and accurate title and hierarchy."
+    }
+   ],
+   "moves": [
+    {
+     "id": 1924,
+     "new_path": "Constitutional and Civil Rights Law > Executive Power > Article II",
+     "reason": "#1924 ('Article Ii') is misplaced under 'Separation of Powers > Executive Power' and belongs directly under 'Executive Power > Article II' for doctrinal accuracy."
+    }
+   ],
+   "summary": "This reorganization consolidates duplicate entries on the prohibition of non-judicial exercise of judicial power under the more precise #1838 and corrects the misplacement of #1924 ('Article Ii') to its proper hierarchical location under Executive Power."
+  },
+  "kept_ids": [
+   1474,
+   1475,
+   1476,
+   1657,
+   1658,
+   1660,
+   1661,
+   1662,
+   1663,
+   1664,
+   1665,
+   1666,
+   1837,
+   1838,
+   1839,
+   1921,
+   1922,
+   1923,
+   1924,
+   1925,
+   1926
+  ],
+  "absorbed_ids": [
+   1925
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}
