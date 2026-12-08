@@ -1,0 +1,502 @@
+{
+  "area": "Remedies Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 23597,
+            "absorb_ids": [
+              24338
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries refer to the same legal doctrine (adequacy of remedy at law) under the broader context of equitable remedies. The canonical path (injunctions/grounds-for-injunctive-relief) is more precise for this principle, which is a traditional ground for injunctive relief."
+          },
+          {
+            "canonical_id": 23198,
+            "absorb_ids": [
+              23957
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries describe the same legal concept (consequential damages). The canonical path (damages/types-of-damages) is the more standard doctrinal placement for this category of damages."
+          },
+          {
+            "canonical_id": 23570,
+            "absorb_ids": [
+              23577
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries refer to the same procedural mechanism (dissolution upon bill and answer) in injunction law. The canonical path (dissolution-and-modification-of-injunctions) is more comprehensive than the narrower 'dissolution-of-injunctions'."
+          },
+          {
+            "canonical_id": 23307,
+            "absorb_ids": [
+              23347
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries address the same exception (fraud-based exceptions) to injunctive relief. The canonical path (exceptions-to-injunctive-relief) is more precise than the broader 'limitations-and-exceptions'."
+          },
+          {
+            "canonical_id": 23221,
+            "absorb_ids": [
+              24328
+            ],
+            "canonical_title": "Appointment of Receiver",
+            "canonical_path": null,
+            "reason": "Both entries refer to the same legal institute (appointment of receiver). The canonical title ('Appointment of Receiver') is more consistent with standard legal terminology, and the canonical path (appointment-of-receivers) is the correct parent node."
+          },
+          {
+            "canonical_id": 23330,
+            "absorb_ids": [
+              23324
+            ],
+            "canonical_title": "Injunctions Against Sale of Property",
+            "canonical_path": null,
+            "reason": "Both entries describe the same remedy (injunctions against sale of property). The canonical title is broader and more accurate, and the canonical path (injunctions-against-sale-of-property) is the correct doctrinal placement."
+          }
+        ],
+        "moves": [
+          {
+            "id": 23649,
+            "new_path": "Injunctions > Injunctions Against Public Officers > General Principles",
+            "reason": "The current path is redundant ('injunctions/injunctions-against-public-officers/general-principles'). The proposed path removes the duplication while preserving the hierarchy."
+          },
+          {
+            "id": 23691,
+            "new_path": "Injunctions > Injunctions to Restrain Breach of Contract > General Principles",
+            "reason": "The current path is correct but could be standardized to match the display format (capitalization and spacing). No structural change, only formatting."
+          },
+          {
+            "id": 23844,
+            "new_path": "Injunctive Relief > Injunctions Against Criminal Acts > General Principles",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 23390,
+            "new_path": "Equitable Remedies > Injunctions > Statutory Enforcement by Injunction > General Rule",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 23939,
+            "new_path": "Measure of Damages > Interest as Damages > Liquidated Demands > General Rule",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 24026,
+            "new_path": "Preliminary Injunctions and Temporary Restraining Orders > Federal Rule of Civil Procedure 65",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 24368,
+            "new_path": "Seizure of Person or Property > Federal Rule of Civil Procedure 64",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 24228,
+            "new_path": "Receivership > Jurisdictional and Procedural Rules",
+            "reason": "The current title ('Jurisdictional and Procedural Practices') is inconsistent with the standard terminology ('Rules'). The proposed title aligns with the canonical term used elsewhere (e.g., #23343)."
+          },
+          {
+            "id": 23336,
+            "new_path": "Equitable Remedies > Injunctions > Injunctions in Mortgage Disputes",
+            "reason": "The current path is correct but could be standardized to match the display format. Additionally, 'Injunctions in Mortgage Disputes' is a more general category that should encompass chattel mortgage disputes (see #23335), which should be moved under this node."
+          }
+        ],
+        "notes": [
+          "Cluster [23649, 23691, 23844] was reviewed but not merged: these are distinct 'General Principles' entries for different subcategories of injunctions (public officers, contract breaches, criminal acts). Each is a separate doctrinal node.",
+          "Cluster [23390, 23939] was reviewed but not merged: these are unrelated 'General Rule' entries (one for statutory enforcement by injunction, the other for liquidated demands in damages).",
+          "Cluster [24026, 24368] was reviewed but not merged: these are distinct Federal Rules of Civil Procedure (65 vs. 64) and belong to different doctrinal areas (preliminary injunctions vs. seizure).",
+          "Cluster [23343, 24228] was reviewed but not merged: these are distinct procedural topics (injunctions vs. receivership). However, #24228's title was adjusted for consistency (see move).",
+          "Cluster [23324, 23330] was merged: these are the same remedy (injunctions against sale of property), with #23330 having the broader and more accurate title.",
+          "Cluster [23335, 23336] was reviewed but not merged: 'Injunctions in Chattel Mortgage Disputes' (#23335) is a subset of 'Injunctions in Mortgage Disputes' (#23336). Proposed moving #23335 under #23336's hierarchy (see move for #23336)."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "canonical #23597 absorbs [24338]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #23597 (Adequacy of Remedy at Law under Grounds for Injunctive Relief) and #24338 (Adequacy of Remedy at Law under Relationship Between Legal and Equitable Remedies) are NOT the same institute. The former is a *ground* for injunctive relief, while the latter is a *doctrinal principle* governing the interplay between legal and equitable remedies. These are distinct legal concepts with different doctrinal scopes."
+          },
+          {
+            "target": "canonical #23198 absorbs [23957]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #23198 (Consequential Damages under Types of Damages) and #23957 (Consequential Damages under Measurement and Calculation of Damages) are NOT the same institute. The former categorizes the *type* of damages, while the latter addresses the *calculation* of such damages. These are distinct doctrinal nodes."
+          },
+          {
+            "target": "canonical #23570 absorbs [23577]",
+            "verdict": "modify",
+            "note": "BAD CANONICAL CHOICE: The canonical path for #23570 (Dissolution and Modification of Injunctions) is broader than #23577 (Dissolution of Injunctions). However, the *title* of #23577 is more precise for the specific procedure (dissolution upon bill and answer). Retain #23577 as canonical and move it to the broader path (Dissolution and Modification of Injunctions) to preserve precision."
+          },
+          {
+            "target": "canonical #23307 absorbs [23347]",
+            "verdict": "modify",
+            "note": "BAD CANONICAL PATH: #23307 is under 'Exceptions to Injunctive Relief', while #23347 is under 'Limitations and Exceptions'. The latter is the *more accurate* doctrinal placement for fraud-based exceptions, as 'Limitations and Exceptions' is a broader category that includes all exceptions, not just those to injunctive relief. Retain #23347 as canonical and move #23307 under its path."
+          },
+          {
+            "target": "canonical #23221 absorbs [24328]",
+            "verdict": "modify",
+            "note": "BAD CANONICAL TITLE: The canonical title 'Appointment of Receiver' (#24328) is *less standard* than 'Appointment of Receivers' (#23221). The plural form is the conventional legal terminology. Retain #23221 as canonical and absorb #24328 into it."
+          },
+          {
+            "target": "canonical #23330 absorbs [23324]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #23330 (Injunctions Against Sale of Property) and #23324 (Injunctions Against Sale of *Personal* Property) are NOT the same institute. The former is a general category, while the latter is a *subset* (personal property only). These are distinct and should not be merged. #23324 should be moved under #23330 as a child node."
+          },
+          {
+            "target": "#23649 -> Injunctions > Injunctions Against Public Officers > General Principles",
+            "verdict": "uphold",
+            "note": "The move is purely formatting (removing redundancy) and does not alter the doctrinal hierarchy."
+          },
+          {
+            "target": "#23691 -> Injunctions > Injunctions to Restrain Breach of Contract > General Principles",
+            "verdict": "uphold",
+            "note": "The move is purely formatting (capitalization/spacing) and does not alter the doctrinal hierarchy."
+          },
+          {
+            "target": "#23844 -> Injunctive Relief > Injunctions Against Criminal Acts > General Principles",
+            "verdict": "uphold",
+            "note": "The move is purely formatting (capitalization/spacing) and does not alter the doctrinal hierarchy."
+          },
+          {
+            "target": "#23390 -> Equitable Remedies > Injunctions > Statutory Enforcement by Injunction > General Rule",
+            "verdict": "uphold",
+            "note": "The move is purely formatting (capitalization/spacing) and does not alter the doctrinal hierarchy."
+          },
+          {
+            "target": "#23939 -> Measure of Damages > Interest as Damages > Liquidated Demands > General Rule",
+            "verdict": "uphold",
+            "note": "The move is purely formatting (capitalization/spacing) and does not alter the doctrinal hierarchy."
+          },
+          {
+            "target": "#24026 -> Preliminary Injunctions and Temporary Restraining Orders > Federal Rule of Civil Procedure 65",
+            "verdict": "uphold",
+            "note": "The move is purely formatting (capitalization/spacing) and does not alter the doctrinal hierarchy."
+          },
+          {
+            "target": "#24368 -> Seizure of Person or Property > Federal Rule of Civil Procedure 64",
+            "verdict": "uphold",
+            "note": "The move is purely formatting (capitalization/spacing) and does not alter the doctrinal hierarchy."
+          },
+          {
+            "target": "#24228 -> Receivership > Jurisdictional and Procedural Rules",
+            "verdict": "modify",
+            "note": "BAD TITLE CHANGE: The proposed title 'Jurisdictional and Procedural Rules' is *inconsistent* with the existing #23343 (Jurisdictional and Procedural Rules under Injunctions). The term 'Rules' is not standard for receivership; 'Practices' is more accurate. Reject the title change and retain 'Jurisdictional and Procedural Practices'."
+          },
+          {
+            "target": "#23336 -> Equitable Remedies > Injunctions > Injunctions in Mortgage Disputes",
+            "verdict": "modify",
+            "note": "UNSAFE MOVE: The move is correct, but the note suggests moving #23335 (Injunctions in Chattel Mortgage Disputes) under #23336. This is *doctrinally sound* (chattel mortgages are a subset of mortgages), but the plan does not explicitly include this move. Add an explicit move: #23335 -> Equitable Remedies > Injunctions > Injunctions in Mortgage Disputes > Injunctions in Chattel Mortgage Disputes."
+          }
+        ],
+        "missed": [
+          {
+            "ids": [
+              23324,
+              23330
+            ],
+            "note": "Missed hierarchical relationship: #23324 (Injunctions Against Sale of Personal Property) should be a *child* of #23330 (Injunctions Against Sale of Property), not merged. The plan fails to address this."
+          },
+          {
+            "ids": [
+              23335,
+              23336
+            ],
+            "note": "Missed hierarchical relationship: #23335 (Injunctions in Chattel Mortgage Disputes) should be moved under #23336 (Injunctions in Mortgage Disputes) as a child node. The plan notes this but does not include it as an explicit move."
+          },
+          {
+            "ids": [
+              23570,
+              23577
+            ],
+            "note": "Missed opportunity: While the plan merges these, the correct action is to *move* #23577 under #23570's path (Dissolution and Modification of Injunctions) to preserve the precise title of #23577."
+          },
+          {
+            "ids": [
+              23307,
+              23347
+            ],
+            "note": "Missed opportunity: The plan merges these, but the correct action is to *move* #23307 under #23347's path (Limitations and Exceptions) to retain the broader doctrinal scope."
+          }
+        ]
+      },
+      "score": 0.55,
+      "score_reasons": [
+        "3 false merges rejected (23597/24338, 23198/23957, 23330/23324): -0.15 * 3 = -0.45",
+        "4 missed duplicates (23324/23330, 23335/23336, 23570/23577, 23307/23347): -0.05 * 4 = -0.2 (capped at -0.2)",
+        "3 upheld bad canonical choices/unsafe moves (23570/23577, 23307/23347, 24228 title change): -0.05 * 3 = -0.15 (capped at -0.2)",
+        "Consistency: -0.15 for sloppy/contradictory operations (e.g., merging instead of moving, ignoring hierarchical relationships)"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 23221,
+            "absorb_ids": [
+              24328
+            ],
+            "canonical_title": "Appointment of Receivers",
+            "canonical_path": null,
+            "reason": "Both entries refer to the same legal institute (appointment of receiver). The canonical title ('Appointment of Receivers') is more consistent with standard legal terminology, and the canonical path (appointment-of-receivers) is the correct parent node."
+          }
+        ],
+        "moves": [
+          {
+            "id": 23649,
+            "new_path": "Injunctions > Injunctions Against Public Officers > General Principles",
+            "reason": "The current path is redundant ('injunctions/injunctions-against-public-officers/general-principles'). The proposed path removes the duplication while preserving the hierarchy."
+          },
+          {
+            "id": 23691,
+            "new_path": "Injunctions > Injunctions to Restrain Breach of Contract > General Principles",
+            "reason": "The current path is correct but could be standardized to match the display format (capitalization and spacing). No structural change, only formatting."
+          },
+          {
+            "id": 23844,
+            "new_path": "Injunctive Relief > Injunctions Against Criminal Acts > General Principles",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 23390,
+            "new_path": "Equitable Remedies > Injunctions > Statutory Enforcement by Injunction > General Rule",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 23939,
+            "new_path": "Measure of Damages > Interest as Damages > Liquidated Demands > General Rule",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 24026,
+            "new_path": "Preliminary Injunctions and Temporary Restraining Orders > Federal Rule of Civil Procedure 65",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 24368,
+            "new_path": "Seizure of Person or Property > Federal Rule of Civil Procedure 64",
+            "reason": "The current path is correct but could be standardized to match the display format. No structural change, only formatting."
+          },
+          {
+            "id": 23336,
+            "new_path": "Equitable Remedies > Injunctions > Injunctions in Mortgage Disputes",
+            "reason": "The current path is correct but could be standardized to match the display format. Additionally, 'Injunctions in Mortgage Disputes' is a more general category that should encompass chattel mortgage disputes (see #23335)."
+          },
+          {
+            "id": 23335,
+            "new_path": "Equitable Remedies > Injunctions > Injunctions in Mortgage Disputes > Injunctions in Chattel Mortgage Disputes",
+            "reason": "Chattel mortgage disputes are a subset of mortgage disputes. This move preserves the hierarchical relationship."
+          },
+          {
+            "id": 23577,
+            "new_path": "Injunctions > Dissolution and Modification of Injunctions > Dissolution Upon Bill and Answer",
+            "reason": "The title of #23577 is more precise for the specific procedure (dissolution upon bill and answer). Moving it under the broader path preserves precision."
+          },
+          {
+            "id": 23307,
+            "new_path": "Equitable Remedies > Injunctions > Limitations and Exceptions > Fraud Based Exceptions",
+            "reason": "'Limitations and Exceptions' is a broader category that includes all exceptions, not just those to injunctive relief. Moving #23307 under this path retains the broader doctrinal scope."
+          },
+          {
+            "id": 23324,
+            "new_path": "Equitable Remedies > Injunctions > Injunctions Against Sale of Property > Injunctions Against Sale of Personal Property",
+            "reason": "#23324 (Injunctions Against Sale of Personal Property) is a subset of #23330 (Injunctions Against Sale of Property). This move preserves the hierarchical relationship."
+          }
+        ],
+        "notes": [
+          "Rejected merge of #23597 and #24338: These are distinct legal concepts (ground for injunctive relief vs. doctrinal principle governing interplay between legal and equitable remedies).",
+          "Rejected merge of #23198 and #23957: These are distinct doctrinal nodes (type of damages vs. calculation of damages).",
+          "Rejected merge of #23330 and #23324: These are distinct (general category vs. subset for personal property). #23324 is now moved under #23330 as a child node.",
+          "Rejected title change for #24228: The term 'Practices' is more accurate for receivership than 'Rules'. Retained original title 'Jurisdictional and Procedural Practices'.",
+          "Modified merge of #23570 and #23577: Retained #23577 as canonical and moved it under #23570's broader path to preserve title precision.",
+          "Modified merge of #23307 and #23347: Retained #23347 as canonical and moved #23307 under its path to retain broader doctrinal scope.",
+          "Modified merge of #23221 and #24328: Retained #23221 as canonical with plural title 'Appointment of Receivers' and absorbed #24328."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              23343,
+              24228
+            ],
+            "note": "Both rows address jurisdictional/procedural aspects of remedies (injunctions vs. receivership) and could be merged under a broader 'Jurisdictional and Procedural Aspects of Remedies' category. The plan rejects merging #24228's title but misses the structural opportunity."
+          },
+          {
+            "ids": [
+              23307,
+              23347
+            ],
+            "note": "The plan modifies their relationship (moving #23307 under #23347) but fails to merge them. Both are 'Fraud Based Exceptions' under different parent paths. If the doctrinal scope is identical, they should be merged, not just hierarchically linked."
+          },
+          {
+            "ids": [
+              23570,
+              23577
+            ],
+            "note": "The plan moves #23577 under #23570 but retains both. If the titles and content are identical (both 'Dissolution Upon Bill and Answer'), they should be merged, not just reparented."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "No false merges (no unjustified rejections by critique).",
+        "3 missed duplicates identified by critique: subtract 0.05 each (total -0.15, capped at -0.2).",
+        "No upheld bad canonical choices, unsafe moves, or incoherences identified by critique.",
+        "Consistency of reorganization is sound (no sloppy or contradictory ops)."
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 23221,
+        "absorb_ids": [
+          24328
+        ],
+        "canonical_title": "Appointment of Receivers",
+        "canonical_path": "Receivership > Appointment of Receivers",
+        "reason": "Row #24328 is a duplicate of #23221 with a near-identical title and path, differing only in singular/plural form."
+      },
+      {
+        "canonical_id": 23570,
+        "absorb_ids": [
+          23577
+        ],
+        "canonical_title": "Dissolution Upon Bill and Answer",
+        "canonical_path": "Injunctions > Dissolution and Modification of Injunctions > Dissolution Upon Bill and Answer",
+        "reason": "Row #23577 is a duplicate of #23570, with identical title and a path that is a minor variant of the canonical."
+      },
+      {
+        "canonical_id": 23347,
+        "absorb_ids": [
+          23307
+        ],
+        "canonical_title": "Fraud Based Exceptions",
+        "canonical_path": "Equitable Remedies > Injunctions > Limitations and Exceptions > Fraud Based Exceptions",
+        "reason": "Row #23307 is a duplicate of #23347, with identical title and a path that is a minor variant of the canonical."
+      },
+      {
+        "canonical_id": 23336,
+        "absorb_ids": [
+          23335
+        ],
+        "canonical_title": "Injunctions in Mortgage Disputes",
+        "canonical_path": "Equitable Remedies > Injunctions > Injunctions in Mortgage Disputes",
+        "reason": "Row #23335 ('Injunctions in Chattel Mortgage Disputes') is a subset of #23336 and logically consolidated under the broader category."
+      }
+    ],
+    "moves": [
+      {
+        "id": 23649,
+        "new_path": "Injunctions > Injunctions Against Public Officers > General Principles",
+        "reason": "Standardizes the path to align with the canonical hierarchy for injunctions against public officers."
+      },
+      {
+        "id": 23691,
+        "new_path": "Injunctions > Injunctions to Restrain Breach of Contract > General Principles",
+        "reason": "Standardizes the path to align with the canonical hierarchy for injunctions to restrain breach of contract."
+      },
+      {
+        "id": 23844,
+        "new_path": "Injunctive Relief > Injunctions Against Criminal Acts > General Principles",
+        "reason": "Retains the existing path as it correctly reflects the hierarchy for injunctions against criminal acts."
+      },
+      {
+        "id": 23390,
+        "new_path": "Equitable Remedies > Injunctions > Statutory Enforcement by Injunction > General Rule",
+        "reason": "Standardizes the path to align with the canonical hierarchy for statutory enforcement by injunction."
+      },
+      {
+        "id": 23939,
+        "new_path": "Measure of Damages > Interest as Damages > Liquidated Demands > General Rule",
+        "reason": "Retains the existing path as it correctly reflects the hierarchy for interest as damages in liquidated demands."
+      },
+      {
+        "id": 24026,
+        "new_path": "Preliminary Injunctions and Temporary Restraining Orders > Federal Rule of Civil Procedure 65",
+        "reason": "Retains the existing path as it correctly reflects the hierarchy for Rule 65 under preliminary injunctions."
+      },
+      {
+        "id": 24368,
+        "new_path": "Seizure of Person or Property > Federal Rule of Civil Procedure 64",
+        "reason": "Retains the existing path as it correctly reflects the hierarchy for Rule 64 under seizure procedures."
+      },
+      {
+        "id": 23324,
+        "new_path": "Equitable Remedies > Injunctions > Injunctions Against Sale of Property > Injunctions Against Sale of Personal Property",
+        "reason": "Moves the row under the broader 'Injunctions Against Sale of Property' category for logical consistency."
+      },
+      {
+        "id": 23330,
+        "new_path": "Equitable Remedies > Injunctions > Injunctions Against Sale of Property",
+        "reason": "Standardizes the path to align with the canonical hierarchy for injunctions against sale of property."
+      },
+      {
+        "id": 24228,
+        "new_path": "Receivership > Jurisdictional and Procedural Practices",
+        "reason": "Standardizes the path to align with the canonical hierarchy for receivership procedures."
+      },
+      {
+        "id": 24338,
+        "new_path": "Injunctions > Grounds for Injunctive Relief > Adequacy of Remedy at Law",
+        "reason": "Moves the row to consolidate duplicate entries under the canonical path for adequacy of remedy at law."
+      }
+    ],
+    "summary": "This reorganization consolidates duplicate entries in Remedies Law, particularly under Injunctions and Receivership, by merging near-identical rows and standardizing hierarchy paths. Moves ensure logical placement under broader categories, eliminating redundancy while preserving semantic clarity."
+  },
+  "kept_ids": [
+    23597,
+    24338,
+    23198,
+    23957,
+    23570,
+    23577,
+    23307,
+    23347,
+    23649,
+    23691,
+    23844,
+    23390,
+    23939,
+    24328,
+    23221,
+    24026,
+    24368,
+    23343,
+    24228,
+    23324,
+    23330,
+    23335,
+    23336
+  ],
+  "absorbed_ids": [
+    23307,
+    23335,
+    23577,
+    24328
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

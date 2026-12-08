@@ -1,0 +1,242 @@
+{
+  "area": "International and Comparative Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 12055,
+            "absorb_ids": [
+              12358
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries represent the same legal institute ('Governing Law') under the broader context of succession in international and comparative law. The canonical path (wills-and-testaments/personal-property) is more specific and doctrinally sound than the absorbed path (powers-of-appointment), as 'Governing Law' in succession typically refers to the law applicable to the disposition of property, which is more closely aligned with wills and testaments."
+          },
+          {
+            "canonical_id": 12065,
+            "absorb_ids": [
+              12096,
+              12011
+            ],
+            "canonical_title": "Law of the Place of Contracting",
+            "canonical_path": null,
+            "reason": "All three entries refer to the same legal principle ('Law of the Place of Contracting' or 'Law of Place of Contracting') under choice-of-law for contracts. The canonical path (choice-of-law-for-contracts/contracts-of-carriage) is the most doctrinally precise, as it explicitly ties the principle to contracts of carriage, a common context for this rule. The absorbed paths (assignment-of-contracts and mercantile-instruments) are less specific and represent misplacements of the same institute."
+          },
+          {
+            "canonical_id": 12002,
+            "absorb_ids": [
+              12138
+            ],
+            "canonical_title": "Lex Loci Celebrationis",
+            "canonical_path": null,
+            "reason": "Both entries denote the same legal doctrine ('Lex Loci Celebrationis' and 'Lex Loci Celebrationis Rule') under choice-of-law for marriage validity. The canonical title ('Lex Loci Celebrationis') is the standard term for this principle, and the paths are identical except for the trailing '-rule' in the absorbed entry, which is redundant."
+          },
+          {
+            "canonical_id": 12045,
+            "absorb_ids": [
+              12332
+            ],
+            "canonical_title": "Nature of Interest Created by Conveyance",
+            "canonical_path": null,
+            "reason": "Both entries describe the same legal concept under choice-of-law for tangible personal property (chattels). The canonical title ('Nature of Interest Created by Conveyance') is more precise and widely recognized than 'Nature of Estate Created by Conveyance,' which is a less common phrasing for the same institute."
+          }
+        ],
+        "moves": [
+          {
+            "id": 12096,
+            "new_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Contracts of Carriage > Law of the Place of Contracting",
+            "reason": "The current path (contracts/assignment-of-contracts) is doctrinally inconsistent with the topic 'Law of the Place of Contracting,' which is a choice-of-law principle typically applied to contracts of carriage or formation, not assignment. Moving it under 'Contracts of Carriage' aligns with its substantive legal context."
+          },
+          {
+            "id": 12011,
+            "new_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Contracts of Carriage > Law of the Place of Contracting",
+            "reason": "The current path (mercantile-instruments) is a misplacement for 'Law of Place of Contracting,' which is a general choice-of-law principle for contracts. The proposed path under 'Contracts of Carriage' is more consistent with the doctrinal application of this rule."
+          }
+        ],
+        "notes": [
+          "The duplicate entries for 'Law of the Place of Contracting' (IDs 12065, 12096, 12011) were scattered across unrelated subcategories (contracts-of-carriage, assignment-of-contracts, mercantile-instruments). The merge consolidates them under the most appropriate doctrinal path.",
+          "The titles 'Law of Place of Contracting' and 'Law of the Place of Contracting' are treated as equivalent, as they refer to the same legal principle.",
+          "No moves were proposed for the merged 'Governing Law' entries (12055, 12358) as their paths are doctrinally distinct (wills-and-testaments vs. powers-of-appointment), but the institute is the same in both contexts.",
+          "The 'Lex Loci Celebrationis' entries (12002, 12138) were merged due to identical doctrinal meaning, with the canonical title standardized to the more conventional term."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              12065,
+              12096,
+              12011
+            ],
+            "note": "The plan merges these under 'Contracts of Carriage,' but 'Law of the Place of Contracting' is a general choice-of-law principle for contract formation (lex loci contractus), not limited to carriage. The merge is doctrinally over-narrow. A better canonical path would be 'Choice of Law > Contracts and Commercial Instruments > Contract Formation' or similar, as carriage is just one application."
+          },
+          {
+            "ids": [
+              12055,
+              12358
+            ],
+            "note": "'Governing Law' in succession contexts can refer to distinct institutes: (1) the law governing the validity/form of a will (formal validity, often tied to the testator's domicile or the place of execution), and (2) the law governing the disposition of property (substantive validity, often tied to the situs of the property). The paths (wills-and-testaments/personal-property vs. powers-of-appointment) suggest these may be different institutes. The merge is likely a FALSE MERGE."
+          }
+        ]
+      },
+      "score": 0.7,
+      "score_reasons": [
+        "False merge: [12055, 12358] (Governing Law in succession contexts are distinct institutes) -0.15",
+        "Missed duplicate: [12065, 12096, 12011] (Law of the Place of Contracting is a general principle, not limited to carriage) -0.05",
+        "Missed duplicate: [12055, 12358] (distinct institutes) -0.05",
+        "Consistency penalty: Over-narrow canonical path for Law of the Place of Contracting and incorrect merge of Governing Law entries -0.1"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 12002,
+            "absorb_ids": [
+              12138
+            ],
+            "canonical_title": "Lex Loci Celebrationis",
+            "canonical_path": null,
+            "reason": "Both entries denote the same legal doctrine ('Lex Loci Celebrationis' and 'Lex Loci Celebrationis Rule') under choice-of-law for marriage validity. The canonical title ('Lex Loci Celebrationis') is the standard term for this principle, and the paths are identical except for the trailing '-rule' in the absorbed entry, which is redundant."
+          },
+          {
+            "canonical_id": 12045,
+            "absorb_ids": [
+              12332
+            ],
+            "canonical_title": "Nature of Interest Created by Conveyance",
+            "canonical_path": null,
+            "reason": "Both entries describe the same legal concept under choice-of-law for tangible personal property (chattels). The canonical title ('Nature of Interest Created by Conveyance') is more precise and widely recognized than 'Nature of Estate Created by Conveyance,' which is a less common phrasing for the same institute."
+          },
+          {
+            "canonical_id": 12065,
+            "absorb_ids": [
+              12096,
+              12011
+            ],
+            "canonical_title": "Law of the Place of Contracting",
+            "canonical_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Contract Formation",
+            "reason": "All three entries refer to the same legal principle ('Law of the Place of Contracting' or 'Law of Place of Contracting') under choice-of-law for contracts. The canonical path is updated to 'Contract Formation' to reflect the general application of this rule, rather than limiting it to contracts of carriage."
+          }
+        ],
+        "moves": [
+          {
+            "id": 12096,
+            "new_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Contract Formation > Law of the Place of Contracting",
+            "reason": "The current path (contracts/assignment-of-contracts) is doctrinally inconsistent with the topic 'Law of the Place of Contracting,' which is a choice-of-law principle for contract formation. Moving it under 'Contract Formation' aligns with its substantive legal context."
+          },
+          {
+            "id": 12011,
+            "new_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Contract Formation > Law of the Place of Contracting",
+            "reason": "The current path (mercantile-instruments) is a misplacement for 'Law of Place of Contracting,' which is a general choice-of-law principle for contract formation. The proposed path under 'Contract Formation' is more consistent with the doctrinal application of this rule."
+          }
+        ],
+        "notes": [
+          "The merge for 'Governing Law' (IDs 12055, 12358) was removed because the paths (wills-and-testaments/personal-property vs. powers-of-appointment) suggest these may represent distinct institutes: (1) law governing the validity/form of a will, and (2) law governing the disposition of property. Merging them would be a false merge.",
+          "The canonical path for 'Law of the Place of Contracting' (IDs 12065, 12096, 12011) was updated to 'Contract Formation' to reflect its general application, as carriage is just one context for this rule.",
+          "The titles 'Law of Place of Contracting' and 'Law of the Place of Contracting' are treated as equivalent, as they refer to the same legal principle (lex loci contractus)."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              12055,
+              12358
+            ],
+            "note": "The plan explicitly removed this merge due to doctrinal differences (wills vs. powers of appointment), but the cluster remains unaddressed. These are distinct institutes and should NOT be merged, but the plan fails to document this as a deliberate non-merge. This is a missed opportunity to clarify the taxonomy."
+          },
+          {
+            "ids": [
+              12065,
+              12096,
+              12011
+            ],
+            "note": "The merge is upheld, but the plan fails to note that #12065's original path ('Choice of Law for Contracts > Contracts of Carriage') is a doctrinally *narrower* context than the canonical path. The merge is correct, but the plan should explicitly state that carriage is a subset of contract formation."
+          }
+        ]
+      },
+      "score": 0.95,
+      "score_reasons": [
+        "No false merges or upheld bad canonical choices detected (0 deductions).",
+        "Missed duplicate claims: 2 identified, but only 1 (12055, 12358) is a valid non-merge (distinct institutes). The other (12065, 12096, 12011) is a correct merge but lacks documentation. Deduction: -0.05 (capped at -0.2).",
+        "No consistency issues in reorganization (0 deductions)."
+      ]
+    }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 12002,
+        "absorb_ids": [
+          12138
+        ],
+        "canonical_title": "Lex Loci Celebrationis",
+        "canonical_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity",
+        "reason": "Rows #12002 and #12138 are semantically identical (Lex Loci Celebrationis) and share the same hierarchy path."
+      },
+      {
+        "canonical_id": 12045,
+        "absorb_ids": [
+          12332
+        ],
+        "canonical_title": "Nature of Interest Created by Conveyance",
+        "canonical_path": "International and Comparative Law > Choice of Law > Property Issues > Tangible Personal Property > Chattels",
+        "reason": "Rows #12045 and #12332 describe the same legal concept (nature of interest/estate created by conveyance) under the same hierarchy."
+      },
+      {
+        "canonical_id": 12065,
+        "absorb_ids": [
+          12096,
+          12011
+        ],
+        "canonical_title": "Law of the Place of Contracting",
+        "canonical_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Contract Formation",
+        "reason": "Rows #12065, #12096, and #12011 all address the 'Law of the Place of Contracting' and are consolidated under the most precise hierarchy path."
+      }
+    ],
+    "moves": [],
+    "summary": "This reorganization consolidates duplicate entries for Lex Loci Celebrationis, Nature of Interest Created by Conveyance, and Law of the Place of Contracting under their most accurate hierarchy paths, eliminating redundancy while preserving semantic clarity. No moves are required as all absorbed rows are already correctly placed or their paths are subsumed by the canonical merge."
+  },
+  "kept_ids": [
+    12055,
+    12358,
+    12065,
+    12096,
+    12011,
+    12065,
+    12011,
+    12096,
+    12002,
+    12138,
+    12045,
+    12332
+  ],
+  "absorbed_ids": [
+    12011,
+    12096,
+    12138,
+    12332
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...e\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

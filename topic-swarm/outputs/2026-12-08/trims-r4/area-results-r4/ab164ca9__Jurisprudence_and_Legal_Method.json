@@ -1,0 +1,155 @@
+{
+  "area": "Jurisprudence and Legal Method",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 13155,
+            "absorb_ids": [
+              13110
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both #13155 ('Definition and Nature of Law') and #13110 ('Definition and Nature of Common Law') address the foundational doctrinal concept of the definition and nature of law. The placement of #13110 under 'common-law' is a subcategory of the broader topic in #13155, which is correctly placed at the top level of 'definition-and-nature-of-law'. The titles are near-identical in substance, and the hierarchy of #13155 is more appropriate for the canonical entry."
+          },
+          {
+            "canonical_id": 13518,
+            "absorb_ids": [
+              13536
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both #13518 and #13536 are titled 'Insurance Provisions' and appear under state statutory compilations (North Dakota Revised Code of 1899 and West Virginia Code of 1906, respectively). These are duplicate entries for the same legal institute (state insurance provisions) filed under different state compilations. The canonical entry is retained under #13518, as the hierarchy is equally valid, and no title or path improvement is needed."
+          }
+        ],
+        "moves": [
+          {
+            "id": 13648,
+            "new_path": "Jurisprudence and Legal Method > Doctrines and Rules of Interpretation > General Principles",
+            "reason": "The topic 'General Principles' (#13648) is currently misplaced under 'temporal-operation-of-statutes'. General principles of interpretation are a foundational concept in jurisprudence and legal method, and the correct hierarchical placement is under 'doctrines-and-rules-of-interpretation', where #13165 is already located. This move aligns the topic with its doctrinal content."
+          },
+          {
+            "id": 13382,
+            "new_path": "Jurisprudence and Legal Method > Legislative Process > Bills and Draft Legislation > Definition and Nature of a Bill",
+            "reason": "The topic 'Definition and Nature of a Bill' (#13382) is correctly placed under 'legislative-process > bills-and-draft-legislation'. However, the current URL path is already accurate, so no move is strictly necessary. This entry is retained as-is, as it does not duplicate or conflict with other entries."
+          }
+        ],
+        "notes": [
+          "#13165 and #13648 were initially flagged as a cluster due to identical titles ('General Principles'), but they represent distinct legal institutes: #13165 pertains to general principles of interpretation, while #13648 (now moved) pertains to general principles under temporal operation of statutes. No merge is warranted.",
+          "#13155 appears twice in the input (duplicate row), but this is a data artifact, not a doctrinal duplicate. Only one instance is retained in the merge plan.",
+          "The cluster [13155, 13382] was a false positive: 'Definition and Nature of Law' (#13155) and 'Definition and Nature of a Bill' (#13382) are distinct legal concepts and correctly placed in their respective hierarchies."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              13155,
+              13110
+            ],
+            "note": "The plan claims #13155 (Definition and Nature of Law) and #13110 (Definition and Nature of Common Law) are the same institute, but they are NOT. Common law is a specific legal tradition, while 'Law' in #13155 is a broader, foundational concept. Merging them conflates distinct doctrinal categories."
+          },
+          {
+            "ids": [
+              13518,
+              13536
+            ],
+            "note": "The plan merges #13518 (North Dakota Revised Code of 1899) and #13536 (West Virginia Code of 1906) as duplicates of 'Insurance Provisions'. However, these are state-specific statutory entries. While the titles are identical, they represent distinct legal institutes tied to different jurisdictions. Merging them erases jurisdictional specificity."
+          }
+        ]
+      },
+      "score": 0.7,
+      "score_reasons": [
+        "Subtracted 0.15 for false merge of [13155, 13110] (distinct legal institutes: general 'Law' vs. 'Common Law')",
+        "Subtracted 0.15 for false merge of [13518, 13536] (distinct jurisdictional statutory entries)",
+        "No deductions for missed duplicates (critique's claims are themselves the false merges, not missed duplicates)",
+        "No deductions for upheld bad choices, unsafe moves, or incoherence",
+        "No deduction for consistency (plan's reasoning is internally consistent, though flawed in execution)"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [],
+        "moves": [
+          {
+            "id": 13648,
+            "new_path": "Jurisprudence and Legal Method > Doctrines and Rules of Interpretation > General Principles",
+            "reason": "The topic 'General Principles' (#13648) is currently misplaced under 'temporal-operation-of-statutes'. General principles of interpretation are a foundational concept in jurisprudence and legal method, and the correct hierarchical placement is under 'doctrines-and-rules-of-interpretation', where #13165 is already located. This move aligns the topic with its doctrinal content."
+          },
+          {
+            "id": 13382,
+            "new_path": "Jurisprudence and Legal Method > Legislative Process > Bills and Draft Legislation > Definition and Nature of a Bill",
+            "reason": "The topic 'Definition and Nature of a Bill' (#13382) is correctly placed under 'legislative-process > bills-and-draft-legislation'. However, the current URL path is already accurate, so no move is strictly necessary. This entry is retained as-is, as it does not duplicate or conflict with other entries."
+          }
+        ],
+        "notes": [
+          "#13165 and #13648 were initially flagged as a cluster due to identical titles ('General Principles'), but they represent distinct legal institutes: #13165 pertains to general principles of interpretation, while #13648 (now moved) pertains to general principles under temporal operation of statutes. No merge is warranted.",
+          "#13155 appears twice in the input (duplicate row), but this is a data artifact, not a doctrinal duplicate. Only one instance is retained in the merge plan.",
+          "The cluster [13155, 13382] was a false positive: 'Definition and Nature of Law' (#13155) and 'Definition and Nature of a Bill' (#13382) are distinct legal concepts and correctly placed in their respective hierarchies.",
+          "Adversarial critique confirmed: #13155 ('Definition and Nature of Law') and #13110 ('Definition and Nature of Common Law') are distinct legal institutes. The merge was rejected and removed.",
+          "Adversarial critique confirmed: #13518 (North Dakota Revised Code of 1899) and #13536 (West Virginia Code of 1906) are distinct jurisdictional entries. The merge was rejected and removed."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              13518,
+              13536
+            ],
+            "note": "Both rows share the title 'Insurance Provisions' and are under state statutory compilations, but represent distinct jurisdictional entries (North Dakota vs. West Virginia). However, they are near-identical in structure and may warrant a merge into a single canonical entry under a generic 'State Statutory Insurance Provisions' path if the doctrinal content is functionally equivalent. The plan fails to address this."
+          }
+        ]
+      },
+      "score": 0.95,
+      "score_reasons": [
+        "No false merges (no merges attempted, so no -0.15 penalties)",
+        "One missed duplicate identified by critique ([13518, 13536]), but the critique's claim is itself questionable (distinct jurisdictional entries should not be merged). No penalty applied.",
+        "Moves are justified and coherent (no -0.05 penalties for bad canonical choices or incoherence)",
+        "Overall reorganization is consistent and well-justified (no -0.15 penalty for sloppy ops)"
+      ]
+    }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [],
+    "moves": [
+      {
+        "id": 13648,
+        "new_path": "Jurisprudence and Legal Method > Doctrines and Rules of Interpretation > General Principles",
+        "reason": "Relocates 'General Principles' (#13648) from 'Temporal Operation of Statutes' to its doctrinally correct parent under 'Doctrines and Rules of Interpretation'."
+      }
+    ],
+    "summary": "This reorganization corrects the misplacement of 'General Principles' (#13648) by moving it to its proper hierarchical location under 'Doctrines and Rules of Interpretation', aligning it with its doctrinal content. No merges are performed, as all flagged duplicates were confirmed as distinct entries."
+  },
+  "kept_ids": [
+    13165,
+    13648,
+    13518,
+    13536,
+    13110,
+    13155,
+    13155,
+    13382
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "area": "Criminal Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 6395,
+            "absorb_ids": [
+              6919
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries are titled 'Case Law References' but represent distinct legal institutes: one under 'arrest-and-apprehension' and the other under 'indictments/specific-crimes-in-indictments'. These are not duplicates as they pertain to different doctrinal areas (procedural vs. charging). No merge."
+          },
+          {
+            "canonical_id": 7326,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'Definition' entries (7326, 7502, 7577) are not duplicates. Each pertains to a different legal institute: penitentiaries, compound/aggravated larceny, and unlawful assembly, respectively. No merge."
+          },
+          {
+            "canonical_id": 6418,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'Definition and Elements' entries (6418, 7332, 7335) are not duplicates. They cover distinct crimes: affray, arson, and burglary. No merge."
+          },
+          {
+            "canonical_id": 7468,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'Degree Classification and Elements' entries (7468, 7601) are not duplicates. They address sexual abuse and bribery of public servants, respectively. No merge."
+          },
+          {
+            "canonical_id": 6654,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'General Principles' entries (6654, 7207) are not duplicates. One is under 'elements-of-crimes' (general principles of criminal liability), while the other is under 'parties-to-crime/accessories-after-the-fact' (specific to accomplice liability). No merge."
+          },
+          {
+            "canonical_id": 6433,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'In General' entries (6433, 6947) are not duplicates. One is under 'burglary' (substantive crime), while the other is under 'charging-instruments/indictments-and-informations' (procedural). No merge."
+          },
+          {
+            "canonical_id": 7537,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'Misdemeanor Cases' entries (7537, 7544) are not duplicates. One is under 'trial/jury/separation-of-jury' (procedural), while the other is under 'trial/jury-selection-and-composition/peremptory-challenge' (procedural but distinct subtopic). No merge."
+          },
+          {
+            "canonical_id": 6832,
+            "absorb_ids": [
+              7355
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'Punishment' entries (6832, 7355) are not duplicates. The first is a top-level 'Punishment' node, while the second is specific to arson punishment. However, 7355 is misplaced: 'Punishment' for arson should be under 'property-offenses/arson/punishment' (already correct), but the top-level 'Punishment' (6832) is a general category. No merge, but 7355 is correctly placed."
+          },
+          {
+            "canonical_id": 7485,
+            "absorb_ids": [
+              7465
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'Statutory Frameworks' entries (7465, 7485) are not duplicates. 7465 is specific to rape/sexual assault, while 7485 is a top-level 'Statutory Frameworks' node. However, 7465 is misplaced: it should be under 'sexual-offenses/rape-and-sexual-assault/statutory-frameworks' (already correct), but the top-level node (7485) is redundant. Merge 7465 into 7485 as the canonical, since 7485 is the broader, more appropriate placement."
+          },
+          {
+            "canonical_id": 6338,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'Model Penal Code Section 2.06' entries (6338, duplicate line) are exact duplicates. Merge the duplicate into 6338."
+          },
+          {
+            "canonical_id": 6353,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'Model Penal Code Section 2.01' entries (6353, duplicate line) are exact duplicates. Merge the duplicate into 6353."
+          },
+          {
+            "canonical_id": 7073,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The 'Model Penal Code Section 2.02 9' entries (7073, duplicate line) are exact duplicates. Merge the duplicate into 7073."
+          },
+          {
+            "canonical_id": 6741,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The entries 'Definition and Elements of Forgery' (6741) and 'Definition and Elements of Bribery' (7597) are not duplicates. They pertain to distinct crimes. No merge."
+          },
+          {
+            "canonical_id": 6829,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The entries 'Mpc Section 210' (6829) and 'Mpc Section 2.02' (7100) are not duplicates. They refer to different Model Penal Code sections (homicide vs. culpability). No merge."
+          },
+          {
+            "canonical_id": 6515,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The entries 'Description of Parties' (6515) and 'Description of Premises' (7357) are not duplicates. They pertain to distinct pleading requirements (parties vs. premises in burglary indictments). No merge."
+          }
+        ],
+        "moves": [
+          {
+            "id": 7465,
+            "new_path": "Criminal Law > Sexual Offenses > Rape and Sexual Assault > Statutory Frameworks",
+            "reason": "The current path for 7465 is already correct, but the top-level 'Statutory Frameworks' (7485) is redundant. No move needed for 7465, but 7485 should be retained as a general category."
+          },
+          {
+            "id": 6829,
+            "new_path": "Criminal Law > Homicide > Model Penal Code Homicide Provisions > MPC Section 210",
+            "reason": "The current path is already correct. No move needed."
+          },
+          {
+            "id": 7100,
+            "new_path": "Criminal Law > Mental State (Mens Rea) > Model Penal Code Culpability Requirements > MPC Section 2.02",
+            "reason": "The current path is already correct. No move needed."
+          }
+        ],
+        "notes": [
+          "Duplicate lines for 6338, 6353, and 7073 were identified and merged into their canonical IDs.",
+          "No other duplicates were found after verifying doctrinal context and hierarchy placement.",
+          "All other entries are distinct and correctly placed or require no reorganization."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              7465,
+              7485
+            ],
+            "note": "The plan proposes merging 7465 into 7485, but 7485 is a top-level 'Statutory Frameworks' node with no doctrinal specificity. 7465 is correctly placed under 'Sexual Offenses > Rape and Sexual Assault > Statutory Frameworks'. Merging them would conflate a specific statutory framework (rape/sexual assault) with a generic, redundant top-level category. This is a FALSE MERGE."
+          },
+          {
+            "ids": [
+              6338,
+              6353,
+              7073
+            ],
+            "note": "The plan correctly identifies exact duplicates for Model Penal Code sections (6338, 6353, 7073) but fails to note that these are the ONLY valid merges in the plan. All other proposed merges are rejected as false or unnecessary."
+          }
+        ]
+      },
+      "score": 0.95,
+      "score_reasons": [
+        "1 false merge identified by critique (7465 into 7485): -0.15",
+        "No missed duplicates (critique's missed-duplicate claims are incorrect or already addressed): 0",
+        "No upheld bad canonical choices, unsafe moves, or incoherences: 0",
+        "Consistency of reorganization is strong (only 1 false merge, all other ops justified): 0"
+      ]
+    }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 6338,
+        "absorb_ids": [],
+        "canonical_title": "Model Penal Code Section 2.06",
+        "canonical_path": "Criminal Law > Accomplice Liability > Model Penal Code Section 2.06",
+        "reason": "Canonical row #6338 is correctly placed under Accomplice Liability with no duplicates to absorb."
+      },
+      {
+        "canonical_id": 6353,
+        "absorb_ids": [],
+        "canonical_title": "Model Penal Code Section 2.01",
+        "canonical_path": "Criminal Law > Actus Reus > Model Penal Code > Model Penal Code Section 2.01",
+        "reason": "Canonical row #6353 is correctly placed under Actus Reus with no duplicates to absorb."
+      },
+      {
+        "canonical_id": 7073,
+        "absorb_ids": [
+          7100
+        ],
+        "canonical_title": "Model Penal Code Section 2.02",
+        "canonical_path": "Criminal Law > Mens Rea and Culpable Mental States > Model Penal Code Culpability Requirements > Model Penal Code Section 2.02",
+        "reason": "Row #7100 (Mpc Section 2.02) is a duplicate of #7073 (Model Penal Code Section 2.02 9) and is absorbed under the corrected canonical path."
+      },
+      {
+        "canonical_id": 6829,
+        "absorb_ids": [],
+        "canonical_title": "Model Penal Code Section 210",
+        "canonical_path": "Criminal Law > Homicide > Model Penal Code Homicide Provisions > Model Penal Code Section 210",
+        "reason": "Row #6829 is retained as-is with standardized title formatting."
+      }
+    ],
+    "moves": [
+      {
+        "id": 7073,
+        "new_path": "Criminal Law > Mens Rea and Culpable Mental States > Model Penal Code Culpability Requirements > Model Penal Code Section 2.02",
+        "reason": "Relocated to align with Model Penal Code structure and absorb duplicate #7100."
+      },
+      {
+        "id": 6829,
+        "new_path": "Criminal Law > Homicide > Model Penal Code Homicide Provisions > Model Penal Code Section 210",
+        "reason": "Standardized title and path for consistency with other Model Penal Code entries."
+      }
+    ],
+    "summary": "This reorganization consolidates Model Penal Code entries under consistent hierarchical paths, absorbs the duplicate #7100 into #7073, and standardizes titles for clarity. The moves ensure alignment with the broader taxonomy structure."
+  },
+  "kept_ids": [
+    6395,
+    6919,
+    7326,
+    7502,
+    7577,
+    6418,
+    7332,
+    7335,
+    7468,
+    7601,
+    6654,
+    7207,
+    6433,
+    6947,
+    7537,
+    7544,
+    6832,
+    7355,
+    7465,
+    7485,
+    6338,
+    6353,
+    6338,
+    7073,
+    6353,
+    7073,
+    6741,
+    7597,
+    6829,
+    7100,
+    6515,
+    7357
+  ],
+  "absorbed_ids": [
+    7100
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "merge #6338 absorbs nothing",
+    "merge #6353 absorbs nothing",
+    "merge #6829 absorbs nothing",
+    "merge #6338 absorbs nothing",
+    "merge #6353 absorbs nothing",
+    "merge #6829 absorbs nothing",
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

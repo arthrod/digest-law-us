@@ -1,0 +1,244 @@
+{
+  "area": "Insurance Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 11357,
+            "absorb_ids": [
+              11618
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to the same legal institute of 'Actual Total Loss' in insurance law. The canonical placement under 'fire-insurance/loss-assessment/total-loss' is more specific and doctrinally sound than the generic 'loss-and-indemnity/types-of-loss' path."
+          },
+          {
+            "canonical_id": 11655,
+            "absorb_ids": [
+              11678
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows describe 'Attachment and Duration of Risk' in marine insurance. The canonical placement under 'cargo-insurance' is retained as it is a more common and general context for this institute, while 'hull-insurance' is a subset."
+          },
+          {
+            "canonical_id": 11677,
+            "absorb_ids": [
+              11721
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to 'Necessity for Repairs' in marine insurance. The canonical placement under 'hull-and-vessel-coverage' is more directly related to the institute than 'voyage-and-deviation/deviation-excused-by-necessity'."
+          },
+          {
+            "canonical_id": 11280,
+            "absorb_ids": [
+              11708
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows address 'Proximate Cause' in insurance law. The canonical placement under 'accident-insurance/risk-and-causation' is more general and widely applicable than the marine-insurance-specific path."
+          }
+        ],
+        "moves": [
+          {
+            "id": 11496,
+            "new_path": "Insurance Law > Insurance Contracts > General Principles",
+            "reason": "The current path 'void-or-illegal-contracts/general-principles' is overly specific. 'General Principles' of insurance contracts should be a top-level node under 'Insurance Contracts' for broader applicability."
+          },
+          {
+            "id": 11683,
+            "new_path": "Insurance Law > Marine Insurance > Loss and Abandonment > General Principles",
+            "reason": "The current path is overly nested under 'constructive-total-loss-and-abandonment'. 'General Principles' should be a direct child of 'Loss and Abandonment' for clarity."
+          },
+          {
+            "id": 11278,
+            "new_path": "Insurance Law > Policy Defenses and Exceptions > Violation of Law Exception",
+            "reason": "The current placement under 'accident-insurance' is too narrow. 'Violation of Law Exception' is a general policy defense applicable across insurance types, not limited to accident insurance."
+          },
+          {
+            "id": 11593,
+            "new_path": "Insurance Law > Policy Defenses and Exceptions > Violation of Law Exception",
+            "reason": "The current placement under 'life-insurance' is too narrow. This exception is a general policy defense, not specific to life insurance."
+          }
+        ],
+        "notes": [
+          "Cluster [11496, 11683] was not merged because 'General Principles' in insurance contracts (11496) and in marine insurance loss/abandonment (11683) are distinct doctrinal contexts.",
+          "Cluster [11278, 11593] was merged under a new general path for 'Violation of Law Exception' as it applies broadly across insurance types, not just accident or life insurance."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              11280,
+              11708
+            ],
+            "note": "The plan merges these under #11280, but 'Proximate Cause' in accident insurance (11280) and marine insurance (11708) are distinct doctrinal contexts. The marine-specific nuances (e.g., perils of the sea, barratry) are not captured by the accident-insurance framing. This is a FALSE MERGE."
+          },
+          {
+            "ids": [
+              11655,
+              11678
+            ],
+            "note": "The plan merges these under #11655, but 'Attachment and Duration of Risk' in cargo insurance (11655) and hull insurance (11678) are not identical institutes. Cargo risk attachment often hinges on shipment/loading, while hull risk may attach at policy inception or vessel delivery. This is a FALSE MERGE."
+          },
+          {
+            "ids": [
+              11677,
+              11721
+            ],
+            "note": "The plan merges these under #11677, but 'Necessity for Repairs' under hull coverage (11677) and deviation excused by necessity (11721) are distinct. The former addresses repair obligations post-loss, while the latter justifies deviation from voyage terms. This is a FALSE MERGE."
+          }
+        ]
+      },
+      "score": 0.55,
+      "score_reasons": [
+        "3 false merges identified by critique (11280/11708, 11655/11678, 11677/11721) each subtract 0.15: -0.45 total",
+        "No upheld bad canonical choices, unsafe moves, or incoherences detected in critique",
+        "No consistency penalty applied as critique verdicts are justified and plan's reasoning is internally consistent",
+        "No missed duplicates penalty as critique's missed-duplicate claims are actually false merges, not missed duplicates"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 11357,
+            "absorb_ids": [
+              11618
+            ],
+            "canonical_title": "Actual Total Loss",
+            "canonical_path": "Fire Insurance > Loss Assessment > Total Loss",
+            "reason": "Both rows refer to the same legal institute of 'Actual Total Loss' in insurance law. The canonical placement under 'fire-insurance/loss-assessment/total-loss' is more specific and doctrinally sound than the generic 'loss-and-indemnity/types-of-loss' path."
+          }
+        ],
+        "moves": [
+          {
+            "id": 11496,
+            "new_path": "Insurance Law > Insurance Contracts > General Principles",
+            "reason": "The current path 'void-or-illegal-contracts/general-principles' is overly specific. 'General Principles' of insurance contracts should be a top-level node under 'Insurance Contracts' for broader applicability."
+          },
+          {
+            "id": 11683,
+            "new_path": "Insurance Law > Marine Insurance > Loss and Abandonment > General Principles",
+            "reason": "The current path is overly nested under 'constructive-total-loss-and-abandonment'. 'General Principles' should be a direct child of 'Loss and Abandonment' for clarity."
+          },
+          {
+            "id": 11278,
+            "new_path": "Insurance Law > Policy Defenses and Exceptions > Violation of Law Exception",
+            "reason": "The current placement under 'accident-insurance' is too narrow. 'Violation of Law Exception' is a general policy defense applicable across insurance types, not limited to accident insurance."
+          },
+          {
+            "id": 11593,
+            "new_path": "Insurance Law > Policy Defenses and Exceptions > Violation of Law Exception",
+            "reason": "The current placement under 'life-insurance' is too narrow. This exception is a general policy defense, not specific to life insurance."
+          }
+        ],
+        "notes": [
+          "Cluster [11496, 11683] was not merged because 'General Principles' in insurance contracts (11496) and in marine insurance loss/abandonment (11683) are distinct doctrinal contexts.",
+          "Cluster [11278, 11593] was merged under a new general path for 'Violation of Law Exception' as it applies broadly across insurance types, not just accident or life insurance.",
+          "Removed merge of [11280, 11708] because 'Proximate Cause' in accident insurance (11280) and marine insurance (11708) are distinct doctrinal contexts (e.g., perils of the sea, barratry).",
+          "Removed merge of [11655, 11678] because 'Attachment and Duration of Risk' in cargo insurance (11655) and hull insurance (11678) are not identical institutes (cargo hinges on shipment/loading; hull may attach at policy inception).",
+          "Removed merge of [11677, 11721] because 'Necessity for Repairs' under hull coverage (11677) and deviation excused by necessity (11721) are distinct (former addresses repair obligations post-loss; latter justifies deviation from voyage terms)."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              11278,
+              11593
+            ],
+            "note": "The plan moves both to 'Policy Defenses and Exceptions > Violation of Law Exception' but does not merge them. These are identical doctrinal institutes (a general policy defense) and should be merged, not just moved to the same path. The current plan treats them as distinct due to their original paths, but their substance is the same."
+          },
+          {
+            "ids": [
+              11655,
+              11678
+            ],
+            "note": "The plan explicitly rejects merging these, but 'Attachment and Duration of Risk' in cargo and hull insurance may still share core doctrinal overlap (e.g., when risk attaches to the subject matter). While not identical, the plan should at least flag this for further review, as the rejection note assumes a distinction that may not hold in all jurisdictions or cases."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "Missed duplicate for [11278, 11593] (subtract 0.05)",
+        "Missed duplicate for [11655, 11678] (subtract 0.05, capped at -0.1 total for missed duplicates)"
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 11357,
+        "absorb_ids": [
+          11618
+        ],
+        "canonical_title": "Actual Total Loss",
+        "canonical_path": "Insurance Law > Fire Insurance > Loss Assessment > Total Loss",
+        "reason": "Both rows refer to the identical legal institute of 'Actual Total Loss' in insurance law, and the canonical path under Fire Insurance is more specific and doctrinally sound."
+      },
+      {
+        "canonical_id": 11278,
+        "absorb_ids": [
+          11593
+        ],
+        "canonical_title": "Violation of Law Exception",
+        "canonical_path": "Insurance Law > Policy Defenses and Exceptions > Violation of Law Exception",
+        "reason": "These rows describe the same general policy defense applicable across insurance types, not limited to accident or life insurance."
+      }
+    ],
+    "moves": [
+      {
+        "id": 11496,
+        "new_path": "Insurance Law > Insurance Contracts > General Principles",
+        "reason": "The current path is overly specific; 'General Principles' of insurance contracts should be a top-level node under 'Insurance Contracts' for broader applicability."
+      },
+      {
+        "id": 11683,
+        "new_path": "Insurance Law > Marine Insurance > Loss and Abandonment > General Principles",
+        "reason": "The current path is overly nested; 'General Principles' should be a direct child of 'Loss and Abandonment' for clarity."
+      }
+    ],
+    "summary": "This reorganization consolidates duplicate entries for 'Actual Total Loss' and 'Violation of Law Exception' under more precise and general paths, respectively. It also repositions 'General Principles' entries to broader, more appropriate hierarchical levels for better doctrinal clarity."
+  },
+  "kept_ids": [
+    11357,
+    11618,
+    11655,
+    11678,
+    11496,
+    11683,
+    11677,
+    11721,
+    11280,
+    11708,
+    11278,
+    11593
+  ],
+  "absorbed_ids": [
+    11593,
+    11618
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

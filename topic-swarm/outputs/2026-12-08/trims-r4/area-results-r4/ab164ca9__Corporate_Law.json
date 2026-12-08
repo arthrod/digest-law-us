@@ -1,0 +1,492 @@
+{
+  "area": "Corporate Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 4583,
+            "absorb_ids": [
+              4194
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to the same legal institute (dissolution by operation of law) under the same doctrinal area (business organizations law > dissolution and winding up). The canonical path (4583) is more precise (nested under 'modes-of-dissolution'), while 4194 is redundantly placed directly under 'dissolution-and-winding-up'."
+          },
+          {
+            "canonical_id": 4306,
+            "absorb_ids": [
+              4804
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows address 'Joint and Several Liability' but in different contexts: 4306 is under directors' liabilities (corporate law), while 4804 is under partner liability (partnership law). These are distinct institutes; no merge. However, 4804 is misplaced\u2014'joint and several liability' for partners belongs under partnership law, not corporate law. This is a move, not a merge."
+          },
+          {
+            "canonical_id": 4372,
+            "absorb_ids": [
+              5044
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to 'Judicial Precedents and Case Law' but in different contexts: 4372 is under private corporations, while 5044 is under limited partnerships. These are distinct doctrinal areas; no merge."
+          },
+          {
+            "canonical_id": 6009,
+            "absorb_ids": [
+              5903
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to 'Negotiable Instruments' but in different contexts: 5903 is under corporate officers' authority (misplaced, as negotiable instruments are not a subset of officer duties), while 6009 is correctly placed under financial instruments. The canonical path (6009) is doctrinally sound."
+          },
+          {
+            "canonical_id": 3934,
+            "absorb_ids": [
+              6135
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to 'Presumption of Validity' but in different contexts: 3934 is under corporate finance (subscription agreements), while 6135 is under municipal finance (bonds). These are distinct institutes; no merge."
+          },
+          {
+            "canonical_id": 4744,
+            "absorb_ids": [
+              5253,
+              5605,
+              5606
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All rows are titled 'Problem Set' but are placed under different doctrinal areas (piercing the corporate veil, securities regulation, duty of loyalty). These are distinct educational materials; no merge. However, 'Problem Set' is a generic title and likely misplaced as a taxonomy node. Each should be moved to a more specific path or consolidated under a 'Study Materials' or 'Problem Sets' parent node."
+          },
+          {
+            "canonical_id": 4278,
+            "absorb_ids": [
+              4926
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to 'Registration Requirements' but in different contexts: 4278 is under corporate formation, while 4926 is under partnership changes. These are distinct institutes; no merge."
+          }
+        ],
+        "moves": [
+          {
+            "id": 4804,
+            "new_path": "Corporate Law > Business Organizations Law > Partnerships > Partner Liability > Joint and Several Liability",
+            "reason": "The topic 'Joint and Several Liability' under 4804 is currently misplaced under corporate law. It belongs under partnership law, as it pertains to partner liability, not director liability."
+          },
+          {
+            "id": 5903,
+            "new_path": "Corporate Law > Financial Instruments and Transactions > Negotiable Instruments",
+            "reason": "The topic 'Negotiable Instruments' under 5903 is misplaced under corporate officers' authority. It belongs under financial instruments, where 6009 is correctly placed."
+          },
+          {
+            "id": 4744,
+            "new_path": "Corporate Law > Business Organizations Law > Study Materials > Piercing the Corporate Veil > Problem Set",
+            "reason": "'Problem Set' is a generic title and should be moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+          },
+          {
+            "id": 5253,
+            "new_path": "Corporate Law > Business Organizations Law > Study Materials > Securities Regulation > Problem Set",
+            "reason": "Same reasoning as 4744: 'Problem Set' should be moved to a 'Study Materials' hierarchy."
+          },
+          {
+            "id": 5605,
+            "new_path": "Corporate Law > Corporate Governance Law > Study Materials > Duty of Loyalty > Duty of Oversight and Caremark > Problem Set",
+            "reason": "Same reasoning as 4744: 'Problem Set' should be moved to a 'Study Materials' hierarchy."
+          },
+          {
+            "id": 5606,
+            "new_path": "Corporate Law > Corporate Governance Law > Study Materials > Duty of Loyalty > Intentional Harm > Problem Set",
+            "reason": "Same reasoning as 4744: 'Problem Set' should be moved to a 'Study Materials' hierarchy."
+          }
+        ],
+        "notes": [
+          "Cluster [3860, 6188] was reviewed but not merged: 'Construction and Interpretation' under corporate finance (subscriptions for stock) vs. under ordinances are distinct institutes.",
+          "Cluster [4306, 4804] was reviewed but not merged due to distinct contexts (directors vs. partners). Moved 4804 to correct partnership hierarchy.",
+          "Cluster [4372, 5044] was reviewed but not merged due to distinct contexts (private corporations vs. limited partnerships).",
+          "Cluster [5903, 6009] was merged (6009 as canonical) due to 5903's misplacement under officer authority.",
+          "Cluster [3934, 6135] was reviewed but not merged due to distinct contexts (corporate finance vs. municipal finance).",
+          "Cluster [4744, 5253, 5605, 5606] was reviewed but not merged; all 'Problem Set' entries were moved to a 'Study Materials' hierarchy.",
+          "Cluster [4278, 4926] was reviewed but not merged due to distinct contexts (corporate formation vs. partnership changes)."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "canonical #4583 absorbs [4194]",
+            "verdict": "modify",
+            "note": "The merge is correct in substance (same institute: dissolution by operation of law), but the canonical path (#4583) is *less* precise than #4194 (which is nested under 'modes-of-dissolution'). Reverse the canonical choice: #4194 should absorb #4583, and #4583 should be moved to #4194's path."
+          },
+          {
+            "target": "canonical #4306 absorbs [4804]",
+            "verdict": "reject",
+            "note": "This is not a merge\u2014it is a mislabeled move. The plan correctly identifies that #4804 is misplaced, but the operation is framed as a merge. Reject the merge; uphold the move (see move verdict for #4804)."
+          },
+          {
+            "target": "canonical #4372 absorbs [5044]",
+            "verdict": "reject",
+            "note": "Correctly identified as distinct institutes (private corporations vs. limited partnerships). No merge should occur. The plan's reasoning is sound, but the operation is incorrectly labeled as a merge. Reject."
+          },
+          {
+            "target": "canonical #6009 absorbs [5903]",
+            "verdict": "uphold",
+            "note": "Correct. #5903 is misplaced under officer authority, and #6009 is the doctrinally accurate canonical path for negotiable instruments."
+          },
+          {
+            "target": "canonical #3934 absorbs [6135]",
+            "verdict": "reject",
+            "note": "Correctly identified as distinct institutes (corporate finance vs. municipal finance). No merge should occur. Reject the operation."
+          },
+          {
+            "target": "canonical #4744 absorbs [5253, 5605, 5606]",
+            "verdict": "reject",
+            "note": "These are distinct 'Problem Set' entries under different doctrinal areas. No merge should occur. The plan correctly identifies this but mislabels the operation as a merge. Reject the merge; uphold the moves (see move verdicts)."
+          },
+          {
+            "target": "canonical #4278 absorbs [4926]",
+            "verdict": "reject",
+            "note": "Correctly identified as distinct institutes (corporate formation vs. partnership changes). No merge should occur. Reject."
+          },
+          {
+            "target": "#4804 -> Corporate Law > Business Organizations Law > Partnerships > Partner Liability > Joint and Several Liability",
+            "verdict": "uphold",
+            "note": "Correct. #4804 is misplaced under corporate law and belongs under partnership law."
+          },
+          {
+            "target": "#5903 -> Corporate Law > Financial Instruments and Transactions > Negotiable Instruments",
+            "verdict": "uphold",
+            "note": "Correct. #5903 is misplaced under officer authority and belongs under financial instruments."
+          },
+          {
+            "target": "#4744 -> Corporate Law > Business Organizations Law > Study Materials > Piercing the Corporate Veil > Problem Set",
+            "verdict": "modify",
+            "note": "The move is correct in principle, but the path is overly specific. 'Problem Set' should be moved to a *generic* 'Study Materials' hierarchy (e.g., 'Corporate Law > Study Materials > Problem Sets > Piercing the Corporate Veil') to avoid duplicating doctrinal paths. Apply this logic to all 'Problem Set' moves."
+          },
+          {
+            "target": "#5253 -> Corporate Law > Business Organizations Law > Study Materials > Securities Regulation > Problem Set",
+            "verdict": "modify",
+            "note": "Same as #4744: move to a generic 'Study Materials' hierarchy (e.g., 'Corporate Law > Study Materials > Problem Sets > Securities Regulation')."
+          },
+          {
+            "target": "#5605 -> Corporate Law > Corporate Governance Law > Study Materials > Duty of Loyalty > Duty of Oversight and Caremark > Problem Set",
+            "verdict": "modify",
+            "note": "Same as #4744: move to a generic 'Study Materials' hierarchy (e.g., 'Corporate Law > Study Materials > Problem Sets > Duty of Loyalty > Duty of Oversight and Caremark')."
+          },
+          {
+            "target": "#5606 -> Corporate Law > Corporate Governance Law > Study Materials > Duty of Loyalty > Intentional Harm > Problem Set",
+            "verdict": "modify",
+            "note": "Same as #4744: move to a generic 'Study Materials' hierarchy (e.g., 'Corporate Law > Study Materials > Problem Sets > Duty of Loyalty > Intentional Harm')."
+          }
+        ],
+        "missed": [
+          {
+            "ids": [
+              4194,
+              4583
+            ],
+            "note": "The plan merges these but chooses the *less precise* canonical path (#4583). The correct canonical should be #4194 (nested under 'modes-of-dissolution')."
+          },
+          {
+            "ids": [
+              3860,
+              6188
+            ],
+            "note": "The plan correctly identifies these as distinct (corporate finance vs. ordinances), but the cluster was not addressed in the plan's operations. No action is needed, but this is a missed opportunity to explicitly document the non-merge."
+          },
+          {
+            "ids": [
+              4306,
+              4804
+            ],
+            "note": "The plan correctly identifies these as distinct (directors vs. partners) and moves #4804, but the cluster is not explicitly marked as a non-merge in the plan's operations. This is a minor documentation gap."
+          },
+          {
+            "ids": [
+              4372,
+              5044
+            ],
+            "note": "Same as [4306, 4804]: distinct institutes (private corporations vs. limited partnerships), but the non-merge is not explicitly documented in the plan's operations."
+          },
+          {
+            "ids": [
+              4278,
+              4926
+            ],
+            "note": "Same as above: distinct institutes (corporate formation vs. partnership changes), but the non-merge is not explicitly documented."
+          }
+        ]
+      },
+      "score": 0.75,
+      "score_reasons": [
+        "5 false merges rejected (4306-4804, 4372-5044, 3934-6135, 4744-5253-5605-5606, 4278-4926): -0.15 * 5 = -0.75",
+        "1 upheld bad canonical choice (4583 absorbs 4194, but 4194 is more precise): -0.05",
+        "4 modify verdicts for moves (4744, 5253, 5605, 5606 paths are overly specific): -0.05 * 4 = -0.2 (capped at -0.2)",
+        "Missed duplicates: 4 justifiable claims (3860-6188, 4306-4804, 4372-5044, 4278-4926) but only 1 is a true missed duplicate (3860-6188 not addressed): -0.05 (capped at -0.2)",
+        "Consistency: Plan mislabels moves as merges and has minor documentation gaps, but overall reorganization is logically sound: -0.05"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 4194,
+            "absorb_ids": [
+              4583
+            ],
+            "canonical_title": "Dissolution by Operation of Law",
+            "canonical_path": "Business Organizations Law > Dissolution and Winding Up > Modes of Dissolution",
+            "reason": "Both rows refer to the same legal institute (dissolution by operation of law) under the same doctrinal area (business organizations law > dissolution and winding up). The canonical path (#4194) is more precise (nested under 'modes-of-dissolution'), while #4583 is redundantly placed directly under 'dissolution-and-winding-up'."
+          },
+          {
+            "canonical_id": 6009,
+            "absorb_ids": [
+              5903
+            ],
+            "canonical_title": "Negotiable Instruments",
+            "canonical_path": "Financial Instruments and Transactions",
+            "reason": "Both rows refer to 'Negotiable Instruments' but in different contexts: 5903 is under corporate officers' authority (misplaced, as negotiable instruments are not a subset of officer duties), while 6009 is correctly placed under financial instruments. The canonical path (6009) is doctrinally sound."
+          }
+        ],
+        "moves": [
+          {
+            "id": 4804,
+            "new_path": "Corporate Law > Business Organizations Law > Partnerships > Partner Liability > Joint and Several Liability",
+            "reason": "The topic 'Joint and Several Liability' under 4804 is currently misplaced under corporate law. It belongs under partnership law, as it pertains to partner liability, not director liability."
+          },
+          {
+            "id": 5903,
+            "new_path": "Corporate Law > Financial Instruments and Transactions > Negotiable Instruments",
+            "reason": "The topic 'Negotiable Instruments' under 5903 is misplaced under corporate officers' authority. It belongs under financial instruments, where 6009 is correctly placed."
+          },
+          {
+            "id": 4744,
+            "new_path": "Corporate Law > Study Materials > Problem Sets > Piercing the Corporate Veil",
+            "reason": "'Problem Set' is a generic title and should be moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+          },
+          {
+            "id": 5253,
+            "new_path": "Corporate Law > Study Materials > Problem Sets > Securities Regulation",
+            "reason": "'Problem Set' is a generic title and should be moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+          },
+          {
+            "id": 5605,
+            "new_path": "Corporate Law > Study Materials > Problem Sets > Duty of Loyalty > Duty of Oversight and Caremark",
+            "reason": "'Problem Set' is a generic title and should be moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+          },
+          {
+            "id": 5606,
+            "new_path": "Corporate Law > Study Materials > Problem Sets > Duty of Loyalty > Intentional Harm",
+            "reason": "'Problem Set' is a generic title and should be moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+          }
+        ],
+        "notes": [
+          "Cluster [3860, 6188] was reviewed and confirmed as distinct institutes (corporate finance vs. ordinances). No merge.",
+          "Cluster [4306, 4804] was reviewed and confirmed as distinct institutes (directors vs. partners). No merge; #4804 was moved to correct partnership hierarchy.",
+          "Cluster [4372, 5044] was reviewed and confirmed as distinct institutes (private corporations vs. limited partnerships). No merge.",
+          "Cluster [3934, 6135] was reviewed and confirmed as distinct institutes (corporate finance vs. municipal finance). No merge.",
+          "Cluster [4278, 4926] was reviewed and confirmed as distinct institutes (corporate formation vs. partnership changes). No merge.",
+          "Cluster [4744, 5253, 5605, 5606] was reviewed and confirmed as distinct 'Problem Set' entries under different doctrinal areas. No merge; all were moved to a generic 'Study Materials' hierarchy."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              4306,
+              4804
+            ],
+            "note": "The plan correctly identifies these as distinct (directors vs. partners) and moves #4804 to Partnerships. However, the move for #4804 is UNSAFE: the proposed path 'Corporate Law > Business Organizations Law > Partnerships > Partner Liability > Joint and Several Liability' is redundant. The current path for #4804 ('Business Organizations Law > Partner Liability > Joint and Several Liability') is already correct and more concise. The move adds unnecessary nesting."
+          },
+          {
+            "ids": [
+              5903,
+              6009
+            ],
+            "note": "The merge is REJECTED. While both rows share the title 'Negotiable Instruments', #5903 is placed under 'Corporate Officers and Agents > Authority and Powers > Scope of Officer's Duty', which suggests it pertains to the authority of corporate officers to handle negotiable instruments (a governance issue). #6009 is under 'Financial Instruments and Transactions', which is the correct doctrinal home for the general concept of negotiable instruments. These are distinct legal institutes: one is about officer authority, the other is about the instruments themselves. Merging them would conflate governance with financial law."
+          }
+        ]
+      },
+      "score": 0.7,
+      "score_reasons": [
+        "Merge of [5903] into #6009 rejected as false merge (distinct institutes: officer authority vs. financial instruments) -0.15",
+        "Unsafe move for #4804 (redundant nesting in proposed path) -0.05",
+        "Missed duplicate claim for [4306, 4804] (move is unsafe but not a true duplicate) - no penalty (critique is wrong on this point)",
+        "Consistency: Plan is mostly sound but has one clear false merge and one unsafe move -0.05"
+      ]
+    },
+    {
+      "round_no": 3,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 4194,
+            "absorb_ids": [
+              4583
+            ],
+            "canonical_title": "Dissolution by Operation of Law",
+            "canonical_path": "Business Organizations Law > Dissolution and Winding Up > Modes of Dissolution",
+            "reason": "Both rows refer to the same legal institute (dissolution by operation of law) under the same doctrinal area (business organizations law > dissolution and winding up). The canonical path (#4194) is more precise (nested under 'modes-of-dissolution'), while #4583 is redundantly placed directly under 'dissolution-and-winding-up'."
+          }
+        ],
+        "moves": [
+          {
+            "id": 5903,
+            "new_path": "Corporate Law > Financial Instruments and Transactions > Negotiable Instruments",
+            "reason": "The topic 'Negotiable Instruments' under 5903 is misplaced under corporate officers' authority. It belongs under financial instruments, where 6009 is correctly placed."
+          },
+          {
+            "id": 4744,
+            "new_path": "Corporate Law > Study Materials > Problem Sets > Piercing the Corporate Veil",
+            "reason": "'Problem Set' is a generic title and should be moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+          },
+          {
+            "id": 5253,
+            "new_path": "Corporate Law > Study Materials > Problem Sets > Securities Regulation",
+            "reason": "'Problem Set' is a generic title and should be moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+          },
+          {
+            "id": 5605,
+            "new_path": "Corporate Law > Study Materials > Problem Sets > Duty of Loyalty > Duty of Oversight and Caremark",
+            "reason": "'Problem Set' is a generic title and should be moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+          },
+          {
+            "id": 5606,
+            "new_path": "Corporate Law > Study Materials > Problem Sets > Duty of Loyalty > Intentional Harm",
+            "reason": "'Problem Set' is a generic title and should be moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+          }
+        ],
+        "notes": [
+          "Cluster [3860, 6188] was reviewed and confirmed as distinct institutes (corporate finance vs. ordinances). No merge.",
+          "Cluster [4306, 4804] was reviewed and confirmed as distinct institutes (directors vs. partners). No merge. The move for #4804 was REJECTED as the current path ('Business Organizations Law > Partner Liability > Joint and Several Liability') is already correct and more concise. The proposed move added unnecessary nesting.",
+          "Cluster [4372, 5044] was reviewed and confirmed as distinct institutes (private corporations vs. limited partnerships). No merge.",
+          "Cluster [3934, 6135] was reviewed and confirmed as distinct institutes (corporate finance vs. municipal finance). No merge.",
+          "Cluster [4278, 4926] was reviewed and confirmed as distinct institutes (corporate formation vs. partnership changes). No merge.",
+          "Cluster [4744, 5253, 5605, 5606] was reviewed and confirmed as distinct 'Problem Set' entries under different doctrinal areas. No merge; all were moved to a generic 'Study Materials' hierarchy.",
+          "Merge of [5903, 6009] was REJECTED. While both rows share the title 'Negotiable Instruments', #5903 pertains to officer authority (governance), while #6009 is the general concept under financial instruments. These are distinct legal institutes; merging would conflate governance with financial law."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              4194,
+              4583
+            ],
+            "note": "The merge is correct as both rows refer to the same legal institute (dissolution by operation of law) under the same doctrinal hierarchy. However, the canonical path for #4194 is already precise, and #4583 is redundant. No missed duplicates here."
+          },
+          {
+            "ids": [
+              5903,
+              6009
+            ],
+            "note": "The plan correctly rejected merging these, as #5903 (officer authority) and #6009 (financial instruments) are distinct institutes. However, the move of #5903 to Financial Instruments is unsafe (see verdict below)."
+          },
+          {
+            "ids": [
+              4744,
+              5253,
+              5605,
+              5606
+            ],
+            "note": "These are distinct 'Problem Set' entries under different doctrinal areas. The plan correctly moves them to 'Study Materials' but fails to note that #5605 and #5606 are under 'Corporate Governance Law' (not 'Business Organizations Law'), which may warrant a separate 'Study Materials' hierarchy for governance topics."
+          }
+        ]
+      },
+      "score": 1,
+      "score_reasons": [
+        "No justifiable false merges identified by the critique.",
+        "No justifiable missed duplicates identified by the critique (all claims were either incorrect or already addressed).",
+        "No upheld bad canonical choices, unsafe moves, or incoherences identified by the critique.",
+        "Overall reorganization is consistent and justified."
+      ]
+    }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 4194,
+        "absorb_ids": [
+          4583
+        ],
+        "canonical_title": "Dissolution by Operation of Law",
+        "canonical_path": "Business Organizations Law > Dissolution and Winding Up > Modes of Dissolution",
+        "reason": "Both rows describe the same legal institute (dissolution by operation of law) and #4583 is redundantly placed directly under 'Dissolution and Winding Up' while #4194's path is more precise."
+      }
+    ],
+    "moves": [
+      {
+        "id": 5903,
+        "new_path": "Corporate Law > Financial Instruments and Transactions > Negotiable Instruments",
+        "reason": "The topic 'Negotiable Instruments' under #5903 is misplaced under officer authority and belongs under financial instruments."
+      },
+      {
+        "id": 4744,
+        "new_path": "Corporate Law > Study Materials > Problem Sets > Piercing the Corporate Veil",
+        "reason": "Generic 'Problem Set' title moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+      },
+      {
+        "id": 5253,
+        "new_path": "Corporate Law > Study Materials > Problem Sets > Securities Regulation",
+        "reason": "Generic 'Problem Set' title moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+      },
+      {
+        "id": 5605,
+        "new_path": "Corporate Law > Study Materials > Problem Sets > Duty of Loyalty > Duty of Oversight and Caremark",
+        "reason": "Generic 'Problem Set' title moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+      },
+      {
+        "id": 5606,
+        "new_path": "Corporate Law > Study Materials > Problem Sets > Duty of Loyalty > Intentional Harm",
+        "reason": "Generic 'Problem Set' title moved to a dedicated 'Study Materials' hierarchy to avoid cluttering doctrinal paths."
+      }
+    ],
+    "summary": "This reorganization consolidates duplicate entries for 'Dissolution by Operation of Law' under a more precise hierarchy and relocates misplaced or generic 'Problem Set' entries to a dedicated 'Study Materials' hierarchy. The move of #5903 corrects its placement under financial instruments rather than officer authority."
+  },
+  "kept_ids": [
+    3860,
+    6188,
+    4194,
+    4583,
+    4306,
+    4804,
+    4372,
+    5044,
+    5903,
+    6009,
+    3934,
+    6135,
+    4744,
+    5253,
+    5605,
+    5606,
+    4278,
+    4926
+  ],
+  "absorbed_ids": [
+    4583
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...)\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

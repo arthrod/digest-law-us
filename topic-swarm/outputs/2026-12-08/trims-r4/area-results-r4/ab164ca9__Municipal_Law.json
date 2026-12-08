@@ -1,0 +1,78 @@
+{
+  "area": "Municipal Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 16166,
+            "absorb_ids": [
+              16173
+            ],
+            "canonical_title": "Delegation of Powers",
+            "canonical_path": "municipal-law/municipal-corporations/delegation-of-powers/",
+            "reason": "Both topics refer to the same legal institute of delegation of powers by municipal corporations. The canonical topic (16166) has a more precise title ('Powers' vs. 'Power') and a more general, doctrinally sound placement under 'municipal-corporations' rather than the narrower 'eminent-domain-power' subpath. The absorbed topic (16173) is a duplicate misplaced under eminent domain, which is a specific application of delegation rather than the general principle."
+          }
+        ],
+        "moves": [],
+        "notes": [
+          "The absorbed topic (16173) was incorrectly nested under 'eminent-domain-power', which is a subset of municipal powers. The general principle of delegation belongs at the parent level ('municipal-corporations')."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              16166,
+              16173
+            ],
+            "note": "No additional duplicates detected in the provided rows. The candidate cluster for this area only includes these two rows."
+          }
+        ]
+      },
+      "score": 1,
+      "score_reasons": [
+        "No critique verdicts reject any merges as false merges.",
+        "No missed duplicates were justifiably identified by the critique.",
+        "No upheld bad canonical choices, unsafe moves, or incoherencies were noted.",
+        "The reorganization judgment is consistent and justified."
+      ]
+    }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 16166,
+        "absorb_ids": [
+          16173
+        ],
+        "canonical_title": "Delegation of Powers",
+        "canonical_path": "Municipal Law > Municipal Corporations > Delegation of Powers",
+        "reason": "Topic 16173 is a duplicate of 16166, misplaced under Eminent Domain Power, while the general principle belongs at the Municipal Corporations level."
+      }
+    ],
+    "moves": [],
+    "summary": "This reorganization consolidates the duplicate topic 'Delegation of Power' (16173) into the canonical 'Delegation of Powers' (16166) and corrects its hierarchical placement under Municipal Corporations, removing the redundant and misplaced subpath under Eminent Domain Power."
+  },
+  "kept_ids": [
+    16166,
+    16173
+  ],
+  "absorbed_ids": [
+    16173
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

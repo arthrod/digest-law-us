@@ -1,0 +1,166 @@
+{
+  "area": "IP Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 12529,
+            "absorb_ids": [
+              12681
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to the legal institute of 'Injunctions' as a civil remedy in IP infringement cases. The canonical (12529) is placed under copyright law, while the absorbed (12681) is under patent law. However, the doctrinal meaning of injunctions as a remedy is the same across IP sub-areas, and the placement under copyright is more general and widely applicable. The patent-specific path is redundant for this general concept."
+          },
+          {
+            "canonical_id": 12535,
+            "absorb_ids": [
+              12921
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to 'Secondary Liability' in IP infringement. The canonical (12535) is under copyright law, while the absorbed (12921) is under trademark law. Secondary liability (e.g., contributory or vicarious liability) is a cross-cutting concept in IP law, and the copyright placement is more established and general. The trademark-specific path is redundant for this shared institute."
+          },
+          {
+            "canonical_id": 12559,
+            "absorb_ids": [
+              12583,
+              12634
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All three rows refer to 'Term of Protection' in IP law. The canonical (12559) is under the Berne Convention (copyright), while the absorbed rows are under protection of original designs (12583) and TRIPS layout designs (12634). The term of protection is a core concept in copyright law, and the Berne Convention is the foundational treaty for this. The other paths are niche subsets of the broader copyright term-of-protection institute."
+          },
+          {
+            "canonical_id": 12738,
+            "absorb_ids": [
+              12761
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to defenses in patent litigation. The canonical (12738) is under 'equity proceedings in patent cases,' while the absorbed (12761) is under 'patent infringement litigation.' The doctrinal content is identical (defenses in patent actions), and the equity-proceedings path is more precise for this institute. The infringement-litigation path is redundant."
+          }
+        ],
+        "moves": [
+          {
+            "id": 12677,
+            "new_path": "IP Law > Patent Law > Infringement Litigation > Evidence",
+            "reason": "The current path includes 'defenses/res-adjudicata/evidence,' which is overly specific. 'Evidence' in patent infringement litigation is a general procedural topic and should not be nested under 'res-adjudicata' (a specific defense). Moving it directly under 'Infringement Litigation' aligns with its doctrinal scope."
+          },
+          {
+            "id": 12682,
+            "new_path": "IP Law > Patent Law > Infringement Litigation > Evidence",
+            "reason": "The current path places 'Evidence' under 'interference proceedings,' which is a distinct procedural mechanism (pre-AIA) unrelated to general evidence in patent litigation. The correct placement is under 'Infringement Litigation,' where evidence rules are most relevant."
+          }
+        ],
+        "notes": [
+          "Cluster [12677, 12682] was verified: both are 'Evidence' but in different patent contexts (res-adjudicata vs. interference proceedings). These are NOT duplicates; they were moved to a more appropriate shared path.",
+          "No duplicates were found for cluster [12559, 12583, 12634] beyond the confirmed merge, as the term-of-protection institute is distinct in each sub-area but reducible to the Berne Convention's general framework.",
+          "The move operations for 12677 and 12682 are conservative: they retain the 'Evidence' topic but correct its hierarchical placement to reflect its general applicability to patent infringement litigation."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              12583,
+              12634
+            ],
+            "note": "Term of Protection for original designs (12583) and TRIPS layout designs (12634) are NOT the same institute as Berne Convention copyright term (12559). These are distinct legal regimes with different scopes, durations, and doctrinal foundations. Merging them under Berne Convention erases critical distinctions."
+          },
+          {
+            "ids": [
+              12677,
+              12682
+            ],
+            "note": "While both are 'Evidence,' 12677 is tied to res-adjudicata (a defense-specific context) and 12682 to interference proceedings (a pre-AIA administrative mechanism). These are NOT duplicates and should not be merged, but the plan correctly avoids merging them. However, the move to a shared path may still be unsafe (see move critiques)."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "Subtracted 0.15 for the false merge of [12583, 12634] under 12559 (Berne Convention term of protection) - distinct legal regimes per critique.",
+        "No subtraction for [12677, 12682] as they were correctly not merged (only moved).",
+        "No other false merges, unsafe moves, or incoherences identified in the critique.",
+        "No consistency penalty applied as the plan's reasoning is coherent and justified for other operations."
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 12529,
+        "absorb_ids": [
+          12681
+        ],
+        "canonical_title": "Injunctions",
+        "canonical_path": "Copyright Law > Infringement > Civil Remedies and Enforcement",
+        "reason": "Injunctions as a civil remedy in IP infringement are doctrinally identical across sub-areas, and the copyright placement is the most general and widely applicable."
+      },
+      {
+        "canonical_id": 12535,
+        "absorb_ids": [
+          12921
+        ],
+        "canonical_title": "Secondary Liability",
+        "canonical_path": "Copyright Law > Infringement",
+        "reason": "Secondary liability (e.g., contributory or vicarious) is a cross-cutting IP concept, and the copyright placement is the most established and general."
+      },
+      {
+        "canonical_id": 12738,
+        "absorb_ids": [
+          12761
+        ],
+        "canonical_title": "Defenses in Patent Equity Actions",
+        "canonical_path": "Patent Law > Patent Enforcement > Equity Proceedings in Patent Cases",
+        "reason": "The doctrinal content (defenses in patent actions) is identical, and the equity-proceedings path is more precise for this institute."
+      }
+    ],
+    "moves": [
+      {
+        "id": 12677,
+        "new_path": "Patent Law > Infringement Litigation > Evidence",
+        "reason": "Evidence in patent infringement litigation is a general procedural topic and should not be nested under the specific defense of res-adjudicata."
+      },
+      {
+        "id": 12682,
+        "new_path": "Patent Law > Infringement Litigation > Evidence",
+        "reason": "Evidence in patent litigation is most relevant under infringement litigation, not interference proceedings (a distinct pre-AIA mechanism)."
+      }
+    ],
+    "summary": "This reorganization consolidates cross-cutting IP concepts (injunctions, secondary liability, and patent defenses) under their most general and established placements, while correcting the hierarchical placement of evidence topics in patent litigation to reflect their broader applicability."
+  },
+  "kept_ids": [
+    12677,
+    12682,
+    12529,
+    12681,
+    12535,
+    12921,
+    12559,
+    12583,
+    12634,
+    12738,
+    12761
+  ],
+  "absorbed_ids": [
+    12681,
+    12761,
+    12921
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

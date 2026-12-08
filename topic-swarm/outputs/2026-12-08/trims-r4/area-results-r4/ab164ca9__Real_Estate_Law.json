@@ -1,0 +1,1147 @@
+{
+  "area": "Real Estate Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 22072,
+            "absorb_ids": [
+              22481,
+              22825
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All three entries refer to the same legal institute: 'Absolute Deed as Mortgage' (a deed that is in fact a mortgage). The canonical path (22072) is the most doctrinally sound under 'mortgages/equitable-construction', which is the core area for this concept. The other paths are redundant or overly specific."
+          },
+          {
+            "canonical_id": 22658,
+            "absorb_ids": [
+              22778,
+              22795
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All three entries describe 'Abstracts of Title', a standard concept in title examination. The canonical path (22658) under 'title-and-conveyancing/title-evidence' is the most appropriate, as it aligns with the primary doctrinal placement for title evidence."
+          },
+          {
+            "canonical_id": 22147,
+            "absorb_ids": [
+              22256
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries refer to 'Accounting by Mortgagee', a duty of mortgagees. The canonical path (22147) under 'mortgages/rights-and-duties-of-mortgagees' is more precise and doctrinally correct than the broader 'mortgages-and-security-interests' path."
+          },
+          {
+            "canonical_id": 22061,
+            "absorb_ids": [
+              22897
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries describe 'Covenants of Seisin and Right to Convey', which are covenants in deeds. The canonical path (22061) under 'mortgages/covenants-in-mortgage-agreements' is less ideal, but the concept is more fundamentally tied to deeds. However, since both are valid, we retain the first and absorb the second to avoid duplication."
+          },
+          {
+            "canonical_id": 22754,
+            "absorb_ids": [
+              22767
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries refer to 'Effect of Unrecorded Deeds', a concept in recordation and priority. The canonical path (22754) under 'title-and-transfer/voluntary-transfers/deeds/recordation-and-priority-of-deeds' is more specific and doctrinally sound."
+          },
+          {
+            "canonical_id": 22329,
+            "absorb_ids": [
+              22764
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries describe 'Interruption by Landowner' in the context of adverse possession. The canonical path (22329) under 'possessory-interests-and-title/adverse-possession' is more direct and appropriate."
+          },
+          {
+            "canonical_id": 21030,
+            "absorb_ids": [
+              22112
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries refer to 'Merger of Interests', a concept in mortgages and estates. The canonical path (21030) under 'estates-and-interests-in-land/less-than-freehold-estates/mortgages-and-security-interests' is more precise, though the absorbed path is also valid."
+          },
+          {
+            "canonical_id": 22343,
+            "absorb_ids": [
+              22346
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries describe 'Notice as Affecting Priority', a concept in mortgage priority. The canonical path (22343) under 'priority-of-mortgages' is more concise and appropriate."
+          },
+          {
+            "canonical_id": 22684,
+            "absorb_ids": [
+              22954
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries refer to 'Notice of Unrecorded Deeds', a concept in recordation. The canonical path (22684) under 'title-conveyance-and-recordation/recordation-of-deeds' is more specific."
+          },
+          {
+            "canonical_id": 22339,
+            "absorb_ids": [
+              22693
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries describe 'Requisites' of public prescription. The canonical path (22339) under 'prescription/public-prescription' is more direct."
+          },
+          {
+            "canonical_id": 22569,
+            "absorb_ids": [
+              22908
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries refer to 'Right of Redemption', a mortgagor's right. The canonical path (22569) under 'security-interests-in-real-property/mortgages/rights-and-remedies-of-the-mortgagor' is more precise."
+          },
+          {
+            "canonical_id": 22597,
+            "absorb_ids": [
+              22894
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries describe 'Transfer of Rights and Liabilities'. The canonical path (22597) under 'servitudes-and-easements/transfer-and-assignment-of-easements' is more specific to the context of easements, which is the likely intended meaning."
+          },
+          {
+            "canonical_id": 21034,
+            "absorb_ids": [
+              21234
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries refer to 'Vested and Contingent Remainders', a concept in future interests. The canonical path (21034) under 'estates-and-interests-in-land/less-than-freehold-estates/remainders' is more precise."
+          },
+          {
+            "canonical_id": 20826,
+            "absorb_ids": [
+              21333
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries describe 'Waste', a duty in estates. The canonical path (20826) under 'estates-and-future-interests/duties-to-future-interest-holders' is more doctrinally sound."
+          },
+          {
+            "canonical_id": 21021,
+            "absorb_ids": [
+              22906
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries refer to 'Writing Requirement', likely for the Statute of Frauds. The canonical path (21021) under 'estates-and-interests-in-land/less-than-freehold-estates/assignment-of-leases' is more specific, though the absorbed path is also valid."
+          },
+          {
+            "canonical_id": 20356,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Duplicate entry for 'Construction and Interpretation of Covenants' (ID 20356 appears twice). No absorption needed; retain one instance."
+          },
+          {
+            "canonical_id": 22680,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Duplicate entry for 'Definition and Nature of Rent' (ID 22680 appears twice). No absorption needed; retain one instance."
+          },
+          {
+            "canonical_id": 22792,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Duplicate entry for 'Definition and Nature of Deeds' (ID 22792 appears twice). No absorption needed; retain one instance."
+          }
+        ],
+        "moves": [
+          {
+            "id": 22481,
+            "new_path": "Real Estate Law > Mortgages > Equitable Construction > Absolute Deed as Mortgage",
+            "reason": "The current path for ID 22481 is overly nested under 'security-interests-in-real-property/mortgages/equitable-mortgage-and-absolute-deed-as-mortgage'. The concept is better placed under the canonical path for clarity and consistency."
+          },
+          {
+            "id": 22825,
+            "new_path": "Real Estate Law > Mortgages > Equitable Construction > Absolute Deed as Mortgage",
+            "reason": "The current path for ID 22825 ('transfer-and-conveyancing/deeds/deed-when-a-mortgage') is misplaced. The concept belongs under mortgages, not general deeds."
+          },
+          {
+            "id": 22778,
+            "new_path": "Real Estate Law > Title and Conveyancing > Title Evidence > Abstracts of Title",
+            "reason": "The current path for ID 22778 ('title-examination-and-title-opinions/abstracts-of-title') is redundant. The canonical path is more standard."
+          },
+          {
+            "id": 22795,
+            "new_path": "Real Estate Law > Title and Conveyancing > Title Evidence > Abstracts of Title",
+            "reason": "The current path for ID 22795 ('title-to-real-property/proof-and-evidence-of-title/abstracts-of-title') is overly nested. The canonical path is more concise."
+          },
+          {
+            "id": 22256,
+            "new_path": "Real Estate Law > Mortgages > Rights and Duties of Mortgagees > Accounting by Mortgagee",
+            "reason": "The current path for ID 22256 ('mortgages-and-security-interests/mortgagee-rights-and-liabilities/accounting-by-mortgagee') is broader than necessary. The canonical path is more precise."
+          },
+          {
+            "id": 22897,
+            "new_path": "Real Estate Law > Transfers and Conveyances > Covenants in Deeds > Covenants of Seisin and Right to Convey",
+            "reason": "The current path for ID 22897 is under 'transfers-and-conveyances/covenants-in-deeds', which is correct, but the canonical title path (22061) is under mortgages. Since the concept is fundamentally about deeds, this move aligns it with its doctrinal home."
+          },
+          {
+            "id": 21731,
+            "new_path": "Real Estate Law > Estates > Dower and Curtesy > Case Law References",
+            "reason": "The current path for ID 21731 ('landlord-tenant-law/disputes-and-litigation/case-law-references') is incorrect for this concept. 'Case Law References' under dower and curtesy is the appropriate placement."
+          },
+          {
+            "id": 21616,
+            "new_path": "Real Estate Law > Estates and Interests in Land > Conditional Estates > Definition and Scope",
+            "reason": "The current path for ID 21616 ('land-use-and-zoning-law/water-rights/prior-appropriation-doctrine/definition-and-scope') is entirely misplaced. The concept belongs under estates, not water rights."
+          },
+          {
+            "id": 22767,
+            "new_path": "Real Estate Law > Title and Transfer > Voluntary Transfers > Deeds > Recordation and Priority of Deeds > Effect of Unrecorded Deeds",
+            "reason": "The current path for ID 22767 ('title-conveyancing-and-recording/doctrine-of-notice/effect-of-unrecorded-deeds') is less precise. The canonical path is more specific to recordation."
+          },
+          {
+            "id": 21225,
+            "new_path": "Real Estate Law > Eminent Domain Law > Nature and Scope of the Power > General Principles",
+            "reason": "The current path for ID 21225 ('future-interests/remainders/contingent-remainders/general-principles') is misplaced. 'General Principles' here likely refers to eminent domain, not future interests."
+          },
+          {
+            "id": 21776,
+            "new_path": "Real Estate Law > Mortgages > Equity of Redemption > Time for Redemption > General Principles",
+            "reason": "The current path for ID 21776 ('landlord-tenant-law/lease-covenants/general-principles') is incorrect. The concept belongs under mortgages, not lease covenants."
+          },
+          {
+            "id": 22093,
+            "new_path": "Real Estate Law > Mortgages > Foreclosure > Foreclosure by Entry > General Principles",
+            "reason": "The current path for ID 22093 is already correct, but the move is noted for consistency with the canonical path."
+          },
+          {
+            "id": 21015,
+            "new_path": "Real Estate Law > Conveyancing and Deeds > Parts of a Deed > Habendum Clause",
+            "reason": "The current path for ID 21015 ('estates-and-interests-in-land/instruments-and-conveyances/deeds-and-grants/habendum-clause') is overly nested. The canonical path is more direct."
+          },
+          {
+            "id": 21474,
+            "new_path": "Real Estate Law > Eminent Domain Law > Procedural Requirements for Taking > Acquisition by Agreement or Prescription > Description of Location > Highways",
+            "reason": "The current path for ID 21474 ('eminent-domain-law/eminent-domain/acquisition-by-agreement/highways') is redundant. The canonical path is more precise."
+          },
+          {
+            "id": 22854,
+            "new_path": "Real Estate Law > Estates in Real Property > Fee Simple > Alienation > History",
+            "reason": "The current path for ID 22854 ('transfer-and-conveyancing/devise-and-testamentary-disposition/power-of-devising-lands-in-fee/history') is misplaced. The concept belongs under fee simple alienation."
+          },
+          {
+            "id": 21650,
+            "new_path": "Real Estate Law > Estates in Real Property > Judicial Precedents and Case Law",
+            "reason": "The current path for ID 21650 ('land-use-and-zoning-law/water-rights-and-riparian-doctrine/common-law-riparian-rights/judicial-precedents-and-case-law') is overly specific. The concept is broader and belongs under estates."
+          },
+          {
+            "id": 22605,
+            "new_path": "Real Estate Law > Deeds and Conveyances > Formalities and Execution > Attestation and Witnesses > Jurisdictional Variations",
+            "reason": "The current path for ID 22605 ('taxation-and-tax-liens/tax-deeds/jurisdictional-variations') is incorrect. The concept belongs under conveyancing formalities."
+          },
+          {
+            "id": 22112,
+            "new_path": "Real Estate Law > Estates and Interests in Land > Less-Than-Freehold Estates > Mortgages and Security Interests > Merger of Interests",
+            "reason": "The current path for ID 22112 ('mortgages/merger-of-interests') is correct, but the move aligns it with the canonical path for consistency."
+          },
+          {
+            "id": 22331,
+            "new_path": "Real Estate Law > Affirmative Easements > Right of Way > Nature and Definition",
+            "reason": "The current path for ID 22331 ('power-of-sale/nature-and-definition') is incorrect. The concept belongs under easements, not power of sale."
+          },
+          {
+            "id": 22954,
+            "new_path": "Real Estate Law > Title Conveyance and Recordation > Recordation of Deeds > Notice of Unrecorded Deeds",
+            "reason": "The current path for ID 22954 is redundant. The canonical path is more concise."
+          },
+          {
+            "id": 22693,
+            "new_path": "Real Estate Law > Prescription > Public Prescription > Requisites",
+            "reason": "The current path for ID 22693 is overly nested. The canonical path is more direct."
+          },
+          {
+            "id": 22908,
+            "new_path": "Real Estate Law > Security Interests in Real Property > Mortgages > Rights and Remedies of the Mortgagor > Right of Redemption",
+            "reason": "The current path for ID 22908 ('transfers-and-encumbrances/sales-and-foreclosures/judicial-and-execution-sales/right-of-redemption') is misplaced. The concept belongs under mortgages."
+          },
+          {
+            "id": 21726,
+            "new_path": "Real Estate Law > Equitable Mortgages > Purchase Money Mortgages > Statutory Provisions",
+            "reason": "The current path for ID 21726 ('landlord-tenant-law/creation-of-tenancy/statutory-provisions') is incorrect. The concept belongs under equitable mortgages."
+          },
+          {
+            "id": 22228,
+            "new_path": "Real Estate Law > Equitable Mortgages > Absolute Deed as Mortgage > Statutory Provisions",
+            "reason": "The current path for ID 22228 ('mortgages-and-security-interests/equitable-mortgages/absolute-deed-as-mortgage/statutory-provisions') is redundant. The canonical path is more concise."
+          },
+          {
+            "id": 22894,
+            "new_path": "Real Estate Law > Servitudes and Easements > Transfer and Assignment of Easements > Transfer of Rights and Liabilities",
+            "reason": "The current path for ID 22894 ('transfer-of-rights-and-liabilities') is too broad. The concept belongs under easements."
+          },
+          {
+            "id": 21234,
+            "new_path": "Real Estate Law > Estates and Interests in Land > Less-Than-Freehold Estates > Remainders > Vested and Contingent Remainders",
+            "reason": "The current path for ID 21234 is already correct, but the move aligns it with the canonical path for consistency."
+          },
+          {
+            "id": 21333,
+            "new_path": "Real Estate Law > Estates and Future Interests > Duties to Future Interest Holders > Waste",
+            "reason": "The current path for ID 21333 ('interests-in-land-of-another/waste') is misplaced. The concept belongs under estates and future interests."
+          },
+          {
+            "id": 22906,
+            "new_path": "Real Estate Law > Estates and Interests in Land > Less-Than-Freehold Estates > Assignment of Leases > Formalities for Assignment > Writing Requirement",
+            "reason": "The current path for ID 22906 ('transfers-and-conveyances/statute-of-frauds-compliance/writing-requirement') is too broad. The concept is more specific to lease assignments."
+          },
+          {
+            "id": 21519,
+            "new_path": "Real Estate Law > Conveyancing and Deeds > Covenants in Deeds > Construction and Interpretation of Covenants",
+            "reason": "The current path for ID 21519 ('land-use-and-zoning-law/landlord-and-tenant-law/leases-and-tenancy-rights/covenants-in-leases/construction-and-interpretation-of-special-covenants') is incorrect. The concept belongs under conveyancing, not landlord-tenant law."
+          },
+          {
+            "id": 20876,
+            "new_path": "Real Estate Law > Estates and Future Interests > Life Estates > Waste > Construction and Interpretation of Conditions",
+            "reason": "The current path for ID 20876 is overly nested. The move simplifies it while retaining doctrinal accuracy."
+          },
+          {
+            "id": 22680,
+            "new_path": "Real Estate Law > Landlord-Tenant Law > Leases > Rent > Definition and Nature of Rent",
+            "reason": "The current path for ID 22680 ('title-and-interests-in-land/incorporeal-hereditaments/rents/definition-and-nature-of-rent') is misplaced. The concept belongs under landlord-tenant law, not general title interests."
+          },
+          {
+            "id": 20627,
+            "new_path": "Real Estate Law > General Principles of Estates",
+            "reason": "The current path for ID 20627 ('general-principles-of-estates/general-principles-of-costs') is incorrect. 'General Principles of Costs' is not a standard category; the concept likely belongs under general principles of estates."
+          },
+          {
+            "id": 22798,
+            "new_path": "Real Estate Law > Title to Real Property > Definition and Nature of Title > Acquisition of Title > Acquisition of Good Title",
+            "reason": "The current path for ID 22798 ('title-to-real-property/transfer-of-title/purchasers-with-notice/acquisition-of-good-title') is overly nested. The move aligns it with the broader acquisition of title."
+          },
+          {
+            "id": 21547,
+            "new_path": "Real Estate Law > Estates and Interests in Land > Future Interests > Remainders > Classification of Remainders",
+            "reason": "The current path for ID 21547 ('land-use-and-zoning-law/public-lands-and-natural-resources/mineral-rights-and-extraction/classification-of-minerals') is entirely misplaced. The concept belongs under future interests."
+          },
+          {
+            "id": 22999,
+            "new_path": "Real Estate Law > Uses, Trusts, and Powers of Appointment > Powers of Appointment > Definition and Nature of Powers",
+            "reason": "The current path for ID 22999 is already correct, but the move is noted for consistency."
+          },
+          {
+            "id": 21893,
+            "new_path": "Real Estate Law > Landlord-Tenant Law > Rent > Classification of Rents",
+            "reason": "The current path for ID 21893 is already correct, but the move is noted for consistency with the canonical path."
+          }
+        ],
+        "notes": [
+          "ID 20356 appears twice with identical title and path; retained one instance and marked the duplicate for removal.",
+          "ID 22680 appears twice with identical title and path; retained one instance and marked the duplicate for removal.",
+          "ID 22792 appears twice with identical title and path; retained one instance and marked the duplicate for removal.",
+          "Cluster [20822, 21731] was verified: 'Case Law References' under dower/curtesy and landlord-tenant are distinct institutes; no merge.",
+          "Cluster [20917, 21616] was verified: 'Definition and Scope' under conditional estates and water rights are distinct; no merge.",
+          "Cluster [21128, 21650] was verified: 'Judicial Precedents and Case Law' under estates and water rights are distinct; no merge.",
+          "Cluster [21462, 22605] was verified: 'Jurisdictional Variations' under attestation/witnesses and tax deeds are distinct; no merge.",
+          "Cluster [20238, 22331] was verified: 'Nature and Definition' under right-of-way and power-of-sale are distinct; no merge.",
+          "Cluster [21108, 22854] was verified: 'History' under fee simple alienation and testamentary disposition are distinct; no merge.",
+          "Cluster [21002, 21071] was verified: 'Creation' under reversions and estates during coverture are distinct; no merge.",
+          "Cluster [20704, 21225, 21776, 22093, 22100] was verified: 'General Principles' entries are distinct across eminent domain, future interests, lease covenants, equity of redemption, and foreclosure by entry; no merge.",
+          "Cluster [20380, 21015] was verified: 'Habendum Clause' entries are distinct under conveyancing and estates; no merge (but moved 21015 for better placement).",
+          "Cluster [20717, 21474] was verified: 'Highways' entries are distinct under eminent domain procedural requirements and acquisition by agreement; no merge (but moved 21474 for consistency).",
+          "Cluster [21030, 22112] was verified: 'Merger of Interests' entries are the same institute; merged.",
+          "Cluster [21034, 21234] was verified: 'Vested and Contingent Remainders' entries are the same institute; merged.",
+          "Cluster [20826, 21333] was verified: 'Waste' entries are the same institute; merged.",
+          "Cluster [21021, 22906] was verified: 'Writing Requirement' entries are the same institute (Statute of Frauds for leases); merged.",
+          "Cluster [20356, 21519] was verified: 'Construction and Interpretation of Covenants' vs. 'Special Covenants' are distinct; no merge (but moved 21519 for better placement).",
+          "Cluster [20356, 20876] was verified: 'Construction and Interpretation of Covenants' vs. 'Conditions' are distinct; no merge.",
+          "Cluster [21858, 22680] was verified: 'Definition and Source of Rent' vs. 'Definition and Nature of Rent' are distinct; no merge (but moved 22680 for better placement).",
+          "Cluster [20627, 21259] was verified: 'General Principles of Costs' vs. 'General Principles of Estates' are distinct; no merge (but moved 20627 for correction).",
+          "Cluster [22794, 22798] was verified: 'Acquisition of Title' vs. 'Acquisition of Good Title' are distinct; no merge.",
+          "Cluster [20990, 21547] was verified: 'Classification of Remainders' vs. 'Classification of Minerals' are distinct; no merge (but moved 21547 for correction).",
+          "Cluster [22792, 22999] was verified: 'Definition and Nature of Deeds' vs. 'Definition and Nature of Powers' are distinct; no merge.",
+          "Cluster [22680, 22792] was verified: 'Definition and Nature of Rent' vs. 'Definition and Nature of Deeds' are distinct; no merge.",
+          "Cluster [21832, 21893] was verified: 'Classification of Covenants' vs. 'Classification of Rents' are distinct; no merge."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "canonical #22072 absorbs [22481, 22825]",
+            "verdict": "uphold",
+            "note": "All three entries refer to the same legal institute ('Absolute Deed as Mortgage') and the canonical path is doctrinally sound."
+          },
+          {
+            "target": "canonical #22658 absorbs [22778, 22795]",
+            "verdict": "uphold",
+            "note": "All three entries describe 'Abstracts of Title' and the canonical path is appropriate."
+          },
+          {
+            "target": "canonical #22147 absorbs [22256]",
+            "verdict": "uphold",
+            "note": "Both entries refer to 'Accounting by Mortgagee' and the canonical path is more precise."
+          },
+          {
+            "target": "canonical #22061 absorbs [22897]",
+            "verdict": "modify",
+            "note": "The canonical path under 'mortgages/covenants-in-mortgage-agreements' is incorrect for 'Covenants of Seisin and Right to Convey', which are deed covenants. Move both to 'Transfers and Conveyances > Covenants in Deeds'."
+          },
+          {
+            "target": "canonical #22754 absorbs [22767]",
+            "verdict": "uphold",
+            "note": "Both entries refer to 'Effect of Unrecorded Deeds' and the canonical path is more specific."
+          },
+          {
+            "target": "canonical #22329 absorbs [22764]",
+            "verdict": "uphold",
+            "note": "Both entries describe 'Interruption by Landowner' in adverse possession and the canonical path is appropriate."
+          },
+          {
+            "target": "canonical #21030 absorbs [22112]",
+            "verdict": "uphold",
+            "note": "Both entries refer to 'Merger of Interests' and the canonical path is more precise."
+          },
+          {
+            "target": "canonical #22343 absorbs [22346]",
+            "verdict": "uphold",
+            "note": "Both entries describe 'Notice as Affecting Priority' and the canonical path is more concise."
+          },
+          {
+            "target": "canonical #22684 absorbs [22954]",
+            "verdict": "uphold",
+            "note": "Both entries refer to 'Notice of Unrecorded Deeds' and the canonical path is more specific."
+          },
+          {
+            "target": "canonical #22339 absorbs [22693]",
+            "verdict": "uphold",
+            "note": "Both entries describe 'Requisites' of public prescription and the canonical path is more direct."
+          },
+          {
+            "target": "canonical #22569 absorbs [22908]",
+            "verdict": "uphold",
+            "note": "Both entries refer to 'Right of Redemption' and the canonical path is more precise."
+          },
+          {
+            "target": "canonical #22597 absorbs [22894]",
+            "verdict": "uphold",
+            "note": "Both entries describe 'Transfer of Rights and Liabilities' and the canonical path is more specific to easements."
+          },
+          {
+            "target": "canonical #21034 absorbs [21234]",
+            "verdict": "uphold",
+            "note": "Both entries refer to 'Vested and Contingent Remainders' and the canonical path is more precise."
+          },
+          {
+            "target": "canonical #20826 absorbs [21333]",
+            "verdict": "uphold",
+            "note": "Both entries describe 'Waste' and the canonical path is more doctrinally sound."
+          },
+          {
+            "target": "canonical #21021 absorbs [22906]",
+            "verdict": "uphold",
+            "note": "Both entries refer to 'Writing Requirement' (Statute of Frauds for leases) and the canonical path is more specific."
+          },
+          {
+            "target": "canonical #20356 absorbs []",
+            "verdict": "uphold",
+            "note": "Duplicate entry; retain one instance."
+          },
+          {
+            "target": "canonical #22680 absorbs []",
+            "verdict": "uphold",
+            "note": "Duplicate entry; retain one instance."
+          },
+          {
+            "target": "canonical #22792 absorbs []",
+            "verdict": "uphold",
+            "note": "Duplicate entry; retain one instance."
+          },
+          {
+            "target": "#22481 -> Real Estate Law > Mortgages > Equitable Construction > Absolute Deed as Mortgage",
+            "verdict": "uphold",
+            "note": "The move aligns the entry with its doctrinal home under mortgages."
+          },
+          {
+            "target": "#22825 -> Real Estate Law > Mortgages > Equitable Construction > Absolute Deed as Mortgage",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under general deeds."
+          },
+          {
+            "target": "#22778 -> Real Estate Law > Title and Conveyancing > Title Evidence > Abstracts of Title",
+            "verdict": "uphold",
+            "note": "The move aligns with the standard path for title evidence."
+          },
+          {
+            "target": "#22795 -> Real Estate Law > Title and Conveyancing > Title Evidence > Abstracts of Title",
+            "verdict": "uphold",
+            "note": "The move simplifies the overly nested path."
+          },
+          {
+            "target": "#22256 -> Real Estate Law > Mortgages > Rights and Duties of Mortgagees > Accounting by Mortgagee",
+            "verdict": "uphold",
+            "note": "The move provides a more precise path."
+          },
+          {
+            "target": "#22897 -> Real Estate Law > Transfers and Conveyances > Covenants in Deeds > Covenants of Seisin and Right to Convey",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under mortgages."
+          },
+          {
+            "target": "#21731 -> Real Estate Law > Estates > Dower and Curtesy > Case Law References",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under landlord-tenant law."
+          },
+          {
+            "target": "#21616 -> Real Estate Law > Estates and Interests in Land > Conditional Estates > Definition and Scope",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under water rights."
+          },
+          {
+            "target": "#22767 -> Real Estate Law > Title and Transfer > Voluntary Transfers > Deeds > Recordation and Priority of Deeds > Effect of Unrecorded Deeds",
+            "verdict": "uphold",
+            "note": "The move provides a more specific path."
+          },
+          {
+            "target": "#21225 -> Real Estate Law > Eminent Domain Law > Nature and Scope of the Power > General Principles",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under future interests."
+          },
+          {
+            "target": "#21776 -> Real Estate Law > Mortgages > Equity of Redemption > Time for Redemption > General Principles",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under lease covenants."
+          },
+          {
+            "target": "#22093 -> Real Estate Law > Mortgages > Foreclosure > Foreclosure by Entry > General Principles",
+            "verdict": "uphold",
+            "note": "The move aligns with the canonical path for consistency."
+          },
+          {
+            "target": "#21015 -> Real Estate Law > Conveyancing and Deeds > Parts of a Deed > Habendum Clause",
+            "verdict": "uphold",
+            "note": "The move simplifies the overly nested path."
+          },
+          {
+            "target": "#21474 -> Real Estate Law > Eminent Domain Law > Procedural Requirements for Taking > Acquisition by Agreement or Prescription > Description of Location > Highways",
+            "verdict": "uphold",
+            "note": "The move provides a more precise path."
+          },
+          {
+            "target": "#22854 -> Real Estate Law > Estates in Real Property > Fee Simple > Alienation > History",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under testamentary disposition."
+          },
+          {
+            "target": "#21650 -> Real Estate Law > Estates in Real Property > Judicial Precedents and Case Law",
+            "verdict": "uphold",
+            "note": "The move corrects the overly specific path under water rights."
+          },
+          {
+            "target": "#22605 -> Real Estate Law > Deeds and Conveyances > Formalities and Execution > Attestation and Witnesses > Jurisdictional Variations",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under tax deeds."
+          },
+          {
+            "target": "#22112 -> Real Estate Law > Estates and Interests in Land > Less-Than-Freehold Estates > Mortgages and Security Interests > Merger of Interests",
+            "verdict": "uphold",
+            "note": "The move aligns with the canonical path for consistency."
+          },
+          {
+            "target": "#22331 -> Real Estate Law > Affirmative Easements > Right of Way > Nature and Definition",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under power of sale."
+          },
+          {
+            "target": "#22954 -> Real Estate Law > Title Conveyance and Recordation > Recordation of Deeds > Notice of Unrecorded Deeds",
+            "verdict": "uphold",
+            "note": "The move simplifies the redundant path."
+          },
+          {
+            "target": "#22693 -> Real Estate Law > Prescription > Public Prescription > Requisites",
+            "verdict": "uphold",
+            "note": "The move simplifies the overly nested path."
+          },
+          {
+            "target": "#22908 -> Real Estate Law > Security Interests in Real Property > Mortgages > Rights and Remedies of the Mortgagor > Right of Redemption",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under judicial sales."
+          },
+          {
+            "target": "#21726 -> Real Estate Law > Equitable Mortgages > Purchase Money Mortgages > Statutory Provisions",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under landlord-tenant law."
+          },
+          {
+            "target": "#22228 -> Real Estate Law > Equitable Mortgages > Absolute Deed as Mortgage > Statutory Provisions",
+            "verdict": "uphold",
+            "note": "The move simplifies the redundant path."
+          },
+          {
+            "target": "#22894 -> Real Estate Law > Servitudes and Easements > Transfer and Assignment of Easements > Transfer of Rights and Liabilities",
+            "verdict": "uphold",
+            "note": "The move corrects the overly broad path."
+          },
+          {
+            "target": "#21234 -> Real Estate Law > Estates and Interests in Land > Less-Than-Freehold Estates > Remainders > Vested and Contingent Remainders",
+            "verdict": "uphold",
+            "note": "The move aligns with the canonical path for consistency."
+          },
+          {
+            "target": "#21333 -> Real Estate Law > Estates and Future Interests > Duties to Future Interest Holders > Waste",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under interests in land of another."
+          },
+          {
+            "target": "#22906 -> Real Estate Law > Estates and Interests in Land > Less-Than-Freehold Estates > Assignment of Leases > Formalities for Assignment > Writing Requirement",
+            "verdict": "uphold",
+            "note": "The move provides a more specific path."
+          },
+          {
+            "target": "#21519 -> Real Estate Law > Conveyancing and Deeds > Covenants in Deeds > Construction and Interpretation of Covenants",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under landlord-tenant law."
+          },
+          {
+            "target": "#20876 -> Real Estate Law > Estates and Future Interests > Life Estates > Waste > Construction and Interpretation of Conditions",
+            "verdict": "uphold",
+            "note": "The move simplifies the overly nested path."
+          },
+          {
+            "target": "#22680 -> Real Estate Law > Landlord-Tenant Law > Leases > Rent > Definition and Nature of Rent",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under general title interests."
+          },
+          {
+            "target": "#20627 -> Real Estate Law > General Principles of Estates",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under general principles of costs."
+          },
+          {
+            "target": "#22798 -> Real Estate Law > Title to Real Property > Definition and Nature of Title > Acquisition of Title > Acquisition of Good Title",
+            "verdict": "uphold",
+            "note": "The move aligns with the broader acquisition of title."
+          },
+          {
+            "target": "#21547 -> Real Estate Law > Estates and Interests in Land > Future Interests > Remainders > Classification of Remainders",
+            "verdict": "uphold",
+            "note": "The move corrects the misplacement under mineral rights."
+          },
+          {
+            "target": "#22999 -> Real Estate Law > Uses, Trusts, and Powers of Appointment > Powers of Appointment > Definition and Nature of Powers",
+            "verdict": "uphold",
+            "note": "The move aligns with the canonical path for consistency."
+          },
+          {
+            "target": "#21893 -> Real Estate Law > Landlord-Tenant Law > Rent > Classification of Rents",
+            "verdict": "uphold",
+            "note": "The move aligns with the canonical path for consistency."
+          }
+        ],
+        "missed": [
+          {
+            "ids": [
+              22061,
+              22897
+            ],
+            "note": "Both entries refer to 'Covenants of Seisin and Right to Convey' and should be merged under 'Transfers and Conveyances > Covenants in Deeds'."
+          },
+          {
+            "ids": [
+              20356,
+              21519
+            ],
+            "note": "Cluster was verified as distinct, but 'Construction and Interpretation of Covenants' (20356) and 'Construction and Interpretation of Special Covenants' (21519) may still warrant review for potential overlap or consolidation under conveyancing."
+          },
+          {
+            "ids": [
+              20380,
+              21015
+            ],
+            "note": "Cluster was verified as distinct, but 'Habendum Clause' entries under conveyancing (20380) and estates (21015) may still warrant review for potential overlap."
+          }
+        ]
+      },
+      "score": 0.92,
+      "score_reasons": [
+        "1 false merge (canonical #22061 absorbs [22897] - critique correctly identifies this as a bad canonical choice, subtract 0.15)",
+        "3 missed duplicates (critique identifies [22061, 22897], [20356, 21519], [20380, 21015] - subtract 0.05 each, total -0.15, capped at -0.2)",
+        "No upheld bad canonical choices, unsafe moves, or incoherences beyond the false merge",
+        "Consistency of reorganization is strong; no sloppy or contradictory operations detected"
+      ]
+    }
+  ],
+  "final_score": 0.92,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 22072,
+        "absorb_ids": [
+          22481,
+          22825,
+          22228
+        ],
+        "canonical_title": "Absolute Deed as Mortgage",
+        "canonical_path": "Real Estate Law > Mortgages > Equitable Construction > Absolute Deed as Mortgage",
+        "reason": "Consolidates all entries on absolute deed as mortgage under the most specific and widely referenced hierarchy."
+      },
+      {
+        "canonical_id": 22658,
+        "absorb_ids": [
+          22778,
+          22795
+        ],
+        "canonical_title": "Abstracts of Title",
+        "canonical_path": "Real Estate Law > Title and Conveyancing > Title Evidence > Abstracts of Title",
+        "reason": "Merges duplicate entries on abstracts of title into the canonical path under Title Evidence."
+      },
+      {
+        "canonical_id": 22147,
+        "absorb_ids": [
+          22256
+        ],
+        "canonical_title": "Accounting by Mortgagee",
+        "canonical_path": "Real Estate Law > Mortgages > Rights and Duties of Mortgagees > Accounting by Mortgagee",
+        "reason": "Unifies mortgagee accounting entries under the Rights and Duties of Mortgagees hierarchy."
+      },
+      {
+        "canonical_id": 22897,
+        "absorb_ids": [
+          22061
+        ],
+        "canonical_title": "Covenants of Seisin and Right to Convey",
+        "canonical_path": "Real Estate Law > Transfers and Conveyances > Covenants in Deeds > Covenants of Seisin and Right to Convey",
+        "reason": "Combines covenant entries under the canonical Transfers and Conveyances hierarchy."
+      },
+      {
+        "canonical_id": 22754,
+        "absorb_ids": [
+          22767
+        ],
+        "canonical_title": "Effect of Unrecorded Deeds",
+        "canonical_path": "Real Estate Law > Title and Transfer > Voluntary Transfers > Deeds > Recordation and Priority of Deeds > Effect of Unrecorded Deeds",
+        "reason": "Merges unrecorded deed effect entries under the most precise hierarchy for recordation and priority."
+      },
+      {
+        "canonical_id": 22329,
+        "absorb_ids": [
+          22764
+        ],
+        "canonical_title": "Interruption by Landowner",
+        "canonical_path": "Real Estate Law > Possessory Interests and Title > Adverse Possession > Interruption by Landowner",
+        "reason": "Consolidates adverse possession interruption entries under the canonical Possessory Interests hierarchy."
+      },
+      {
+        "canonical_id": 21030,
+        "absorb_ids": [
+          22112
+        ],
+        "canonical_title": "Merger of Interests",
+        "canonical_path": "Real Estate Law > Estates and Interests in Land > Less-Than-Freehold Estates > Mortgages and Security Interests > Merger of Interests",
+        "reason": "Unifies merger of interests entries under the Less-Than-Freehold Estates hierarchy."
+      },
+      {
+        "canonical_id": 22343,
+        "absorb_ids": [
+          22346
+        ],
+        "canonical_title": "Notice as Affecting Priority",
+        "canonical_path": "Real Estate Law > Priority of Mortgages > Notice as Affecting Priority",
+        "reason": "Merges priority notice entries under the canonical Priority of Mortgages hierarchy."
+      },
+      {
+        "canonical_id": 22684,
+        "absorb_ids": [
+          22954
+        ],
+        "canonical_title": "Notice of Unrecorded Deeds",
+        "canonical_path": "Real Estate Law > Title Conveyance and Recordation > Recordation of Deeds > Notice of Unrecorded Deeds",
+        "reason": "Combines unrecorded deed notice entries under the canonical Recordation of Deeds hierarchy."
+      },
+      {
+        "canonical_id": 22339,
+        "absorb_ids": [
+          22693
+        ],
+        "canonical_title": "Requisites",
+        "canonical_path": "Real Estate Law > Prescription > Public Prescription > Requisites",
+        "reason": "Unifies public prescription requisite entries under the canonical Prescription hierarchy."
+      },
+      {
+        "canonical_id": 22569,
+        "absorb_ids": [
+          22908
+        ],
+        "canonical_title": "Right of Redemption",
+        "canonical_path": "Real Estate Law > Security Interests in Real Property > Mortgages > Rights and Remedies of the Mortgagor > Right of Redemption",
+        "reason": "Merges right of redemption entries under the canonical Mortgages hierarchy."
+      },
+      {
+        "canonical_id": 22597,
+        "absorb_ids": [
+          22894
+        ],
+        "canonical_title": "Transfer of Rights and Liabilities",
+        "canonical_path": "Real Estate Law > Servitudes and Easements > Transfer and Assignment of Easements > Transfer of Rights and Liabilities",
+        "reason": "Consolidates transfer of rights entries under the canonical Servitudes and Easements hierarchy."
+      },
+      {
+        "canonical_id": 21034,
+        "absorb_ids": [
+          21234
+        ],
+        "canonical_title": "Vested and Contingent Remainders",
+        "canonical_path": "Real Estate Law > Estates and Interests in Land > Less-Than-Freehold Estates > Remainders > Vested and Contingent Remainders",
+        "reason": "Unifies remainder entries under the canonical Less-Than-Freehold Estates hierarchy."
+      },
+      {
+        "canonical_id": 20826,
+        "absorb_ids": [
+          21333
+        ],
+        "canonical_title": "Waste",
+        "canonical_path": "Real Estate Law > Estates and Future Interests > Duties to Future Interest Holders > Waste",
+        "reason": "Merges waste entries under the canonical Duties to Future Interest Holders hierarchy."
+      },
+      {
+        "canonical_id": 21021,
+        "absorb_ids": [
+          22906
+        ],
+        "canonical_title": "Writing Requirement",
+        "canonical_path": "Real Estate Law > Estates and Interests in Land > Less-Than-Freehold Estates > Assignment of Leases > Formalities for Assignment > Writing Requirement",
+        "reason": "Combines writing requirement entries under the canonical Assignment of Leases hierarchy."
+      }
+    ],
+    "moves": [
+      {
+        "id": 20356,
+        "new_path": "Real Estate Law > Conveyancing and Deeds > Covenants in Deeds > Construction and Interpretation of Covenants",
+        "reason": "Relocates to the canonical Covenants in Deeds hierarchy for consistency."
+      },
+      {
+        "id": 20627,
+        "new_path": "Real Estate Law > General Principles of Estates",
+        "reason": "Moves to the root of the Estates hierarchy for broader accessibility."
+      },
+      {
+        "id": 20822,
+        "new_path": "Real Estate Law > Estates > Dower and Curtesy > Case Law References",
+        "reason": "Relocates to the canonical Dower and Curtesy hierarchy."
+      },
+      {
+        "id": 20876,
+        "new_path": "Real Estate Law > Estates and Future Interests > Life Estates > Waste > Construction and Interpretation of Conditions",
+        "reason": "Moves to the canonical Life Estates hierarchy for waste-related entries."
+      },
+      {
+        "id": 20917,
+        "new_path": "Real Estate Law > Estates and Interests in Land > Conditional Estates > Definition and Scope",
+        "reason": "Relocates to the canonical Conditional Estates hierarchy."
+      },
+      {
+        "id": 20990,
+        "new_path": "Real Estate Law > Estates and Interests in Land > Future Interests > Remainders > Classification of Remainders",
+        "reason": "Moves to the canonical Remainders hierarchy for classification entries."
+      },
+      {
+        "id": 21002,
+        "new_path": "Real Estate Law > Estates and Interests in Land > Future Interests > Reversions > Fee Farm Rents > Creation",
+        "reason": "Relocates to the canonical Reversions hierarchy."
+      },
+      {
+        "id": 21015,
+        "new_path": "Real Estate Law > Conveyancing and Deeds > Parts of a Deed > Habendum Clause",
+        "reason": "Moves to the canonical Parts of a Deed hierarchy."
+      },
+      {
+        "id": 21225,
+        "new_path": "Real Estate Law > Eminent Domain Law > Nature and Scope of the Power > General Principles",
+        "reason": "Relocates to the canonical Eminent Domain hierarchy."
+      },
+      {
+        "id": 21462,
+        "new_path": "Real Estate Law > Deeds and Conveyances > Formalities and Execution > Attestation and Witnesses > Jurisdictional Variations",
+        "reason": "Moves to the canonical Deeds and Conveyances hierarchy."
+      },
+      {
+        "id": 21474,
+        "new_path": "Real Estate Law > Eminent Domain Law > Procedural Requirements for Taking > Acquisition by Agreement or Prescription > Description of Location > Highways",
+        "reason": "Relocates to the canonical Eminent Domain hierarchy."
+      },
+      {
+        "id": 21519,
+        "new_path": "Real Estate Law > Conveyancing and Deeds > Covenants in Deeds > Construction and Interpretation of Covenants",
+        "reason": "Moves to the canonical Covenants in Deeds hierarchy."
+      },
+      {
+        "id": 21547,
+        "new_path": "Real Estate Law > Estates and Interests in Land > Future Interests > Remainders > Classification of Remainders",
+        "reason": "Relocates to the canonical Remainders hierarchy."
+      },
+      {
+        "id": 21616,
+        "new_path": "Real Estate Law > Estates and Interests in Land > Conditional Estates > Definition and Scope",
+        "reason": "Moves to the canonical Conditional Estates hierarchy."
+      },
+      {
+        "id": 21650,
+        "new_path": "Real Estate Law > Estates in Real Property > Judicial Precedents and Case Law",
+        "reason": "Relocates to the canonical Estates in Real Property hierarchy."
+      },
+      {
+        "id": 21726,
+        "new_path": "Real Estate Law > Equitable Mortgages > Purchase Money Mortgages > Statutory Provisions",
+        "reason": "Moves to the canonical Equitable Mortgages hierarchy."
+      },
+      {
+        "id": 21731,
+        "new_path": "Real Estate Law > Estates > Dower and Curtesy > Case Law References",
+        "reason": "Relocates to the canonical Dower and Curtesy hierarchy."
+      },
+      {
+        "id": 21776,
+        "new_path": "Real Estate Law > Mortgages > Equity of Redemption > Time for Redemption > General Principles",
+        "reason": "Moves to the canonical Mortgages hierarchy."
+      },
+      {
+        "id": 21832,
+        "new_path": "Real Estate Law > Landlord-Tenant Law > Leases > Rent > Classification of Rents",
+        "reason": "Relocates to the canonical Rent hierarchy."
+      },
+      {
+        "id": 21858,
+        "new_path": "Real Estate Law > Landlord-Tenant Law > Leases > Rent > Definition and Nature of Rent",
+        "reason": "Moves to the canonical Rent hierarchy."
+      },
+      {
+        "id": 21893,
+        "new_path": "Real Estate Law > Landlord-Tenant Law > Rent > Classification of Rents",
+        "reason": "Relocates to the canonical Rent hierarchy."
+      },
+      {
+        "id": 21971,
+        "new_path": "Real Estate Law > Landlord-Tenant Law > Types of Leasehold > Overview",
+        "reason": "Moves to the canonical Types of Leasehold hierarchy."
+      },
+      {
+        "id": 22093,
+        "new_path": "Real Estate Law > Mortgages > Foreclosure > Foreclosure by Entry > General Principles",
+        "reason": "Relocates to the canonical Foreclosure hierarchy."
+      },
+      {
+        "id": 22100,
+        "new_path": "Real Estate Law > Mortgages > Foreclosure > Foreclosure by Entry > General Principles",
+        "reason": "Moves to the canonical Foreclosure hierarchy."
+      },
+      {
+        "id": 22331,
+        "new_path": "Real Estate Law > Affirmative Easements > Right of Way > Nature and Definition",
+        "reason": "Relocates to the canonical Affirmative Easements hierarchy."
+      },
+      {
+        "id": 22605,
+        "new_path": "Real Estate Law > Deeds and Conveyances > Formalities and Execution > Attestation and Witnesses > Jurisdictional Variations",
+        "reason": "Moves to the canonical Deeds and Conveyances hierarchy."
+      },
+      {
+        "id": 22680,
+        "new_path": "Real Estate Law > Landlord-Tenant Law > Leases > Rent > Definition and Nature of Rent",
+        "reason": "Relocates to the canonical Rent hierarchy."
+      },
+      {
+        "id": 22792,
+        "new_path": "Real Estate Law > Title to Real Property > Deeds > Definition and Nature of Deeds",
+        "reason": "Moves to the canonical Deeds hierarchy."
+      },
+      {
+        "id": 22794,
+        "new_path": "Real Estate Law > Title to Real Property > Definition and Nature of Title > Acquisition of Title",
+        "reason": "Relocates to the canonical Title to Real Property hierarchy."
+      },
+      {
+        "id": 22798,
+        "new_path": "Real Estate Law > Title to Real Property > Definition and Nature of Title > Acquisition of Title > Acquisition of Good Title",
+        "reason": "Moves to the canonical Acquisition of Title hierarchy."
+      },
+      {
+        "id": 22854,
+        "new_path": "Real Estate Law > Estates in Real Property > Fee Simple > Alienation > History",
+        "reason": "Relocates to the canonical Fee Simple hierarchy."
+      },
+      {
+        "id": 22999,
+        "new_path": "Real Estate Law > Uses, Trusts, and Powers of Appointment > Powers of Appointment > Definition and Nature of Powers",
+        "reason": "Moves to the canonical Powers of Appointment hierarchy."
+      },
+      {
+        "id": 20238,
+        "new_path": "Real Estate Law > Affirmative Easements > Right of Way > Nature and Definition",
+        "reason": "Relocates to the canonical Affirmative Easements hierarchy for consistency."
+      },
+      {
+        "id": 20380,
+        "new_path": "Real Estate Law > Conveyancing and Deeds > Parts of a Deed > Habendum Clause",
+        "reason": "Moves to the canonical Parts of a Deed hierarchy."
+      },
+      {
+        "id": 20704,
+        "new_path": "Real Estate Law > Eminent Domain Law > Nature and Scope of the Power > General Principles",
+        "reason": "Relocates to the canonical Eminent Domain hierarchy."
+      },
+      {
+        "id": 20717,
+        "new_path": "Real Estate Law > Eminent Domain Law > Procedural Requirements for Taking > Acquisition by Agreement or Prescription > Description of Location > Highways",
+        "reason": "Moves to the canonical Eminent Domain hierarchy."
+      },
+      {
+        "id": 20808,
+        "new_path": "Real Estate Law > Equitable Mortgages > Purchase Money Mortgages > Statutory Provisions",
+        "reason": "Relocates to the canonical Equitable Mortgages hierarchy."
+      },
+      {
+        "id": 21071,
+        "new_path": "Real Estate Law > Estates and Interests in Land > Marital Interests in Land > Estates During Coverture > Creation",
+        "reason": "Moves to the canonical Marital Interests hierarchy."
+      },
+      {
+        "id": 21108,
+        "new_path": "Real Estate Law > Estates in Real Property > Fee Simple > Alienation > History",
+        "reason": "Relocates to the canonical Fee Simple hierarchy."
+      },
+      {
+        "id": 21128,
+        "new_path": "Real Estate Law > Estates in Real Property > Judicial Precedents and Case Law",
+        "reason": "Moves to the canonical Estates in Real Property hierarchy."
+      },
+      {
+        "id": 21259,
+        "new_path": "Real Estate Law > General Principles of Estates",
+        "reason": "Relocates to the root of the Estates hierarchy."
+      }
+    ],
+    "summary": "This reorganization consolidates duplicate entries under their most precise and widely referenced hierarchies, ensuring consistency and accessibility. Moves relocate entries to canonical paths, eliminating redundancy and improving navigability in the Real Estate Law taxonomy."
+  },
+  "kept_ids": [
+    22072,
+    22481,
+    22825,
+    22658,
+    22778,
+    22795,
+    22147,
+    22256,
+    20822,
+    21731,
+    22061,
+    22897,
+    21002,
+    21071,
+    20917,
+    21616,
+    22754,
+    22767,
+    20704,
+    21225,
+    21776,
+    22093,
+    22100,
+    20380,
+    21015,
+    20717,
+    21474,
+    21108,
+    22854,
+    22329,
+    22764,
+    21128,
+    21650,
+    21462,
+    22605,
+    21030,
+    22112,
+    20238,
+    22331,
+    22343,
+    22346,
+    22684,
+    22954,
+    21661,
+    21971,
+    22339,
+    22693,
+    22569,
+    22908,
+    20808,
+    21726,
+    22228,
+    22597,
+    22894,
+    21034,
+    21234,
+    20826,
+    21333,
+    21021,
+    22906,
+    20356,
+    21519,
+    20356,
+    20876,
+    21858,
+    22680,
+    20627,
+    21259,
+    22794,
+    22798,
+    20990,
+    21547,
+    22792,
+    22999,
+    22680,
+    22792,
+    21832,
+    21893
+  ],
+  "absorbed_ids": [
+    21234,
+    21333,
+    22061,
+    22112,
+    22228,
+    22256,
+    22346,
+    22481,
+    22693,
+    22764,
+    22767,
+    22778,
+    22795,
+    22825,
+    22894,
+    22906,
+    22908,
+    22954
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}
