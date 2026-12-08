@@ -37,6 +37,7 @@ ingest/
 **/.playwright-cli
 
 # Secrets stay out of image layers; runtime configuration is injected by the selected launcher.
+**/.npmrc
 **/.env
 **/.env.*
 !**/.env.example

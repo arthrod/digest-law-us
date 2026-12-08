@@ -2,6 +2,7 @@
 teardown the first one started to finish."""
 
 import asyncio
+import contextlib
 import os
 import signal
 
@@ -44,13 +45,23 @@ async def test_a_second_stop_signal_does_not_cut_the_teardown_short(
     # `remove_signal_handler` resets to the default, not to what the test runner had installed.
     previous = {stop_signal: signal.getsignal(stop_signal) for stop_signal in stop_signals}
     served = asyncio.create_task(entrypoint.main())
-    try:
+
+    async def _handshake() -> None:
         await started.wait()
         os.kill(os.getpid(), first)
         await tearing_down.wait()
         os.kill(os.getpid(), second)
-        await asyncio.wait_for(served, timeout=5)
+        await served
+
+    try:
+        # One deadline covers startup, both signal deliveries, the teardown
+        # wait and served completion, so a stalled handshake fails promptly.
+        await asyncio.wait_for(_handshake(), timeout=5)
     finally:
+        if not served.done():
+            served.cancel()
+            with contextlib.suppress(asyncio.CancelledError):
+                await served
         for stop_signal in stop_signals:
             loop.remove_signal_handler(stop_signal)
             signal.signal(stop_signal, previous[stop_signal])

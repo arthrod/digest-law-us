@@ -15,7 +15,6 @@
   "scripts": {
     "build": "nx run-many --target=build",
     "test": "nx run-many --target=test",
-    "dev:web": "nx run web:dev",
     "check": "nx run-many --target=build && nx run-many --target=check",
     "install-all": "bash tools/install.sh",
     "lock": "bash tools/uv.sh lock"

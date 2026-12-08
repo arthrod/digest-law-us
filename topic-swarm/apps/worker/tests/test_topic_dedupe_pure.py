@@ -230,3 +230,27 @@ def test_plan_conflicts_flags_multi_shard_issues() -> None:
 def test_plan_conflicts_clean_plan() -> None:
     plan = Plan(merges=[MergeOp(canonical_id=1, absorb_ids=[2])], moves=[MoveOp(id=3, new_path="A > B")])
     assert _plan_conflicts(plan, {1, 2, 3}) == []
+
+def test_drop_rejected_uppercase_reject_drops_present_merge() -> None:
+    critique = Critique(
+        verdicts=[CritiqueItem(target="merge:1", verdict="REJECT", note="distinct institutes")],
+        missed=[],
+    )
+    final, dropped = _drop_rejected(_final_plan(), critique)
+    assert final.merges == []
+    assert len(final.moves) == 1
+    assert len(dropped) == 1 and "merge #1" in dropped[0]
+
+
+def test_drop_rejected_modify_preserves_present_ops() -> None:
+    critique = Critique(
+        verdicts=[
+            CritiqueItem(target="merge:1", verdict="modify", note="better canonical title"),
+            CritiqueItem(target="move:3", verdict="Modify", note="tweak path"),
+        ],
+        missed=[],
+    )
+    plan = _final_plan()
+    final, dropped = _drop_rejected(plan, critique)
+    assert final is plan and dropped == []
+    assert len(final.merges) == 1 and len(final.moves) == 1

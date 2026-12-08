@@ -29,7 +29,7 @@ from __future__ import annotations
 
 import re
 from datetime import timedelta
-from typing import Literal, Optional
+from typing import Literal
 
 from pydantic import BaseModel, Field, field_validator
 
@@ -47,6 +47,7 @@ from mistralai.workflows.plugins.mistralai import (
 
 
 class TopicRow(BaseModel):
+    """One taxonomy row (a digest.law topic)."""
     id: int
     title: str
     hierarchy_path: str = ""
@@ -54,6 +55,7 @@ class TopicRow(BaseModel):
 
 
 class AreaInput(BaseModel):
+    """Workflow input: one doctrinal area and its rows."""
     area: str
     rows: list[TopicRow]
     """Row id groups, one per analyst shard, covering all rows."""
@@ -72,26 +74,30 @@ class AreaInput(BaseModel):
 
 
 class MergeOp(BaseModel):
+    """Proposed merge: a canonical row absorbs duplicate rows."""
     canonical_id: int
     absorb_ids: list[int] = Field(default_factory=list)
-    canonical_title: Optional[str] = None
-    canonical_path: Optional[str] = None
+    canonical_title: str | None = None
+    canonical_path: str | None = None
     reason: str = ""
 
 
 class MoveOp(BaseModel):
+    """Proposed hierarchy move for one row."""
     id: int
     new_path: str
     reason: str = ""
 
 
 class Plan(BaseModel):
+    """Analyst-proposed merge/move plan for an area (or one shard)."""
     merges: list[MergeOp] = Field(default_factory=list)
     moves: list[MoveOp] = Field(default_factory=list)
     notes: list[str] = Field(default_factory=list)
 
 
 class CritiqueItem(BaseModel):
+    """Adversarial verdict on one plan op (merge:<id> / move:<id>)."""
     target: str = Field(
         description="The op this verdict applies to, as `merge:<canonical_id>` for a "
         "merge (e.g. `merge:12`) or `move:<id>` for a move (e.g. `move:3`)."
@@ -111,21 +117,25 @@ class CritiqueItem(BaseModel):
 
 
 class MissedItem(BaseModel):
+    """A duplicate the adversarial agent says the plan missed."""
     ids: list[int] = Field(default_factory=list)
     note: str = ""
 
 
 class Critique(BaseModel):
+    """Adversarial review of a plan: per-op verdicts plus missed duplicates."""
     verdicts: list[CritiqueItem] = Field(default_factory=list)
     missed: list[MissedItem] = Field(default_factory=list)
 
 
 class Grade(BaseModel):
+    """Grader score (0-1) with reasons."""
     score: float
     reasons: list[str] = Field(default_factory=list)
 
 
 class FinalMerge(BaseModel):
+    """Finalized merge with concrete canonical title and path."""
     canonical_id: int
     absorb_ids: list[int]
     canonical_title: str
@@ -134,12 +144,14 @@ class FinalMerge(BaseModel):
 
 
 class FinalPlan(BaseModel):
+    """Finalized operations for an area, before deterministic validation."""
     merges: list[FinalMerge] = Field(default_factory=list)
     moves: list[MoveOp] = Field(default_factory=list)
     summary: str = ""
 
 
 class RoundTrace(BaseModel):
+    """One adversarial to grade round: plan, critique, score."""
     round_no: int
     plan: Plan
     critique: Critique
@@ -148,6 +160,7 @@ class RoundTrace(BaseModel):
 
 
 class AreaResult(BaseModel):
+    """Workflow output: accepted ops, kept/absorbed ids, diagnostics."""
     area: str
     models_used: list[str] = Field(default_factory=list)
     rounds: list[RoundTrace] = Field(default_factory=list)
@@ -536,7 +549,7 @@ def _move_errors(
 def _validate_final(
     final: FinalPlan,
     all_ids: set[int],
-    rows_by_id: Optional[dict[int, TopicRow]] = None,
+    rows_by_id: dict[int, TopicRow] | None = None,
 ) -> list[str]:
     errors: list[str] = []
     rows_by_id = rows_by_id or {}
@@ -628,6 +641,7 @@ def _plan_conflicts(plan: Plan, all_ids: set[int]) -> list[str]:
     search_keys=["area"],
 )
 class TopicDedupeSwarmWorkflow:
+    """Runs the dedupe swarm for one area (search key: area)."""
     @workflows.workflow.entrypoint
     async def run(self, data: AreaInput) -> AreaResult:
         models = data.models or ["mistral-medium-latest"]
