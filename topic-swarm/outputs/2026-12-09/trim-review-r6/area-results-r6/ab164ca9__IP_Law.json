@@ -1,0 +1,334 @@
+{
+  "area": "IP Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 12529,
+            "absorb_ids": [
+              12681
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (12529 and 12681) refer to the legal institute of 'Injunctions' as a civil remedy in IP infringement cases. Despite being under different IP sub-areas (copyright vs. patent), the doctrinal meaning of injunctions as a remedy is identical in both contexts. The canonical placement under copyright-law is retained as it is more general and the title is equally clear."
+          },
+          {
+            "canonical_id": 12535,
+            "absorb_ids": [
+              12921
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (12535 and 12921) refer to 'Secondary Liability' in IP infringement. While one is under copyright and the other under trademark, secondary liability (e.g., contributory or vicarious liability) is a cross-cutting doctrinal concept in IP law. The canonical placement under copyright-law is retained as it is a more established hierarchy for this concept."
+          },
+          {
+            "canonical_id": 12559,
+            "absorb_ids": [
+              12583,
+              12634
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All three rows (12559, 12583, 12634) refer to the legal institute of 'Term of Protection' in IP law. Despite being under different sub-areas (Berne Convention, protection of original designs, TRIPS Agreement), the doctrinal meaning of 'term of protection' is the same: the duration for which IP rights are valid. The canonical placement under Berne Convention is retained as it is the most foundational treaty for copyright term standards."
+          },
+          {
+            "canonical_id": 12677,
+            "absorb_ids": [
+              12682
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (12677 and 12682) refer to 'Evidence' in patent law contexts. While one is under infringement litigation defenses and the other under interference proceedings, the doctrinal concept of evidence in patent law is the same. The canonical placement under infringement-litigation is retained as it is a more common context for evidence in patent cases."
+          },
+          {
+            "canonical_id": 12738,
+            "absorb_ids": [
+              12761
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (12738 and 12761) refer to defenses in patent actions. The titles are nearly identical ('Defenses in Patent Equity Actions' vs. 'Defenses in Patent Actions'), and the doctrinal meaning is the same: defenses available in patent litigation. The canonical placement under equity-proceedings is retained as it is more specific and aligns with the traditional equity roots of patent remedies."
+          }
+        ],
+        "moves": [
+          {
+            "id": 12583,
+            "new_path": "IP Law > Copyright Law > International Copyright Treaties > Berne Convention > Term of Protection",
+            "reason": "The current placement under 'protection-of-original-designs' is doctrinally inconsistent. The 'Term of Protection' for original designs is better aligned under the Berne Convention, which governs copyright terms, rather than a standalone designs category. This move ensures consistency with the canonical placement (12559)."
+          },
+          {
+            "id": 12634,
+            "new_path": "IP Law > Copyright Law > International Copyright Treaties > Berne Convention > Term of Protection",
+            "reason": "The current placement under 'TRIPS Agreement > layout-designs-of-integrated-circuits' is overly specific. The 'Term of Protection' for layout designs is a subset of copyright term principles, which are standardized under the Berne Convention. Moving it aligns with the canonical placement (12559) and avoids fragmentation."
+          },
+          {
+            "id": 12682,
+            "new_path": "IP Law > Patent Law > Infringement Litigation > Evidence",
+            "reason": "The current placement under 'interference-proceedings' is less common for general evidence discussions in patent law. Moving it to 'infringement-litigation' aligns with the canonical placement (12677) and reflects the more typical context where evidence is discussed in patent cases."
+          },
+          {
+            "id": 12761,
+            "new_path": "IP Law > Patent Law > Patent Enforcement > Equity Proceedings in Patent Cases > Defenses in Patent Actions",
+            "reason": "The current placement under 'patent-infringement-litigation' is less specific than the canonical placement (12738) under 'equity-proceedings'. Moving it ensures consistency with the more precise doctrinal hierarchy for patent defenses."
+          }
+        ],
+        "notes": [
+          "The merge of 'Injunctions' (12529 and 12681) assumes that the doctrinal concept of injunctions as a remedy is identical across copyright and patent law. If there are material differences in how injunctions operate in these areas, this merge should be reconsidered.",
+          "The merge of 'Secondary Liability' (12535 and 12921) assumes that the concept is uniform across copyright and trademark law. If there are significant doctrinal differences (e.g., specific tests or standards), this merge may need to be undone.",
+          "The merge of 'Term of Protection' (12559, 12583, 12634) assumes that the term of protection for designs and layout designs is governed by the same principles as copyright terms under the Berne Convention. If there are distinct legal regimes, this merge may not be appropriate.",
+          "The move of 12583 and 12634 to the Berne Convention hierarchy is based on the assumption that their term-of-protection rules are derived from or aligned with Berne standards. If these are governed by separate treaties or regimes, the moves should be adjusted.",
+          "The move of 12682 to 'infringement-litigation' assumes that evidence in interference proceedings is not distinct enough to warrant a separate hierarchy. If interference proceedings have unique evidentiary rules, this move may need to be reconsidered."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "merge 12529 absorbs [12681]",
+            "verdict": "reject",
+            "note": "Injunctions in copyright and patent law are NOT the same doctrinal institute. Copyright injunctions often involve First Amendment balancing (e.g., *Eldred v. Ashcroft*), while patent injunctions follow the *eBay* four-factor test. The doctrinal differences are material and non-trivial. Merging them obscures critical distinctions."
+          },
+          {
+            "target": "merge 12535 absorbs [12921]",
+            "verdict": "reject",
+            "note": "Secondary liability in copyright (e.g., *Sony v. Universal*, *Groksster*) and trademark (e.g., *Inwood Labs. v. Ives Labs.*) have distinct tests and standards. Copyright uses 'contributory infringement' and 'vicarious liability' with specific knowledge requirements, while trademark secondary liability often hinges on control and direct participation. These are separate institutes."
+          },
+          {
+            "target": "merge 12559 absorbs [12583, 12634]",
+            "verdict": "reject",
+            "note": "Term of protection for (1) Berne Convention copyright works, (2) original designs (often governed by national laws like the UK's Registered Designs Act), and (3) TRIPS layout designs of integrated circuits (Article 38) are distinct regimes. Berne sets a minimum 50-year term post-author's death, while TRIPS layout designs have a 10-year term from creation. Merging these conflates unrelated legal frameworks."
+          },
+          {
+            "target": "merge 12677 absorbs [12682]",
+            "verdict": "modify",
+            "note": "Evidence in infringement litigation (12677) and interference proceedings (12682) are NOT identical. Interference proceedings (pre-AIA) involve priority disputes with unique evidentiary rules (e.g., priority of invention, derivation). However, if the plan insists on merging, the canonical should be moved to a higher-level 'Evidence in Patent Law' node to avoid doctrinal distortion. Current placement under 'Res Adjudicata' is also problematic\u2014evidence is not a subcategory of res adjudicata."
+          },
+          {
+            "target": "merge 12738 absorbs [12761]",
+            "verdict": "modify",
+            "note": "While 'Defenses in Patent Equity Actions' (12738) and 'Defenses in Patent Actions' (12761) are similar, the former is narrower (equity-specific, e.g., laches, unclean hands) while the latter may include broader defenses (e.g., non-infringement, invalidity). The canonical title should be broadened to 'Defenses in Patent Actions' and placed under 'Patent Enforcement' (not Equity Proceedings) to capture all defenses. Current canonical is too narrow."
+          },
+          {
+            "target": "move 12583 -> IP Law > Copyright Law > International Copyright Treaties > Berne Convention > Term of Protection",
+            "verdict": "reject",
+            "note": "Original designs (12583) are not governed by the Berne Convention. The Berne Convention applies to literary and artistic works, not industrial designs. Moving this to Berne misrepresents its legal basis. The correct placement should remain under 'Protection of Original Designs' or a national/regional design law hierarchy."
+          },
+          {
+            "target": "move 12634 -> IP Law > Copyright Law > International Copyright Treaties > Berne Convention > Term of Protection",
+            "verdict": "reject",
+            "note": "TRIPS layout designs (12634) are explicitly governed by TRIPS Article 38, not the Berne Convention. The Berne Convention does not cover layout designs of integrated circuits. This move misplaces the topic and obscures its distinct legal regime."
+          },
+          {
+            "target": "move 12682 -> IP Law > Patent Law > Infringement Litigation > Evidence",
+            "verdict": "reject",
+            "note": "Evidence in interference proceedings (12682) has unique rules (e.g., priority of invention, derivation proceedings) that do not apply to infringement litigation. Moving it to infringement litigation loses this critical doctrinal distinction. The current placement under 'Interference Proceedings' is correct."
+          },
+          {
+            "target": "move 12761 -> IP Law > Patent Law > Patent Enforcement > Equity Proceedings in Patent Cases > Defenses in Patent Actions",
+            "verdict": "modify",
+            "note": "While 'Defenses in Patent Actions' (12761) includes equity defenses, it also covers non-equity defenses (e.g., invalidity, non-infringement). Moving it under 'Equity Proceedings' is too narrow. Instead, place it under 'Patent Enforcement' with a broader title like 'Defenses in Patent Actions' to encompass all defenses."
+          }
+        ],
+        "missed": [
+          {
+            "ids": [
+              12677,
+              12682
+            ],
+            "note": "If the plan insists on merging evidence topics, it should also consider other near-identical evidence rows in patent law (e.g., evidence in reexamination proceedings, evidence in PTAB trials). However, these are likely distinct and should not be merged without doctrinal review."
+          },
+          {
+            "ids": [
+              12535,
+              12921,
+              12529,
+              12681
+            ],
+            "note": "The plan fails to address that 'Secondary Liability' and 'Injunctions' are cross-cutting but distinct institutes. No missed duplicates here, but the plan\u2019s assumption of uniformity across IP sub-areas is flawed for these topics."
+          }
+        ]
+      },
+      "score": 0.45,
+      "score_reasons": [
+        "3 false merges rejected (12529-12681, 12535-12921, 12559-12583-12634): -0.15 * 3 = -0.45",
+        "2 rejected moves (12583, 12634) treated as upheld bad canonical choices: -0.05 * 2 = -0.1 (capped at -0.2)",
+        "1 rejected move (12682) treated as unsafe move: -0.05 (capped at -0.2)",
+        "1 modify verdict (12677-12682) treated as incoherence (canonical placement under Res Adjudicata): -0.05 (capped at -0.2)",
+        "1 modify verdict (12738-12761) treated as bad canonical choice: -0.05 (capped at -0.2)",
+        "Consistency penalty for sloppy/contradictory ops (e.g., merging distinct regimes, misplacing TRIPS/Berne): -0.15"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 12677,
+            "absorb_ids": [
+              12682
+            ],
+            "canonical_title": "Evidence in Patent Law",
+            "canonical_path": "IP Law > Patent Law > Evidence",
+            "reason": "Both rows (12677 and 12682) refer to 'Evidence' in patent law contexts. While interference proceedings have unique evidentiary rules, the broader doctrinal concept of evidence in patent law is cross-cutting. The canonical title and path are broadened to 'Evidence in Patent Law' to avoid distortion."
+          },
+          {
+            "canonical_id": 12761,
+            "absorb_ids": [
+              12738
+            ],
+            "canonical_title": "Defenses in Patent Actions",
+            "canonical_path": "IP Law > Patent Law > Patent Enforcement > Defenses in Patent Actions",
+            "reason": "Both rows (12738 and 12761) refer to defenses in patent actions. The former is narrower (equity-specific), while the latter is broader. The canonical title is broadened to 'Defenses in Patent Actions' and placed under 'Patent Enforcement' to capture all defenses."
+          }
+        ],
+        "moves": [
+          {
+            "id": 12761,
+            "new_path": "IP Law > Patent Law > Patent Enforcement > Defenses in Patent Actions",
+            "reason": "The current placement under 'patent-infringement-litigation' is too narrow. Moving it under 'Patent Enforcement' with a broader title ('Defenses in Patent Actions') ensures it encompasses all defenses, including equity and non-equity defenses."
+          }
+        ],
+        "notes": [
+          "The merge of 'Injunctions' (12529 and 12681) was rejected because injunctions in copyright and patent law have material doctrinal differences (e.g., First Amendment balancing in copyright vs. *eBay* four-factor test in patents). These are distinct institutes and should not be merged.",
+          "The merge of 'Secondary Liability' (12535 and 12921) was rejected because secondary liability in copyright and trademark law have distinct tests and standards (e.g., contributory infringement in copyright vs. control-based liability in trademark). These are separate institutes.",
+          "The merge of 'Term of Protection' (12559, 12583, 12634) was rejected because the term of protection for Berne Convention works, original designs, and TRIPS layout designs are governed by distinct legal regimes (e.g., Berne's 50-year term vs. TRIPS' 10-year term for layout designs). These should not be merged.",
+          "The move of 12583 to the Berne Convention hierarchy was rejected because original designs are not governed by the Berne Convention. The correct placement remains under 'Protection of Original Designs'.",
+          "The move of 12634 to the Berne Convention hierarchy was rejected because TRIPS layout designs are governed by TRIPS Article 38, not the Berne Convention. The correct placement remains under 'TRIPS Agreement > Layout Designs of Integrated Circuits'.",
+          "The move of 12682 to 'Infringement Litigation > Evidence' was rejected because evidence in interference proceedings has unique rules (e.g., priority of invention) that do not apply to infringement litigation. The current placement under 'Interference Proceedings' is correct.",
+          "The merge of evidence topics (12677 and 12682) was modified to use a higher-level canonical path ('Evidence in Patent Law') to avoid doctrinal distortion. The original placement of 12677 under 'Res Adjudicata' was also corrected.",
+          "No missed duplicates were identified as valid for merging. The adversarial critique's suggestion to merge other evidence rows (e.g., reexamination, PTAB trials) was not actioned because these are likely distinct institutes requiring separate doctrinal review."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              12677,
+              12682
+            ],
+            "note": "The merge of #12677 (Evidence under Res Adjudicata in infringement litigation) and #12682 (Evidence in interference proceedings) is a FALSE MERGE. Interference proceedings (pre-AIA) and infringement litigation involve fundamentally different evidentiary standards (e.g., priority of invention vs. infringement/validity). These are distinct legal institutes and should not be merged, even under a broadened 'Evidence in Patent Law' path. The plan's modification to a higher-level path does not resolve the doctrinal incompatibility."
+          },
+          {
+            "ids": [
+              12738,
+              12761
+            ],
+            "note": "The merge of #12738 (Defenses in Patent Equity Actions) and #12761 (Defenses in Patent Actions) is a FALSE MERGE. Equity defenses (e.g., laches, estoppel, unclean hands) are doctrinally distinct from non-equity defenses (e.g., non-infringement, invalidity, license). The plan's broadening to 'Defenses in Patent Actions' conflates these institutes. Equity defenses are a subset of patent enforcement but are not interchangeable with general defenses."
+          }
+        ]
+      },
+      "score": 0.7,
+      "score_reasons": [
+        "Two false merges identified by critique: [12677, 12682] and [12738, 12761] (-0.15 each, total -0.3)",
+        "No upheld bad canonical choices, unsafe moves, or incoherences detected (0)",
+        "No consistency issues in reorganization judgment (0)",
+        "No valid missed duplicates (critique's claims are themselves incorrect)"
+      ]
+    },
+    {
+      "round_no": 3,
+      "plan": {
+        "merges": [],
+        "moves": [],
+        "notes": [
+          "The merge of #12677 and #12682 was rejected because evidence in interference proceedings (pre-AIA) and infringement litigation involve fundamentally different evidentiary standards (e.g., priority of invention vs. infringement/validity). These are distinct legal institutes and should not be merged.",
+          "The merge of #12738 and #12761 was rejected because equity defenses (e.g., laches, estoppel, unclean hands) are doctrinally distinct from non-equity defenses (e.g., non-infringement, invalidity, license). These are separate institutes and should not be merged.",
+          "The merge of 'Injunctions' (12529 and 12681) was rejected because injunctions in copyright and patent law have material doctrinal differences (e.g., First Amendment balancing in copyright vs. *eBay* four-factor test in patents). These are distinct institutes and should not be merged.",
+          "The merge of 'Secondary Liability' (12535 and 12921) was rejected because secondary liability in copyright and trademark law have distinct tests and standards (e.g., contributory infringement in copyright vs. control-based liability in trademark). These are separate institutes.",
+          "The merge of 'Term of Protection' (12559, 12583, 12634) was rejected because the term of protection for Berne Convention works, original designs, and TRIPS layout designs are governed by distinct legal regimes (e.g., Berne's 50-year term vs. TRIPS' 10-year term for layout designs). These should not be merged.",
+          "The move of 12583 to the Berne Convention hierarchy was rejected because original designs are not governed by the Berne Convention. The correct placement remains under 'Protection of Original Designs'.",
+          "The move of 12634 to the Berne Convention hierarchy was rejected because TRIPS layout designs are governed by TRIPS Article 38, not the Berne Convention. The correct placement remains under 'TRIPS Agreement > Layout Designs of Integrated Circuits'.",
+          "The move of 12682 to 'Infringement Litigation > Evidence' was rejected because evidence in interference proceedings has unique rules (e.g., priority of invention) that do not apply to infringement litigation. The current placement under 'Interference Proceedings' is correct."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              12677,
+              12682
+            ],
+            "note": "Plan explicitly rejects merging these, but they are near-identical in title and both concern evidence in patent contexts. However, as noted in the plan, they are doctrinally distinct (interference vs. infringement litigation). No action needed; rejection is correct."
+          },
+          {
+            "ids": [
+              12738,
+              12761
+            ],
+            "note": "Plan explicitly rejects merging these, but they share similar titles and both concern patent defenses. However, equity defenses (e.g., laches) are distinct from non-equity defenses (e.g., non-infringement). No action needed; rejection is correct."
+          },
+          {
+            "ids": [
+              12529,
+              12681
+            ],
+            "note": "Plan explicitly rejects merging these, but they share the title 'Injunctions' and similar hierarchy paths. However, copyright and patent injunctions have distinct doctrinal tests (e.g., First Amendment vs. *eBay* factors). No action needed; rejection is correct."
+          },
+          {
+            "ids": [
+              12535,
+              12921
+            ],
+            "note": "Plan explicitly rejects merging these, but they share the title 'Secondary Liability' and similar hierarchy paths. However, copyright and trademark secondary liability have distinct tests (e.g., contributory infringement vs. control-based liability). No action needed; rejection is correct."
+          },
+          {
+            "ids": [
+              12559,
+              12583,
+              12634
+            ],
+            "note": "Plan explicitly rejects merging these, but they share the title 'Term of Protection' and concern IP term lengths. However, they are governed by distinct legal regimes (Berne Convention, original designs, TRIPS layout designs). No action needed; rejection is correct."
+          }
+        ]
+      },
+      "score": 1,
+      "score_reasons": [
+        "No false merges or moves were executed in the plan.",
+        "All adversarial critique verdicts were either non-existent or correctly rejected by the plan.",
+        "No missed duplicates were justifiably identified by the critique (all claimed duplicates were correctly rejected as distinct legal institutes).",
+        "No upheld bad canonical choices, unsafe moves, or incoherences were present.",
+        "The plan demonstrates consistent and justified reasoning for all rejections."
+      ]
+    }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [],
+    "moves": [],
+    "summary": "No deduplication or reorganization operations are required for the IP Law area. The accepted plan and adversarial critique confirm that all proposed merges and moves were correctly rejected due to doctrinal distinctions between the affected legal institutes (e.g., interference vs. infringement evidence, equity vs. non-equity defenses, copyright vs. patent injunctions, and distinct term-of-protection regimes). The taxonomy remains unchanged."
+  },
+  "kept_ids": [
+    12529,
+    12535,
+    12559,
+    12583,
+    12634,
+    12677,
+    12681,
+    12682,
+    12738,
+    12761,
+    12921
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...nto \\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: EOF while parsing an object at line 237 column 0 [type=json_invalid, input_value='\\n    \\t\\n {  \\n    \\n  ...   \\n    \\n    \\n    \\n', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value=\"[ThinkChunk(thinking=[Te...=Unset(), closed=True)]\", input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

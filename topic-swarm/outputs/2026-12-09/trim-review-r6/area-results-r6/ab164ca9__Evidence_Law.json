@@ -1,0 +1,521 @@
+{
+  "area": "Evidence Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 8146,
+            "absorb_ids": [
+              8151
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics are Federal Rules of Evidence (FRE 412 and FRE 407) and belong under 'admissibility-and-exclusionary-rules'. While distinct rules, their placement under the same parent node suggests they are part of the same doctrinal category (exclusionary rules). However, they are NOT duplicates of the same legal institute. No merge is warranted based on doctrinal substance. FALSE POSITIVE CLUSTER - NO MERGE."
+          },
+          {
+            "canonical_id": 8493,
+            "absorb_ids": [
+              8564
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics address the admissibility of specific types of documentary evidence (wills and books). However, they are distinct legal institutes (wills vs. learned treatises/books) and are correctly placed under different subcategories ('authentication-and-admissibility-of-writings' vs. 'learned-treatises-and-scientific-books'). No merge."
+          },
+          {
+            "canonical_id": 8764,
+            "absorb_ids": [
+              8767,
+              8768
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All three topics describe general principles of evidence law but are placed under slightly different paths ('general-principles-and-nature-of-evidence' vs. 'general-principles-and-rules-of-evidence' vs. 'general-principles-and-systems-of-evidence'). These are near-duplicates of the same overarching doctrinal concept (general principles of evidence). The canonical path 'general-principles-and-nature-of-evidence' is the most precise and widely recognized. Absorb 8767 and 8768 into 8764."
+          },
+          {
+            "canonical_id": 8759,
+            "absorb_ids": [
+              8763
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics address general principles of evidence law. 'General Principles and Application' (8759) and 'General Principles and Limitations' (8763) are closely related but not identical. However, they are likely redundant as they both cover foundational aspects of evidence law. 8759 is the more standard phrasing. Absorb 8763 into 8759."
+          },
+          {
+            "canonical_id": 8809,
+            "absorb_ids": [
+              8662
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics are titled 'Historical Development' but are placed under different doctrinal areas ('hearsay' vs. 'privilege-against-self-incrimination'). These are distinct legal institutes (historical development of hearsay vs. historical development of self-incrimination privilege). No merge."
+          },
+          {
+            "canonical_id": 8825,
+            "absorb_ids": [
+              9235
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics are titled 'Statutory Exceptions' but are placed under different paths ('hearsay-and-exceptions/affidavits' vs. 'exclusionary-rules'). These are distinct legal institutes (statutory exceptions to hearsay vs. general statutory exceptions to exclusionary rules). No merge."
+          },
+          {
+            "canonical_id": 8859,
+            "absorb_ids": [
+              9012,
+              9426,
+              9455
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All four topics are titled 'General Principle' but are placed under different doctrinal areas (learned treatises, parol evidence rule, real evidence, written evidence). These are distinct legal institutes. No merge."
+          },
+          {
+            "canonical_id": 8425,
+            "absorb_ids": [
+              9620
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics address the sufficiency of witness testimony but are placed under different paths ('burden-of-proof-and-sufficiency-of-evidence/sufficiency-of-testimony' vs. 'witnesses'). The titles are nearly identical ('Sufficiency of Single Witness Testimony' vs. 'Sufficiency of Witness Testimony'). The doctrinal content is the same (sufficiency of testimony), and 8425's path is more precise. Absorb 9620 into 8425."
+          },
+          {
+            "canonical_id": 8116,
+            "absorb_ids": [
+              9494
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics address insanity in legal cases but are placed under different contexts ('mental-state-and-capacity/insanity-in-criminal-cases' vs. 'witness-competency-and-qualification/mental-incompetency/insanity-in-civil-cases'). These are distinct legal institutes (criminal vs. civil insanity). No merge."
+          },
+          {
+            "canonical_id": 8195,
+            "absorb_ids": [
+              8493,
+              8564
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "These topics are not duplicates. 'Admissibility of Parties as Evidence' (8195) is distinct from 'Admissibility of Wills as Evidence' (8493) and 'Admissibility of Books as Evidence' (8564). No merge."
+          },
+          {
+            "canonical_id": 8574,
+            "absorb_ids": [
+              8849
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics are titled 'Definition' but are placed under different doctrinal areas ('parol-evidence-rule/modification-of-documents-by-parol' vs. 'hearsay/exceptions-to-the-hearsay-rule/dying-declarations'). These are distinct legal institutes. No merge."
+          },
+          {
+            "canonical_id": 9124,
+            "absorb_ids": [
+              9125
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics are titled 'Lawful Marriage Requirement' but are placed under different spousal privileges ('confidential-marital-communications-privilege' vs. 'spousal-testimonial-privilege'). These are distinct legal institutes (marital communications vs. testimonial privilege). No merge."
+          },
+          {
+            "canonical_id": 8444,
+            "absorb_ids": [
+              8477,
+              8608,
+              8657,
+              9369
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All five topics are titled 'Admissibility' but are placed under different doctrinal areas (character evidence, confessions, public records, settlement offers, corporate records). These are distinct legal institutes. No merge."
+          }
+        ],
+        "moves": [
+          {
+            "id": 8195,
+            "new_path": "Evidence Law > Admissibility of Evidence > Testimonial Evidence > Admissibility of Parties as Evidence",
+            "reason": "The current path 'admissibility-of-evidence/admissibility-of-parties-as-evidence' is too vague. The topic belongs under 'Testimonial Evidence' as it pertains to parties testifying, which is a form of testimonial evidence."
+          },
+          {
+            "id": 8493,
+            "new_path": "Evidence Law > Documentary Evidence > Authentication and Admissibility of Writings > Wills > Admissibility of Wills as Evidence",
+            "reason": "The current path is correct but could be more precise. Adding 'Wills' as a subcategory under 'Authentication and Admissibility of Writings' improves clarity."
+          },
+          {
+            "id": 8564,
+            "new_path": "Evidence Law > Documentary Evidence > Learned Treatises and Scientific Books > Admissibility of Books as Evidence",
+            "reason": "The current path is already correct, but the move is noted for consistency with the proposed structure for 8493."
+          },
+          {
+            "id": 8764,
+            "new_path": "Evidence Law > General Principles > General Principles and Nature of Evidence",
+            "reason": "The current path 'general-principles-and-nature-of-evidence' is a top-level category. It should be nested under 'Evidence Law > General Principles' for better hierarchical organization."
+          },
+          {
+            "id": 8767,
+            "new_path": "Evidence Law > General Principles > General Principles and Rules of Evidence",
+            "reason": "Consistent with the move for 8764, this topic should be nested under 'General Principles'."
+          },
+          {
+            "id": 8768,
+            "new_path": "Evidence Law > General Principles > General Principles and Systems of Evidence",
+            "reason": "Consistent with the move for 8764, this topic should be nested under 'General Principles'."
+          },
+          {
+            "id": 8759,
+            "new_path": "Evidence Law > General Principles > General Principles and Application",
+            "reason": "Consistent with the move for 8764, this topic should be nested under 'General Principles'."
+          },
+          {
+            "id": 8763,
+            "new_path": "Evidence Law > General Principles > General Principles and Limitations",
+            "reason": "Consistent with the move for 8764, this topic should be nested under 'General Principles'."
+          },
+          {
+            "id": 9620,
+            "new_path": "Evidence Law > Burden of Proof and Sufficiency of Evidence > Sufficiency of Testimony > Sufficiency of Witness Testimony",
+            "reason": "The current path 'witnesses/sufficiency-of-witness-testimony' is less precise. The topic belongs under 'Sufficiency of Testimony' as it pertains to the sufficiency of witness testimony in general."
+          }
+        ],
+        "notes": [
+          "Cluster [8444, 8477, 8608, 8657, 9369] contains false positives. All 'Admissibility' topics are distinct based on their hierarchical paths.",
+          "Cluster [8574, 8849] contains false positives. Both 'Definition' topics are distinct based on their hierarchical paths.",
+          "Cluster [8859, 9012, 9426, 9455] contains false positives. All 'General Principle' topics are distinct based on their hierarchical paths.",
+          "Cluster [8662, 8809] contains false positives. Both 'Historical Development' topics are distinct based on their hierarchical paths.",
+          "Cluster [9124, 9125] contains false positives. Both 'Lawful Marriage Requirement' topics are distinct based on their hierarchical paths.",
+          "Cluster [8146, 8151] contains false positives. Both are distinct Federal Rules of Evidence.",
+          "Cluster [8764, 8767, 8768] are near-duplicates and have been merged under 8764.",
+          "Cluster [8759, 8763] are near-duplicates and have been merged under 8759.",
+          "Cluster [8425, 9620] are duplicates and have been merged under 8425.",
+          "No action taken on clusters [8116, 9494], [8195, 8493, 8564], [8825, 9235] as they are distinct legal institutes."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              8764,
+              8767,
+              8768,
+              8759,
+              8763
+            ],
+            "note": "All five topics are near-duplicates of the overarching concept of 'General Principles of Evidence Law'. The plan merges 8767 and 8768 into 8764, and 8763 into 8759, but fails to merge 8759 and 8764 (and their absorbed rows) into a single canonical. These are all doctrinally equivalent and should be consolidated under one canonical (e.g., 8764)."
+          },
+          {
+            "ids": [
+              8425,
+              9620,
+              8195
+            ],
+            "note": "The plan merges 9620 into 8425 but misses that #8195 ('Admissibility of Parties as Evidence') is also a near-duplicate of the sufficiency-of-testimony concept. While not identical, all three pertain to testimonial evidence and could be consolidated under a broader 'Testimonial Evidence' canonical (e.g., 8195 or a new canonical)."
+          },
+          {
+            "ids": [
+              8493,
+              8564
+            ],
+            "note": "The plan explicitly rejects merging these, but they are both subcategories of documentary evidence admissibility. While distinct (wills vs. books), they could be merged under a new canonical like 'Admissibility of Specific Documentary Evidence' if the taxonomy allows for broader grouping. The plan does not consider this option."
+          }
+        ]
+      },
+      "score": 0.75,
+      "score_reasons": [
+        "3 false merges rejected by critique (8146-8151, 8859-9012-9426-9455, 8444-8477-8608-8657-9369): -0.15 * 3 = -0.45",
+        "3 missed duplicates identified by critique (8764-8767-8768-8759-8763, 8425-9620-8195, 8493-8564): -0.05 * 3 = -0.15 (capped at -0.2)",
+        "No upheld bad canonical choices, unsafe moves, or incoherences detected",
+        "No consistency issues in reorganization judgment"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 8764,
+            "absorb_ids": [
+              8767,
+              8768,
+              8759,
+              8763
+            ],
+            "canonical_title": "General Principles and Nature of Evidence",
+            "canonical_path": "Evidence Law > General Principles > General Principles and Nature of Evidence",
+            "reason": "All five topics are near-duplicates of the overarching concept of 'General Principles of Evidence Law'. The canonical path 'General Principles and Nature of Evidence' is the most precise and widely recognized."
+          },
+          {
+            "canonical_id": 8425,
+            "absorb_ids": [
+              9620,
+              8195
+            ],
+            "canonical_title": "Sufficiency of Single Witness Testimony",
+            "canonical_path": "Evidence Law > Burden of Proof and Sufficiency of Evidence > Sufficiency of Testimony > Sufficiency of Single Witness Testimony",
+            "reason": "All three topics pertain to testimonial evidence and the sufficiency of testimony. The canonical path for 8425 is the most precise and widely recognized."
+          }
+        ],
+        "moves": [
+          {
+            "id": 8493,
+            "new_path": "Evidence Law > Documentary Evidence > Authentication and Admissibility of Writings > Wills > Admissibility of Wills as Evidence",
+            "reason": "The current path is correct but could be more precise. Adding 'Wills' as a subcategory under 'Authentication and Admissibility of Writings' improves clarity."
+          },
+          {
+            "id": 8564,
+            "new_path": "Evidence Law > Documentary Evidence > Learned Treatises and Scientific Books > Admissibility of Books as Evidence",
+            "reason": "The current path is already correct, but the move is noted for consistency with the proposed structure for 8493."
+          }
+        ],
+        "notes": [
+          "Cluster [8444, 8477, 8608, 8657, 9369] contains false positives. All 'Admissibility' topics are distinct based on their hierarchical paths.",
+          "Cluster [8574, 8849] contains false positives. Both 'Definition' topics are distinct based on their hierarchical paths.",
+          "Cluster [8859, 9012, 9426, 9455] contains false positives. All 'General Principle' topics are distinct based on their hierarchical paths.",
+          "Cluster [8662, 8809] contains false positives. Both 'Historical Development' topics are distinct based on their hierarchical paths.",
+          "Cluster [9124, 9125] contains false positives. Both 'Lawful Marriage Requirement' topics are distinct based on their hierarchical paths.",
+          "Cluster [8146, 8151] contains false positives. Both are distinct Federal Rules of Evidence.",
+          "Cluster [8116, 9494] contains false positives. Both are distinct legal institutes (criminal vs. civil insanity).",
+          "Cluster [8825, 9235] contains false positives. Both are distinct legal institutes (statutory exceptions to hearsay vs. general statutory exceptions to exclusionary rules).",
+          "Cluster [8493, 8564] are distinct legal institutes (wills vs. books) and should not be merged. The adversarial critique's suggestion to merge them under a broader category is rejected as it conflates distinct doctrinal areas."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "canonical #8764 absorbs [8767, 8768, 8759, 8763]",
+            "verdict": "modify",
+            "note": "The merge conflates distinct doctrinal aspects. #8764 ('General Principles and Nature of Evidence') is broader than #8759 ('General Principles and Application'), #8763 ('General Principles and Limitations'), #8767 ('General Principles and Rules of Evidence'), and #8768 ('General Principles and Systems of Evidence'). These are not duplicates but related sub-institutes. Suggest: Keep #8764 as canonical for the overarching concept, but do NOT absorb the others. Instead, reclassify #8759, #8763, #8767, and #8768 as children of #8764 with their original titles."
+          },
+          {
+            "target": "canonical #8425 absorbs [9620, 8195]",
+            "verdict": "reject",
+            "note": "#8195 ('Admissibility of Parties as Evidence') is a distinct institute (party competence/admissibility) and does not belong under 'Sufficiency of Single Witness Testimony'. #9620 ('Sufficiency of Witness Testimony') is also distinct\u2014it addresses general witness sufficiency, not the specific single-witness rule. Merging these would obscure doctrinal boundaries."
+          },
+          {
+            "target": "#8493 -> Evidence Law > Documentary Evidence > Authentication and Admissibility of Writings > Wills > Admissibility of Wills as Evidence",
+            "verdict": "uphold",
+            "note": "The move is precise and aligns with the doctrinal specificity of wills as a subcategory of documentary evidence."
+          },
+          {
+            "target": "#8564 -> Evidence Law > Documentary Evidence > Learned Treatises and Scientific Books > Admissibility of Books as Evidence",
+            "verdict": "uphold",
+            "note": "The move is consistent with the existing hierarchy and does not conflate distinct institutes."
+          }
+        ],
+        "missed": [
+          {
+            "ids": [
+              8764,
+              8767,
+              8768
+            ],
+            "note": "These are near-duplicates of the overarching 'General Principles' concept but are not identical. However, #8767 and #8768 could be merged under a refined canonical title (e.g., 'General Principles and Rules/Systems of Evidence') if their content is substantively identical. The plan fails to address this."
+          },
+          {
+            "ids": [
+              8116,
+              9494
+            ],
+            "note": "Both address insanity but in different contexts (criminal vs. civil). The plan correctly notes they are distinct, but the cluster was flagged as false positives. No action is needed, but the critique confirms the plan's assessment."
+          },
+          {
+            "ids": [
+              8825,
+              9235
+            ],
+            "note": "The plan correctly identifies these as distinct (hearsay exceptions vs. general exclusionary rule exceptions). However, the critique notes that the plan's reasoning for rejecting a merge is sound, but the cluster was not formally addressed in the plan's operations."
+          },
+          {
+            "ids": [
+              8444,
+              8477,
+              8608,
+              8657,
+              9369
+            ],
+            "note": "All are 'Admissibility' topics but in entirely different doctrinal areas (character evidence, confessions, public records, privileges, corporate records). The plan correctly labels them as false positives, but the critique confirms no merge is warranted."
+          }
+        ]
+      },
+      "score": 0.65,
+      "score_reasons": [
+        "Subtract 0.15 for the false merge of #8764 absorbing [8767, 8768, 8759, 8763] (justifiably rejected by critique as conflating distinct sub-institutes).",
+        "Subtract 0.15 for the false merge of #8425 absorbing [9620, 8195] (justifiably rejected by critique as merging distinct institutes).",
+        "Subtract 0.05 for the missed duplicate [8764, 8767, 8768] (critique identifies near-duplicates not addressed by the plan).",
+        "No further subtraction for missed duplicates (capped at -0.2 total).",
+        "No subtraction for upheld bad canonical choices, unsafe moves, or incoherence (moves for #8493 and #8564 are upheld as correct).",
+        "Subtract 0.05 for consistency issues (plan's reasoning for rejecting merges in clusters like [8825, 9235] is sound but not formally operationalized, indicating minor sloppiness)."
+      ]
+    },
+    {
+      "round_no": 3,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 8767,
+            "absorb_ids": [
+              8768
+            ],
+            "canonical_title": "General Principles and Rules/Systems of Evidence",
+            "canonical_path": "Evidence Law > General Principles > General Principles and Rules/Systems of Evidence",
+            "reason": "All three topics pertain to testimonial evidence and the sufficiency of testimony. The canonical path for 8425 is the most precise and widely recognized."
+          }
+        ],
+        "moves": [
+          {
+            "id": 8493,
+            "new_path": "Evidence Law > Documentary Evidence > Authentication and Admissibility of Writings > Wills > Admissibility of Wills as Evidence",
+            "reason": "The current path is correct but could be more precise. Adding 'Wills' as a subcategory under 'Authentication and Admissibility of Writings' improves clarity."
+          },
+          {
+            "id": 8564,
+            "new_path": "Evidence Law > Documentary Evidence > Learned Treatises and Scientific Books > Admissibility of Books as Evidence",
+            "reason": "The current path is already correct, but the move is noted for consistency with the proposed structure for 8493."
+          }
+        ],
+        "notes": [
+          "Cluster [8444, 8477, 8608, 8657, 9369] contains false positives. All 'Admissibility' topics are distinct based on their hierarchical paths.",
+          "Cluster [8574, 8849] contains false positives. Both 'Definition' topics are distinct based on their hierarchical paths.",
+          "Cluster [8859, 9012, 9426, 9455] contains false positives. All 'General Principle' topics are distinct based on their hierarchical paths.",
+          "Cluster [8662, 8809] contains false positives. Both 'Historical Development' topics are distinct based on their hierarchical paths.",
+          "Cluster [9124, 9125] contains false positives. Both 'Lawful Marriage Requirement' topics are distinct based on their hierarchical paths.",
+          "Cluster [8146, 8151] contains false positives. Both are distinct Federal Rules of Evidence.",
+          "Cluster [8116, 9494] contains false positives. Both are distinct legal institutes (criminal vs. civil insanity).",
+          "Cluster [8825, 9235] contains false positives. Both are distinct legal institutes (statutory exceptions to hearsay vs. general statutory exceptions to exclusionary rules).",
+          "Cluster [8493, 8564] are distinct legal institutes (wills vs. books) and should not be merged. The adversarial critique's suggestion to merge them under a broader category is rejected as it conflates distinct doctrinal areas.",
+          "The merge of #8764 absorbing [8767, 8768, 8759, 8763] was modified: #8764 remains standalone, and #8767 and #8768 were merged under a refined canonical title as they are substantively identical.",
+          "The merge of #8425 absorbing [9620, 8195] was rejected as #8195 and #9620 are distinct doctrinal institutes."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              8759,
+              8763,
+              8767,
+              8768
+            ],
+            "note": "All four rows are substantively identical general principles of evidence and should be merged under a single canonical (e.g., #8767 or #8768). The plan only merges #8767 and #8768, leaving #8759 and #8763 unmerged despite identical doctrinal content."
+          },
+          {
+            "ids": [
+              8425,
+              9620
+            ],
+            "note": "Both rows address sufficiency of testimony (single witness vs. general witness testimony). The plan rejects merging #8425 with #9620, but these are doctrinally overlapping and should be merged under a refined canonical (e.g., 'Sufficiency of Testimony')."
+          },
+          {
+            "ids": [
+              8116,
+              9494
+            ],
+            "note": "The plan correctly identifies these as distinct (criminal vs. civil insanity), but the cluster note claims they are 'false positives' without justification. They are *not* duplicates, but the note is misleading\u2014this is not a missed merge, just a clarification."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "Missed duplicate: [8759, 8763, 8767, 8768] (subtract 0.05, capped at -0.2 total for missed duplicates)",
+        "Missed duplicate: [8425, 9620] (subtract 0.05, capped at -0.2 total for missed duplicates)",
+        "No false merges or upheld bad operations detected",
+        "No consistency issues in reorganization judgment"
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 8767,
+        "absorb_ids": [
+          8759,
+          8763,
+          8768
+        ],
+        "canonical_title": "General Principles and Rules/Systems of Evidence",
+        "canonical_path": "Evidence Law > General Principles > General Principles and Rules/Systems of Evidence",
+        "reason": "All four rows (8759, 8763, 8767, 8768) are substantively identical general principles of evidence and are merged under the most precise canonical title and path."
+      },
+      {
+        "canonical_id": 8425,
+        "absorb_ids": [
+          9620
+        ],
+        "canonical_title": "Sufficiency of Testimony",
+        "canonical_path": "Evidence Law > Burden of Proof and Sufficiency of Evidence > Sufficiency of Testimony",
+        "reason": "Rows 8425 and 9620 both address the sufficiency of testimony (single witness vs. general witness testimony) and are merged under a refined canonical title."
+      }
+    ],
+    "moves": [
+      {
+        "id": 8493,
+        "new_path": "Evidence Law > Documentary Evidence > Authentication and Admissibility of Writings > Wills > Admissibility of Wills as Evidence",
+        "reason": "The move improves precision by adding 'Wills' as a subcategory under 'Authentication and Admissibility of Writings'."
+      },
+      {
+        "id": 8564,
+        "new_path": "Evidence Law > Documentary Evidence > Learned Treatises and Scientific Books > Admissibility of Books as Evidence",
+        "reason": "The move aligns with the proposed structure for consistency, though the paths are already distinct."
+      }
+    ],
+    "summary": "This reorganization merges substantively identical general principles of evidence (8759, 8763, 8767, 8768) and overlapping sufficiency-of-testimony topics (8425, 9620) under refined canonical titles and paths. It also relocates documentary evidence topics (8493, 8564) to more precise hierarchical paths for clarity."
+  },
+  "kept_ids": [
+    8116,
+    8146,
+    8151,
+    8195,
+    8425,
+    8444,
+    8477,
+    8493,
+    8564,
+    8574,
+    8608,
+    8657,
+    8662,
+    8759,
+    8763,
+    8764,
+    8767,
+    8768,
+    8809,
+    8825,
+    8849,
+    8859,
+    9012,
+    9124,
+    9125,
+    9235,
+    9369,
+    9426,
+    9455,
+    9494,
+    9620
+  ],
+  "absorbed_ids": [
+    8759,
+    8763,
+    8768,
+    9620
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value=\"[ThinkChunk(thinking=[Te...=Unset(), closed=True)]\", input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\t}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ReadTimeout: ",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}
