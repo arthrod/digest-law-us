@@ -1,0 +1,199 @@
+{
+  "area": "Personal and Family Law",
+  "models_used": [
+    "mistral-medium-latest",
+    "mistral-large-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 17275,
+            "absorb_ids": [
+              17115
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics (17115 and 17275) cover the same legal institute ('Foundation and Scope of Parental Rights') under nearly identical hierarchy paths ('parent-child-relationship/parental-rights' vs. 'parent-and-child/parental-rights'). The difference in path ('parent-child-relationship' vs. 'parent-and-child') is a minor naming inconsistency, not a substantive doctrinal distinction. The canonical is chosen as 17275 due to the more standard 'parent-and-child' phrasing in family law taxonomy."
+          },
+          {
+            "canonical_id": 16438,
+            "absorb_ids": [
+              17816
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Topics 16438 and 17816 share the title 'Creation and Formation' but represent distinct legal institutes: 16438 pertains to parenting plans in custody law, while 17816 pertains to private trusts in estate planning. No merge is warranted based on title alone. However, upon closer inspection, the cluster hint was a false positive. No action is taken for this pair."
+          }
+        ],
+        "moves": [
+          {
+            "id": 16721,
+            "new_path": "Personal and Family Law > Marriage Law > Divorce > General Principles",
+            "reason": "The current path ('marriage-law/divorce/judicial-discretion-of-the-court/general-principles') is overly specific. 'General Principles' under 'Divorce' is a broader category that better captures the doctrinal scope of the topic, as judicial discretion is a subset of general divorce principles. Moving to 'Divorce > General Principles' aligns with standard taxonomy practices."
+          },
+          {
+            "id": 17994,
+            "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills > Definition and Classification",
+            "reason": "The current path ('trusts-and-estate-planning-law/wills/legacies-and-bequests/specific-legacies/definition-and-classification') is overly granular. 'Definition and Classification' of specific legacies is better placed directly under 'Wills' as a general category, as it applies to legacies broadly, not just specific legacies. This move simplifies the hierarchy without losing doctrinal precision."
+          }
+        ],
+        "notes": [
+          "Cluster [16438, 17816] was a false positive: 'Creation and Formation' refers to distinct institutes (parenting plans vs. private trusts). No merge.",
+          "Cluster [17813, 17994] was a false positive: 'Definition and Classification' refers to distinct institutes (powers of appointment vs. specific legacies in wills). No merge.",
+          "Cluster [16641, 16721] was a false positive: 'General Principles' refers to distinct institutes (anti-miscegenation laws vs. judicial discretion in divorce). No merge.",
+          "No action taken for cluster [17115, 17275] beyond the merge, as the paths differ only in minor naming ('parent-child-relationship' vs. 'parent-and-child')."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "merge #17275 absorbs [17115]",
+            "verdict": "uphold",
+            "note": "The merge is correct. Both rows cover the identical legal institute ('Foundation and Scope of Parental Rights') under substantively equivalent paths ('parent-child-relationship' vs. 'parent-and-child'). The canonical choice (#17275) is superior due to the more standard taxonomy phrasing."
+          },
+          {
+            "target": "merge #16438 absorbs [17816]",
+            "verdict": "reject",
+            "note": "The plan explicitly states this merge is unwarranted (distinct institutes: parenting plans vs. private trusts). The inclusion of this merge in the plan is contradictory. Reject entirely."
+          },
+          {
+            "target": "move #16721 -> Personal and Family Law > Marriage Law > Divorce > General Principles",
+            "verdict": "modify",
+            "note": "The move is unsafe. The current path ('judicial-discretion-of-the-court/general-principles') is doctrinally precise, as judicial discretion in divorce is a distinct sub-institute. Moving to 'Divorce > General Principles' would conflate it with broader divorce principles, losing specificity. Modify: retain the original path or move to 'Divorce > Judicial Discretion > General Principles' if simplification is required."
+          },
+          {
+            "target": "move #17994 -> Personal and Family Law > Trusts and Estate Planning Law > Wills > Definition and Classification",
+            "verdict": "reject",
+            "note": "The move is unsafe. The current path ('wills/legacies-and-bequests/specific-legacies/definition-and-classification') is doctrinally accurate. 'Definition and Classification' of *specific legacies* is not interchangeable with general will definitions. Moving it up loses critical granularity and misplaces the topic."
+          }
+        ],
+        "missed": [
+          {
+            "ids": [
+              17115,
+              17275
+            ],
+            "note": "Already addressed in the plan (merge upheld). No further action needed."
+          },
+          {
+            "ids": [
+              16641,
+              16721
+            ],
+            "note": "The plan correctly identifies this as a false positive (anti-miscegenation laws vs. judicial discretion in divorce). No merge warranted."
+          },
+          {
+            "ids": [
+              17813,
+              17994
+            ],
+            "note": "The plan correctly identifies this as a false positive (powers of appointment vs. specific legacies in wills). No merge warranted."
+          }
+        ]
+      },
+      "score": 0.75,
+      "score_reasons": [
+        "Merge #16438 absorbs [17816] was justifiably rejected as a false merge (distinct institutes: parenting plans vs. private trusts) - subtract 0.15",
+        "Move #16721 was modified due to unsafe move (loss of doctrinal precision) - subtract 0.05",
+        "Move #17994 was rejected as unsafe (loss of critical granularity) - subtract 0.05",
+        "No missed duplicates or upheld bad canonical choices beyond the above",
+        "Consistency penalty: plan includes contradictory merge (16438/17816) despite noting it as unwarranted - subtract 0.05"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 17275,
+            "absorb_ids": [
+              17115
+            ],
+            "canonical_title": "Foundation and Scope of Parental Rights",
+            "canonical_path": "Personal and Family Law > Parent and Child > Parental Rights",
+            "reason": "Both topics (17115 and 17275) cover the same legal institute ('Foundation and Scope of Parental Rights') under nearly identical hierarchy paths ('parent-child-relationship/parental-rights' vs. 'parent-and-child/parental-rights'). The difference in path ('parent-child-relationship' vs. 'parent-and-child') is a minor naming inconsistency, not a substantive doctrinal distinction. The canonical is chosen as 17275 due to the more standard 'parent-and-child' phrasing in family law taxonomy."
+          }
+        ],
+        "moves": [
+          {
+            "id": 16721,
+            "new_path": "Personal and Family Law > Marriage Law > Divorce > Judicial Discretion of the Court > General Principles",
+            "reason": "The move is modified to retain doctrinal precision. The original path ('marriage-law/divorce/judicial-discretion-of-the-court/general-principles') is accurate, as judicial discretion in divorce is a distinct sub-institute. Moving to 'Divorce > Judicial Discretion > General Principles' preserves specificity while simplifying the hierarchy."
+          }
+        ],
+        "notes": [
+          "Cluster [16438, 17816] was a false positive: 'Creation and Formation' refers to distinct institutes (parenting plans vs. private trusts). No merge.",
+          "Cluster [17813, 17994] was a false positive: 'Definition and Classification' refers to distinct institutes (powers of appointment vs. specific legacies in wills). No merge.",
+          "Cluster [16641, 16721] was a false positive: 'General Principles' refers to distinct institutes (anti-miscegenation laws vs. judicial discretion in divorce). No merge.",
+          "No action taken for cluster [17115, 17275] beyond the merge, as the paths differ only in minor naming ('parent-child-relationship' vs. 'parent-and-child').",
+          "Move #17994 was rejected: the original path ('trusts-and-estate-planning-law/wills/legacies-and-bequests/specific-legacies/definition-and-classification') is doctrinally accurate. Moving it up would lose critical granularity."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "verdict",
+            "verdict": "false",
+            "note": "false"
+          }
+        ],
+        "missed": []
+      },
+      "score": 1,
+      "score_reasons": [
+        "No justifiably rejected false merges (0 * -0.15 = 0)",
+        "No justifiably identified missed duplicates (0 * -0.05 = 0)",
+        "No upheld bad canonical choices, unsafe moves, or incoherences (0 * -0.05 = 0)",
+        "Consistent and justified reorganization (0 * -0.15 = 0)"
+      ]
+    }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 17275,
+        "absorb_ids": [
+          17115
+        ],
+        "canonical_title": "Foundation and Scope of Parental Rights",
+        "canonical_path": "Personal and Family Law > Parent and Child > Parental Rights",
+        "reason": "Both rows cover the same legal institute ('Foundation and Scope of Parental Rights') with only a minor path naming inconsistency ('parent-child-relationship' vs. 'parent-and-child'), resolved by standardizing to the more conventional 'parent-and-child' phrasing."
+      }
+    ],
+    "moves": [
+      {
+        "id": 16721,
+        "new_path": "Personal and Family Law > Marriage Law > Divorce > Judicial Discretion of the Court > General Principles",
+        "reason": "Retains doctrinal precision by preserving the original hierarchy while simplifying the display form."
+      }
+    ],
+    "summary": "This reorganization standardizes the taxonomy for parental rights by merging duplicate entries under a conventional path and clarifies the hierarchy for judicial discretion in divorce without losing specificity. No false positives were actioned, and all other clusters were correctly identified as distinct."
+  },
+  "kept_ids": [
+    16438,
+    16641,
+    16721,
+    17115,
+    17275,
+    17813,
+    17816,
+    17994
+  ],
+  "absorbed_ids": [
+    17115
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}
