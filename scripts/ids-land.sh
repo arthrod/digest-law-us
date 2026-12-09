@@ -58,7 +58,7 @@ stamp="$(date -u +%Y%m%dT%H%M%SZ)"
 branch="chore/ids-sync-$stamp"
 runner_sha="$(git -C "$RUNNER" rev-parse --short origin/main)"
 
-git add -q -- "${TRACKED_PATHS[@]}"
+git add -- "${TRACKED_PATHS[@]}"
 git checkout -q -b "$branch"
 git commit -q --no-verify -m "chore(ids): mint concepts for key-digest-runner@$runner_sha
 
