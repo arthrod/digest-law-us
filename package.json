@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "NODE_OPTIONS=--max-old-space-size=24576 astro dev",
     "dev:preview": "NODE_OPTIONS=--max-old-space-size=12288 PREVIEW_BUNDLES=10 astro dev",
-    "build": "pnpm run skills:index && pnpm run frontmatter:check && rm -rf public/pagefind && ASTRO_PRERENDER_WORKERS=${ASTRO_PRERENDER_WORKERS:-6} NODE_OPTIONS=--max-old-space-size=24576 astro build && bun scripts/write-mcp-catalog.ts && pagefind --site dist && cp -r dist/pagefind public/",
+    "build": "pnpm run skills:index && pnpm run frontmatter:check && rm -rf public/pagefind && ASTRO_PRERENDER_WORKERS=${ASTRO_PRERENDER_WORKERS:-6} NODE_OPTIONS=--max-old-space-size=12288 astro build && bun scripts/write-mcp-catalog.ts && pagefind --site dist && cp -r dist/pagefind public/",
     "build:preview": "rm -rf dist-preview && NODE_OPTIONS=--max-old-space-size=12288 PREVIEW_BUNDLES=10 astro build && pagefind --site dist-preview && (test -d public/pagefind || cp -r dist-preview/pagefind public/)",
     "preview:preview": "NODE_OPTIONS=--max-old-space-size=12288 PREVIEW_BUNDLES=10 astro preview",
     "preview": "NODE_OPTIONS=--max-old-space-size=24576 astro preview",
