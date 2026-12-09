@@ -1,0 +1,108 @@
+{
+  "area": "Public and Administrative Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 19938,
+            "absorb_ids": [
+              19979
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics (19938 and 19979) refer to the same legal institute\u2014Economically Motivated Adulteration (EMA)\u2014under the broader context of food safety. The canonical topic (19938) is placed under a more general and doctrinally sound hierarchy ('food-safety/adulteration-of-food'), while 19979 is a redundant entry under FSMA's preventive controls, which is a subset of the same concept. The title of 19938 is also more precise and standard."
+          },
+          {
+            "canonical_id": 19895,
+            "absorb_ids": [
+              19928
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics (19895 and 19928) refer to 'Enforcement' in the context of dietary supplement and food/drug regulation, respectively. However, 19895 is placed under DSHEA (Dietary Supplement Health and Education Act), a specific regulatory regime for dietary supplements, while 19928 is under the broader Federal Food, Drug, and Cosmetic Act (FFDCA). The enforcement of DSHEA is a subset of FFDCA enforcement, but the canonical placement (19895) is more specific and doctrinally accurate for the DSHEA context. The titles are identical, but the hierarchy confirms they address the same institute (enforcement mechanisms) in overlapping but distinct regulatory frameworks. Merging under 19895 preserves the more specific context."
+          }
+        ],
+        "moves": [
+          {
+            "id": 19928,
+            "new_path": "Public and Administrative Law > Dietary Supplement Regulation > DSHEA Regulatory Regime > Enforcement",
+            "reason": "The topic 19928 ('Enforcement') is currently misplaced under FFDCA's adulteration hierarchy. Given its absorption into 19895 (DSHEA enforcement), it should be moved to align with the DSHEA regulatory regime for consistency, as DSHEA enforcement is a distinct subset of FFDCA enforcement."
+          }
+        ],
+        "notes": [
+          "Cluster [19895, 19928] confirmed as duplicates after verifying doctrinal context (both address enforcement in overlapping regulatory regimes).",
+          "Cluster [19938, 19979] confirmed as duplicates after verifying they refer to the same legal institute (EMA) under food safety, with 19938 having the more general and accurate placement.",
+          "No additional duplicates or reorganization needs identified beyond the provided clusters."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              19928,
+              19979
+            ],
+            "note": "Both 19928 and 19979 are under FFDCA/FSMA hierarchies and address enforcement or EMA in overlapping regulatory contexts. The plan merges 19979 into 19938 and moves 19928 to DSHEA, but fails to recognize that 19928 and 19979 may also be doctrinally overlapping (both relate to FFDCA/FSMA enforcement mechanisms for EMA). This cluster was not evaluated for merging."
+          }
+        ]
+      },
+      "score": 0.95,
+      "score_reasons": [
+        "No false merges or rejected operations identified by the critique.",
+        "One missed duplicate pair ([19928, 19979]) identified by the critique, penalized at -0.05 (capped at -0.2).",
+        "No upheld bad canonical choices, unsafe moves, or incoherences identified.",
+        "Overall reorganization is consistent and justified."
+      ]
+    }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 19938,
+        "absorb_ids": [
+          19979
+        ],
+        "canonical_title": "Economically Motivated Adulteration",
+        "canonical_path": "Food Safety > Adulteration of Food",
+        "reason": "Row #19979 is a duplicate of #19938 under a different parent (FSMA > Preventive Controls) and should be merged into the canonical Food Safety hierarchy."
+      },
+      {
+        "canonical_id": 19895,
+        "absorb_ids": [
+          19928
+        ],
+        "canonical_title": "Enforcement",
+        "canonical_path": "Dietary Supplement Regulation > DSHEA Regulatory Regime > Enforcement",
+        "reason": "Row #19928 is a duplicate enforcement entry under FD&C Act > Adulteration and should be merged into the canonical DSHEA Regulatory Regime hierarchy."
+      }
+    ],
+    "moves": [],
+    "summary": "This reorganization consolidates duplicate entries for 'Economically Motivated Adulteration' and 'Enforcement' under their most appropriate canonical hierarchies (Food Safety and DSHEA Regulatory Regime, respectively), eliminating redundancy while preserving all relevant legal context."
+  },
+  "kept_ids": [
+    19895,
+    19928,
+    19938,
+    19979
+  ],
+  "absorbed_ids": [
+    19928,
+    19979
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ReadTimeout: ",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ReadTimeout: ",
+    "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

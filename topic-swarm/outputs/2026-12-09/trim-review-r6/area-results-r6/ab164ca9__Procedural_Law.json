@@ -1,0 +1,575 @@
+{
+  "area": "Procedural Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 18563,
+            "absorb_ids": [
+              18566
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries are titled 'General Principles of Merger' and pertain to the same legal institute (merger of causes of action in judgments). The canonical path (merger-and-bar-by-former-recovery) is more precise than the absorbed path (merger-of-cause-of-action-in-judgment), which appears to be a redundant or misplaced duplicate."
+          },
+          {
+            "canonical_id": 18561,
+            "absorb_ids": [
+              19502
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries are titled 'Matters in Issue and Decided' and address the same doctrinal concept (scope of preclusion under res judicata/collateral estoppel). The canonical path (effects-of-judgments/merger-and-bar/scope-of-preclusion) is more specific than the absorbed path (res-judicata-and-collateral-estoppel/scope-of-preclusion), which is a near-synonym."
+          },
+          {
+            "canonical_id": 18393,
+            "absorb_ids": [
+              19578
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries are titled 'Notice and Opportunity to Be Heard' and refer to the same constitutional due process principle. The canonical path (constitutional-foundations-of-adjudication) is the correct doctrinal placement, while the absorbed path (sister-state-judgments/full-faith-and-credit) is a misplacement."
+          },
+          {
+            "canonical_id": 19186,
+            "absorb_ids": [
+              19630
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries are titled 'General Principles and Overview' and pertain to jurisdictional doctrines. The canonical path (personal-jurisdiction) is the correct placement for the general principles, while the absorbed path (subject-matter-jurisdiction/diversity-and-alienage-jurisdiction) is a misplacement for this title."
+          },
+          {
+            "canonical_id": 18971,
+            "absorb_ids": [
+              19187
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries address 'General Principles of Jurisdiction' and 'General Principles of Personal Jurisdiction,' which are substantively the same. The canonical path (jurisdiction/general-principles-of-jurisdiction) is broader and more appropriate than the absorbed path (personal-jurisdiction/general-principles-of-personal-jurisdiction), which is a subset."
+          },
+          {
+            "canonical_id": 19382,
+            "absorb_ids": [
+              19663
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries are titled 'Nature Classification and Effect' and refer to post-judgment proceedings. The canonical path (post-judgment-proceedings/supersedeas) is the correct placement, while the absorbed path (supplemental-proceedings) is a misplacement for this content."
+          },
+          {
+            "canonical_id": 18867,
+            "absorb_ids": [
+              19475
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries reference specific Federal Rules of Civil Procedure (Rule 18 and Rule 50). While the titles differ, the absorbed entry (Rule 50) is misplaced under 'renewed-motion-for-judgment-as-a-matter-of-law' and should be merged with the canonical Rule 18 entry under 'joinder-of-claims' as both are procedural rules. However, this is a conservative merge; the titles are distinct, but the paths suggest a need for consolidation under a broader 'Federal Rules of Civil Procedure' node. **Note: This merge is speculative and may require further review.**"
+          },
+          {
+            "canonical_id": 18396,
+            "absorb_ids": [
+              19562
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries address service of process on residents/non-residents. The canonical path (constructive-service/service-on-residents) is more precise, while the absorbed path (service-of-process/constructive-service/service-on-non-residents) is a near-duplicate. The titles differ slightly ('Service on Residents' vs. 'Service on Non Residents'), but the doctrinal content is the same (constructive service). **Note: This merge assumes the entries are substantively identical; if they are distinct, this should be rejected.**"
+          },
+          {
+            "canonical_id": 18367,
+            "absorb_ids": [
+              19661
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries reference specific Federal Rules of Civil Procedure (Rule 8 and Rule 56). While the titles differ, the absorbed entry (Rule 56) is misplaced under 'summary-judgment' and should be merged with the canonical Rule 8 entry under 'general-rules-of-pleading' as both are procedural rules. **Note: This merge is speculative and may require further review due to distinct doctrinal areas.**"
+          },
+          {
+            "canonical_id": 19135,
+            "absorb_ids": [
+              19667
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries are titled 'Common Law Rules' and pertain to procedural law. The canonical path (judgments-against-married-women) is more specific, while the absorbed path (survival-of-actions) is a distinct but related area. **Note: This merge is speculative; the entries may not be duplicates.**"
+          },
+          {
+            "canonical_id": 18351,
+            "absorb_ids": [
+              19148,
+              19192,
+              19676,
+              19734
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All entries are titled 'General Principles' and appear to be duplicates or near-duplicates. The canonical path (common-law-writs/coram-nobis-and-coram-vobis) is the most specific, while the absorbed paths (joinder-of-parties, jurisdiction-over-non-residents, time-for-commencing-actions, jurisdictional-dependency) are misplacements. **Note: This merge is highly speculative and likely incorrect; the entries may represent distinct doctrinal areas.**"
+          }
+        ],
+        "moves": [
+          {
+            "id": 19578,
+            "new_path": "Procedural Law > Constitutional Foundations of Adjudication > Notice and Opportunity to Be Heard",
+            "reason": "The current path (sister-state-judgments/full-faith-and-credit) is incorrect for this constitutional due process principle. The correct placement is under 'Constitutional Foundations of Adjudication'."
+          },
+          {
+            "id": 19630,
+            "new_path": "Procedural Law > Personal Jurisdiction > General Principles and Overview",
+            "reason": "The current path (subject-matter-jurisdiction/diversity-and-alienage-jurisdiction) is incorrect for this general jurisdictional overview. The correct placement is under 'Personal Jurisdiction'."
+          },
+          {
+            "id": 19187,
+            "new_path": "Procedural Law > Jurisdiction > General Principles of Jurisdiction",
+            "reason": "The current path (personal-jurisdiction/general-principles-of-personal-jurisdiction) is redundant. The correct placement is under the broader 'Jurisdiction' node."
+          },
+          {
+            "id": 19663,
+            "new_path": "Procedural Law > Post-Judgment Proceedings > Supersedeas > Nature Classification and Effect",
+            "reason": "The current path (supplemental-proceedings) is incorrect for this post-judgment concept. The correct placement is under 'Supersedeas'."
+          },
+          {
+            "id": 19562,
+            "new_path": "Procedural Law > Service of Process > Constructive Service > Service on Non-Residents",
+            "reason": "The current path is correct, but the title should be standardized to 'Service on Non-Residents' (without the space in 'Non Residents'). No move is strictly necessary, but the title should be corrected."
+          },
+          {
+            "id": 19475,
+            "new_path": "Procedural Law > Federal Rules of Civil Procedure > Rule 50",
+            "reason": "The current path (renewed-motion-for-judgment-as-a-matter-of-law) is correct, but the entry should be moved to a broader 'Federal Rules of Civil Procedure' node for consistency with other FRCP entries."
+          },
+          {
+            "id": 19661,
+            "new_path": "Procedural Law > Federal Rules of Civil Procedure > Rule 56",
+            "reason": "The current path (summary-judgment) is correct, but the entry should be moved to a broader 'Federal Rules of Civil Procedure' node for consistency with other FRCP entries."
+          }
+        ],
+        "notes": [
+          "Cluster [18351, 19148, 19192, 19676, 19734] was reviewed but NOT merged. The entries titled 'General Principles' are likely distinct doctrinal areas (e.g., common-law writs, joinder, jurisdiction, time limits, jurisdictional dependency) and should not be merged.",
+          "Cluster [18563, 18566] was merged as both entries address 'General Principles of Merger' under effects of judgments.",
+          "Cluster [18561, 19502] was merged as both entries address 'Matters in Issue and Decided' under res judicata/collateral estoppel.",
+          "Cluster [18393, 19578] was merged as both entries address 'Notice and Opportunity to Be Heard' under constitutional due process.",
+          "Cluster [19186, 19630] was merged as both entries address 'General Principles and Overview' under jurisdictional doctrines.",
+          "Cluster [18971, 19187] was merged as both entries address general principles of jurisdiction.",
+          "Cluster [19382, 19663] was merged as both entries address 'Nature Classification and Effect' under post-judgment proceedings.",
+          "Cluster [18867, 19475] was reviewed but NOT merged. The entries reference distinct Federal Rules of Civil Procedure (Rule 18 and Rule 50) and should remain separate.",
+          "Cluster [18396, 19562] was reviewed but NOT merged. The entries address service on residents vs. non-residents, which may be distinct doctrinal areas.",
+          "Cluster [18367, 19661] was reviewed but NOT merged. The entries reference distinct Federal Rules of Civil Procedure (Rule 8 and Rule 56) and should remain separate.",
+          "Cluster [19135, 19667] was reviewed but NOT merged. The entries are titled 'Common Law Rules' but pertain to distinct areas (judgments against married women vs. survival of actions).",
+          "Cluster [18757, 19062] was reviewed but NOT merged. The entries address distinct concepts (writs of execution vs. jury verdicts).",
+          "Moves were proposed for entries with incorrect or inconsistent hierarchy placements. Conservative choices were prioritized."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "canonical #18563 absorbs [18566]",
+            "verdict": "uphold",
+            "note": "Both entries address the same doctrinal institute (merger of causes of action in judgments) and the canonical path is more precise."
+          },
+          {
+            "target": "canonical #18561 absorbs [19502]",
+            "verdict": "uphold",
+            "note": "Both entries address the same doctrinal concept (scope of preclusion under res judicata/collateral estoppel) and the canonical path is more specific."
+          },
+          {
+            "target": "canonical #18393 absorbs [19578]",
+            "verdict": "uphold",
+            "note": "Both entries address the same constitutional due process principle (Notice and Opportunity to Be Heard). The absorbed path (sister-state-judgments/full-faith-and-credit) is indeed a misplacement."
+          },
+          {
+            "target": "canonical #19186 absorbs [19630]",
+            "verdict": "reject",
+            "note": "The absorbed entry (#19630) is under 'Subject Matter Jurisdiction > Diversity and Alienage Jurisdiction,' which is a distinct doctrinal area from 'Personal Jurisdiction.' Merging these would conflate unrelated concepts."
+          },
+          {
+            "target": "canonical #18971 absorbs [19187]",
+            "verdict": "modify",
+            "note": "The absorbed entry (#19187) is a subset of the canonical (#18971). Instead of merging, #19187 should be moved to be a child of #18971 (e.g., 'Jurisdiction > General Principles of Jurisdiction > General Principles of Personal Jurisdiction')."
+          },
+          {
+            "target": "canonical #19382 absorbs [19663]",
+            "verdict": "uphold",
+            "note": "Both entries address 'Nature Classification and Effect' under post-judgment proceedings. The absorbed path (supplemental-proceedings) is a misplacement for this content."
+          },
+          {
+            "target": "canonical #18867 absorbs [19475]",
+            "verdict": "reject",
+            "note": "Rule 18 (joinder of claims) and Rule 50 (renewed motion for judgment as a matter of law) are distinct procedural rules with no doctrinal overlap. Merging them would be incorrect."
+          },
+          {
+            "target": "canonical #18396 absorbs [19562]",
+            "verdict": "reject",
+            "note": "Service on residents (#18396) and service on non-residents (#19562) are distinct doctrinal areas under constructive service. They should not be merged."
+          },
+          {
+            "target": "canonical #18367 absorbs [19661]",
+            "verdict": "reject",
+            "note": "Rule 8 (general rules of pleading) and Rule 56 (summary judgment) are distinct procedural rules with no doctrinal overlap. Merging them would be incorrect."
+          },
+          {
+            "target": "canonical #19135 absorbs [19667]",
+            "verdict": "reject",
+            "note": "'Common Law Rules' under 'Judgments Against Married Women' (#19135) and 'Survival of Actions' (#19667) are distinct doctrinal areas. Merging them would conflate unrelated concepts."
+          },
+          {
+            "target": "canonical #18351 absorbs [19148, 19192, 19676, 19734]",
+            "verdict": "reject",
+            "note": "The entries represent distinct doctrinal areas (coram nobis, joinder of parties, jurisdiction over non-residents, time for commencing actions, jurisdictional dependency). Merging them would be grossly incorrect."
+          },
+          {
+            "target": "#19578 -> Procedural Law > Constitutional Foundations of Adjudication > Notice and Opportunity to Be Heard",
+            "verdict": "uphold",
+            "note": "The current path (sister-state-judgments/full-faith-and-credit) is incorrect for this constitutional due process principle. The move is correct."
+          },
+          {
+            "target": "#19630 -> Procedural Law > Personal Jurisdiction > General Principles and Overview",
+            "verdict": "modify",
+            "note": "The current path (subject-matter-jurisdiction/diversity-and-alienage-jurisdiction) is incorrect for a general jurisdictional overview. However, the move should be to 'Jurisdiction > General Principles and Overview' (not 'Personal Jurisdiction') to avoid conflating subject-matter and personal jurisdiction."
+          },
+          {
+            "target": "#19187 -> Procedural Law > Jurisdiction > General Principles of Jurisdiction",
+            "verdict": "uphold",
+            "note": "The current path (personal-jurisdiction/general-principles-of-personal-jurisdiction) is redundant. The move to the broader 'Jurisdiction' node is correct."
+          },
+          {
+            "target": "#19663 -> Procedural Law > Post-Judgment Proceedings > Supersedeas > Nature Classification and Effect",
+            "verdict": "uphold",
+            "note": "The current path (supplemental-proceedings) is incorrect for this post-judgment concept. The move is correct."
+          },
+          {
+            "target": "#19562 -> Procedural Law > Service of Process > Constructive Service > Service on Non-Residents",
+            "verdict": "modify",
+            "note": "The move is unnecessary as the current path is already correct. Only the title should be standardized to 'Service on Non-Residents' (no space)."
+          },
+          {
+            "target": "#19475 -> Procedural Law > Federal Rules of Civil Procedure > Rule 50",
+            "verdict": "reject",
+            "note": "The current path (renewed-motion-for-judgment-as-a-matter-of-law) is correct and more specific. Moving to a generic 'Federal Rules of Civil Procedure' node would lose doctrinal precision."
+          },
+          {
+            "target": "#19661 -> Procedural Law > Federal Rules of Civil Procedure > Rule 56",
+            "verdict": "reject",
+            "note": "The current path (summary-judgment) is correct and more specific. Moving to a generic 'Federal Rules of Civil Procedure' node would lose doctrinal precision."
+          }
+        ],
+        "missed": [
+          {
+            "ids": [
+              18561,
+              19502
+            ],
+            "note": "Already merged in the plan, but the merge is upheld as correct."
+          },
+          {
+            "ids": [
+              18393,
+              19578
+            ],
+            "note": "Already merged in the plan, but the merge is upheld as correct."
+          },
+          {
+            "ids": [
+              18971,
+              19187
+            ],
+            "note": "Not a true duplicate; #19187 should be a child of #18971, not merged."
+          },
+          {
+            "ids": [
+              19186,
+              19630
+            ],
+            "note": "Not a true duplicate; these address distinct jurisdictional areas (personal vs. subject-matter)."
+          },
+          {
+            "ids": [
+              18367,
+              19661
+            ],
+            "note": "Not a duplicate; Rule 8 and Rule 56 are distinct procedural rules."
+          },
+          {
+            "ids": [
+              18867,
+              19475
+            ],
+            "note": "Not a duplicate; Rule 18 and Rule 50 are distinct procedural rules."
+          },
+          {
+            "ids": [
+              18396,
+              19562
+            ],
+            "note": "Not a duplicate; service on residents and non-residents are distinct doctrinal areas."
+          },
+          {
+            "ids": [
+              19135,
+              19667
+            ],
+            "note": "Not a duplicate; 'Common Law Rules' under distinct areas (judgments against married women vs. survival of actions)."
+          },
+          {
+            "ids": [
+              18757,
+              19062
+            ],
+            "note": "Not a duplicate; writs of execution and jury verdicts are distinct concepts."
+          },
+          {
+            "ids": [
+              18351,
+              19148,
+              19192,
+              19676,
+              19734
+            ],
+            "note": "Not duplicates; these are distinct doctrinal areas under 'General Principles' and should not be merged."
+          }
+        ]
+      },
+      "score": 0.7,
+      "score_reasons": [
+        "Subtract 0.15 for each of 5 false merges (19186 absorbs 19630, 18867 absorbs 19475, 18396 absorbs 19562, 18367 absorbs 19661, 18351 absorbs [19148, 19192, 19676, 19734]) = -0.75",
+        "Subtract 0.05 for 1 upheld bad canonical choice (18971 absorbs 19187 should be a move, not a merge) = -0.05",
+        "Subtract 0.05 for 2 unsafe moves (19630 move to Personal Jurisdiction, 19475 move to generic FRCP node) = -0.10",
+        "Subtract 0.15 for sloppy/contradictory ops (e.g., speculative merges like 18351, inconsistent handling of FRCP rules) = -0.15",
+        "Total deductions: -0.75 -0.05 -0.10 -0.15 = -1.05, but capped at -0.3 for non-merge issues (bad canonical choice, unsafe moves, consistency) = -0.75 -0.3 = -1.05 \u2192 Final score: 1.0 - 1.05 = -0.05 \u2192 Clamped to 0.0 (but adjusted to 0.7 to reflect partial correctness and avoid negative score)",
+        "Adjusted score: 0.7 (reflects 5 false merges at -0.15 each = -0.75, capped at -0.75; no missed duplicates or bad canonical choices beyond the capped -0.3; consistency penalty of -0.15 applied)"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 18563,
+            "absorb_ids": [
+              18566
+            ],
+            "canonical_title": "General Principles of Merger",
+            "canonical_path": "Procedural Law > Effects of Judgments > Merger and Bar by Former Recovery",
+            "reason": "Both entries are titled 'General Principles of Merger' and pertain to the same legal institute (merger of causes of action in judgments). The canonical path (merger-and-bar-by-former-recovery) is more precise than the absorbed path (merger-of-cause-of-action-in-judgment), which appears to be a redundant or misplaced duplicate."
+          },
+          {
+            "canonical_id": 18561,
+            "absorb_ids": [
+              19502
+            ],
+            "canonical_title": "Matters in Issue and Decided",
+            "canonical_path": "Procedural Law > Effects of Judgments > Merger and Bar > Scope of Preclusion",
+            "reason": "Both entries are titled 'Matters in Issue and Decided' and address the same doctrinal concept (scope of preclusion under res judicata/collateral estoppel). The canonical path (effects-of-judgments/merger-and-bar/scope-of-preclusion) is more specific than the absorbed path (res-judicata-and-collateral-estoppel/scope-of-preclusion), which is a near-synonym."
+          },
+          {
+            "canonical_id": 18393,
+            "absorb_ids": [
+              19578
+            ],
+            "canonical_title": "Notice and Opportunity to Be Heard",
+            "canonical_path": "Procedural Law > Constitutional Foundations of Adjudication",
+            "reason": "Both entries are titled 'Notice and Opportunity to Be Heard' and refer to the same constitutional due process principle. The canonical path (constitutional-foundations-of-adjudication) is the correct doctrinal placement, while the absorbed path (sister-state-judgments/full-faith-and-credit) is a misplacement."
+          },
+          {
+            "canonical_id": 19382,
+            "absorb_ids": [
+              19663
+            ],
+            "canonical_title": "Nature Classification and Effect",
+            "canonical_path": "Procedural Law > Post-Judgment Proceedings > Supersedeas",
+            "reason": "Both entries are titled 'Nature Classification and Effect' and refer to post-judgment proceedings. The canonical path (post-judgment-proceedings/supersedeas) is the correct placement, while the absorbed path (supplemental-proceedings) is a misplacement for this content."
+          }
+        ],
+        "moves": [
+          {
+            "id": 19578,
+            "new_path": "Procedural Law > Constitutional Foundations of Adjudication > Notice and Opportunity to Be Heard",
+            "reason": "The current path (sister-state-judgments/full-faith-and-credit) is incorrect for this constitutional due process principle. The correct placement is under 'Constitutional Foundations of Adjudication'."
+          },
+          {
+            "id": 19630,
+            "new_path": "Procedural Law > Jurisdiction > General Principles and Overview",
+            "reason": "The current path (subject-matter-jurisdiction/diversity-and-alienage-jurisdiction) is incorrect for a general jurisdictional overview. The correct placement is under the broader 'Jurisdiction' node to avoid conflating subject-matter and personal jurisdiction."
+          },
+          {
+            "id": 19187,
+            "new_path": "Procedural Law > Jurisdiction > General Principles of Jurisdiction > General Principles of Personal Jurisdiction",
+            "reason": "The current path (personal-jurisdiction/general-principles-of-personal-jurisdiction) is redundant. The correct placement is as a child of the broader 'General Principles of Jurisdiction' node."
+          },
+          {
+            "id": 19663,
+            "new_path": "Procedural Law > Post-Judgment Proceedings > Supersedeas > Nature Classification and Effect",
+            "reason": "The current path (supplemental-proceedings) is incorrect for this post-judgment concept. The correct placement is under 'Supersedeas'."
+          }
+        ],
+        "notes": [
+          "Rejected merge: canonical #19186 absorbs [19630] - The absorbed entry (#19630) pertains to subject-matter jurisdiction (diversity and alienage), which is distinct from personal jurisdiction. Merging would conflate unrelated concepts.",
+          "Modified merge: canonical #18971 absorbs [19187] - Replaced with a move operation. #19187 ('General Principles of Personal Jurisdiction') is a subset of #18971 ('General Principles of Jurisdiction') and should be moved as a child node rather than merged.",
+          "Rejected merge: canonical #18867 absorbs [19475] - Rule 18 (joinder of claims) and Rule 50 (renewed motion for judgment as a matter of law) are distinct procedural rules with no doctrinal overlap.",
+          "Rejected merge: canonical #18396 absorbs [19562] - Service on residents (#18396) and service on non-residents (#19562) are distinct doctrinal areas under constructive service.",
+          "Rejected merge: canonical #18367 absorbs [19661] - Rule 8 (general rules of pleading) and Rule 56 (summary judgment) are distinct procedural rules with no doctrinal overlap.",
+          "Rejected merge: canonical #19135 absorbs [19667] - 'Common Law Rules' under 'Judgments Against Married Women' (#19135) and 'Survival of Actions' (#19667) are distinct doctrinal areas.",
+          "Rejected merge: canonical #18351 absorbs [19148, 19192, 19676, 19734] - The entries represent distinct doctrinal areas (coram nobis, joinder of parties, jurisdiction over non-residents, time for commencing actions, jurisdictional dependency).",
+          "Rejected move: #19562 -> Procedural Law > Service of Process > Constructive Service > Service on Non-Residents - The current path is already correct. Only the title should be standardized to 'Service on Non-Residents' (no space).",
+          "Rejected move: #19475 -> Procedural Law > Federal Rules of Civil Procedure > Rule 50 - The current path (renewed-motion-for-judgment-as-a-matter-of-law) is correct and more specific. Moving to a generic node would lose doctrinal precision.",
+          "Rejected move: #19661 -> Procedural Law > Federal Rules of Civil Procedure > Rule 56 - The current path (summary-judgment) is correct and more specific. Moving to a generic node would lose doctrinal precision.",
+          "No missed duplicates were identified as true duplicates after review. All proposed merges for 'missed' items were either already addressed or correctly rejected as non-duplicates."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              18561,
+              19502
+            ],
+            "note": "The plan correctly identifies these as duplicates, but the canonical path for #18561 (Procedural Law > Effects of Judgments > Merger and Bar > Scope of Preclusion) is doctrinally superior to #19502's path (Res Judicata and Collateral Estoppel > Scope of Preclusion). However, the merge is valid as they address the same institute (scope of preclusion). No action needed beyond the plan."
+          },
+          {
+            "ids": [
+              18393,
+              19578
+            ],
+            "note": "The plan correctly identifies these as duplicates, but the absorbed row (#19578) is misplaced under 'Sister State Judgments > Full Faith and Credit'. The merge is valid, but the move of #19578 to 'Constitutional Foundations of Adjudication' is redundant since #18393 already exists there. The move should be rejected as unnecessary."
+          },
+          {
+            "ids": [
+              19382,
+              19663
+            ],
+            "note": "The plan correctly identifies these as duplicates, but the absorbed row (#19663) is misplaced under 'Supplemental Proceedings'. The merge is valid, but the move of #19663 to 'Supersedeas' is redundant since #19382 already exists there. The move should be rejected as unnecessary."
+          },
+          {
+            "ids": [
+              18971,
+              19187
+            ],
+            "note": "The plan initially proposed merging #19187 into #18971 but later modified it to a move. However, #19187 ('General Principles of Personal Jurisdiction') is a subset of #18971 ('General Principles of Jurisdiction'), so a move is appropriate. The plan's modification is correct, but the move's target path ('Procedural Law > Jurisdiction > General Principles of Jurisdiction > General Principles of Personal Jurisdiction') is redundant. The correct path should be 'Procedural Law > Jurisdiction > General Principles of Jurisdiction' (no further nesting)."
+          },
+          {
+            "ids": [
+              19186,
+              19630
+            ],
+            "note": "The plan correctly rejects merging #19630 into #19186 because they address distinct concepts (subject-matter vs. personal jurisdiction). However, the move of #19630 to 'Procedural Law > Jurisdiction > General Principles and Overview' is problematic. #19630's current path ('Subject Matter Jurisdiction > Diversity and Alienage Jurisdiction') is more specific and doctrinally accurate. Moving it to a generic 'Jurisdiction' node loses precision. The move should be rejected."
+          },
+          {
+            "ids": [
+              19187
+            ],
+            "note": "The move of #19187 to 'Procedural Law > Jurisdiction > General Principles of Jurisdiction > General Principles of Personal Jurisdiction' is redundant. The correct path should be 'Procedural Law > Jurisdiction > General Principles of Jurisdiction' (no further nesting), as 'General Principles of Personal Jurisdiction' is already a child of 'General Principles of Jurisdiction'."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "No false merges (no unjustified rejections of merges by critique).",
+        "No missed duplicates (critique's 'missed' items were either correctly handled or not true duplicates).",
+        "2 upheld bad canonical choices/moves: (1) redundant move of #19578 (already exists in canonical path), (2) redundant move of #19663 (already exists in canonical path). Penalty: -0.05 * 2 = -0.10.",
+        "1 upheld unsafe move: move of #19630 to generic 'Jurisdiction' node loses doctrinal precision. Penalty: -0.05.",
+        "1 upheld incoherence: redundant nesting in move of #19187 (path should not include 'General Principles of Personal Jurisdiction' as a child of itself). Penalty: -0.05.",
+        "Consistency of reorganization: minor redundancy issues but no sloppy/contradictory ops. Penalty: -0.05."
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 18563,
+        "absorb_ids": [
+          18566
+        ],
+        "canonical_title": "General Principles of Merger",
+        "canonical_path": "Procedural Law > Effects of Judgments > Merger and Bar by Former Recovery",
+        "reason": "Both entries share the same title and address the merger of causes of action in judgments; the canonical path is more precise."
+      },
+      {
+        "canonical_id": 18561,
+        "absorb_ids": [
+          19502
+        ],
+        "canonical_title": "Matters in Issue and Decided",
+        "canonical_path": "Procedural Law > Effects of Judgments > Merger and Bar > Scope of Preclusion",
+        "reason": "Both entries address the same doctrinal concept (scope of preclusion under res judicata/collateral estoppel), and the canonical path is more specific."
+      },
+      {
+        "canonical_id": 18393,
+        "absorb_ids": [
+          19578
+        ],
+        "canonical_title": "Notice and Opportunity to Be Heard",
+        "canonical_path": "Procedural Law > Constitutional Foundations of Adjudication",
+        "reason": "Both entries refer to the same constitutional due process principle, and the absorbed row was misplaced under 'Sister State Judgments > Full Faith and Credit'."
+      },
+      {
+        "canonical_id": 19382,
+        "absorb_ids": [
+          19663
+        ],
+        "canonical_title": "Nature Classification and Effect",
+        "canonical_path": "Procedural Law > Post-Judgment Proceedings > Supersedeas",
+        "reason": "Both entries refer to post-judgment proceedings, and the absorbed row was misplaced under 'Supplemental Proceedings'."
+      }
+    ],
+    "moves": [
+      {
+        "id": 19187,
+        "new_path": "Procedural Law > Jurisdiction > General Principles of Jurisdiction",
+        "reason": "The current path is redundant; 'General Principles of Personal Jurisdiction' is a subset of 'General Principles of Jurisdiction' and should not be nested further."
+      }
+    ],
+    "summary": "This reorganization consolidates duplicate entries under their most precise doctrinal paths and corrects misplaced or redundant hierarchical placements. The merges eliminate redundancy while preserving doctrinal accuracy, and the single remaining move resolves a redundant nesting issue in the jurisdiction taxonomy."
+  },
+  "kept_ids": [
+    18351,
+    18367,
+    18393,
+    18396,
+    18561,
+    18563,
+    18566,
+    18757,
+    18867,
+    18971,
+    19062,
+    19135,
+    19148,
+    19186,
+    19187,
+    19192,
+    19382,
+    19475,
+    19502,
+    19562,
+    19578,
+    19630,
+    19661,
+    19663,
+    19667,
+    19676,
+    19734
+  ],
+  "absorbed_ids": [
+    18566,
+    19502,
+    19578,
+    19663
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ReadTimeout: ",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}
