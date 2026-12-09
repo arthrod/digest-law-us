@@ -1,0 +1,78 @@
+{
+  "area": "Constitutional and Civil Rights Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 1870,
+            "absorb_ids": [
+              1662
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The topic 'Overview' at #1870 is the canonical high-level overview of Constitutional and Civil Rights Law, while #1662 is a misplaced duplicate (an 'Overview' nested under executive-power/executive-orders, which is doctrinally inconsistent for a general overview). The same legal institute (general overview) appears twice, with #1870 in the correct hierarchical placement."
+          }
+        ],
+        "moves": [],
+        "notes": [
+          "The 'Overview' at #1662 is misplaced under executive-power/executive-orders and should be absorbed into the canonical overview at #1870."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              1662,
+              1870
+            ],
+            "note": "No other near-identical rows are visible in the provided data, but the merge itself is the only operation under review."
+          }
+        ]
+      },
+      "score": 1,
+      "score_reasons": [
+        "No critique verdicts reject the merge as a false merge",
+        "No justifiably identified missed duplicates (the merge addresses the only candidate pair)",
+        "No upheld bad canonical choices, unsafe moves, or incoherencies",
+        "Overall reorganization judgment is consistent and justified"
+      ]
+    }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 1870,
+        "absorb_ids": [
+          1662
+        ],
+        "canonical_title": "Overview",
+        "canonical_path": "Constitutional and Civil Rights Law",
+        "reason": "The canonical overview (#1870) at the root of the area absorbs the misplaced duplicate overview (#1662) nested under Executive Power > Executive Orders, resolving hierarchical inconsistency."
+      }
+    ],
+    "moves": [],
+    "summary": "This reorganization consolidates the general 'Overview' of Constitutional and Civil Rights Law under its correct hierarchical root, eliminating a duplicate misplaced under Executive Power > Executive Orders. The merge ensures a single, authoritative overview for the area."
+  },
+  "kept_ids": [
+    1662,
+    1870
+  ],
+  "absorbed_ids": [
+    1662
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

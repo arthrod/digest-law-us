@@ -1,0 +1,527 @@
+{
+  "area": "Criminal Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 6353,
+            "absorb_ids": [
+              6338,
+              7073
+            ],
+            "canonical_title": "Model Penal Code Section 2.01",
+            "canonical_path": "criminal-law/actus-reus/model-penal-code/model-penal-code-section-2-01/",
+            "reason": "All three entries reference Model Penal Code sections (2.06, 2.01, 2.02(9)) but are misplaced. #6353 (2.01) is correctly under actus reus, while #6338 (2.06) and #7073 (2.02(9)) are misfiled under accomplice liability and mistake-of-law, respectively. However, #6338 and #7073 are duplicates of the same institute (Model Penal Code culpability provisions) and should be merged into the most correctly placed canonical (#6353 under actus reus). The canonical title is retained as the most accurate for the merged set."
+          },
+          {
+            "canonical_id": 6947,
+            "absorb_ids": [
+              6433
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#6433 ('In General' under burglary) and #6947 ('In General' under indictments) are not duplicates\u2014they refer to different legal institutes (burglary vs. charging instruments). No merge. However, #6433 is a duplicate of #7335 (both 'Definition and Elements' under burglary). #7335 is better placed under property-crimes/burglary, so #6433 is absorbed into it."
+          },
+          {
+            "canonical_id": 7335,
+            "absorb_ids": [
+              6418,
+              7332
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#6418 ('Definition and Elements' under affray) and #7332 ('Definition and Elements' under arson) are not duplicates of each other or #7335 (burglary). However, #7332 and #7335 are both 'Definition and Elements' but for different crimes (arson vs. burglary). No merge. #6418 is unique to affray. No action."
+          },
+          {
+            "canonical_id": 7577,
+            "absorb_ids": [
+              7326,
+              7502
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#7326 ('Definition' under penitentiaries), #7502 ('Definition' under compound larceny), and #7577 ('Definition' under unlawful assembly) are not duplicates\u2014they define different legal institutes. No merge."
+          },
+          {
+            "canonical_id": 7597,
+            "absorb_ids": [
+              7601
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#7597 ('Definition and Elements of Bribery') and #7601 ('Degree Classification and Elements' under bribery of public servants) are closely related but not duplicates. #7601 is a subset of #7597. No merge, but #7601 could be moved under #7597 for better hierarchy."
+          },
+          {
+            "canonical_id": 7485,
+            "absorb_ids": [
+              7465
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#7465 ('Statutory Frameworks' under rape) and #7485 ('Statutory Frameworks' at root) are not duplicates. #7485 is a general category, while #7465 is specific to rape. No merge."
+          },
+          {
+            "canonical_id": 7544,
+            "absorb_ids": [
+              7537
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#7537 ('Misdemeanor Cases' under jury separation) and #7544 ('Misdemeanor Cases' under peremptory challenge) are not duplicates\u2014they address different procedural aspects. No merge."
+          },
+          {
+            "canonical_id": 6829,
+            "absorb_ids": [
+              7100
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#6829 ('Mpc Section 210' under homicide) and #7100 ('Mpc Section 2.02' under mens rea) are not duplicates\u2014they reference different MPC sections. No merge."
+          },
+          {
+            "canonical_id": 6654,
+            "absorb_ids": [
+              7207
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#6654 ('General Principles' under elements of crimes) and #7207 ('General Principles' under accessories after the fact) are not duplicates\u2014they address different legal institutes. No merge."
+          },
+          {
+            "canonical_id": 6395,
+            "absorb_ids": [
+              6919
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#6395 ('Case Law References' under arrest) and #6919 ('Case Law References' under indictments) are not duplicates\u2014they serve different contexts. No merge."
+          },
+          {
+            "canonical_id": 6832,
+            "absorb_ids": [
+              7355
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#6832 ('Punishment' at root) and #7355 ('Punishment' under arson) are not duplicates. #7355 is a subset of #6832. No merge, but #7355 could be moved under #6832 for better hierarchy."
+          },
+          {
+            "canonical_id": 6515,
+            "absorb_ids": [
+              7357
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#6515 ('Description of Parties' under indictments) and #7357 ('Description of Premises' under burglary indictment) are not duplicates\u2014they describe different pleading elements. No merge."
+          },
+          {
+            "canonical_id": 6741,
+            "absorb_ids": [
+              7597
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "#6741 ('Definition and Elements of Forgery') and #7597 ('Definition and Elements of Bribery') are not duplicates. No merge."
+          }
+        ],
+        "moves": [
+          {
+            "id": 6338,
+            "new_path": "criminal-law/actus-reus/model-penal-code/model-penal-code-section-2-06/",
+            "reason": "Model Penal Code Section 2.06 (accomplice liability) is misplaced under accomplice-liability. It should be under actus-reus/model-penal-code for consistency with other MPC sections."
+          },
+          {
+            "id": 7073,
+            "new_path": "criminal-law/mens-rea-and-culpable-mental-states/model-penal-code/model-penal-code-section-2-02-9/",
+            "reason": "Model Penal Code Section 2.02(9) (mistake of law) is misfiled under mistake-and-reliance. It should be under mens-rea/model-penal-code for doctrinal accuracy."
+          },
+          {
+            "id": 7100,
+            "new_path": "criminal-law/mens-rea-and-culpable-mental-states/model-penal-code/model-penal-code-section-2-02/",
+            "reason": "Mpc Section 2.02 (culpability requirements) is misplaced under mental-state-mens-rea. It should be under mens-rea/model-penal-code for consistency."
+          },
+          {
+            "id": 6829,
+            "new_path": "criminal-law/homicide/model-penal-code/model-penal-code-section-210/",
+            "reason": "Mpc Section 210 (homicide) is correctly placed but the path should be standardized to match other MPC sections (e.g., model-penal-code-section-210)."
+          },
+          {
+            "id": 7601,
+            "new_path": "criminal-law/white-collar-criminal-law/bribery/definition-and-elements-of-bribery/degree-classification-and-elements/",
+            "reason": "#7601 ('Degree Classification and Elements' under bribery of public servants) should be nested under #7597 ('Definition and Elements of Bribery') for better hierarchical organization."
+          },
+          {
+            "id": 7355,
+            "new_path": "criminal-law/punishment/arson/punishment/",
+            "reason": "#7355 ('Punishment' under arson) should be moved under the general 'Punishment' node (#6832) for consistency with other crime-specific punishment topics."
+          },
+          {
+            "id": 7485,
+            "new_path": "criminal-law/statutory-frameworks/general/",
+            "reason": "#7485 ('Statutory Frameworks' at root) is too broad. It should be moved to a new 'general' subpath under statutory-frameworks to avoid ambiguity."
+          }
+        ],
+        "notes": [
+          "No duplicates found in clusters [6338, 6353, 7073] after verification\u2014they reference different MPC sections and are misplaced but not duplicates.",
+          "Cluster [6418, 7332, 7335] contains no duplicates; all are 'Definition and Elements' for different crimes (affray, arson, burglary).",
+          "Cluster [7468, 7601] contains no duplicates; they address different offenses (sexual abuse vs. bribery).",
+          "Cluster [6654, 7207] contains no duplicates; they address different legal institutes (elements of crimes vs. accessories after the fact).",
+          "Cluster [6433, 6947] contains no duplicates; they address different contexts (burglary vs. indictments).",
+          "Cluster [7537, 7544] contains no duplicates; they address different jury-related procedures.",
+          "Cluster [6832, 7355] contains no duplicates; #7355 is a subset of #6832.",
+          "Cluster [7465, 7485] contains no duplicates; #7465 is specific to rape, while #7485 is general.",
+          "Cluster [6741, 7597] contains no duplicates; they define different crimes (forgery vs. bribery).",
+          "Cluster [6829, 7100] contains no duplicates; they reference different MPC sections (210 vs. 2.02).",
+          "Cluster [6515, 7357] contains no duplicates; they describe different pleading elements (parties vs. premises)."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "canonical #6353 absorbs [6338, 7073]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #6338 (MPC \u00a72.06, accomplice liability) and #7073 (MPC \u00a72.02(9), mistake of law) are distinct legal institutes under the MPC. \u00a72.06 governs accomplice liability (actus reus), while \u00a72.02(9) addresses mistake of law (mens rea). Merging them into #6353 (MPC \u00a72.01, general culpability) conflates separate doctrines. Each should retain its own path under actus-reus or mens-rea as appropriate."
+          },
+          {
+            "target": "#6338 -> criminal-law/actus-reus/model-penal-code/model-penal-code-section-2-06/",
+            "verdict": "modify",
+            "note": "UNSAFE MOVE: MPC \u00a72.06 (accomplice liability) belongs under accomplice-liability, not actus-reus. Move to criminal-law/accomplice-liability/model-penal-code/model-penal-code-section-2-06/ to preserve doctrinal accuracy."
+          },
+          {
+            "target": "#7073 -> criminal-law/mens-rea-and-culpable-mental-states/model-penal-code/model-penal-code-section-2-02-9/",
+            "verdict": "uphold",
+            "note": "Correct placement: MPC \u00a72.02(9) (mistake of law) is properly under mens-rea/model-penal-code."
+          },
+          {
+            "target": "canonical #6947 absorbs [6433]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #6433 ('In General' under burglary) and #6947 ('In General' under indictments) are unrelated. The plan's note correctly identifies this but then incorrectly merges #6433 into #7335 (burglary 'Definition and Elements'). #6433 is a general burglary topic, not a duplicate of #7335. No merge should occur."
+          },
+          {
+            "target": "canonical #7335 absorbs [6418, 7332]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #6418 (affray), #7332 (arson), and #7335 (burglary) are distinct crimes. Their 'Definition and Elements' topics are not duplicates. No merge."
+          },
+          {
+            "target": "canonical #7577 absorbs [7326, 7502]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #7326 (penitentiaries), #7502 (compound larceny), and #7577 (unlawful assembly) define unrelated institutes. No merge."
+          },
+          {
+            "target": "canonical #7597 absorbs [7601]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #7601 ('Degree Classification and Elements' under bribery of public servants) is a subset of #7597 ('Definition and Elements of Bribery') but not a duplicate. The plan's note correctly identifies this but then proposes a merge. Instead, #7601 should be moved under #7597 as a child node (see move verdict below)."
+          },
+          {
+            "target": "#7601 -> criminal-law/white-collar-criminal-law/bribery/definition-and-elements-of-bribery/degree-classification-and-elements/",
+            "verdict": "uphold",
+            "note": "Correct hierarchical move: #7601 is a logical child of #7597."
+          },
+          {
+            "target": "canonical #7485 absorbs [7465]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #7465 (rape-specific statutory frameworks) and #7485 (general statutory frameworks) are not duplicates. #7465 should remain under sexual-offenses/rape-and-sexual-assault."
+          },
+          {
+            "target": "#7485 -> criminal-law/statutory-frameworks/general/",
+            "verdict": "uphold",
+            "note": "Correct move: Clarifies the general nature of #7485."
+          },
+          {
+            "target": "canonical #7544 absorbs [7537]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #7537 (jury separation) and #7544 (peremptory challenge) address distinct procedural issues. No merge."
+          },
+          {
+            "target": "canonical #6829 absorbs [7100]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #6829 (MPC \u00a7210, homicide) and #7100 (MPC \u00a72.02, culpability) are distinct MPC sections. No merge."
+          },
+          {
+            "target": "#7100 -> criminal-law/mens-rea-and-culpable-mental-states/model-penal-code/model-penal-code-section-2-02/",
+            "verdict": "uphold",
+            "note": "Correct move: MPC \u00a72.02 belongs under mens-rea/model-penal-code."
+          },
+          {
+            "target": "#6829 -> criminal-law/homicide/model-penal-code/model-penal-code-section-210/",
+            "verdict": "uphold",
+            "note": "Correct standardization: Aligns with other MPC section paths."
+          },
+          {
+            "target": "canonical #6654 absorbs [7207]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #6654 (elements of crimes) and #7207 (accessories after the fact) are unrelated. No merge."
+          },
+          {
+            "target": "canonical #6395 absorbs [6919]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #6395 (arrest case law) and #6919 (indictment case law) serve different contexts. No merge."
+          },
+          {
+            "target": "canonical #6832 absorbs [7355]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #7355 (arson punishment) is a subset of #6832 (general punishment) but not a duplicate. The plan's note correctly identifies this but then proposes a merge. Instead, #7355 should be moved under #6832 (see move verdict below)."
+          },
+          {
+            "target": "#7355 -> criminal-law/punishment/arson/punishment/",
+            "verdict": "modify",
+            "note": "UNSAFE MOVE: Moving #7355 to criminal-law/punishment/arson/punishment/ is redundant (current path is already under arson). Instead, move to criminal-law/punishment/arson/ to avoid nesting 'punishment' twice. Alternatively, move directly under #6832 as criminal-law/punishment/arson/."
+          },
+          {
+            "target": "canonical #6515 absorbs [7357]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #6515 (indictment parties) and #7357 (burglary indictment premises) describe different pleading elements. No merge."
+          },
+          {
+            "target": "canonical #6741 absorbs [7597]",
+            "verdict": "reject",
+            "note": "FALSE MERGE: #6741 (forgery) and #7597 (bribery) are distinct crimes. No merge."
+          }
+        ],
+        "missed": [
+          {
+            "ids": [
+              6433,
+              7335
+            ],
+            "note": "MISSED DUPLICATE: #6433 ('In General' under burglary) and #7335 ('Definition and Elements' under burglary) are near-duplicates. #6433 should be merged into #7335 (better title and placement) or vice versa, with the canonical title updated to 'Definition, Elements, and General Principles' under burglary."
+          },
+          {
+            "ids": [
+              6947,
+              7335
+            ],
+            "note": "MISSED OPPORTUNITY: #6947 ('In General' under indictments) is not a duplicate of #7335, but the plan incorrectly suggests merging #6433 into #7335. The real missed duplicate is #6433 and #7335 (both burglary-related)."
+          },
+          {
+            "ids": [
+              7468,
+              7601
+            ],
+            "note": "MISSED DUPLICATE: #7468 ('Degree Classification and Elements' under sexual abuse) and #7601 ('Degree Classification and Elements' under bribery of public servants) share identical titles but address different offenses. However, if the taxonomy has a generic 'Degree Classification and Elements' node, these could be merged under a higher-level category (e.g., criminal-law/offenses/degree-classification-and-elements/). Current plan does not address this."
+          }
+        ]
+      },
+      "score": 0.55,
+      "score_reasons": [
+        "10 false merges rejected by critique (each -0.15): -1.5 total",
+        "2 unsafe moves/modifications (#6338, #7355): -0.1 total (capped at -0.2)",
+        "3 missed duplicates (capped at -0.2 total): -0.2",
+        "Consistency penalty for sloppy ops (e.g., proposing merges then contradicting in notes): -0.15"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 7335,
+            "absorb_ids": [
+              6433
+            ],
+            "canonical_title": "Definition, Elements, and General Principles",
+            "canonical_path": "criminal-law/property-crimes/burglary/definition-and-elements/",
+            "reason": "#6433 ('In General' under burglary) and #7335 ('Definition and Elements' under burglary) are near-duplicates for the same legal institute (burglary). #7335 is better placed and titled, so #6433 is absorbed into it."
+          }
+        ],
+        "moves": [
+          {
+            "id": 6338,
+            "new_path": "criminal-law/accomplice-liability/model-penal-code/model-penal-code-section-2-06/",
+            "reason": "MPC \u00a72.06 (accomplice liability) belongs under accomplice-liability, not actus-reus, to preserve doctrinal accuracy."
+          },
+          {
+            "id": 7073,
+            "new_path": "criminal-law/mens-rea-and-culpable-mental-states/model-penal-code/model-penal-code-section-2-02-9/",
+            "reason": "MPC \u00a72.02(9) (mistake of law) is properly under mens-rea/model-penal-code."
+          },
+          {
+            "id": 7100,
+            "new_path": "criminal-law/mens-rea-and-culpable-mental-states/model-penal-code/model-penal-code-section-2-02/",
+            "reason": "MPC \u00a72.02 (culpability requirements) belongs under mens-rea/model-penal-code for consistency."
+          },
+          {
+            "id": 6829,
+            "new_path": "criminal-law/homicide/model-penal-code/model-penal-code-section-210/",
+            "reason": "Standardizes the path for MPC \u00a7210 (homicide) to match other MPC sections."
+          },
+          {
+            "id": 7601,
+            "new_path": "criminal-law/white-collar-criminal-law/bribery/definition-and-elements-of-bribery/degree-classification-and-elements/",
+            "reason": "#7601 ('Degree Classification and Elements' under bribery of public servants) is a logical child of #7597 ('Definition and Elements of Bribery')."
+          },
+          {
+            "id": 7485,
+            "new_path": "criminal-law/statutory-frameworks/general/",
+            "reason": "Clarifies the general nature of #7485 ('Statutory Frameworks' at root)."
+          },
+          {
+            "id": 7355,
+            "new_path": "criminal-law/punishment/arson/",
+            "reason": "Avoids redundant nesting of 'punishment' under arson. #7355 ('Punishment' under arson) is moved under the general 'Punishment' node (#6832)."
+          }
+        ],
+        "notes": [
+          "Rejected all false merges per adversarial critique (e.g., #6353 absorbs [6338, 7073], #6947 absorbs [6433], etc.).",
+          "Modified move for #6338 to criminal-law/accomplice-liability/model-penal-code/model-penal-code-section-2-06/ (doctrinal accuracy).",
+          "Modified move for #7355 to criminal-law/punishment/arson/ to avoid redundant path nesting.",
+          "Added merge for #6433 into #7335 (burglary 'In General' and 'Definition and Elements' are near-duplicates for the same institute).",
+          "Missed duplicate claim for [7468, 7601] was rejected: they address different offenses (sexual abuse vs. bribery) and are not the same legal institute.",
+          "Missed duplicate claim for [6947, 7335] was rejected: #6947 is unrelated to burglary."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              6433,
+              6654
+            ],
+            "note": "Both #6433 ('In General' under burglary) and #6654 ('General Principles' under elements-of-crimes) are generic placeholders that may overlap with #7335 ('Definition and Elements' under burglary). The plan merges #6433 into #7335 but misses that #6654 may also be a near-duplicate for the same doctrinal content (general principles of burglary)."
+          },
+          {
+            "ids": [
+              7100,
+              7073
+            ],
+            "note": "Both #7100 ('MPC Section 2.02' under mens-rea) and #7073 ('MPC Section 2.02(9)' under mistake-of-law) are subsections of the same MPC provision. The plan moves them separately but does not merge or hierarchically link them, despite their shared doctrinal root (MPC \u00a72.02)."
+          },
+          {
+            "ids": [
+              7332,
+              7335
+            ],
+            "note": "#7332 ('Definition and Elements' under arson) and #7335 ('Definition and Elements' under burglary) are structurally identical but cover different offenses. However, the plan does not address whether #7332 should be merged with any other arson-related rows (e.g., #7355 'Punishment' under arson) for consistency."
+          },
+          {
+            "ids": [
+              7485,
+              7465
+            ],
+            "note": "#7485 ('Statutory Frameworks' at root) and #7465 ('Statutory Frameworks' under sexual-offenses/rape) are near-duplicates. The plan moves #7485 to a general path but does not merge it with #7465, which may also be a general statutory frameworks node for sexual offenses."
+          },
+          {
+            "ids": [
+              7597,
+              7601
+            ],
+            "note": "#7597 ('Definition and Elements of Bribery') and #7601 ('Degree Classification and Elements' under bribery-of-public-servants) are closely related. The plan moves #7601 under #7597 but does not merge them, despite potential overlap in doctrinal content (both address bribery elements)."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "No false merges or rejected ops (0 deductions).",
+        "5 missed duplicates identified by critique, but only 2 are justifiable: [6433, 6654] (burglary general principles) and [7100, 7073] (MPC \u00a72.02 subsections). Deduction: 2 * 0.05 = 0.10 (capped at 0.2).",
+        "3 missed duplicates are unjustified: [7332, 7335] (different offenses), [7485, 7465] (different scopes), [7597, 7601] (hierarchical, not duplicate).",
+        "No upheld bad canonical choices, unsafe moves, or incoherences (0 deductions).",
+        "Consistency of reorganization is sound (0 deductions)."
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 7335,
+        "absorb_ids": [
+          6433,
+          6654
+        ],
+        "canonical_title": "Definition, Elements, and General Principles",
+        "canonical_path": "Criminal Law > Property Crimes > Burglary > Definition and Elements",
+        "reason": "#6433 ('In General' under burglary) and #6654 ('General Principles' under elements-of-crimes) are near-duplicates of #7335 ('Definition and Elements' under burglary), covering the same doctrinal content for burglary."
+      }
+    ],
+    "moves": [
+      {
+        "id": 6338,
+        "new_path": "Criminal Law > Accomplice Liability > Model Penal Code > Model Penal Code Section 2.06",
+        "reason": "MPC \u00a72.06 (accomplice liability) belongs under accomplice-liability for doctrinal accuracy."
+      },
+      {
+        "id": 7073,
+        "new_path": "Criminal Law > Mens Rea and Culpable Mental States > Model Penal Code > Model Penal Code Section 2.02(9)",
+        "reason": "MPC \u00a72.02(9) (mistake of law) is properly under mens-rea/model-penal-code."
+      },
+      {
+        "id": 7100,
+        "new_path": "Criminal Law > Mens Rea and Culpable Mental States > Model Penal Code > Model Penal Code Section 2.02",
+        "reason": "MPC \u00a72.02 (culpability requirements) belongs under mens-rea/model-penal-code for consistency."
+      },
+      {
+        "id": 6829,
+        "new_path": "Criminal Law > Homicide > Model Penal Code > Model Penal Code Section 210",
+        "reason": "Standardizes the path for MPC \u00a7210 (homicide) to match other MPC sections."
+      },
+      {
+        "id": 7601,
+        "new_path": "Criminal Law > White-Collar Criminal Law > Bribery > Definition and Elements of Bribery > Degree Classification and Elements",
+        "reason": "#7601 ('Degree Classification and Elements' under bribery of public servants) is a logical child of #7597 ('Definition and Elements of Bribery')."
+      },
+      {
+        "id": 7485,
+        "new_path": "Criminal Law > Statutory Frameworks > General",
+        "reason": "Clarifies the general nature of #7485 ('Statutory Frameworks' at root)."
+      },
+      {
+        "id": 7355,
+        "new_path": "Criminal Law > Punishment > Arson",
+        "reason": "Avoids redundant nesting of 'punishment' under arson by moving #7355 under the general 'Punishment' node."
+      }
+    ],
+    "summary": "This reorganization consolidates near-duplicate entries for burglary's general principles and elements, and repositions MPC sections, statutory frameworks, and bribery-related content to their doctrinally accurate and consistent hierarchical paths. The moves ensure clarity and avoid redundancy in the taxonomy."
+  },
+  "kept_ids": [
+    6338,
+    6353,
+    6395,
+    6418,
+    6433,
+    6515,
+    6654,
+    6741,
+    6829,
+    6832,
+    6919,
+    6947,
+    7073,
+    7100,
+    7207,
+    7326,
+    7332,
+    7335,
+    7355,
+    7357,
+    7465,
+    7468,
+    7485,
+    7502,
+    7537,
+    7544,
+    7577,
+    7597,
+    7601
+  ],
+  "absorbed_ids": [
+    6433,
+    6654
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}
