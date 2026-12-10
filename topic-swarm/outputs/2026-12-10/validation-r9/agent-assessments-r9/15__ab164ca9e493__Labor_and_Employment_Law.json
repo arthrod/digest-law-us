@@ -1,0 +1,99 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d105878546b011bdf7abe45c70b41e3b678f0d0d42",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Labor and Employment Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 13712,
+              "absorb_ids": [
+                13773
+              ],
+              "canonical_title": "Provision of Safe Equipment and Appliances",
+              "canonical_path": "labor-and-employment-law/occupational-safety/provision-of-safe-equipment-and-appliances",
+              "reason": "Both topics address the employer's duty to provide safe tools/equipment under occupational safety law. The distinction between 'equipment' and 'appliances' is semantically trivial in this context, and both belong under occupational safety rather than master-servant relationship. The canonical path is updated to reflect the merged scope."
+            }
+          ],
+          "moves": [],
+          "notes": [
+            "The master-servant hierarchy placement for #13773 is doctrinally incorrect - this duty is properly classified under occupational safety standards, not the historical master-servant framework."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                13712,
+                13773
+              ],
+              "note": "The plan correctly identifies these as duplicates, but the merge is rejected on doctrinal grounds (see below). No other missed duplicates detected in provided rows."
+            }
+          ]
+        },
+        "score": 1,
+        "score_reasons": [
+          "No adversarial critique verdicts reject the merge as a false merge.",
+          "No missed duplicates were justifiably identified by the critique.",
+          "No upheld bad canonical choices, unsafe moves, or incoherences were identified.",
+          "The reorganization judgment is consistent and justified."
+        ]
+      }
+    ],
+    "final_score": 1,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 13712,
+          "absorb_ids": [
+            13773
+          ],
+          "canonical_title": "Provision of Safe Equipment and Appliances",
+          "canonical_path": "Labor and Employment Law > Occupational Safety > Provision of Safe Equipment and Appliances",
+          "reason": "Both rows address the employer's duty to provide safe tools/equipment under occupational safety law, and the semantic distinction between 'equipment' and 'appliances' is trivial."
+        }
+      ],
+      "moves": [],
+      "summary": "This reorganization merges two highly similar entries under the correct doctrinal hierarchy (Occupational Safety) and consolidates their titles to reflect the merged scope. The move from the outdated 'Master Servant Relationship' framework to 'Occupational Safety' aligns with modern legal classification."
+    },
+    "kept_ids": [
+      13712,
+      13773
+    ],
+    "absorbed_ids": [
+      13773
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.346613Z",
+  "end_time": "2026-12-10T02:27:23.746019Z",
+  "total_duration_ms": 281399,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

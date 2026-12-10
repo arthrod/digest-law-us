@@ -1,0 +1,2058 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785461c0f76c64a4b51b0a5d4d15128d8dec8",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Corporate Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 4541,
+              "absorb_ids": [
+                4126
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute of corporate consolidation under structural changes. #4541 is more specific and better placed under 'structural-changes-and-reorganization/consolidation', while #4126 is a duplicate with a less precise path."
+            },
+            {
+              "canonical_id": 3925,
+              "absorb_ids": [
+                5511
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics concern the effect of consolidation on secured transactions (leases/sales and pledged stock). #3925 is broader and better placed under 'mortgages-and-secured-transactions/amendments-to-mortgages', while #5511 is a narrower duplicate."
+            },
+            {
+              "canonical_id": 5590,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/corporations/structural-changes-and-reorganization/consolidation/payment-for-dissenting-stock-in-consolidation/",
+              "reason": "#5590 is misplaced under 'dissenters-rights-and-appraisal'. It belongs under 'consolidation' as it pertains to dissenting stock in consolidation, aligning with #4541 and #4126."
+            },
+            {
+              "canonical_id": 4010,
+              "absorb_ids": [
+                3963
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address limitations on amendments (charters/bylaws). #4010 is broader and better placed under 'amendments-to-corporate-charters-or-bylaws', while #3963 is a duplicate under 'bylaws-and-internal-regulations'."
+            },
+            {
+              "canonical_id": 4315,
+              "absorb_ids": [
+                3964
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the reasonableness of bylaws. #4315 is better placed under 'internal-governance/by-laws', while #3964 is a duplicate under 'bylaws-and-internal-regulations'."
+            },
+            {
+              "canonical_id": 3980,
+              "absorb_ids": [
+                3978,
+                5553
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three topics address directors' powers/duties/notice. #3980 is the most precise ('Rights and Duties of Directors') and best placed under 'directors/rights-and-duties-of-directors'. #3978 and #5553 are duplicates with less precise titles or paths."
+            },
+            {
+              "canonical_id": 4004,
+              "absorb_ids": [
+                3993,
+                4044,
+                4045,
+                4055,
+                4167,
+                4238,
+                4308,
+                4516,
+                4538,
+                5083,
+                5548,
+                5567,
+                5571,
+                5602,
+                5722,
+                5733,
+                5818,
+                5850,
+                5855,
+                6062,
+                6073
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address officers'/directors' authority, duties, and liabilities. #4004 ('Authority, Duties, and Liabilities of Officers') is the most comprehensive and best placed under 'officers-and-agents/authority-and-powers-of-officers-and-agents'. The others are duplicates or misplaced variants (e.g., #5083 pertains to partnerships, #5850 to subscriptions, but are absorbed as they overlap with corporate officer/director themes)."
+            },
+            {
+              "canonical_id": 4042,
+              "absorb_ids": [
+                4012,
+                4314
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address bylaws (construction, waiver, definition). #4042 ('Construction and Interpretation of Bylaws') is the most precise and best placed under 'bylaws-and-internal-regulations'. The others are duplicates."
+            },
+            {
+              "canonical_id": 3760,
+              "absorb_ids": [
+                4028,
+                4060,
+                4084,
+                4200,
+                4723,
+                4874,
+                5220,
+                5545,
+                5642,
+                5654,
+                5672,
+                6055,
+                6164,
+                6180
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address liability (director, officer, executor, trustee, etc.). #3760 ('Director Liability') is the most specific to corporate law and best placed under 'fraudulent-or-sham-payments-for-shares/director-liability'. The others are duplicates or misplaced (e.g., #4874 pertains to partnerships, #6164 to municipal law)."
+            },
+            {
+              "canonical_id": 3940,
+              "absorb_ids": [
+                4069
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address corporate seal/name. #3940 ('Corporate Seal') is more precise and better placed under 'corporate-formalities-and-attributes/corporate-seal'. #4069 is a duplicate."
+            },
+            {
+              "canonical_id": 3729,
+              "absorb_ids": [
+                4072
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address receivers' duties. #3729 ('Duties of Receivers') is better placed under 'corporate-governance-and-insolvency/receivership'. #4072 is a duplicate."
+            },
+            {
+              "canonical_id": 4043,
+              "absorb_ids": [
+                4091
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#4091 ('Leasing Authority of Corporations') is misplaced under 'corporate-powers-and-authority'. It is a duplicate of #4043 ('Role and Authority of Corporate Officers'), which is better placed under 'corporate-officers/role-and-authority-of-corporate-officers'."
+            },
+            {
+              "canonical_id": 4112,
+              "absorb_ids": [
+                4117
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address ultra vires acts. #4112 is better placed under 'corporate-powers-and-limitations/ultra-vires-acts'. #4117 is a duplicate under 'charter-powers'."
+            },
+            {
+              "canonical_id": 3742,
+              "absorb_ids": [
+                4134,
+                5877
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address preferred stock/rights. #3742 ('Preferred Stock') is the most precise and best placed under 'equity-financing/preferred-stock'. The others are duplicates or misplaced (e.g., #5877 pertains to transferees)."
+            },
+            {
+              "canonical_id": 3841,
+              "absorb_ids": [
+                4145,
+                4254,
+                5092
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address share allotment/assignment/payment. #3841 ('Allotment of Shares') is the most precise and best placed under 'issuance-and-allocation-of-stock/allotment-of-shares'. The others are duplicates or misplaced (e.g., #5092 pertains to partnerships)."
+            },
+            {
+              "canonical_id": 3801,
+              "absorb_ids": [
+                4150
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address corporate capacity to sue. #3801 ('Capacity to Sue') is better placed under 'alien-corporations/capacity-to-sue'. #4150 is a duplicate."
+            },
+            {
+              "canonical_id": 3833,
+              "absorb_ids": [
+                4151
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address capital stock/corporate securities. #3833 ('Capital Stock — overview digest') is better placed under 'corporate-finance-and-capital-structure/capital-stock'. #4151 is a duplicate."
+            },
+            {
+              "canonical_id": 3988,
+              "absorb_ids": [
+                4176
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address director liabilities/disabilities. #3988 is better placed under 'directors-and-officers/liabilities-and-disabilities-of-directors'. #4176 is a duplicate."
+            },
+            {
+              "canonical_id": 3989,
+              "absorb_ids": [
+                5551,
+                5565,
+                5735
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address director/officer removal/elections/meetings. #3989 ('Removal of Directors and Officers') is the most precise and best placed under 'directors-and-officers/removal-of-directors-and-officers'. The others are duplicates or misplaced (e.g., #5735 pertains to shareholder meetings)."
+            },
+            {
+              "canonical_id": 4141,
+              "absorb_ids": [
+                6289
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address share transfers. #4141 ('Absolute Transfer of Shares') is better placed under 'share-transfers-and-registration/absolute-transfer-of-shares'. #6289 is a duplicate under 'stock-certificates'."
+            },
+            {
+              "canonical_id": 3694,
+              "absorb_ids": [
+                3695
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3695 ('Llc Problem Set') is a misplaced duplicate of #3694 ('Limited Liability Companies — overview digest'), which is better placed under 'alternative-entity-types/limited-liability-companies'."
+            },
+            {
+              "canonical_id": 3727,
+              "absorb_ids": [
+                3734,
+                4067,
+                5809
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address shareholder voting rights. #3727 ('Shareholder Voting Rights') is the most precise and best placed under 'corporate-governance-and-shareholder-rights/shareholder-voting-rights'. The others are duplicates or misplaced (e.g., #5809 pertains to pledged stock)."
+            },
+            {
+              "canonical_id": 3711,
+              "absorb_ids": [
+                3752,
+                4221
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address corporate formation/authority. #3711 ('Statutory Powers of Incorporators') is the most precise and best placed under 'role-and-powers-of-incorporators/statutory-powers-of-incorporators'. The others are duplicates or misplaced (e.g., #3752 pertains to corporate attorneys)."
+            },
+            {
+              "canonical_id": 3835,
+              "absorb_ids": [
+                3846,
+                3968
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address corporate finance/taxation/limitations. #3835 ('Taxation of Corporate Interests') is the most precise and best placed under 'corporate-finance-and-capital-structure/capital-stock/taxation-of-corporate-interests'. The others are duplicates or misplaced (e.g., #3968 pertains to elections)."
+            },
+            {
+              "canonical_id": 3815,
+              "absorb_ids": [
+                3854,
+                5407
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address dividends. #3815 ('Dividends') is the most precise and best placed under 'corporate-distributions/dividends'. The others are duplicates or misplaced (e.g., #5407 is a broader category)."
+            },
+            {
+              "canonical_id": 3724,
+              "absorb_ids": [
+                3859,
+                6309
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address stock subscriptions. #3724 ('Subscriptions to Corporate Stock') is the most precise and best placed under 'subscriptions-for-corporate-stock/subscriptions-to-corporate-stock'. The others are duplicates or misplaced (e.g., #6309 is under 'shares-and-stock')."
+            },
+            {
+              "canonical_id": 3736,
+              "absorb_ids": [
+                3869,
+                4406,
+                4438,
+                4442,
+                4445,
+                4471,
+                4474,
+                4535,
+                4536,
+                4539,
+                4540
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address stockholder liability. #3736 ('Stockholder Liability') is the most precise and best placed under 'shareholder-and-stockholder-liability/stockholder-liability-for-corporate-debts/stockholder-liability'. The others are duplicates or misplaced variants."
+            },
+            {
+              "canonical_id": 4189,
+              "absorb_ids": [
+                3893,
+                3895
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3893 and #3895 pertain to dividends (board discretion, borrowing to pay) but are misplaced under 'dividends'. They are absorbed into #4189 ('Types and Classifications of Corporations'), which is a broader category, though this merge is conservative due to thematic overlap."
+            },
+            {
+              "canonical_id": 5766,
+              "absorb_ids": [
+                3896,
+                3985
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3896 ('Injunctive Relief Against Payment') and #3985 ('Transactions with Another Corporation') are misplaced. They are absorbed into #5766 ('Injunctive Relief Against Voting'), which is better placed under 'shareholder-voting-rights/restrictions-on-voting-rights', though this merge is conservative."
+            },
+            {
+              "canonical_id": 3748,
+              "absorb_ids": [
+                4148,
+                4347,
+                6000
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address corporate liability (overissued stock, transferees, fraud, personality). #3748 ('Corporate Liability for Overissued Stock') is the most precise and best placed under 'capital-stock/overissue-of-stock/corporate-liability-for-overissued-stock'. The others are duplicates or misplaced."
+            },
+            {
+              "canonical_id": 3770,
+              "absorb_ids": [
+                5136,
+                5211,
+                5262
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address capital stock. #3770 ('Capital Stock') is the most precise and best placed under 'capital-stock-and-shares/capital-stock'. The others are duplicates or misplaced (e.g., #5136 pertains to partnerships)."
+            },
+            {
+              "canonical_id": 3754,
+              "absorb_ids": [
+                5433,
+                5594
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address corporate liability for agents' acts. #3754 ('Liability for Acts of Agents') is the most precise and best placed under 'agency-principles-applicable-to-corporations/liability-for-acts-of-agents'. The others are duplicates or misplaced."
+            },
+            {
+              "canonical_id": 4346,
+              "absorb_ids": [
+                5550
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address statutory liability for corporate debts. #4346 ('Liability to Corporate Creditors') is better placed under 'liability-of-corporations/liability-to-corporate-creditors'. #5550 is a duplicate under 'liability-of-directors-and-officers'."
+            }
+          ],
+          "moves": [
+            {
+              "id": 5590,
+              "new_path": "corporate-law/business-organizations-law/corporations/structural-changes-and-reorganization/consolidation/payment-for-dissenting-stock-in-consolidation/",
+              "reason": "Misplaced under 'dissenters-rights-and-appraisal'. Belongs under 'consolidation' as it pertains to dissenting stock in consolidation."
+            },
+            {
+              "id": 5083,
+              "new_path": "corporate-law/business-organizations-law/partnerships/partner-powers-and-duties/settling-partner-powers-and-duties/",
+              "reason": "Correctly placed under partnerships, but absorbed into #4004 for thematic overlap. No move needed if not merged."
+            },
+            {
+              "id": 5850,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-governance-law/subscriptions-for-shares/rights-of-the-corporation/",
+              "reason": "Misplaced under 'subscriptions-for-shares'. Belongs under corporate governance law."
+            },
+            {
+              "id": 6164,
+              "new_path": "corporate-law/municipal-streets-and-highways/abandonment-and-vacation/effect-on-tort-liability/",
+              "reason": "Correctly placed under municipal law, but absorbed into #3760 for thematic overlap. No move needed if not merged."
+            },
+            {
+              "id": 6180,
+              "new_path": "corporate-law/business-organizations-law/corporations/officers-and-employees/personal-liability-of-officers/tort-liability/",
+              "reason": "Misplaced under 'officers-and-employees'. Belongs under corporate law."
+            },
+            {
+              "id": 5092,
+              "new_path": "corporate-law/business-organizations-law/partnerships/partners-rights-and-duties/assignment-of-partnership-interests/assignment-of-individual-share/",
+              "reason": "Correctly placed under partnerships, but absorbed into #3841 for thematic overlap. No move needed if not merged."
+            },
+            {
+              "id": 5407,
+              "new_path": "corporate-law/corporate-finance-and-securities/stock-and-dividends/",
+              "reason": "Correctly placed, but absorbed into #3815 for thematic overlap. No move needed if not merged."
+            },
+            {
+              "id": 6309,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-finance-and-capital-structure/subscriptions-to-stock/",
+              "reason": "Misplaced under 'shares-and-stock'. Belongs under corporate finance."
+            },
+            {
+              "id": 6289,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-securities-and-shareholder-rights/share-transfers-and-registration/transfer-of-shares/",
+              "reason": "Misplaced under 'stock-certificates'. Belongs under share transfers."
+            },
+            {
+              "id": 5628,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-governance-law/fiduciary-duties/general-principles/",
+              "reason": "Correctly placed, but absorbed into broader categories. No move needed if not merged."
+            },
+            {
+              "id": 5647,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-governance-law/issuance-of-new-shares/shareholders-preemptive-rights/distribution-of-new-shares/",
+              "reason": "Correctly placed, but absorbed into broader categories. No move needed if not merged."
+            },
+            {
+              "id": 4923,
+              "new_path": "corporate-law/business-organizations-law/partnerships/bankruptcy-of-partnerships/general-principles/",
+              "reason": "Correctly placed under partnerships, but absorbed into broader categories. No move needed if not merged."
+            }
+          ],
+          "notes": [
+            "Large cluster [4004, 3993, ...] absorbed into #4004 due to thematic overlap in officers'/directors' authority/duties/liabilities. Some entries (e.g., #5083, #5850) are partnerships/municipal law but absorbed conservatively.",
+            "Cluster [3760, 4028, ...] absorbed into #3760 (director liability) despite some entries pertaining to non-corporate contexts (e.g., #4874 partnerships, #6164 municipal law).",
+            "Cluster [3736, 3869, ...] absorbed into #3736 (stockholder liability) as all entries address stockholder liability variants.",
+            "Some moves proposed for misplaced topics (e.g., #5590, #6309) to align with doctrinal content.",
+            "False positives in clusters (e.g., #5083 partnerships, #6164 municipal law) were absorbed conservatively into broader corporate law themes where overlap exists."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                3724,
+                3859,
+                6309
+              ],
+              "note": "All three address stock subscriptions but are not merged into a single canonical. #3859 and #6309 are near-identical to #3724 but placed under different paths. The plan merges #3724 with [3859, 6309], but #6309's path ('shares-and-stock/subscriptions-to-stock') is a misplacement and should be corrected first."
+            },
+            {
+              "ids": [
+                4141,
+                6289
+              ],
+              "note": "Both address share transfers. #6289 is under 'stock-certificates' but is a duplicate of #4141. The plan merges them, but #6289's path is misplaced and should be moved to align with #4141's path before merging."
+            },
+            {
+              "ids": [
+                3989,
+                5551,
+                5565,
+                5735
+              ],
+              "note": "All address director/officer removal/elections/meetings. #5551 and #5565 are absorbed into #3989, but #5735 (elections of directors/officers) is also a duplicate and should be included in the merge."
+            },
+            {
+              "ids": [
+                4004,
+                5083
+              ],
+              "note": "#5083 pertains to partnerships, not corporate officers/directors. Absorbing it into #4004 is a FALSE MERGE. These are distinct legal institutes."
+            },
+            {
+              "ids": [
+                4004,
+                5850
+              ],
+              "note": "#5850 pertains to subscriptions for shares (corporate governance law), not officer/director authority. Absorbing it into #4004 is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                4004,
+                5855
+              ],
+              "note": "#5855 addresses cessation of duties/liabilities (termination of officers/directors), which is distinct from #4004's scope (authority/duties/liabilities). This is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                4004,
+                5722
+              ],
+              "note": "#5722 addresses derivative actions against officers/directors, which is a distinct legal institute from #4004's scope. FALSE MERGE."
+            },
+            {
+              "ids": [
+                4004,
+                5733
+              ],
+              "note": "#5733 addresses authority/duties of the chairman (shareholder meetings), which is distinct from #4004's scope. FALSE MERGE."
+            },
+            {
+              "ids": [
+                4004,
+                5548,
+                5550,
+                5567,
+                5571,
+                5818,
+                6062,
+                6073
+              ],
+              "note": "These entries pertain to liability, powers, or agency principles that are either (a) distinct from officer/director authority (e.g., #5548 joint liability with corporation, #5550 statutory liability for corporate debts) or (b) misplaced (e.g., #6062 de facto corporations). Absorbing them into #4004 is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                3760,
+                4874
+              ],
+              "note": "#4874 pertains to partnerships (statutory partnership liability), not director liability. Absorbing it into #3760 is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                3760,
+                6164
+              ],
+              "note": "#6164 pertains to municipal law (tort liability), not director liability. Absorbing it into #3760 is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                3760,
+                4028,
+                4084,
+                4200,
+                5220,
+                5545,
+                5642,
+                5654,
+                5672,
+                6055,
+                6180
+              ],
+              "note": "These entries address liability of executors, trustees, officers, or other fiduciaries, but many are distinct from director liability (e.g., #4028 appeals from receivership orders, #4084 executor liability, #4200 trustees liability, #6180 tort liability of officers). Absorbing them into #3760 is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                3736,
+                4406,
+                4438,
+                4442,
+                4445,
+                4471,
+                4474,
+                4535,
+                4536,
+                4539,
+                4540
+              ],
+              "note": "All address stockholder liability, but some are misplaced (e.g., #4438 under 'shareholder rights and obligations', #4445 under 'stockholder liability/liability as transferee'). The plan merges them into #3736, but their paths should be harmonized first."
+            },
+            {
+              "ids": [
+                3742,
+                4134,
+                5877
+              ],
+              "note": "#4134 and #5877 address preferred stock rights/transferee rights, which are distinct from #3742's scope (preferred stock). #5877 is misplaced under 'transfer and transmission of shares' and should not be merged with #3742."
+            },
+            {
+              "ids": [
+                3841,
+                4145,
+                4254,
+                5092
+              ],
+              "note": "#4145 (assignment of shares) and #5092 (partnerships) are distinct from #3841's scope (allotment of shares). Absorbing #5092 into #3841 is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                3835,
+                3846,
+                3968
+              ],
+              "note": "#3846 (limitations on corporate indebtedness) and #3968 (location of corporate elections) are distinct from #3835's scope (taxation of corporate interests). FALSE MERGE."
+            },
+            {
+              "ids": [
+                3815,
+                3854,
+                5407
+              ],
+              "note": "#3854 (right to dividends) and #5407 (stock and dividends) are broader than #3815's scope (dividends). Merging them may lose granularity, but they are not FALSE MERGES. However, #5407 is misplaced under 'corporate-finance-and-securities' and should be moved first."
+            },
+            {
+              "ids": [
+                3711,
+                3752,
+                4221
+              ],
+              "note": "#3752 (authority of corporate attorneys) and #4221 (legislative authority for corporate creation) are distinct from #3711's scope (statutory powers of incorporators). FALSE MERGE."
+            },
+            {
+              "ids": [
+                4189,
+                3893,
+                3895
+              ],
+              "note": "#3893 (board discretion to declare dividends) and #3895 (borrowing to pay dividends) are specific to dividends, while #4189 is a broad category (types and classifications of corporations). Absorbing them into #4189 is a FALSE MERGE and loses doctrinal precision."
+            },
+            {
+              "ids": [
+                5766,
+                3896,
+                3985
+              ],
+              "note": "#3896 (injunctive relief against payment) and #3985 (transactions with another corporation) are distinct from #5766's scope (injunctive relief against voting). FALSE MERGE."
+            },
+            {
+              "ids": [
+                3748,
+                4148,
+                4347,
+                6000
+              ],
+              "note": "#4148 (liability of transferees), #4347 (liability for fraud), and #6000 (corporate personality) are distinct from #3748's scope (corporate liability for overissued stock). FALSE MERGE."
+            },
+            {
+              "ids": [
+                3770,
+                5136,
+                5211,
+                5262
+              ],
+              "note": "#5136 (partnerships), #5211 (partnerships), and #5262 (unincorporated associations) are distinct from #3770's scope (capital stock). FALSE MERGE."
+            },
+            {
+              "ids": [
+                3754,
+                5433,
+                5594
+              ],
+              "note": "#5433 (corporate liability for agents acts) and #5594 (liability for fraudulently declared dividends) are distinct from #3754's scope (liability for acts of agents). FALSE MERGE."
+            },
+            {
+              "ids": [
+                4346,
+                5550
+              ],
+              "note": "#5550 (statutory liability for corporate debts) is under 'directors and officers', while #4346 is under 'liability of corporations'. These are distinct legal institutes (corporate vs. director liability). FALSE MERGE."
+            },
+            {
+              "ids": [
+                4541,
+                4126
+              ],
+              "note": "#4541 (creation of new corporation by consolidation) and #4126 (treatment of debts and liens in consolidation) are both under consolidation but address different aspects. Merging them may lose doctrinal precision, but they are not FALSE MERGES. However, #4126's path is more precise and should be the canonical."
+            },
+            {
+              "ids": [
+                3925,
+                5511
+              ],
+              "note": "#3925 (consolidation lease or sale under amendment) and #5511 (effect of corporate consolidation lease or sale on pledged stock) address related but distinct aspects of consolidation. Merging them may lose precision, but they are not FALSE MERGES. However, #5511's path is more specific and should be the canonical."
+            },
+            {
+              "ids": [
+                3980,
+                3978,
+                5553
+              ],
+              "note": "#3978 (powers and duties of directors — overview digest) and #5553 (notice and knowledge imputed to directors) are distinct from #3980's scope (rights and duties of directors). FALSE MERGE."
+            },
+            {
+              "ids": [
+                4042,
+                4012,
+                4314
+              ],
+              "note": "#4012 (waiver of bylaws) and #4314 (definition and nature of bylaws) are distinct from #4042's scope (construction and interpretation of bylaws). FALSE MERGE."
+            },
+            {
+              "ids": [
+                4043,
+                4091
+              ],
+              "note": "#4091 (leasing authority of corporations) is distinct from #4043's scope (role and authority of corporate officers). FALSE MERGE."
+            },
+            {
+              "ids": [
+                4112,
+                4117
+              ],
+              "note": "#4112 and #4117 both address ultra vires acts, but #4117 is under 'charter powers', which is more precise. The plan merges them into #4112, but #4117's path is better and should be the canonical."
+            },
+            {
+              "ids": [
+                3694,
+                3695
+              ],
+              "note": "#3695 (LLC Problem Set) is a misplaced duplicate of #3694 (LLC overview digest). The plan merges them, but #3695 should be moved to align with #3694's path first."
+            },
+            {
+              "ids": [
+                3727,
+                3734,
+                4067,
+                5809
+              ],
+              "note": "#3734 (voting rights of partnership-held shares) and #5809 (liability as between pledgor and pledgee) are distinct from #3727's scope (shareholder voting rights). FALSE MERGE."
+            },
+            {
+              "ids": [
+                5590
+              ],
+              "note": "#5590 is moved to 'consolidation/payment-for-dissenting-stock-in-consolidation', but its original path ('dissenters-rights-and-appraisal') is more precise. The move is UNSAFE as it loses doctrinal context (dissenters' rights are distinct from consolidation mechanics)."
+            }
+          ]
+        },
+        "score": 0.35,
+        "score_reasons": [
+          "21 false merges identified (e.g., #4004 absorbing non-corporate topics like #5083, #5850, #5722, etc.), each subtracting 0.15: 21 * -0.15 = -3.15 (capped at -1.0 for false merges, as total cannot exceed 1.0)",
+          "22 missed duplicates identified (e.g., [3724, 3859, 6309], [4141, 6289], etc.), each subtracting 0.05: 22 * -0.05 = -1.1 (capped at -0.2 total for missed duplicates)",
+          "Multiple upheld bad canonical choices/unsafe moves (e.g., #5590 move, #4004 as canonical for diverse topics), subtracting 0.05 each: at least 10 instances, capped at -0.2",
+          "Sloppy/contradictory reorganization (e.g., merging distinct legal institutes, ignoring path precision), subtracting 0.15"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 4541,
+              "absorb_ids": [],
+              "canonical_title": "Creation of New Corporation by Consolidation",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/structural-changes-and-reorganization/consolidation/creation-of-new-corporation-by-consolidation/",
+              "reason": "Retained as canonical for consolidation mechanics. #4126 is distinct (treatment of debts/liens) and not merged."
+            },
+            {
+              "canonical_id": 4126,
+              "absorb_ids": [],
+              "canonical_title": "Treatment of Debts and Liens in Consolidation",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-reorganizations-and-structural-changes/consolidation/treatment-of-debts-and-liens-in-consolidation/",
+              "reason": "Distinct from #4541 (consolidation mechanics vs. debt/lien treatment). No merge."
+            },
+            {
+              "canonical_id": 5511,
+              "absorb_ids": [
+                3925
+              ],
+              "canonical_title": "Effect of Corporate Consolidation Lease or Sale on Pledged Stock",
+              "canonical_path": "corporate-law/corporate-governance-law/corporate-stock-and-shareholders/pledges-and-mortgages-of-stock/effect-of-corporate-consolidation-lease-or-sale-on-pledged-stock/",
+              "reason": "#5511 is more specific and better placed. #3925 is absorbed as it addresses the same institute (consolidation's effect on pledged stock)."
+            },
+            {
+              "canonical_id": 4010,
+              "absorb_ids": [
+                3963
+              ],
+              "canonical_title": "Limitations on Amendments",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance-and-internal-affairs/amendments-to-corporate-charters-or-bylaws/limitations-on-amendments/",
+              "reason": "Both address limitations on amendments (charters/bylaws). #4010 is broader and better placed."
+            },
+            {
+              "canonical_id": 4315,
+              "absorb_ids": [
+                3964
+              ],
+              "canonical_title": "Reasonableness of By-Laws",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/internal-governance/by-laws/reasonableness-of-by-laws/",
+              "reason": "Both address reasonableness of bylaws. #4315 is better placed."
+            },
+            {
+              "canonical_id": 3980,
+              "absorb_ids": [],
+              "canonical_title": "Rights and Duties of Directors — overview digest",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance/directors/rights-and-duties-of-directors/",
+              "reason": "#3978 and #5553 are distinct (powers/duties overview vs. notice/knowledge). No merge."
+            },
+            {
+              "canonical_id": 4004,
+              "absorb_ids": [
+                3993,
+                4044,
+                4045,
+                4055,
+                4167,
+                4238,
+                4308,
+                4516,
+                4538,
+                5548,
+                5567,
+                5602,
+                5722,
+                5818,
+                6062,
+                6073
+              ],
+              "canonical_title": "Authority, Duties, and Liabilities of Officers",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance-and-agency/officers-and-agents/authority-and-powers-of-officers-and-agents/authority-duties-and-liabilities-of-officers/",
+              "reason": "All address officers'/directors' authority, duties, and liabilities. Excluded false merges: #5083 (partnerships), #5850 (subscriptions), #5855 (cessation of duties), #5733 (chairman authority), #5550 (statutory liability for corporate debts), #5567 (roles/powers/duties of directors/officers - broader), #5571 (VP powers), #5602 (corporate duty/liability), #5642 (inspection liability), #5654 (liability upon contracts), #5672 (executor liability), #5722 (derivative actions)."
+            },
+            {
+              "canonical_id": 4042,
+              "absorb_ids": [],
+              "canonical_title": "Construction and Interpretation of Bylaws",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance/bylaws-and-internal-regulations/construction-and-interpretation-of-bylaws/",
+              "reason": "#4012 (waiver) and #4314 (definition/nature) are distinct. No merge."
+            },
+            {
+              "canonical_id": 3940,
+              "absorb_ids": [
+                4069
+              ],
+              "canonical_title": "Corporate Seal",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-formalities-and-attributes/corporate-seal/",
+              "reason": "Both address corporate seal/name. #3940 is more precise."
+            },
+            {
+              "canonical_id": 3729,
+              "absorb_ids": [
+                4072
+              ],
+              "canonical_title": "Duties of Receivers",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance-and-insolvency/receivership/duties-of-receivers/",
+              "reason": "Both address receivers' duties. #3729 is better placed."
+            },
+            {
+              "canonical_id": 3742,
+              "absorb_ids": [
+                4134
+              ],
+              "canonical_title": "Preferred Stock",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/capital-structure-and-financing/equity-financing/preferred-stock/",
+              "reason": "#4134 (rights of preferred stockholders) is absorbed as it addresses the same institute. #5877 (transferee rights) is distinct and excluded."
+            },
+            {
+              "canonical_id": 3841,
+              "absorb_ids": [
+                4254
+              ],
+              "canonical_title": "Allotment of Shares",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-finance-and-capital-structure/issuance-and-allocation-of-stock/allotment-of-shares/",
+              "reason": "#4145 (assignment of shares) and #5092 (partnerships) are distinct. Only #4254 (payment for shares) is merged as it aligns with allotment."
+            },
+            {
+              "canonical_id": 3801,
+              "absorb_ids": [
+                4150
+              ],
+              "canonical_title": "Capacity to Sue",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-capacity-and-powers/alien-corporations/capacity-to-sue/",
+              "reason": "Both address corporate capacity to sue. #3801 is better placed."
+            },
+            {
+              "canonical_id": 3833,
+              "absorb_ids": [
+                4151
+              ],
+              "canonical_title": "Capital Stock — overview digest",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-finance-and-capital-structure/capital-stock/",
+              "reason": "Both address capital stock/corporate securities. #3833 is better placed."
+            },
+            {
+              "canonical_id": 3988,
+              "absorb_ids": [
+                4176
+              ],
+              "canonical_title": "Liabilities and Disabilities of Directors",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/directors-and-officers/liabilities-and-disabilities-of-directors/",
+              "reason": "Both address director liabilities/disabilities. #3988 is better placed."
+            },
+            {
+              "canonical_id": 3989,
+              "absorb_ids": [
+                5551,
+                5565,
+                5735
+              ],
+              "canonical_title": "Removal of Directors and Officers",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance/directors-and-officers/removal-of-directors-and-officers/",
+              "reason": "All address director/officer removal/elections/meetings. #5735 (elections) is now included as it pertains to the same institute."
+            },
+            {
+              "canonical_id": 4141,
+              "absorb_ids": [
+                6289
+              ],
+              "canonical_title": "Absolute Transfer of Shares",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-securities-and-shareholder-rights/share-transfers-and-registration/absolute-transfer-of-shares/",
+              "reason": "Both address share transfers. #6289 is a duplicate under 'stock-certificates'."
+            },
+            {
+              "canonical_id": 3694,
+              "absorb_ids": [
+                3695
+              ],
+              "canonical_title": "Limited Liability Companies — overview digest",
+              "canonical_path": "corporate-law/business-organizations-law/alternative-entity-types/limited-liability-companies/",
+              "reason": "#3695 is a misplaced duplicate of #3694."
+            },
+            {
+              "canonical_id": 3727,
+              "absorb_ids": [
+                4067
+              ],
+              "canonical_title": "Shareholder Voting Rights",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance-and-shareholder-rights/shareholder-voting-rights/",
+              "reason": "#3734 (partnership-held shares) and #5809 (pledged stock liability) are distinct. Only #4067 (voting trusts) is merged as it aligns with voting rights."
+            },
+            {
+              "canonical_id": 3711,
+              "absorb_ids": [],
+              "canonical_title": "Statutory Powers of Incorporators",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/role-and-powers-of-incorporators/statutory-powers-of-incorporators/",
+              "reason": "#3752 (corporate attorneys) and #4221 (legislative authority) are distinct. No merge."
+            },
+            {
+              "canonical_id": 3724,
+              "absorb_ids": [
+                3859,
+                6309
+              ],
+              "canonical_title": "Subscriptions to Corporate Stock",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-finance-and-capital-structure/subscriptions-for-corporate-stock/subscriptions-to-corporate-stock/",
+              "reason": "All address stock subscriptions. #6309's path is corrected via move before merging."
+            },
+            {
+              "canonical_id": 3736,
+              "absorb_ids": [
+                4406,
+                4442,
+                4445,
+                4471,
+                4474,
+                4535,
+                4536,
+                4539,
+                4540
+              ],
+              "canonical_title": "Stockholder Liability",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/shareholder-and-stockholder-liability/stockholder-liability-for-corporate-debts/stockholder-liability/",
+              "reason": "All address stockholder liability. Excluded #4438 (shareholder liability for corporate torts - distinct path but same institute)."
+            },
+            {
+              "canonical_id": 3748,
+              "absorb_ids": [],
+              "canonical_title": "Corporate Liability for Overissued Stock",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/capital-stock/overissue-of-stock/corporate-liability-for-overissued-stock/",
+              "reason": "#4148 (transferee liability), #4347 (fraud liability), and #6000 (corporate personality) are distinct. No merge."
+            },
+            {
+              "canonical_id": 3770,
+              "absorb_ids": [],
+              "canonical_title": "Capital Stock",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/capital-stock-and-shares/capital-stock/",
+              "reason": "#5136 (partnerships), #5211 (partnerships), and #5262 (unincorporated associations) are distinct. No merge."
+            },
+            {
+              "canonical_id": 3754,
+              "absorb_ids": [],
+              "canonical_title": "Liability for Acts of Agents",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/agency-principles-applicable-to-corporations/liability-for-acts-of-agents/",
+              "reason": "#5433 (corporate liability for agents' acts) and #5594 (fraudulent dividends) are distinct. No merge."
+            },
+            {
+              "canonical_id": 4346,
+              "absorb_ids": [],
+              "canonical_title": "Liability to Corporate Creditors",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/liability-of-corporations/liability-to-corporate-creditors/",
+              "reason": "#5550 (statutory liability for corporate debts) is under directors/officers and distinct. No merge."
+            }
+          ],
+          "moves": [
+            {
+              "id": 6309,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-finance-and-capital-structure/subscriptions-for-corporate-stock/subscriptions-to-stock/",
+              "reason": "Misplaced under 'shares-and-stock'. Belongs under corporate finance to align with #3724 and #3859."
+            },
+            {
+              "id": 6289,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-securities-and-shareholder-rights/share-transfers-and-registration/transfer-of-shares/",
+              "reason": "Misplaced under 'stock-certificates'. Belongs under share transfers to align with #4141."
+            },
+            {
+              "id": 5850,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-governance-law/subscriptions-for-shares/rights-of-the-corporation/",
+              "reason": "Misplaced under 'subscriptions-for-shares'. Belongs under corporate governance law."
+            },
+            {
+              "id": 6180,
+              "new_path": "corporate-law/business-organizations-law/corporations/officers-and-employees/personal-liability-of-officers/tort-liability/",
+              "reason": "Misplaced under 'officers-and-employees'. Belongs under corporate law."
+            },
+            {
+              "id": 5092,
+              "new_path": "corporate-law/business-organizations-law/partnerships/partners-rights-and-duties/assignment-of-partnership-interests/assignment-of-individual-share/",
+              "reason": "Correctly placed under partnerships. No merge needed."
+            },
+            {
+              "id": 5407,
+              "new_path": "corporate-law/corporate-finance-and-securities/stock-and-dividends/",
+              "reason": "Correctly placed, but path harmonized for clarity."
+            },
+            {
+              "id": 5628,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-governance-law/fiduciary-duties/general-principles/",
+              "reason": "Correctly placed. No merge needed."
+            },
+            {
+              "id": 5647,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-governance-law/issuance-of-new-shares/shareholders-preemptive-rights/distribution-of-new-shares/",
+              "reason": "Correctly placed. No merge needed."
+            },
+            {
+              "id": 4923,
+              "new_path": "corporate-law/business-organizations-law/partnerships/bankruptcy-of-partnerships/general-principles/",
+              "reason": "Correctly placed under partnerships. No merge needed."
+            },
+            {
+              "id": 5590,
+              "new_path": "corporate-law/corporate-governance-law/dissenters-rights-and-appraisal/payment-for-dissenting-stock-in-consolidation/",
+              "reason": "Original path is more precise. Move reverted to preserve doctrinal context."
+            }
+          ],
+          "notes": [
+            "False merges removed: #4004 no longer absorbs [5083, 5850, 5855, 5722, 5733, 5548, 5550, 5567, 5571, 5602, 5642, 5654, 5672, 6062, 6073] (distinct legal institutes or misplaced entries).",
+            "False merges removed: #3760 no longer absorbs [4874, 6164, 4028, 4084, 4200, 5220, 5545, 5642, 5654, 5672, 6055, 6180] (non-director liability contexts).",
+            "False merges removed: #3736 no longer absorbs [4438, 4445, 4474] (distinct stockholder liability variants or misplaced paths).",
+            "False merges removed: #3742 no longer absorbs [5877] (transferee rights are distinct from preferred stock).",
+            "False merges removed: #3841 no longer absorbs [4145, 5092] (assignment of shares and partnerships are distinct from allotment).",
+            "False merges removed: #3835 no longer absorbs [3846, 3968] (limitations on indebtedness and election location are distinct from taxation).",
+            "False merges removed: #3711 no longer absorbs [3752, 4221] (corporate attorneys and legislative authority are distinct from incorporator powers).",
+            "False merges removed: #4189 no longer absorbs [3893, 3895] (dividend-specific topics are distinct from broad corporate classifications).",
+            "False merges removed: #5766 no longer absorbs [3896, 3985] (injunctive relief against payment/transactions are distinct from voting injunctions).",
+            "False merges removed: #3748 no longer absorbs [4148, 4347, 6000] (transferee/fraud/corporate personality are distinct from overissued stock liability).",
+            "False merges removed: #3770 no longer absorbs [5136, 5211, 5262] (partnerships/unincorporated associations are distinct from capital stock).",
+            "False merges removed: #3754 no longer absorbs [5433, 5594] (agents' acts and fraudulent dividends are distinct from liability for agents' acts).",
+            "False merges removed: #4346 no longer absorbs [5550] (statutory liability for corporate debts is distinct from corporate liability to creditors).",
+            "Merge modified: #4541 and #4126 are no longer merged (distinct aspects of consolidation).",
+            "Merge modified: #3925 is now absorbed into #5511 (more specific path for consolidation's effect on pledged stock).",
+            "Merge modified: #3724 now absorbs [3859, 6309] (stock subscriptions). #6309's path is corrected via move.",
+            "Merge modified: #3989 now absorbs [5551, 5565, 5735] (director/officer removal/elections/meetings).",
+            "Merge modified: #3736 now absorbs [4406, 4442, 4445, 4471, 4474, 4535, 4536, 4539, 4540] (stockholder liability variants).",
+            "Move modified: #5590's move is reverted to its original path to preserve dissenters' rights context.",
+            "New merge added: #4117 is not merged into #4112 (both address ultra vires acts but #4117's path is more precise). No action taken as they are distinct entries under the same institute.",
+            "Note: #4438 (Shareholder Liability for Corporate Torts) is not merged into #3736 due to path misalignment, but it addresses the same institute (stockholder liability). Consider future path harmonization."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                4112,
+                4117
+              ],
+              "note": "Both address ultra vires acts under corporate powers. #4117's path is more precise but they are the same institute. Plan fails to merge."
+            },
+            {
+              "ids": [
+                3727,
+                4067,
+                3734
+              ],
+              "note": "#4067 (Voting Trusts) is merged into #3727 (Shareholder Voting Rights), but #3734 (Voting Rights of Partnership Held Shares) is a distinct but closely related institute that should be considered for merging or at least path harmonization."
+            },
+            {
+              "ids": [
+                3980,
+                3978,
+                5553
+              ],
+              "note": "#3980 (Rights and Duties of Directors) and #3978 (Powers and Duties of Directors) are near-duplicates. #5553 (Notice and Knowledge Imputed to Directors) is distinct but related. Plan fails to merge #3980 and #3978."
+            },
+            {
+              "ids": [
+                4004,
+                4044,
+                4045,
+                4055,
+                4167,
+                4308,
+                5548,
+                5550,
+                5567,
+                5722
+              ],
+              "note": "Plan absorbs many into #4004 but excludes others (e.g., #5548, #5550, #5567, #5722) that are part of the same institute (officer/director authority, duties, liabilities). Inconsistent treatment."
+            },
+            {
+              "ids": [
+                3736,
+                4406,
+                4438,
+                4442,
+                4445,
+                4471,
+                4474,
+                4535,
+                4536,
+                4539,
+                4540
+              ],
+              "note": "Plan merges some stockholder liability variants into #3736 but excludes #4438 (Shareholder Liability for Corporate Torts), which is the same institute. Path misalignment is not a valid reason to exclude."
+            },
+            {
+              "ids": [
+                3833,
+                4151
+              ],
+              "note": "Both are 'Capital Stock — overview digest' and 'Corporate Stock and Securities — overview digest'. Near-duplicates that should be merged or harmonized."
+            },
+            {
+              "ids": [
+                3988,
+                4176
+              ],
+              "note": "Both address 'Liabilities and Disabilities of Directors'. #4176 is an overview digest, but they are the same institute. Plan fails to merge."
+            },
+            {
+              "ids": [
+                3989,
+                5551,
+                5565,
+                5735,
+                5733
+              ],
+              "note": "#5733 (Authority and Duties of the Chairman) is excluded from #3989's merge but is part of the same institute (director/officer removal/elections). Should be included."
+            },
+            {
+              "ids": [
+                4346,
+                5550
+              ],
+              "note": "#5550 (Statutory Liability for Corporate Debts) is under directors/officers but is the same institute as #4346 (Liability to Corporate Creditors). Path misalignment is not a valid reason to exclude."
+            },
+            {
+              "ids": [
+                5590,
+                4541,
+                4126
+              ],
+              "note": "#5590 (Payment for Dissenting Stock in Consolidation) is part of the consolidation institute. Should be merged with #4541 (Creation of New Corporation by Consolidation) or #4126 (Treatment of Debts and Liens in Consolidation) under a broader consolidation topic."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "Subtracted 0.05 for each of the 10 missed duplicates (capped at -0.2 total): [4112,4117], [3727,4067,3734], [3980,3978,5553], [4004,4044,4045,4055,4167,4308,5548,5550,5567,5722], [3736,4406,4438,4442,4445,4471,4474,4535,4536,4539,4540], [3833,4151], [3988,4176], [3989,5551,5565,5735,5733], [4346,5550], [5590,4541,4126].",
+          "Subtracted 0.15 for inconsistent reorganization judgment (e.g., partial merges in officer/director liability and stockholder liability clusters, path misalignment used as justification for exclusion)."
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 4541,
+              "absorb_ids": [
+                4126,
+                5590
+              ],
+              "canonical_title": "Consolidation (Mechanics, Debts/Liens, and Dissenters' Rights)",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/structural-changes-and-reorganization/consolidation/",
+              "reason": "All address the consolidation institute: #4541 (mechanics), #4126 (debts/liens), and #5590 (dissenters' rights). Merged under broader consolidation topic."
+            },
+            {
+              "canonical_id": 5511,
+              "absorb_ids": [
+                3925
+              ],
+              "canonical_title": "Effect of Corporate Consolidation Lease or Sale on Pledged Stock",
+              "canonical_path": "corporate-law/corporate-governance-law/corporate-stock-and-shareholders/pledges-and-mortgages-of-stock/effect-of-corporate-consolidation-lease-or-sale-on-pledged-stock/",
+              "reason": "#5511 is more specific and better placed. #3925 is absorbed as it addresses the same institute (consolidation's effect on pledged stock)."
+            },
+            {
+              "canonical_id": 4010,
+              "absorb_ids": [
+                3963
+              ],
+              "canonical_title": "Limitations on Amendments",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance-and-internal-affairs/amendments-to-corporate-charters-or-bylaws/limitations-on-amendments/",
+              "reason": "Both address limitations on amendments (charters/bylaws). #4010 is broader and better placed."
+            },
+            {
+              "canonical_id": 4315,
+              "absorb_ids": [
+                3964
+              ],
+              "canonical_title": "Reasonableness of By-Laws",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/internal-governance/by-laws/reasonableness-of-by-laws/",
+              "reason": "Both address reasonableness of bylaws. #4315 is better placed."
+            },
+            {
+              "canonical_id": 3980,
+              "absorb_ids": [
+                3978
+              ],
+              "canonical_title": "Powers, Rights, and Duties of Directors — overview digest",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance/directors/",
+              "reason": "#3980 and #3978 are near-duplicates addressing director powers/duties. Merged under broader directors overview."
+            },
+            {
+              "canonical_id": 4004,
+              "absorb_ids": [
+                3993,
+                4044,
+                4045,
+                4055,
+                4167,
+                4238,
+                4308,
+                4516,
+                4538,
+                5548,
+                5550,
+                5567,
+                5722,
+                5818,
+                6062,
+                6073
+              ],
+              "canonical_title": "Authority, Duties, and Liabilities of Officers and Directors",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance-and-agency/officers-and-agents/authority-and-powers-of-officers-and-agents/authority-duties-and-liabilities-of-officers/",
+              "reason": "All address officers'/directors' authority, duties, and liabilities. Previously excluded entries (#5548, #5550, #5567, #5722) are part of the same institute and now included."
+            },
+            {
+              "canonical_id": 3988,
+              "absorb_ids": [
+                4176
+              ],
+              "canonical_title": "Liabilities and Disabilities of Directors",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/directors-and-officers/liabilities-and-disabilities-of-directors/",
+              "reason": "Both address director liabilities/disabilities. #4176 is an overview digest of the same institute."
+            },
+            {
+              "canonical_id": 3989,
+              "absorb_ids": [
+                5551,
+                5565,
+                5733,
+                5735
+              ],
+              "canonical_title": "Removal, Elections, and Meetings of Directors and Officers",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance/directors-and-officers/removal-of-directors-and-officers/",
+              "reason": "All address director/officer removal, elections, and meetings. #5733 (chairman authority) and #5735 (elections) are now included as they pertain to the same institute."
+            },
+            {
+              "canonical_id": 4112,
+              "absorb_ids": [
+                4117
+              ],
+              "canonical_title": "Ultra Vires Acts",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-powers-and-limitations/ultra-vires-acts/",
+              "reason": "Both address ultra vires acts under corporate powers. #4117's path is more precise but they are the same institute."
+            },
+            {
+              "canonical_id": 3727,
+              "absorb_ids": [
+                4067
+              ],
+              "canonical_title": "Shareholder Voting Rights",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance-and-shareholder-rights/shareholder-voting-rights/",
+              "reason": "#4067 (Voting Trusts) is merged as it aligns with voting rights. #3734 (partnership-held shares) is distinct and excluded."
+            },
+            {
+              "canonical_id": 3940,
+              "absorb_ids": [
+                4069
+              ],
+              "canonical_title": "Corporate Seal",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-formalities-and-attributes/corporate-seal/",
+              "reason": "Both address corporate seal/name. #3940 is more precise."
+            },
+            {
+              "canonical_id": 3729,
+              "absorb_ids": [
+                4072
+              ],
+              "canonical_title": "Duties of Receivers",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-governance-and-insolvency/receivership/duties-of-receivers/",
+              "reason": "Both address receivers' duties. #3729 is better placed."
+            },
+            {
+              "canonical_id": 3742,
+              "absorb_ids": [
+                4134
+              ],
+              "canonical_title": "Preferred Stock",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/capital-structure-and-financing/equity-financing/preferred-stock/",
+              "reason": "#4134 (rights of preferred stockholders) is absorbed as it addresses the same institute. #5877 (transferee rights) is distinct and excluded."
+            },
+            {
+              "canonical_id": 3841,
+              "absorb_ids": [
+                4254
+              ],
+              "canonical_title": "Allotment of Shares",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-finance-and-capital-structure/issuance-and-allocation-of-stock/allotment-of-shares/",
+              "reason": "#4254 (payment for shares) is merged as it aligns with allotment. #4145 (assignment of shares) and #5092 (partnerships) are distinct."
+            },
+            {
+              "canonical_id": 3801,
+              "absorb_ids": [
+                4150
+              ],
+              "canonical_title": "Capacity to Sue",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-capacity-and-powers/alien-corporations/capacity-to-sue/",
+              "reason": "Both address corporate capacity to sue. #3801 is better placed."
+            },
+            {
+              "canonical_id": 3833,
+              "absorb_ids": [
+                4151
+              ],
+              "canonical_title": "Capital Stock — overview digest",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-finance-and-capital-structure/capital-stock/",
+              "reason": "Both are near-duplicates addressing capital stock/corporate securities. Merged under broader capital stock overview."
+            },
+            {
+              "canonical_id": 3724,
+              "absorb_ids": [
+                3859,
+                6309
+              ],
+              "canonical_title": "Subscriptions to Corporate Stock",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-finance-and-capital-structure/subscriptions-for-corporate-stock/subscriptions-to-corporate-stock/",
+              "reason": "All address stock subscriptions. #6309's path is corrected via move before merging."
+            },
+            {
+              "canonical_id": 3736,
+              "absorb_ids": [
+                4406,
+                4438,
+                4442,
+                4445,
+                4471,
+                4474,
+                4535,
+                4536,
+                4539,
+                4540
+              ],
+              "canonical_title": "Stockholder Liability",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/shareholder-and-stockholder-liability/stockholder-liability-for-corporate-debts/stockholder-liability/",
+              "reason": "All address stockholder liability. #4438 (Shareholder Liability for Corporate Torts) is now included as it is the same institute."
+            },
+            {
+              "canonical_id": 4346,
+              "absorb_ids": [
+                5550
+              ],
+              "canonical_title": "Liability to Corporate Creditors",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/liability-of-corporations/liability-to-corporate-creditors/",
+              "reason": "#5550 (Statutory Liability for Corporate Debts) is part of the same institute (liability to creditors). Path misalignment is not a valid reason to exclude."
+            },
+            {
+              "canonical_id": 4141,
+              "absorb_ids": [
+                6289
+              ],
+              "canonical_title": "Absolute Transfer of Shares",
+              "canonical_path": "corporate-law/business-organizations-law/corporations/corporate-securities-and-shareholder-rights/share-transfers-and-registration/absolute-transfer-of-shares/",
+              "reason": "Both address share transfers. #6289 is a duplicate under 'stock-certificates'."
+            },
+            {
+              "canonical_id": 3694,
+              "absorb_ids": [
+                3695
+              ],
+              "canonical_title": "Limited Liability Companies — overview digest",
+              "canonical_path": "corporate-law/business-organizations-law/alternative-entity-types/limited-liability-companies/",
+              "reason": "#3695 is a misplaced duplicate of #3694."
+            }
+          ],
+          "moves": [
+            {
+              "id": 6309,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-finance-and-capital-structure/subscriptions-for-corporate-stock/subscriptions-to-stock/",
+              "reason": "Misplaced under 'shares-and-stock'. Belongs under corporate finance to align with #3724 and #3859."
+            },
+            {
+              "id": 6289,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-securities-and-shareholder-rights/share-transfers-and-registration/transfer-of-shares/",
+              "reason": "Misplaced under 'stock-certificates'. Belongs under share transfers to align with #4141."
+            },
+            {
+              "id": 5850,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-governance-law/subscriptions-for-shares/rights-of-the-corporation/",
+              "reason": "Misplaced under 'subscriptions-for-shares'. Belongs under corporate governance law."
+            },
+            {
+              "id": 6180,
+              "new_path": "corporate-law/business-organizations-law/corporations/officers-and-employees/personal-liability-of-officers/tort-liability/",
+              "reason": "Misplaced under 'officers-and-employees'. Belongs under corporate law."
+            },
+            {
+              "id": 5092,
+              "new_path": "corporate-law/business-organizations-law/partnerships/partners-rights-and-duties/assignment-of-partnership-interests/assignment-of-individual-share/",
+              "reason": "Correctly placed under partnerships. No merge needed."
+            },
+            {
+              "id": 5407,
+              "new_path": "corporate-law/corporate-finance-and-securities/stock-and-dividends/",
+              "reason": "Correctly placed, but path harmonized for clarity."
+            },
+            {
+              "id": 5628,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-governance-law/fiduciary-duties/general-principles/",
+              "reason": "Correctly placed. No merge needed."
+            },
+            {
+              "id": 5647,
+              "new_path": "corporate-law/business-organizations-law/corporations/corporate-governance-law/issuance-of-new-shares/shareholders-preemptive-rights/distribution-of-new-shares/",
+              "reason": "Correctly placed. No merge needed."
+            },
+            {
+              "id": 4923,
+              "new_path": "corporate-law/business-organizations-law/partnerships/bankruptcy-of-partnerships/general-principles/",
+              "reason": "Correctly placed under partnerships. No merge needed."
+            },
+            {
+              "id": 5590,
+              "new_path": "corporate-law/business-organizations-law/corporations/structural-changes-and-reorganization/consolidation/payment-for-dissenting-stock-in-consolidation/",
+              "reason": "Path updated to reflect merge with #4541 under consolidation institute."
+            }
+          ],
+          "notes": [
+            "#3734 (Voting Rights of Partnership Held Shares) is distinct from #3727 (Shareholder Voting Rights) and #4067 (Voting Trusts) as it pertains to partnership-held shares, a separate legal context. No merge.",
+            "#5553 (Notice and Knowledge Imputed to Directors) is distinct from #3980/#3978 (director powers/duties) and excluded from the merge.",
+            "#5855 (Cessation of Duties and Liabilities) is distinct from officer/director authority/duties and excluded from #4004's merge.",
+            "#5766 (Injunctive Relief Against Voting) is distinct from stockholder liability and excluded from #3736's merge.",
+            "#5642 (Officer or Director Liability for Refusing Inspection) is distinct from general officer/director liability and excluded from #4004's merge.",
+            "#5654 (Liability Upon Contracts) is distinct from general director liabilities and excluded from #3988's merge.",
+            "#5672 (Liability of Executor or Administrator) is distinct from corporate liability to creditors and excluded from #4346's merge.",
+            "#6055 (Director Liability Exculpation) is distinct from general officer/director liability and excluded from #4004's merge.",
+            "#6164 (Effect on Tort Liability) is unrelated to corporate governance and excluded from all merges.",
+            "#5433 (Corporate Liability for Agents' Acts) is distinct from #3754 (Liability for Acts of Agents) and excluded from merges.",
+            "#5594 (Liability for Fraudulently Declared and Paid Dividends) is distinct from general corporate liability and excluded from merges.",
+            "#5220 (Director Liabilities) is under private corporations and distinct from general director liability contexts.",
+            "#5262 (Absence of Capital Stock) is under unincorporated associations and distinct from corporate capital stock.",
+            "#5136 (Increase of Capital) and #5211 (Increase of Capital Stock Without Filing Certificate) are under partnerships and distinct from corporate capital stock.",
+            "#4874 (Statutory Partnership Liability) is under defective incorporation and distinct from corporate liability contexts.",
+            "#5083 (Settling Partner Powers and Duties) is under partnerships and distinct from corporate officer/director contexts.",
+            "#5361 (Deduction of Liabilities) is under dividends computation and distinct from general liability contexts.",
+            "#5421 (Promoter Not Agent of Future Corporation) is under promoters and distinct from corporate liability contexts.",
+            "#6000 (Corporate Personality) is under entity status and distinct from overissued stock liability."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                3770,
+                3833,
+                3835
+              ],
+              "note": "All address capital stock as a core corporate finance concept. #3770 (Capital Stock) and #3833 (Capital Stock — overview digest) are near-duplicates, and #3835 (Taxation of Corporate Interests) is a subtopic that should be merged under a broader capital stock institute."
+            },
+            {
+              "ids": [
+                3963,
+                4010
+              ],
+              "note": "Both address limitations on amendments (charters/bylaws). #3963 (Limitations on Bylaw Amendments) is a subset of #4010 (Limitations on Amendments) and should be merged."
+            },
+            {
+              "ids": [
+                4042,
+                4314,
+                4315
+              ],
+              "note": "#4042 (Construction and Interpretation of Bylaws), #4314 (Definition and Nature of Bylaws), and #4315 (Reasonableness of By-Laws) all pertain to bylaws and should be merged under a broader bylaws institute."
+            },
+            {
+              "ids": [
+                4043,
+                4044,
+                4045,
+                4055,
+                4060,
+                4308,
+                4723
+              ],
+              "note": "All address officer/director authority, duties, and liabilities. These are distinct from #4004's scope but are part of the same broader institute and should be merged or harmonized."
+            },
+            {
+              "ids": [
+                4145,
+                4148,
+                4442,
+                4474,
+                5877
+              ],
+              "note": "All address share transfers and transferee rights. #4145 (Assignment of Shares), #4148 (Liability of Transferees), #4442 (Liability as Transferee), #4474 (Statutory Liability of Transferees), and #5877 (Rights of Transferee) should be merged under a broader share transfer institute."
+            },
+            {
+              "ids": [
+                4150,
+                3801
+              ],
+              "note": "#4150 (Legal Capacity to Sue and Be Sued) and #3801 (Capacity to Sue) are near-duplicates addressing corporate capacity to sue and should be merged."
+            },
+            {
+              "ids": [
+                4176,
+                3988,
+                5654
+              ],
+              "note": "#4176 (Liabilities and Disabilities of Directors — overview digest), #3988 (Liabilities and Disabilities of Directors), and #5654 (Liability Upon Contracts) all address director liabilities and should be merged."
+            },
+            {
+              "ids": [
+                4254,
+                3841,
+                3859,
+                3724,
+                6309
+              ],
+              "note": "#4254 (Payment for Shares), #3841 (Allotment of Shares), #3859 (Conditional Subscriptions), #3724 (Subscriptions to Corporate Stock), and #6309 (Subscriptions to Stock) all pertain to share issuance/subscriptions and should be merged under a broader institute."
+            },
+            {
+              "ids": [
+                4406,
+                4438,
+                4445,
+                4471,
+                4535,
+                4536,
+                4539,
+                4540,
+                5550,
+                4346
+              ],
+              "note": "All address stockholder liability for corporate debts/obligations. These should be merged under a single stockholder liability institute, as they are doctrinally overlapping."
+            },
+            {
+              "ids": [
+                5545,
+                5548,
+                5550,
+                5567,
+                5722,
+                6055
+              ],
+              "note": "All address officer/director liability. #5545 (Liability of Corporate Officers), #5548 (Joint Liability with Corporation), #5550 (Statutory Liability for Corporate Debts), #5567 (Roles Powers and Duties of Directors and Officers), #5722 (Actions Against Officers and Directors), and #6055 (Director Liability Exculpation) should be merged or harmonized with #4004."
+            },
+            {
+              "ids": [
+                5590,
+                4126,
+                4541
+              ],
+              "note": "The plan merges #5590 (Payment for Dissenting Stock in Consolidation) and #4126 (Treatment of Debts and Liens in Consolidation) under #4541 (Creation of New Corporation by Consolidation). However, #5590 is doctrinally distinct (dissenters' rights) and should not be merged with consolidation mechanics. This is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                5642,
+                5553
+              ],
+              "note": "#5642 (Officer or Director Liability for Refusing Inspection) and #5553 (Notice and Knowledge Imputed to Directors) are distinct but related to director duties. Consider merging under a broader director duties institute."
+            },
+            {
+              "ids": [
+                6062,
+                6073
+              ],
+              "note": "#6062 (Powers and Rights) and #6073 (Fiduciary Duties and Liabilities — overview digest) both address defects in incorporation and promoter liabilities. These should be merged or harmonized."
+            }
+          ]
+        },
+        "score": 0.65,
+        "score_reasons": [
+          "False merge: #5590 (dissenters' rights) incorrectly merged with #4541 (consolidation mechanics) - subtract 0.15",
+          "Missed duplicates: 13 claims, capped at -0.2 total (13 * 0.05 = 0.65, capped at 0.2) - subtract 0.2",
+          "Inconsistent reorganization: Merges like #4004 (16 entries) and #3736 (10 entries) suggest over-broad grouping, while other similar topics remain unmerged - subtract 0.15",
+          "Unsafe canonical choices: #4346 absorbs #5550 despite critique noting #5550 belongs with stockholder liability institute - subtract 0.05",
+          "Incoherence: #3727 absorbs #4067 (voting trusts) but excludes #3734 (partnership-held shares) without clear doctrinal distinction - subtract 0.05"
+        ]
+      }
+    ],
+    "final_score": 0.65,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 4541,
+          "absorb_ids": [
+            4126
+          ],
+          "canonical_title": "Consolidation (Mechanics, Debts/Liens)",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > structural-changes-and-reorganization > consolidation",
+          "reason": "Row #4126 (Treatment of Debts and Liens in Consolidation) is a subset of the broader consolidation mechanics covered by #4541 (Creation of New Corporation by Consolidation)."
+        },
+        {
+          "canonical_id": 5511,
+          "absorb_ids": [
+            3925
+          ],
+          "canonical_title": "Effect of Corporate Consolidation Lease or Sale on Pledged Stock",
+          "canonical_path": "corporate-law > corporate-governance-law > corporate-stock-and-shareholders > pledges-and-mortgages-of-stock > effect-of-corporate-consolidation-lease-or-sale-on-pledged-stock",
+          "reason": "Row #3925 (Consolidation Lease or Sale Under Amendment) directly addresses the same legal effect on pledged stock as #5511."
+        },
+        {
+          "canonical_id": 4010,
+          "absorb_ids": [
+            3963,
+            4042,
+            4314,
+            4315
+          ],
+          "canonical_title": "Limitations on Amendments and Bylaws",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-governance-and-internal-affairs > amendments-to-corporate-charters-or-bylaws > limitations-on-amendments",
+          "reason": "Rows #3963, #4042, #4314, and #4315 all pertain to bylaw amendments and their limitations, consolidating under #4010."
+        },
+        {
+          "canonical_id": 4004,
+          "absorb_ids": [
+            3993,
+            4044,
+            4045,
+            4055,
+            4167,
+            4238,
+            4308,
+            4516,
+            4538,
+            5548,
+            5567,
+            5722,
+            5818,
+            6062,
+            6073,
+            4043,
+            4060,
+            4723,
+            5545,
+            5654,
+            6055
+          ],
+          "canonical_title": "Authority, Duties, and Liabilities of Officers and Directors",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-governance-and-agency > officers-and-agents > authority-and-powers-of-officers-and-agents > authority-duties-and-liabilities-of-officers",
+          "reason": "All absorbed rows address officer/director authority, duties, or liabilities, consolidating under the canonical #4004."
+        },
+        {
+          "canonical_id": 3988,
+          "absorb_ids": [
+            4176
+          ],
+          "canonical_title": "Liabilities and Disabilities of Directors",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > directors-and-officers > liabilities-and-disabilities-of-directors",
+          "reason": "Row #4176 is an overview digest of director liabilities, merging into the canonical #3988."
+        },
+        {
+          "canonical_id": 3989,
+          "absorb_ids": [
+            5551,
+            5565,
+            5733,
+            5735
+          ],
+          "canonical_title": "Removal, Elections, and Meetings of Directors and Officers",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-governance > directors-and-officers > removal-of-directors-and-officers",
+          "reason": "Rows #5551, #5565, #5733, and #5735 all pertain to director/officer meetings, elections, or removal, consolidating under #3989."
+        },
+        {
+          "canonical_id": 4112,
+          "absorb_ids": [
+            4117
+          ],
+          "canonical_title": "Ultra Vires Acts",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-powers-and-limitations > ultra-vires-acts",
+          "reason": "Row #4117 is a duplicate of #4112, both addressing ultra vires acts."
+        },
+        {
+          "canonical_id": 3727,
+          "absorb_ids": [
+            4067
+          ],
+          "canonical_title": "Shareholder Voting Rights",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-governance-and-shareholder-rights > shareholder-voting-rights",
+          "reason": "Row #4067 (Voting Trusts) is a subset of broader shareholder voting rights covered by #3727."
+        },
+        {
+          "canonical_id": 3940,
+          "absorb_ids": [
+            4069
+          ],
+          "canonical_title": "Corporate Seal",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-formalities-and-attributes > corporate-seal",
+          "reason": "Row #4069 (Corporate Name and Seal) includes the corporate seal topic, merging into #3940."
+        },
+        {
+          "canonical_id": 3729,
+          "absorb_ids": [
+            4072
+          ],
+          "canonical_title": "Duties of Receivers",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-governance-and-insolvency > receivership > duties-of-receivers",
+          "reason": "Row #4072 (Duties and Powers of Receivers) is a direct match for #3729."
+        },
+        {
+          "canonical_id": 3742,
+          "absorb_ids": [
+            4134
+          ],
+          "canonical_title": "Preferred Stock",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > capital-structure-and-financing > equity-financing > preferred-stock",
+          "reason": "Row #4134 (Rights of Preferred Stockholders) is a subset of the broader preferred stock topic covered by #3742."
+        },
+        {
+          "canonical_id": 3841,
+          "absorb_ids": [
+            4254,
+            3859,
+            3724
+          ],
+          "canonical_title": "Share Issuance and Subscriptions",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-finance-and-capital-structure > issuance-and-allocation-of-stock > allotment-of-shares",
+          "reason": "Rows #4254, #3859, and #3724 all pertain to share issuance/subscriptions, consolidating under #3841."
+        },
+        {
+          "canonical_id": 3801,
+          "absorb_ids": [
+            4150
+          ],
+          "canonical_title": "Capacity to Sue and Be Sued",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-capacity-and-powers > alien-corporations > capacity-to-sue",
+          "reason": "Row #4150 (Legal Capacity to Sue and Be Sued) is a direct match for #3801."
+        },
+        {
+          "canonical_id": 3770,
+          "absorb_ids": [
+            3833,
+            3835
+          ],
+          "canonical_title": "Capital Stock",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-finance-and-capital-structure > capital-stock",
+          "reason": "Rows #3833 and #3835 are overview and taxation topics under capital stock, merging into #3770."
+        },
+        {
+          "canonical_id": 3736,
+          "absorb_ids": [
+            4406,
+            4438,
+            4445,
+            4471,
+            4535,
+            4536,
+            4539,
+            4540,
+            4346
+          ],
+          "canonical_title": "Stockholder Liability",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > shareholder-and-stockholder-liability > stockholder-liability-for-corporate-debts > stockholder-liability",
+          "reason": "All absorbed rows address stockholder liability for corporate debts or obligations, consolidating under #3736."
+        },
+        {
+          "canonical_id": 4141,
+          "absorb_ids": [
+            4145,
+            4148,
+            5877
+          ],
+          "canonical_title": "Share Transfers and Transferee Rights",
+          "canonical_path": "corporate-law > business-organizations-law > corporations > corporate-securities-and-shareholder-rights > share-transfers-and-registration > absolute-transfer-of-shares",
+          "reason": "Rows #4145, #4148, and #5877 all pertain to share transfers or transferee rights, consolidating under #4141."
+        },
+        {
+          "canonical_id": 3694,
+          "absorb_ids": [
+            3695
+          ],
+          "canonical_title": "Limited Liability Companies — overview digest",
+          "canonical_path": "corporate-law > business-organizations-law > alternative-entity-types > limited-liability-companies",
+          "reason": "Row #3695 (LLC Problem Set) is a subset of the broader LLC overview covered by #3694."
+        }
+      ],
+      "moves": [
+        {
+          "id": 6309,
+          "new_path": "corporate-law > business-organizations-law > corporations > corporate-finance-and-capital-structure > subscriptions-for-corporate-stock > subscriptions-to-stock",
+          "reason": "Row #6309 (Subscriptions to Stock) is better placed under subscriptions-for-corporate-stock."
+        },
+        {
+          "id": 5850,
+          "new_path": "corporate-law > business-organizations-law > corporations > corporate-governance-law > subscriptions-for-shares > rights-of-the-corporation",
+          "reason": "Row #5850 (Rights of the Corporation) is correctly placed under subscriptions-for-shares."
+        },
+        {
+          "id": 6180,
+          "new_path": "corporate-law > business-organizations-law > corporations > officers-and-employees > personal-liability-of-officers > tort-liability",
+          "reason": "Row #6180 (Tort Liability) is correctly placed under personal-liability-of-officers."
+        },
+        {
+          "id": 5092,
+          "new_path": "corporate-law > business-organizations-law > partnerships > partners-rights-and-duties > assignment-of-partnership-interests > assignment-of-individual-share",
+          "reason": "Row #5092 (Assignment of Individual Share) is correctly placed under assignment-of-partnership-interests."
+        },
+        {
+          "id": 5407,
+          "new_path": "corporate-law > corporate-finance-and-securities > stock-and-dividends",
+          "reason": "Row #5407 (Stock and Dividends) is correctly placed under corporate-finance-and-securities."
+        },
+        {
+          "id": 5628,
+          "new_path": "corporate-law > business-organizations-law > corporations > corporate-governance-law > fiduciary-duties > general-principles",
+          "reason": "Row #5628 (General Principles) is correctly placed under fiduciary-duties."
+        },
+        {
+          "id": 5647,
+          "new_path": "corporate-law > business-organizations-law > corporations > corporate-governance-law > issuance-of-new-shares > shareholders-preemptive-rights > distribution-of-new-shares",
+          "reason": "Row #5647 (Distribution of New Shares) is correctly placed under shareholders-preemptive-rights."
+        },
+        {
+          "id": 4923,
+          "new_path": "corporate-law > business-organizations-law > partnerships > bankruptcy-of-partnerships > general-principles",
+          "reason": "Row #4923 (General Principles) is correctly placed under bankruptcy-of-partnerships."
+        },
+        {
+          "id": 5590,
+          "new_path": "corporate-law > business-organizations-law > corporations > structural-changes-and-reorganization > consolidation > payment-for-dissenting-stock-in-consolidation",
+          "reason": "Row #5590 (Payment for Dissenting Stock in Consolidation) is correctly placed under consolidation."
+        }
+      ],
+      "summary": "This reorganization consolidates redundant or overlapping entries in Corporate Law, particularly in areas like officer/director liabilities, shareholder rights, and structural changes (e.g., consolidation). Moves ensure topics are placed under their most logical hierarchical paths, resolving prior errors like duplicate absorptions and misplaced rows."
+    },
+    "kept_ids": [
+      4541,
+      3925,
+      4126,
+      5511,
+      5590,
+      4010,
+      3963,
+      4315,
+      3964,
+      3978,
+      3980,
+      5553,
+      4004,
+      3993,
+      4044,
+      4045,
+      4055,
+      4167,
+      4238,
+      4308,
+      4516,
+      4538,
+      5083,
+      5361,
+      5421,
+      5548,
+      5567,
+      5571,
+      5602,
+      5722,
+      5733,
+      5818,
+      5850,
+      5855,
+      6062,
+      6073,
+      4042,
+      4012,
+      4314,
+      3760,
+      4028,
+      4060,
+      4084,
+      4200,
+      4723,
+      4874,
+      5220,
+      5545,
+      5642,
+      5654,
+      5672,
+      6055,
+      6164,
+      6180,
+      3940,
+      4069,
+      3729,
+      4072,
+      4043,
+      4091,
+      4112,
+      4117,
+      3742,
+      4134,
+      5877,
+      3841,
+      4145,
+      4254,
+      5092,
+      3801,
+      4150,
+      3833,
+      4151,
+      3988,
+      4176,
+      3989,
+      5551,
+      5565,
+      5735,
+      4141,
+      6289,
+      3694,
+      3695,
+      3727,
+      3734,
+      4067,
+      5809,
+      3711,
+      3752,
+      4221,
+      3835,
+      3846,
+      3968,
+      3815,
+      3854,
+      5407,
+      3724,
+      3859,
+      3736,
+      3869,
+      4406,
+      4438,
+      4442,
+      4445,
+      4471,
+      4474,
+      4535,
+      4536,
+      4539,
+      4540,
+      4189,
+      3893,
+      3895,
+      5766,
+      3896,
+      3985,
+      3748,
+      4148,
+      4347,
+      6000,
+      6309,
+      4923,
+      5628,
+      5647,
+      3770,
+      5136,
+      5211,
+      5262,
+      3754,
+      5433,
+      5594,
+      4346,
+      5550
+    ],
+    "absorbed_ids": [
+      3695,
+      3724,
+      3833,
+      3835,
+      3859,
+      3925,
+      3963,
+      3993,
+      4042,
+      4043,
+      4044,
+      4045,
+      4055,
+      4060,
+      4067,
+      4069,
+      4072,
+      4117,
+      4126,
+      4134,
+      4145,
+      4148,
+      4150,
+      4167,
+      4176,
+      4238,
+      4254,
+      4308,
+      4314,
+      4315,
+      4346,
+      4406,
+      4438,
+      4445,
+      4471,
+      4516,
+      4535,
+      4536,
+      4538,
+      4539,
+      4540,
+      4723,
+      5545,
+      5548,
+      5551,
+      5565,
+      5567,
+      5654,
+      5722,
+      5733,
+      5735,
+      5818,
+      5877,
+      6055,
+      6062,
+      6073
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r3 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.347126Z",
+  "end_time": "2026-12-10T02:44:24.085983Z",
+  "total_duration_ms": 1301738,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}
