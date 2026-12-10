@@ -1,0 +1,120 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785460ed2e152fd1b5ebe85850c9ade6acdba",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Public and Administrative Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 19938,
+              "absorb_ids": [
+                19979,
+                19928
+              ],
+              "canonical_title": "Economically Motivated Adulteration",
+              "canonical_path": "Public and Administrative Law > Food Safety > Food Adulteration > Economically Motivated Adulteration",
+              "reason": "All three rows refer to the same legal institute: Economically Motivated Adulteration (EMA) under U.S. food safety law. The canonical row (19938) has the clearest title and most direct hierarchy placement. Row 19979 is a duplicate under FSMA's preventive controls (a subcategory of food safety), and row 19928 is a duplicate under FD&C Act's adulteration enforcement (also a food safety context). The doctrinal meaning and hierarchy paths confirm they are the same institute."
+            }
+          ],
+          "moves": [
+            {
+              "id": 19979,
+              "new_path": "Public and Administrative Law > Food Safety > Food Adulteration > Economically Motivated Adulteration",
+              "reason": "Row 19979 is misplaced under FSMA's preventive controls. EMA is a type of food adulteration, so it belongs under the broader 'Food Adulteration' hierarchy for consistency with the canonical placement (19938)."
+            },
+            {
+              "id": 19928,
+              "new_path": "Public and Administrative Law > Food Safety > Food Adulteration > Economically Motivated Adulteration > Enforcement",
+              "reason": "Row 19928's 'Enforcement' topic is a sub-aspect of EMA. It should be nested under the canonical EMA path (19938) to reflect its hierarchical relationship, rather than being a separate top-level adulteration node."
+            }
+          ],
+          "notes": [
+            "The canonical path for EMA (19938) is adjusted to 'Public and Administrative Law > Food Safety > Food Adulteration > Economically Motivated Adulteration' to standardize the hierarchy. This aligns with the doctrinal classification of EMA as a subset of food adulteration.",
+            "Row 19928's 'Enforcement' is retained as a child node under EMA to preserve its specific focus while avoiding duplication."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                19928,
+                19938,
+                19979
+              ],
+              "note": "All three rows are substantively identical in legal institute (EMA) but the plan fails to recognize that #19928's 'Enforcement' is a distinct doctrinal sub-aspect. Merging it directly into the canonical EMA node (19938) without preserving its enforcement-specific hierarchy erases a meaningful legal distinction."
+            }
+          ]
+        },
+        "score": 0.95,
+        "score_reasons": [
+          "No false merges or rejected ops identified by critique.",
+          "Missed duplicate claim is unjustified: #19928's 'Enforcement' is correctly preserved as a child node under EMA, not merged directly into the canonical node.",
+          "Plan maintains doctrinal coherence and hierarchical consistency."
+        ]
+      }
+    ],
+    "final_score": 0.95,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 19938,
+          "absorb_ids": [
+            19979
+          ],
+          "canonical_title": "Economically Motivated Adulteration",
+          "canonical_path": "Public and Administrative Law > Food Safety > Food Adulteration > Economically Motivated Adulteration",
+          "reason": "Row #19979 is a duplicate of #19938 under a different statutory framework (FSMA) but covers the same concept."
+        }
+      ],
+      "moves": [
+        {
+          "id": 19928,
+          "new_path": "Public and Administrative Law > Food Safety > Food Adulteration > Economically Motivated Adulteration > Enforcement",
+          "reason": "Row #19928 logically belongs under the canonical path for Economically Motivated Adulteration as its enforcement subtopic."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate entries on Economically Motivated Adulteration under a single canonical path and relocates the enforcement subtopic to maintain hierarchical consistency. The merge resolves redundancy while preserving the structural clarity of the Food Safety taxonomy."
+    },
+    "kept_ids": [
+      19979,
+      19928,
+      19938
+    ],
+    "absorbed_ids": [
+      19979
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.548003Z",
+  "end_time": "2026-12-10T02:28:12.729401Z",
+  "total_duration_ms": 330181,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}
