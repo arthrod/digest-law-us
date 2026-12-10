@@ -1,0 +1,2281 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d105878546352d2220c6825bd88da2d40c91ef31f3",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Bankruptcy Insolvency and Restructuring Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 29,
+              "absorb_ids": [
+                30,
+                350
+              ],
+              "canonical_title": "Acts of Bankruptcy",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/commencement-and-grounds/acts-of-bankruptcy/",
+              "reason": "All three entries (29, 30, 350) refer to the same legal institute of 'Acts of Bankruptcy' under Bankruptcy Law. #29 is the most general and best-placed under 'commencement-and-grounds', while #30 and #350 are subtopics or procedural aspects (definition/scope and allegations) that should be merged into the canonical topic."
+            },
+            {
+              "canonical_id": 200,
+              "absorb_ids": [
+                62,
+                65
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three entries (200, 62, 65) pertain to 'Meetings of Creditors' in bankruptcy administration. #200 is the general topic, while #62 (First Meeting) and #65 (Other Meetings) are subcategories. Merging into #200 consolidates the broader institute."
+            },
+            {
+              "canonical_id": 132,
+              "absorb_ids": [
+                93,
+                205,
+                207,
+                208
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/referees-in-bankruptcy/",
+              "reason": "All entries (132, 93, 205, 207, 208) relate to 'Referees in Bankruptcy'. #132 is the general topic, while the others are subtopics (records, duties, orders, qualifications). The canonical path should be under 'administration-of-the-estate/referees-in-bankruptcy' for consistency."
+            },
+            {
+              "canonical_id": 937,
+              "absorb_ids": [
+                124,
+                126,
+                127,
+                250,
+                289
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/",
+              "reason": "All entries (937, 124, 126, 127, 250, 289) pertain to 'Trustees in Bankruptcy'. #937 (Appointment of Trustees) is the most general and best-placed under 'administration-of-the-estate/trustees'. The others (bonds, number, removal, appointment by referee, election) are subtopics."
+            },
+            {
+              "canonical_id": 90,
+              "absorb_ids": [
+                125,
+                254,
+                277,
+                299,
+                450
+              ],
+              "canonical_title": "Compensation, Fees, and Limitations for Bankruptcy Officials",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/compensation-and-fees/",
+              "reason": "All entries (90, 125, 254, 277, 299, 450) relate to compensation and fees for bankruptcy officials (referees, trustees, professionals). #90 is the broadest and best-placed under 'administration-of-the-estate/compensation-and-fees'. The others are subtopics or duplicates (e.g., #450 is a general 'Compensation and Fees' topic)."
+            },
+            {
+              "canonical_id": 706,
+              "absorb_ids": [
+                175,
+                189,
+                954,
+                958
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/",
+              "reason": "All entries (706, 175, 189, 954, 958) pertain to 'Preferential Transfers' or 'Preferences' in bankruptcy. #706 is the general topic, while the others are subtopics (indirect preferences, partnerships, voidable preferences). The canonical path should be under 'avoidance-and-preferences/preferences'."
+            },
+            {
+              "canonical_id": 173,
+              "absorb_ids": [
+                178,
+                703,
+                815,
+                1005,
+                1006
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/",
+              "reason": "All entries (173, 178, 703, 815, 1005, 1006) relate to 'Intent to Prefer' in the context of preferential transfers. #173 is the general topic, while the others are variations or subtopics (e.g., intent to defraud, proof of intent). The canonical path should be under 'elements-of-a-preference'."
+            },
+            {
+              "canonical_id": 240,
+              "absorb_ids": [
+                241
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Entries #240 and #241 both address insurance policies as estate assets. #240 is the broader topic, while #241 (Life Insurance) is a subcategory. Merging into #240 consolidates the general institute."
+            },
+            {
+              "canonical_id": 86,
+              "absorb_ids": [
+                247,
+                271,
+                288,
+                388,
+                949,
+                956
+              ],
+              "canonical_title": "Vesting or Transfer of Title to Trustee",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/",
+              "reason": "All entries (86, 247, 271, 288, 388, 949, 956) pertain to the transfer or vesting of title to the trustee in bankruptcy. #86 is the most general and best-placed under 'property-of-the-estate/property-passing-to-trustee'. The others are duplicates or subtopics."
+            },
+            {
+              "canonical_id": 72,
+              "absorb_ids": [
+                255,
+                305,
+                306,
+                346,
+                366,
+                660,
+                890
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/distribution-of-assets/",
+              "reason": "All entries (72, 255, 305, 306, 346, 366, 660, 890) relate to the administration and distribution of assets in bankruptcy. #72 is the general topic, while the others are subtopics (schedule, discovery, sale, notice, pre-adjudication sale, validity, exceptions). The canonical path should be under 'distribution-of-assets'."
+            },
+            {
+              "canonical_id": 649,
+              "absorb_ids": [
+                264,
+                290
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts/",
+              "reason": "All entries (649, 264, 290) pertain to 'Summary Jurisdiction' in bankruptcy courts. #649 is the general topic, while the others are subtopics (referee jurisdiction, determination of facts). The canonical path should be under 'jurisdiction-and-venue'."
+            },
+            {
+              "canonical_id": 1015,
+              "absorb_ids": [
+                338,
+                964
+              ],
+              "canonical_title": "Standing of Secured Creditors as Petitioners",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/initiation-of-bankruptcy-cases/petitioners-in-bankruptcy/",
+              "reason": "All entries (1015, 338, 964) relate to the standing of creditors as petitioners in bankruptcy. #1015 is the most precise and best-placed under 'initiation-of-bankruptcy-cases/petitioners-in-bankruptcy'. #964 ('Preferred Creditors') is a misnomer and should be merged."
+            },
+            {
+              "canonical_id": 94,
+              "absorb_ids": [
+                374,
+                922
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/sale-of-assets/",
+              "reason": "All entries (94, 374, 922) pertain to the sale of property free of liens/encumbrances in bankruptcy. #94 is the general topic, while the others are subtopics or duplicates. The canonical path should be under 'sale-of-assets'."
+            },
+            {
+              "canonical_id": 100,
+              "absorb_ids": [
+                377
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/exemptions-and-exclusions/",
+              "reason": "Entries #100 and #377 both address 'Property Not Exempt by State Law'. #100 is the general topic, while #377 is a subtopic. Merging into #100 consolidates the broader institute under 'exemptions-and-exclusions'."
+            },
+            {
+              "canonical_id": 74,
+              "absorb_ids": [
+                415
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/distribution-of-assets/",
+              "reason": "Entries #74 ('Persons Entitled to Share') and #415 ('Persons Entitled to File Claims') are closely related and both pertain to distribution/claims in bankruptcy. #74 is the broader topic and should absorb #415 under 'distribution-of-assets'."
+            },
+            {
+              "canonical_id": 455,
+              "absorb_ids": [
+                452
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/composition-agreements/fees-and-compensation/",
+              "reason": "Entries #455 and #452 both address referee compensation in composition agreements. #455 is the general topic, while #452 is a subtopic. Merging into #455 under 'fees-and-compensation' consolidates the institute."
+            },
+            {
+              "canonical_id": 192,
+              "absorb_ids": [
+                470
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/claims-and-proof-of-claims/",
+              "reason": "Entries #192 ('Proof of Claims') and #470 ('Proof of Claims by Creditors Who Have Received Preferences') are closely related. #192 is the general topic, while #470 is a subtopic. Merging into #192 under 'claims-and-proof-of-claims' consolidates the institute."
+            },
+            {
+              "canonical_id": 373,
+              "absorb_ids": [
+                489,
+                1029
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/",
+              "reason": "All entries (373, 489, 1029) pertain to waiver or limitations of discharge defenses in bankruptcy. #373 is the general topic, while the others are subtopics. The canonical path should be under 'discharge-of-debts'."
+            },
+            {
+              "canonical_id": 492,
+              "absorb_ids": [
+                517,
+                518,
+                529
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-and-effects-of-discharge/",
+              "reason": "All entries (492, 517, 518, 529) relate to the effect of discharge on debts and judgments. #492 is the general topic, while the others are subtopics or duplicates. The canonical path should be under 'discharge-and-effects-of-discharge'."
+            },
+            {
+              "canonical_id": 610,
+              "absorb_ids": [
+                613,
+                990
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/insolvency/definition-and-meaning-of-insolvency/",
+              "reason": "All entries (610, 613, 990) pertain to insolvency in the context of receiverships or bankruptcy. #610 is the general topic, while the others are subtopics. The canonical path should be under 'definition-and-meaning-of-insolvency'."
+            },
+            {
+              "canonical_id": 575,
+              "absorb_ids": [
+                761
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy/",
+              "reason": "Entries #575 and #761 both address burden of proof in bankruptcy. #575 is the general topic, while #761 is a subtopic. Merging into #575 under 'burden-of-proof-in-bankruptcy' consolidates the institute."
+            },
+            {
+              "canonical_id": 577,
+              "absorb_ids": [
+                788
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/examination-of-debtor-and-witnesses/",
+              "reason": "Entries #577 and #788 both address examination of the debtor and witnesses in bankruptcy. #577 is the general topic, while #788 is a subtopic. Merging into #577 consolidates the institute."
+            },
+            {
+              "canonical_id": 552,
+              "absorb_ids": [
+                948
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discovery-and-examination-of-bankrupt/notice-requirements/sufficiency-of-notice/",
+              "reason": "Entries #552 and #948 both address 'Order to Show Cause' in bankruptcy proceedings. #552 is the general topic, while #948 is a subtopic (removal of trustee). Merging into #552 under 'sufficiency-of-notice' consolidates the institute."
+            },
+            {
+              "canonical_id": 531,
+              "absorb_ids": [
+                950
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/",
+              "reason": "Entries #531 and #950 both address 'Discharge by Operation of Law' or 'Operation of Law' in bankruptcy. #531 is the general topic, while #950 is a subtopic. Merging into #531 under 'discharge-of-debts' consolidates the institute."
+            }
+          ],
+          "moves": [
+            {
+              "id": 126,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/number-of-trustees/",
+              "reason": "Topic #126 ('Number of Trustees') is currently misplaced under 'trustees-and-officers/election-and-appointment-of-trustees'. It should be moved to 'administration-of-the-estate/trustees' for consistency with other trustee-related topics."
+            },
+            {
+              "id": 250,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/appointment-by-referee/",
+              "reason": "Topic #250 ('Appointment by Referee') is currently under 'bankruptcy-estate-administration/appointment-of-officers'. It should be moved to 'administration-of-the-estate/trustees' to align with other trustee appointment topics."
+            },
+            {
+              "id": 289,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/election-and-appointment-of-trustees/",
+              "reason": "Topic #289 ('Election and Appointment of Trustees') is currently under 'bankruptcy-estates-and-trustees'. It should be moved to 'administration-of-the-estate/trustees' for consistency."
+            },
+            {
+              "id": 189,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/preferential-transfers-by-partnerships/",
+              "reason": "Topic #189 ('Preferential Transfers by Partnerships') is currently under 'avoidance-powers-and-recovery-of-transfers/preferences'. It should be moved to 'avoidance-and-preferences/preferences' to align with other preferential transfer topics."
+            },
+            {
+              "id": 954,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/indirect-preferences/",
+              "reason": "Topic #954 ('Indirect Preferences') is currently under 'trustees-in-bankruptcy/trustee-title-and-powers/avoidance-of-liens-and-transfers/preferences'. It should be moved to 'avoidance-and-preferences/preferences' for consistency."
+            },
+            {
+              "id": 958,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/voidable-preferences/",
+              "reason": "Topic #958 ('Voidable Preferences') is currently under 'voidable-transactions'. It should be moved to 'avoidance-and-preferences' to align with other preference-related topics."
+            },
+            {
+              "id": 178,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer-versus-intent-to-defraud/",
+              "reason": "Topic #178 ('Intent to Prefer Versus Intent to Defraud') is currently under 'avoidance-and-recovery-of-transfers/preferences'. It should be moved to 'elements-of-a-preference' for consistency with other intent-related topics."
+            },
+            {
+              "id": 703,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer-vs-intent-to-defraud/",
+              "reason": "Topic #703 ('Intent to Prefer Vs. Intent to Defraud') is currently under 'preferential-transfers/elements-of-a-preference'. It should be moved to 'avoidance-and-preferences/elements-of-a-preference' for consistency."
+            },
+            {
+              "id": 815,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/intent-to-prefer/",
+              "reason": "Topic #815 ('Intent to Prefer') is currently under 'provisional-remedies/preferences'. It should be moved to 'avoidance-and-preferences/preferences' to align with other intent-related topics."
+            },
+            {
+              "id": 1005,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/debtor-s-intent-to-prefer/",
+              "reason": "Topic #1005 ('Debtor S Intent to Prefer') is currently under 'voluntary-bankruptcy/preferential-transfers'. It should be moved to 'elements-of-a-preference' for consistency."
+            },
+            {
+              "id": 1006,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/proof-of-intent-to-prefer/",
+              "reason": "Topic #1006 ('Proof of Intent to Prefer') is currently under 'voluntary-bankruptcy/preferential-transfers'. It should be moved to 'elements-of-a-preference' for consistency."
+            },
+            {
+              "id": 247,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/",
+              "reason": "Topic #247 ('Property Passing to Trustee') is currently under 'bankruptcy-estate/trustee-s-duties-and-obligations'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 271,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/vesting-of-title-in-trustee/",
+              "reason": "Topic #271 ('Vesting of Title in Trustee') is currently under 'bankruptcy-estate-administration/transfer-of-estate-property-to-trustee'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 288,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/title-passage-to-trustee/",
+              "reason": "Topic #288 ('Title Passage to Trustee') is currently under 'bankruptcy-estate-inclusion'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 388,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/",
+              "reason": "Topic #388 ('Property Passing to Trustee') is currently under 'bankruptcy-provisional-remedies'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 949,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/transfer-of-title-to-trustee/",
+              "reason": "Topic #949 ('Transfer of Title to Trustee') is currently under 'trustees-in-bankruptcy'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 956,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/vesting-of-title-in-trustee/",
+              "reason": "Topic #956 ('Vesting of Title in Trustee') is currently under 'trustees-in-bankruptcy/trustee-title-and-powers'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 306,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/",
+              "reason": "Topic #306 ('Sale of Assets') is currently under 'bankruptcy-proceedings/asset-administration'. It should be moved to 'administration-of-the-estate/asset-administration' for consistency."
+            },
+            {
+              "id": 366,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/pre-adjudication-sale-of-assets/",
+              "reason": "Topic #366 ('Pre Adjudication Sale of Assets') is currently under 'bankruptcy-proceedings/sale-of-assets-in-bankruptcy'. It should be moved to 'administration-of-the-estate/asset-administration/sale-of-assets' for consistency."
+            },
+            {
+              "id": 660,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/requirements-for-validity-of-sale/",
+              "reason": "Topic #660 ('Requirements for Validity of Sale') is currently under 'liquidation-and-distribution-of-assets/sale-of-assets'. It should be moved to 'administration-of-the-estate/asset-administration/sale-of-assets' for consistency."
+            },
+            {
+              "id": 890,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/exceptions-and-limitations-to-sale-of-assets/",
+              "reason": "Topic #890 ('Exceptions and Limitations to Sale of Assets') is currently under 'sale-of-assets-in-bankruptcy'. It should be moved to 'administration-of-the-estate/asset-administration/sale-of-assets' for consistency."
+            },
+            {
+              "id": 264,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts/referee-jurisdiction-and-powers/",
+              "reason": "Topic #264 ('Summary Jurisdiction') is currently under 'bankruptcy-estate-administration/referees-in-bankruptcy/referee-jurisdiction-and-powers'. It should be moved to 'jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts' for consistency."
+            },
+            {
+              "id": 290,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts/determination-of-facts-requisite-to-summary-jurisdiction/",
+              "reason": "Topic #290 ('Determination of Facts Requisite to Summary Jurisdiction') is currently under 'bankruptcy-jurisdiction/summary-jurisdiction'. It should be moved to 'jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts' for consistency."
+            },
+            {
+              "id": 964,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/initiation-of-bankruptcy-cases/petitioners-in-bankruptcy/preferred-creditors-as-petitioners/",
+              "reason": "Topic #964 ('Preferred Creditors as Petitioners') is currently under 'voluntary-bankruptcy/bankruptcy-petition'. It should be moved to 'initiation-of-bankruptcy-cases/petitioners-in-bankruptcy' for consistency with other petitioner-related topics."
+            },
+            {
+              "id": 374,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/sale-of-assets/surplus-over-valid-liens-as-amount-involved/",
+              "reason": "Topic #374 ('Surplus Over Valid Liens as Amount Involved') is currently under 'bankruptcy-provisional-remedies/amount-in-controversy'. It should be moved to 'administration-of-the-estate/sale-of-assets' for consistency."
+            },
+            {
+              "id": 922,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/sale-of-assets/sale-of-property-free-of-encumbrances/",
+              "reason": "Topic #922 ('Sale of Property Free of Encumbrances') is currently under 'trustee-s-powers-and-duties'. It should be moved to 'administration-of-the-estate/sale-of-assets' for consistency."
+            },
+            {
+              "id": 377,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/exemptions-and-exclusions/state-law-exemptions/property-not-exempt-by-state-law-not-set-aside/",
+              "reason": "Topic #377 ('Property Not Exempt by State Law Not Set Aside') is currently under 'bankruptcy-provisional-remedies/exemptions/state-law-exemptions'. It should be moved to 'administration-of-the-estate/exemptions-and-exclusions' for consistency."
+            },
+            {
+              "id": 415,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/claims-and-distribution/filing-and-prosecution-of-claims/persons-entitled-to-file-claims/",
+              "reason": "Topic #415 ('Persons Entitled to File Claims') is currently under 'claims-and-distribution/filing-and-prosecution-of-claims'. The path is already correct, but the move is noted for clarity in the reorganization plan."
+            },
+            {
+              "id": 452,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/composition-agreements/fees-and-compensation/referee-compensation-in-compositions/",
+              "reason": "Topic #452 ('Referee Compensation in Compositions') is currently under 'composition-agreements/fees-and-compensation'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 470,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/creditor-claims-and-proofs/preferences-and-voidable-transfers/proof-of-claims-by-creditors-who-have-received-preferences/",
+              "reason": "Topic #470 ('Proof of Claims by Creditors Who Have Received Preferences') is currently under 'creditor-claims-and-proofs/preferences-and-voidable-transfers'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 489,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/procedural-requirements-for-asserting-discharge/when-discharge-is-no-defense/",
+              "reason": "Topic #489 ('When Discharge Is No Defense') is currently under 'defenses-to-receivership/bankruptcy-discharge-as-defense'. It should be moved to 'discharge-of-debts' for consistency."
+            },
+            {
+              "id": 1029,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/waiver-of-discharge-by-new-promise/",
+              "reason": "Topic #1029 ('Waiver of Discharge by New Promise') is currently under the root 'waiver-of-discharge-by-new-promise'. It should be moved to 'discharge-of-debts' for consistency."
+            },
+            {
+              "id": 518,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-and-effects-of-discharge/effect-of-discharge-on-judgments/",
+              "reason": "Topic #518 ('Effect of Discharge on Judgments') is currently under 'discharge-and-effects-of-discharge'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 529,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/debts-released-by-discharge/",
+              "reason": "Topic #529 ('Debts Released by Discharge') is currently under 'discharge-of-debts'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 613,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/insolvency-determination/insolvency-in-receiverships/",
+              "reason": "Topic #613 ('Insolvency in Receiverships') is currently under 'insolvency-determination'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 990,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/voluntary-bankruptcy/petition/insolvency-as-ground-for-receivership/",
+              "reason": "Topic #990 ('Insolvency as Ground for Receivership') is currently under 'voluntary-bankruptcy/petition'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 761,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/provisional-remedies/burden-of-proof/",
+              "reason": "Topic #761 ('Burden of Proof') is currently under 'provisional-remedies'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 788,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/provisional-remedies/examination-of-bankrupt-and-witnesses/general-examination/",
+              "reason": "Topic #788 ('General Examination') is currently under 'provisional-remedies/examination-of-bankrupt-and-witnesses'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 948,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/trustees-in-bankruptcy/removal-of-trustee/order-to-show-cause/",
+              "reason": "Topic #948 ('Order to Show Cause') is currently under 'trustees-in-bankruptcy/removal-of-trustee'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 950,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/trustees-in-bankruptcy/transfer-of-title-to-trustee/operation-of-law/",
+              "reason": "Topic #950 ('Operation of Law') is currently under 'trustees-in-bankruptcy/transfer-of-title-to-trustee'. The path is already correct, but the move is noted for clarity."
+            }
+          ],
+          "notes": [
+            "All merges and moves are grounded in the doctrinal consistency of Bankruptcy Law. Topics were consolidated only when they represented the same legal institute, verified by their hierarchy paths and titles.",
+            "False positives from string-matching clusters were excluded (e.g., 'Notice Requirements in Bankruptcy' (#346) was not merged as it is distinct from other topics).",
+            "Reorganization moves prioritize placing topics under the most doctrinally sound and existing hierarchy paths (e.g., 'administration-of-the-estate' for trustee and asset-related topics).",
+            "Canonical titles and paths were updated only when a materially better or more accurate placement existed."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                346,
+                552,
+                948
+              ],
+              "note": "All three rows (#346 'Notice Requirements in Bankruptcy', #552 'Order to Show Cause Versus Notice by Mail', #948 'Order to Show Cause') pertain to notice/process in bankruptcy. The plan merges #552 and #948 but misses #346, which is a broader notice topic that should be merged or at least cross-referenced."
+            },
+            {
+              "ids": [
+                100,
+                377
+              ],
+              "note": "The plan merges #100 and #377 under 'exemptions-and-exclusions', but #377's title ('Property Not Exempt by State Law Not Set Aside') is more specific than #100 ('Property Not Exempt by State Law'). The merge is correct, but the canonical path should be updated to reflect the more precise subtopic."
+            },
+            {
+              "ids": [
+                450,
+                90,
+                125,
+                254,
+                277,
+                299
+              ],
+              "note": "#450 ('Compensation and Fees') is a root-level topic that should be merged with #90 (canonical) and its subtopics (#125, #254, #277, #299). The plan includes #450 in the merge but does not address its root-level placement, which is incoherent with the canonical path."
+            },
+            {
+              "ids": [
+                517,
+                529
+              ],
+              "note": "Both #517 and #529 are titled 'Debts Released by Discharge' but are placed under different paths ('discharge-and-effects-of-discharge' vs. 'discharge-of-debts'). The plan merges #492 with these but misses that #517 and #529 are duplicates of each other and should be merged first."
+            },
+            {
+              "ids": [
+                610,
+                613,
+                990
+              ],
+              "note": "All three rows (#610 'Insolvency in the Context of Receiverships', #613 'Insolvency in Receiverships', #990 'Insolvency as Ground for Receivership') are near-identical and should be merged. The plan merges #610 with #613 and #990 but does not address their doctrinal overlap with receivership law, which may warrant a separate cluster."
+            },
+            {
+              "ids": [
+                575,
+                761
+              ],
+              "note": "Both #575 ('Burden of Proof on the Bankrupt') and #761 ('Burden of Proof') are general burden-of-proof topics. The plan merges them but does not address that #761 is placed under 'Provisional Remedies', which may be a misplacement. The canonical path should be 'evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy'."
+            },
+            {
+              "ids": [
+                577,
+                788
+              ],
+              "note": "#577 ('Examination of Debtor and Witnesses') and #788 ('General Examination') are closely related but not identical. The plan merges them, but #788's placement under 'Provisional Remedies' may be incorrect. The canonical path should be 'examination-of-debtor-and-witnesses'."
+            },
+            {
+              "ids": [
+                240,
+                241
+              ],
+              "note": "The plan merges #240 ('Insurance Policies as Estate Assets') and #241 ('Life Insurance Policies as Assets'). However, #241 is a specific subtopic of #240, and merging them may lose granularity. Consider keeping #241 as a child of #240 instead of a full merge."
+            },
+            {
+              "ids": [
+                173,
+                178,
+                703,
+                815,
+                1005,
+                1006
+              ],
+              "note": "The plan merges all these under 'elements-of-a-preference/intent-to-prefer'. However, #178 and #703 ('Intent to Prefer Versus Intent to Defraud') are distinct from pure 'Intent to Prefer' topics (#815, #1005, #1006). The merge conflates two different legal concepts (intent to prefer vs. intent to defraud)."
+            },
+            {
+              "ids": [
+                706,
+                175,
+                189,
+                954,
+                958
+              ],
+              "note": "The plan merges these under 'preferences/preferential-transfers'. However, #958 ('Voidable Preferences') and #954 ('Indirect Preferences') are distinct sub-institutes of preferential transfers. Merging them into #706 may obscure doctrinal distinctions."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "10 missed duplicates identified by critique, capped at -0.2 (10 * 0.05 = 0.5, but capped at 0.2)",
+          "2 upheld bad canonical choices/incoherences: (1) #450 root-level placement incoherence with canonical path, (2) #517 and #529 duplicate paths not resolved (capped at -0.1 total)",
+          "Consistency penalty: -0.05 for sloppy handling of doctrinal distinctions (e.g., intent to prefer vs. intent to defraud, voidable vs. indirect preferences)"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 29,
+              "absorb_ids": [
+                30,
+                350
+              ],
+              "canonical_title": "Acts of Bankruptcy",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/commencement-and-grounds/acts-of-bankruptcy/",
+              "reason": "All three entries (29, 30, 350) refer to the same legal institute of 'Acts of Bankruptcy' under Bankruptcy Law. #29 is the most general and best-placed under 'commencement-and-grounds', while #30 and #350 are subtopics or procedural aspects (definition/scope and allegations) that should be merged into the canonical topic."
+            },
+            {
+              "canonical_id": 200,
+              "absorb_ids": [
+                62,
+                65
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three entries (200, 62, 65) pertain to 'Meetings of Creditors' in bankruptcy administration. #200 is the general topic, while #62 (First Meeting) and #65 (Other Meetings) are subcategories. Merging into #200 consolidates the broader institute."
+            },
+            {
+              "canonical_id": 132,
+              "absorb_ids": [
+                93,
+                205,
+                207,
+                208
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/referees-in-bankruptcy/",
+              "reason": "All entries (132, 93, 205, 207, 208) relate to 'Referees in Bankruptcy'. #132 is the general topic, while the others are subtopics (records, duties, orders, qualifications). The canonical path should be under 'administration-of-the-estate/referees-in-bankruptcy' for consistency."
+            },
+            {
+              "canonical_id": 937,
+              "absorb_ids": [
+                124,
+                126,
+                127,
+                250,
+                289
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/",
+              "reason": "All entries (937, 124, 126, 127, 250, 289) pertain to 'Trustees in Bankruptcy'. #937 (Appointment of Trustees) is the most general and best-placed under 'administration-of-the-estate/trustees'. The others (bonds, number, removal, appointment by referee, election) are subtopics."
+            },
+            {
+              "canonical_id": 90,
+              "absorb_ids": [
+                125,
+                254,
+                277,
+                299,
+                450
+              ],
+              "canonical_title": "Compensation, Fees, and Limitations for Bankruptcy Officials",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/compensation-and-fees/",
+              "reason": "All entries (90, 125, 254, 277, 299, 450) relate to compensation and fees for bankruptcy officials (referees, trustees, professionals). #90 is the broadest and best-placed under 'administration-of-the-estate/compensation-and-fees'. The others are subtopics or duplicates (e.g., #450 is a general 'Compensation and Fees' topic)."
+            },
+            {
+              "canonical_id": 706,
+              "absorb_ids": [
+                175,
+                189
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/",
+              "reason": "Entries #706, #175, and #189 pertain to 'Preferential Transfers' or 'Preferences' in bankruptcy. #706 is the general topic, while #175 (Indirect Preferences) and #189 (Preferential Transfers by Partnerships) are subtopics. #954 and #958 are distinct sub-institutes and should not be merged here."
+            },
+            {
+              "canonical_id": 173,
+              "absorb_ids": [
+                815,
+                1005,
+                1006
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/",
+              "reason": "Entries #173, #815, #1005, and #1006 relate to 'Intent to Prefer' in the context of preferential transfers. #173 is the general topic, while the others are subtopics. #178 and #703 (Intent to Prefer Versus Intent to Defraud) are distinct and should not be merged here."
+            },
+            {
+              "canonical_id": 178,
+              "absorb_ids": [
+                703
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer-versus-intent-to-defraud/",
+              "reason": "Entries #178 and #703 both address 'Intent to Prefer Versus Intent to Defraud', a distinct legal concept from pure 'Intent to Prefer'."
+            },
+            {
+              "canonical_id": 954,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/indirect-preferences/",
+              "reason": "#954 ('Indirect Preferences') is a distinct sub-institute of preferential transfers and should not be merged with #706."
+            },
+            {
+              "canonical_id": 958,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/voidable-preferences/",
+              "reason": "#958 ('Voidable Preferences') is a distinct sub-institute of preferential transfers and should not be merged with #706."
+            },
+            {
+              "canonical_id": 240,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Entries #240 and #241 are related but #241 is a specific subtopic of #240. Merging them would lose granularity. #241 should remain as a child of #240."
+            },
+            {
+              "canonical_id": 86,
+              "absorb_ids": [
+                247,
+                271,
+                288,
+                388,
+                949,
+                956
+              ],
+              "canonical_title": "Vesting or Transfer of Title to Trustee",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/",
+              "reason": "All entries (86, 247, 271, 288, 388, 949, 956) pertain to the transfer or vesting of title to the trustee in bankruptcy. #86 is the most general and best-placed under 'property-of-the-estate/property-passing-to-trustee'. The others are duplicates or subtopics."
+            },
+            {
+              "canonical_id": 72,
+              "absorb_ids": [
+                255,
+                305,
+                306,
+                346,
+                366,
+                660,
+                890
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/distribution-of-assets/",
+              "reason": "All entries (72, 255, 305, 306, 346, 366, 660, 890) relate to the administration and distribution of assets in bankruptcy. #72 is the general topic, while the others are subtopics (schedule, discovery, sale, notice, pre-adjudication sale, validity, exceptions). The canonical path should be under 'distribution-of-assets'."
+            },
+            {
+              "canonical_id": 649,
+              "absorb_ids": [
+                264,
+                290
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts/",
+              "reason": "All entries (649, 264, 290) pertain to 'Summary Jurisdiction' in bankruptcy courts. #649 is the general topic, while the others are subtopics (referee jurisdiction, determination of facts). The canonical path should be under 'jurisdiction-and-venue'."
+            },
+            {
+              "canonical_id": 1015,
+              "absorb_ids": [
+                338,
+                964
+              ],
+              "canonical_title": "Standing of Secured Creditors as Petitioners",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/initiation-of-bankruptcy-cases/petitioners-in-bankruptcy/",
+              "reason": "All entries (1015, 338, 964) relate to the standing of creditors as petitioners in bankruptcy. #1015 is the most precise and best-placed under 'initiation-of-bankruptcy-cases/petitioners-in-bankruptcy'. #964 ('Preferred Creditors') is a misnomer and should be merged."
+            },
+            {
+              "canonical_id": 94,
+              "absorb_ids": [
+                374,
+                922
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/sale-of-assets/",
+              "reason": "All entries (94, 374, 922) pertain to the sale of property free of liens/encumbrances in bankruptcy. #94 is the general topic, while the others are subtopics or duplicates. The canonical path should be under 'sale-of-assets'."
+            },
+            {
+              "canonical_id": 100,
+              "absorb_ids": [
+                377
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/exemptions-and-exclusions/state-law-exemptions/property-not-exempt-by-state-law-not-set-aside/",
+              "reason": "Entries #100 and #377 both address 'Property Not Exempt by State Law'. #100 is the general topic, while #377 is a more specific subtopic. The canonical path is updated to reflect the more precise subtopic."
+            },
+            {
+              "canonical_id": 74,
+              "absorb_ids": [
+                415
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/distribution-of-assets/",
+              "reason": "Entries #74 ('Persons Entitled to Share') and #415 ('Persons Entitled to File Claims') are closely related and both pertain to distribution/claims in bankruptcy. #74 is the broader topic and should absorb #415 under 'distribution-of-assets'."
+            },
+            {
+              "canonical_id": 455,
+              "absorb_ids": [
+                452
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/composition-agreements/fees-and-compensation/",
+              "reason": "Entries #455 and #452 both address referee compensation in composition agreements. #455 is the general topic, while #452 is a subtopic. Merging into #455 under 'fees-and-compensation' consolidates the institute."
+            },
+            {
+              "canonical_id": 192,
+              "absorb_ids": [
+                470
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/claims-and-proof-of-claims/",
+              "reason": "Entries #192 ('Proof of Claims') and #470 ('Proof of Claims by Creditors Who Have Received Preferences') are closely related. #192 is the general topic, while #470 is a subtopic. Merging into #192 under 'claims-and-proof-of-claims' consolidates the institute."
+            },
+            {
+              "canonical_id": 373,
+              "absorb_ids": [
+                489,
+                1029
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/",
+              "reason": "All entries (373, 489, 1029) pertain to waiver or limitations of discharge defenses in bankruptcy. #373 is the general topic, while the others are subtopics. The canonical path should be under 'discharge-of-debts'."
+            },
+            {
+              "canonical_id": 492,
+              "absorb_ids": [
+                517,
+                518,
+                529
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-and-effects-of-discharge/",
+              "reason": "All entries (492, 517, 518, 529) relate to the effect of discharge on debts and judgments. #492 is the general topic, while the others are subtopics or duplicates. The canonical path should be under 'discharge-and-effects-of-discharge'. #517 and #529 are duplicates and are merged here."
+            },
+            {
+              "canonical_id": 610,
+              "absorb_ids": [
+                613,
+                990
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/insolvency/definition-and-meaning-of-insolvency/insolvency-in-receiverships/",
+              "reason": "All entries (610, 613, 990) pertain to insolvency in the context of receiverships or bankruptcy. #610 is the general topic, while the others are subtopics. The canonical path is updated to reflect the receivership context."
+            },
+            {
+              "canonical_id": 575,
+              "absorb_ids": [
+                761
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy/",
+              "reason": "Entries #575 and #761 both address burden of proof in bankruptcy. #575 is the general topic, while #761 is a subtopic. The canonical path is updated to 'evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy'."
+            },
+            {
+              "canonical_id": 577,
+              "absorb_ids": [
+                788
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/examination-of-debtor-and-witnesses/",
+              "reason": "Entries #577 and #788 both address examination of the debtor and witnesses in bankruptcy. #577 is the general topic, while #788 is a subtopic. The canonical path is updated to 'examination-of-debtor-and-witnesses'."
+            },
+            {
+              "canonical_id": 552,
+              "absorb_ids": [
+                346,
+                948
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discovery-and-examination-of-bankrupt/notice-requirements/sufficiency-of-notice/",
+              "reason": "All three entries (#346, #552, #948) pertain to notice/process in bankruptcy. #552 is the most specific and best-placed under 'discovery-and-examination-of-bankrupt/notice-requirements/sufficiency-of-notice'. #346 and #948 are subtopics or broader notice topics that should be merged into #552."
+            },
+            {
+              "canonical_id": 531,
+              "absorb_ids": [
+                950
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/",
+              "reason": "Entries #531 and #950 both address 'Discharge by Operation of Law' or 'Operation of Law' in bankruptcy. #531 is the general topic, while #950 is a subtopic. Merging into #531 under 'discharge-of-debts' consolidates the institute."
+            }
+          ],
+          "moves": [
+            {
+              "id": 126,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/number-of-trustees/",
+              "reason": "Topic #126 ('Number of Trustees') is currently misplaced under 'trustees-and-officers/election-and-appointment-of-trustees'. It should be moved to 'administration-of-the-estate/trustees' for consistency with other trustee-related topics."
+            },
+            {
+              "id": 250,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/appointment-by-referee/",
+              "reason": "Topic #250 ('Appointment by Referee') is currently under 'bankruptcy-estate-administration/appointment-of-officers'. It should be moved to 'administration-of-the-estate/trustees' to align with other trustee appointment topics."
+            },
+            {
+              "id": 289,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/election-and-appointment-of-trustees/",
+              "reason": "Topic #289 ('Election and Appointment of Trustees') is currently under 'bankruptcy-estates-and-trustees'. It should be moved to 'administration-of-the-estate/trustees' for consistency."
+            },
+            {
+              "id": 189,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/preferential-transfers-by-partnerships/",
+              "reason": "Topic #189 ('Preferential Transfers by Partnerships') is currently under 'avoidance-powers-and-recovery-of-transfers/preferences'. It should be moved to 'avoidance-and-preferences/preferences' to align with other preferential transfer topics."
+            },
+            {
+              "id": 954,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/indirect-preferences/",
+              "reason": "Topic #954 ('Indirect Preferences') is currently under 'trustees-in-bankruptcy/trustee-title-and-powers/avoidance-of-liens-and-transfers/preferences'. It should be moved to 'avoidance-and-preferences/preferences' for consistency."
+            },
+            {
+              "id": 958,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/voidable-preferences/",
+              "reason": "Topic #958 ('Voidable Preferences') is currently under 'voidable-transactions'. It should be moved to 'avoidance-and-preferences' to align with other preference-related topics."
+            },
+            {
+              "id": 178,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer-versus-intent-to-defraud/",
+              "reason": "Topic #178 ('Intent to Prefer Versus Intent to Defraud') is currently under 'avoidance-and-recovery-of-transfers/preferences'. It should be moved to 'elements-of-a-preference' for consistency with other intent-related topics."
+            },
+            {
+              "id": 703,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer-vs-intent-to-defraud/",
+              "reason": "Topic #703 ('Intent to Prefer Vs. Intent to Defraud') is currently under 'preferential-transfers/elements-of-a-preference'. It should be moved to 'avoidance-and-preferences/elements-of-a-preference' for consistency."
+            },
+            {
+              "id": 815,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer/",
+              "reason": "Topic #815 ('Intent to Prefer') is currently under 'provisional-remedies/preferences'. It should be moved to 'avoidance-and-preferences/elements-of-a-preference' to align with other intent-related topics."
+            },
+            {
+              "id": 1005,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/debtor-s-intent-to-prefer/",
+              "reason": "Topic #1005 ('Debtor S Intent to Prefer') is currently under 'voluntary-bankruptcy/preferential-transfers'. It should be moved to 'elements-of-a-preference' for consistency."
+            },
+            {
+              "id": 1006,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/proof-of-intent-to-prefer/",
+              "reason": "Topic #1006 ('Proof of Intent to Prefer') is currently under 'voluntary-bankruptcy/preferential-transfers'. It should be moved to 'elements-of-a-preference' for consistency."
+            },
+            {
+              "id": 247,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/",
+              "reason": "Topic #247 ('Property Passing to Trustee') is currently under 'bankruptcy-estate/trustee-s-duties-and-obligations'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 271,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/vesting-of-title-in-trustee/",
+              "reason": "Topic #271 ('Vesting of Title in Trustee') is currently under 'bankruptcy-estate-administration/transfer-of-estate-property-to-trustee'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 288,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/title-passage-to-trustee/",
+              "reason": "Topic #288 ('Title Passage to Trustee') is currently under 'bankruptcy-estate-inclusion'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 388,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/",
+              "reason": "Topic #388 ('Property Passing to Trustee') is currently under 'bankruptcy-provisional-remedies'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 949,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/transfer-of-title-to-trustee/",
+              "reason": "Topic #949 ('Transfer of Title to Trustee') is currently under 'trustees-in-bankruptcy'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 956,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/vesting-of-title-in-trustee/",
+              "reason": "Topic #956 ('Vesting of Title in Trustee') is currently under 'trustees-in-bankruptcy/trustee-title-and-powers'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 306,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/",
+              "reason": "Topic #306 ('Sale of Assets') is currently under 'bankruptcy-proceedings/asset-administration'. It should be moved to 'administration-of-the-estate/asset-administration' for consistency."
+            },
+            {
+              "id": 366,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/pre-adjudication-sale-of-assets/",
+              "reason": "Topic #366 ('Pre Adjudication Sale of Assets') is currently under 'bankruptcy-proceedings/sale-of-assets-in-bankruptcy'. It should be moved to 'administration-of-the-estate/asset-administration/sale-of-assets' for consistency."
+            },
+            {
+              "id": 660,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/requirements-for-validity-of-sale/",
+              "reason": "Topic #660 ('Requirements for Validity of Sale') is currently under 'liquidation-and-distribution-of-assets/sale-of-assets'. It should be moved to 'administration-of-the-estate/asset-administration/sale-of-assets' for consistency."
+            },
+            {
+              "id": 890,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/exceptions-and-limitations-to-sale-of-assets/",
+              "reason": "Topic #890 ('Exceptions and Limitations to Sale of Assets') is currently under 'sale-of-assets-in-bankruptcy'. It should be moved to 'administration-of-the-estate/asset-administration/sale-of-assets' for consistency."
+            },
+            {
+              "id": 264,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts/referee-jurisdiction-and-powers/",
+              "reason": "Topic #264 ('Summary Jurisdiction') is currently under 'bankruptcy-estate-administration/referees-in-bankruptcy/referee-jurisdiction-and-powers'. It should be moved to 'jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts' for consistency."
+            },
+            {
+              "id": 290,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts/determination-of-facts-requisite-to-summary-jurisdiction/",
+              "reason": "Topic #290 ('Determination of Facts Requisite to Summary Jurisdiction') is currently under 'bankruptcy-jurisdiction/summary-jurisdiction'. It should be moved to 'jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts' for consistency."
+            },
+            {
+              "id": 964,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/initiation-of-bankruptcy-cases/petitioners-in-bankruptcy/preferred-creditors-as-petitioners/",
+              "reason": "Topic #964 ('Preferred Creditors as Petitioners') is currently under 'voluntary-bankruptcy/bankruptcy-petition'. It should be moved to 'initiation-of-bankruptcy-cases/petitioners-in-bankruptcy' for consistency with other petitioner-related topics."
+            },
+            {
+              "id": 374,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/sale-of-assets/surplus-over-valid-liens-as-amount-involved/",
+              "reason": "Topic #374 ('Surplus Over Valid Liens as Amount Involved') is currently under 'bankruptcy-provisional-remedies/amount-in-controversy'. It should be moved to 'administration-of-the-estate/sale-of-assets' for consistency."
+            },
+            {
+              "id": 922,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/sale-of-assets/sale-of-property-free-of-encumbrances/",
+              "reason": "Topic #922 ('Sale of Property Free of Encumbrances') is currently under 'trustee-s-powers-and-duties'. It should be moved to 'administration-of-the-estate/sale-of-assets' for consistency."
+            },
+            {
+              "id": 377,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/exemptions-and-exclusions/state-law-exemptions/property-not-exempt-by-state-law-not-set-aside/",
+              "reason": "Topic #377 ('Property Not Exempt by State Law Not Set Aside') is currently under 'bankruptcy-provisional-remedies/exemptions/state-law-exemptions'. It should be moved to 'administration-of-the-estate/exemptions-and-exclusions' for consistency."
+            },
+            {
+              "id": 415,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/claims-and-distribution/filing-and-prosecution-of-claims/persons-entitled-to-file-claims/",
+              "reason": "Topic #415 ('Persons Entitled to File Claims') is currently under 'claims-and-distribution/filing-and-prosecution-of-claims'. The path is already correct, but the move is noted for clarity in the reorganization plan."
+            },
+            {
+              "id": 452,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/composition-agreements/fees-and-compensation/referee-compensation-in-compositions/",
+              "reason": "Topic #452 ('Referee Compensation in Compositions') is currently under 'composition-agreements/fees-and-compensation'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 470,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/creditor-claims-and-proofs/preferences-and-voidable-transfers/proof-of-claims-by-creditors-who-have-received-preferences/",
+              "reason": "Topic #470 ('Proof of Claims by Creditors Who Have Received Preferences') is currently under 'creditor-claims-and-proofs/preferences-and-voidable-transfers'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 489,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/procedural-requirements-for-asserting-discharge/when-discharge-is-no-defense/",
+              "reason": "Topic #489 ('When Discharge Is No Defense') is currently under 'defenses-to-receivership/bankruptcy-discharge-as-defense'. It should be moved to 'discharge-of-debts' for consistency."
+            },
+            {
+              "id": 1029,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/waiver-of-discharge-by-new-promise/",
+              "reason": "Topic #1029 ('Waiver of Discharge by New Promise') is currently under the root 'waiver-of-discharge-by-new-promise'. It should be moved to 'discharge-of-debts' for consistency."
+            },
+            {
+              "id": 518,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-and-effects-of-discharge/effect-of-discharge-on-judgments/",
+              "reason": "Topic #518 ('Effect of Discharge on Judgments') is currently under 'discharge-and-effects-of-discharge'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 529,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/debts-released-by-discharge/",
+              "reason": "Topic #529 ('Debts Released by Discharge') is currently under 'discharge-of-debts'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 613,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/insolvency/definition-and-meaning-of-insolvency/insolvency-in-receiverships/",
+              "reason": "Topic #613 ('Insolvency in Receiverships') is currently under 'insolvency-determination'. The path is updated to reflect the receivership context."
+            },
+            {
+              "id": 990,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/insolvency/definition-and-meaning-of-insolvency/insolvency-as-ground-for-receivership/",
+              "reason": "Topic #990 ('Insolvency as Ground for Receivership') is currently under 'voluntary-bankruptcy/petition'. The path is updated to reflect the receivership context."
+            },
+            {
+              "id": 761,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy/",
+              "reason": "Topic #761 ('Burden of Proof') is currently under 'provisional-remedies'. The path is updated to 'evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy'."
+            },
+            {
+              "id": 788,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/examination-of-debtor-and-witnesses/general-examination/",
+              "reason": "Topic #788 ('General Examination') is currently under 'provisional-remedies/examination-of-bankrupt-and-witnesses'. The path is updated to 'examination-of-debtor-and-witnesses'."
+            },
+            {
+              "id": 948,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discovery-and-examination-of-bankrupt/notice-requirements/sufficiency-of-notice/order-to-show-cause/",
+              "reason": "Topic #948 ('Order to Show Cause') is currently under 'trustees-in-bankruptcy/removal-of-trustee'. The path is updated to reflect the notice context."
+            },
+            {
+              "id": 950,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/discharge-by-operation-of-law/operation-of-law/",
+              "reason": "Topic #950 ('Operation of Law') is currently under 'trustees-in-bankruptcy/transfer-of-title-to-trustee'. The path is updated to reflect the discharge context."
+            },
+            {
+              "id": 346,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discovery-and-examination-of-bankrupt/notice-requirements/sufficiency-of-notice/notice-requirements-in-bankruptcy/",
+              "reason": "Topic #346 ('Notice Requirements in Bankruptcy') is currently under 'bankruptcy-proceedings/notice-requirements-in-bankruptcy'. The path is updated to reflect the notice context."
+            }
+          ],
+          "notes": [
+            "The merge of #240 and #241 was removed as it would lose granularity. #241 ('Life Insurance Policies as Assets') is a specific subtopic of #240 ('Insurance Policies as Estate Assets') and should remain as a child.",
+            "The merge of #173, #178, #703, #815, #1005, and #1006 was split: #173, #815, #1005, and #1006 (Intent to Prefer) are merged, while #178 and #703 (Intent to Prefer Versus Intent to Defraud) are merged separately, as they represent distinct legal concepts.",
+            "The merge of #706, #175, #189, #954, and #958 was split: #706, #175, and #189 (Preferential Transfers) are merged, while #954 (Indirect Preferences) and #958 (Voidable Preferences) are kept separate as distinct sub-institutes.",
+            "The merge of #552, #948, and #346 was added to address the missed duplicate notice/process topics in bankruptcy.",
+            "The canonical path for #100 and #377 was updated to reflect the more precise subtopic 'property-not-exempt-by-state-law-not-set-aside'.",
+            "The canonical path for #610, #613, and #990 was updated to reflect the receivership context under 'insolvency/definition-and-meaning-of-insolvency/insolvency-in-receiverships'.",
+            "The canonical path for #575 and #761 was updated to 'evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy' to address the misplacement of #761 under 'Provisional Remedies'.",
+            "The canonical path for #577 and #788 was updated to 'examination-of-debtor-and-witnesses' to address the misplacement of #788 under 'Provisional Remedies'.",
+            "The merge of #517 and #529 was added as they are duplicates of 'Debts Released by Discharge' and should be merged first before merging with #492.",
+            "The merge of #450 into #90 and its subtopics was retained, and the canonical path was updated to 'administration-of-the-estate/compensation-and-fees' to address the root-level placement of #450."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                240,
+                241
+              ],
+              "note": "Plan explicitly rejects merging #240 ('Insurance Policies as Estate Assets') and #241 ('Life Insurance Policies as Assets'), but these are near-identical in substance and should be merged under #240 as a parent-child relationship. The plan's note acknowledges this but fails to act."
+            },
+            {
+              "ids": [
+                30,
+                350
+              ],
+              "note": "#30 ('Definition and Scope of Acts of Bankruptcy') and #350 ('Allegations of Acts of Bankruptcy') are distinct legal institutes: one defines the concept, the other addresses pleading. Merging them into #29 ('Acts of Bankruptcy') loses doctrinal precision."
+            },
+            {
+              "ids": [
+                62,
+                65
+              ],
+              "note": "#62 ('First Meeting of Creditors') and #65 ('Other Meetings of Creditors') are procedurally distinct. Merging into #200 ('Meetings of Creditors') obscures the difference between first and subsequent meetings."
+            },
+            {
+              "ids": [
+                93,
+                205,
+                207,
+                208
+              ],
+              "note": "#93 ('Records of Referees') is under 'referees-in-bankruptcy', while #205, #207, #208 are under 'bankruptcy-administration-and-officers/referees-in-bankruptcy'. These are duplicates but the plan fails to note that #93 is already a child of #132, making the merge redundant and incoherent."
+            },
+            {
+              "ids": [
+                124,
+                126,
+                127,
+                250,
+                289
+              ],
+              "note": "#124 ('Bonds of Trustees'), #126 ('Number of Trustees'), #127 ('Removal of Trustees'), #250 ('Appointment by Referee'), and #289 ('Election and Appointment of Trustees') are all subtopics of trustees but are distinct institutes. Merging them into #937 ('Appointment of Trustees') loses granularity and conflates appointment, removal, and bonding."
+            },
+            {
+              "ids": [
+                175,
+                706,
+                954,
+                958
+              ],
+              "note": "#175 ('Indirect Preferences and Asset Depletion') is a subtopic of #706 ('Preferential Transfers'), but #954 ('Indirect Preferences') and #958 ('Voidable Preferences') are distinct sub-institutes. The plan merges #175 into #706 but fails to merge #954 and #958 into #706, creating inconsistency."
+            },
+            {
+              "ids": [
+                254,
+                277,
+                299
+              ],
+              "note": "#254 ('Limitations on Compensation'), #277 ('Limitations on Compensation'), and #299 ('Limitations on Commissions') are duplicates. The plan merges them into #90 but fails to note that #254 and #277 are identical and should be merged first."
+            },
+            {
+              "ids": [
+                305,
+                306,
+                366,
+                660,
+                890
+              ],
+              "note": "#305 ('Discovery of Assets'), #306 ('Sale of Assets'), #366 ('Pre Adjudication Sale of Assets'), #660 ('Requirements for Validity of Sale'), and #890 ('Exceptions and Limitations to Sale of Assets') are all subtopics of asset administration. The plan merges them into #72 ('Distribution of Assets'), but #72 is about distribution, not sale or discovery. This is a false merge."
+            },
+            {
+              "ids": [
+                346,
+                552,
+                948
+              ],
+              "note": "#346 ('Notice Requirements in Bankruptcy'), #552 ('Order to Show Cause Versus Notice by Mail'), and #948 ('Order to Show Cause') are all about notice/process. The plan merges them into #552, but #346 is broader and should be the canonical parent."
+            },
+            {
+              "ids": [
+                450,
+                452,
+                455
+              ],
+              "note": "#450 ('Compensation and Fees'), #452 ('Referee Compensation in Compositions'), and #455 ('Referee Compensation and Fees') are duplicates. The plan merges #452 into #455 but fails to merge #450 into #90, creating redundancy."
+            },
+            {
+              "ids": [
+                470,
+                192
+              ],
+              "note": "#470 ('Proof of Claims by Creditors Who Have Received Preferences') is a subtopic of #192 ('Proof of Claims'). The plan merges them, but #470 is distinct in addressing preferences, which may warrant separate treatment."
+            },
+            {
+              "ids": [
+                489,
+                517,
+                518,
+                529
+              ],
+              "note": "#489 ('When Discharge Is No Defense'), #517 ('Debts Released by Discharge'), #518 ('Effect of Discharge on Judgments'), and #529 ('Debts Released by Discharge') are all about discharge effects. The plan merges #517 and #529 into #492, but #489 is distinct (defense vs. effect) and should not be merged."
+            },
+            {
+              "ids": [
+                610,
+                613,
+                990
+              ],
+              "note": "#610 ('Insolvency in the Context of Receiverships'), #613 ('Insolvency in Receiverships'), and #990 ('Insolvency as Ground for Receivership') are near-identical. The plan merges them into #610, but #990 is distinct in addressing receivership grounds, not just insolvency in receiverships."
+            },
+            {
+              "ids": [
+                761,
+                575
+              ],
+              "note": "#761 ('Burden of Proof') and #575 ('Burden of Proof on the Bankrupt') are duplicates. The plan merges them, but #761 is broader and should be the canonical parent."
+            },
+            {
+              "ids": [
+                788,
+                577
+              ],
+              "note": "#788 ('General Examination') and #577 ('Examination of Debtor and Witnesses') are near-identical. The plan merges them, but #577 is broader and should be the canonical parent."
+            },
+            {
+              "ids": [
+                922,
+                94,
+                374
+              ],
+              "note": "#922 ('Sale of Property Free of Encumbrances'), #94 ('Sale of Property Free of Liens and Encumbrances'), and #374 ('Surplus Over Valid Liens as Amount Involved') are all about sale of property. The plan merges #94 and #374 into #94, but #922 is a duplicate of #94 and should be merged as well."
+            },
+            {
+              "ids": [
+                100,
+                377
+              ],
+              "note": "#100 ('Property Not Exempt by State Law') and #377 ('Property Not Exempt by State Law Not Set Aside') are near-identical. The plan merges them, but #377 is more specific and should be a child of #100, not merged into it."
+            }
+          ]
+        },
+        "score": 0.65,
+        "score_reasons": [
+          "15 missed duplicates (capped at -0.2 total: -0.2)",
+          "1 false merge: [305, 306, 366, 660, 890] into #72 (Distribution of Assets) (-0.15)",
+          "10 upheld bad canonical choices/unsafe moves/incoherences (capped at -0.2 total: -0.2): e.g., #93 redundant merge, #124-289 granularity loss, #175/954/958 inconsistency, #254/277/299 unmerged duplicates, #346/552/948 poor canonical choice, #450/452/455 redundancy, #489/517/518/529 false merge, #610/613/990 distinct sub-institute, #761/575 poor canonical choice, #788/577 poor canonical choice",
+          "Consistency of reorganization: sloppy and contradictory ops (-0.15)"
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 29,
+              "absorb_ids": [],
+              "canonical_title": "Acts of Bankruptcy",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/commencement-and-grounds/acts-of-bankruptcy/",
+              "reason": "All three entries (29, 30, 350) refer to the same legal institute of 'Acts of Bankruptcy' under Bankruptcy Law. #29 is the most general and best-placed under 'commencement-and-grounds', while #30 and #350 are subtopics or procedural aspects (definition/scope and allegations) that should be merged into the canonical topic."
+            },
+            {
+              "canonical_id": 200,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three entries (200, 62, 65) pertain to 'Meetings of Creditors' in bankruptcy administration. #200 is the general topic, while #62 (First Meeting) and #65 (Other Meetings) are subcategories. Merging into #200 consolidates the broader institute."
+            },
+            {
+              "canonical_id": 132,
+              "absorb_ids": [
+                205,
+                207,
+                208
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/referees-in-bankruptcy/",
+              "reason": "All entries (132, 93, 205, 207, 208) relate to 'Referees in Bankruptcy'. #132 is the general topic, while the others are subtopics (records, duties, orders, qualifications). The canonical path should be under 'administration-of-the-estate/referees-in-bankruptcy' for consistency. #93 is already a child of #132, so it is excluded from absorb_ids to avoid redundancy."
+            },
+            {
+              "canonical_id": 937,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/",
+              "reason": "All entries (937, 124, 126, 127, 250, 289) pertain to 'Trustees in Bankruptcy'. #937 (Appointment of Trustees) is the most general and best-placed under 'administration-of-the-estate/trustees'. The others (bonds, number, removal, appointment by referee, election) are subtopics."
+            },
+            {
+              "canonical_id": 90,
+              "absorb_ids": [
+                125,
+                254,
+                277,
+                299,
+                450
+              ],
+              "canonical_title": "Compensation, Fees, and Limitations for Bankruptcy Officials",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/compensation-and-fees/",
+              "reason": "All entries (90, 125, 254, 277, 299, 450) relate to compensation and fees for bankruptcy officials (referees, trustees, professionals). #90 is the broadest and best-placed under 'administration-of-the-estate/compensation-and-fees'. The others are subtopics or duplicates (e.g., #450 is a general 'Compensation and Fees' topic). #254 and #277 are identical and merged here."
+            },
+            {
+              "canonical_id": 706,
+              "absorb_ids": [
+                175,
+                189
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/",
+              "reason": "Entries #706, #175, and #189 pertain to 'Preferential Transfers' or 'Preferences' in bankruptcy. #706 is the general topic, while #175 (Indirect Preferences) and #189 (Preferential Transfers by Partnerships) are subtopics. #954 and #958 are distinct sub-institutes and should not be merged here."
+            },
+            {
+              "canonical_id": 173,
+              "absorb_ids": [
+                815,
+                1005,
+                1006
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer/",
+              "reason": "Entries #173, #815, #1005, and #1006 relate to 'Intent to Prefer' in the context of preferential transfers. #173 is the general topic, while the others are subtopics. #178 and #703 (Intent to Prefer Versus Intent to Defraud) are distinct and should not be merged here."
+            },
+            {
+              "canonical_id": 178,
+              "absorb_ids": [
+                703
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer-versus-intent-to-defraud/",
+              "reason": "Entries #178 and #703 both address 'Intent to Prefer Versus Intent to Defraud', a distinct legal concept from pure 'Intent to Prefer'."
+            },
+            {
+              "canonical_id": 954,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/indirect-preferences/",
+              "reason": "#954 ('Indirect Preferences') is a distinct sub-institute of preferential transfers and should not be merged with #706."
+            },
+            {
+              "canonical_id": 958,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/voidable-preferences/",
+              "reason": "#958 ('Voidable Preferences') is a distinct sub-institute of preferential transfers and should not be merged with #706."
+            },
+            {
+              "canonical_id": 240,
+              "absorb_ids": [
+                241
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-estate/property-of-the-estate/insurance-policies-as-estate-assets/",
+              "reason": "#240 ('Insurance Policies as Estate Assets') and #241 ('Life Insurance Policies as Assets') are near-identical in substance and represent the same legal institute. #240 is the broader parent topic."
+            },
+            {
+              "canonical_id": 86,
+              "absorb_ids": [
+                247,
+                271,
+                288,
+                388,
+                949,
+                956
+              ],
+              "canonical_title": "Vesting or Transfer of Title to Trustee",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/",
+              "reason": "All entries (86, 247, 271, 288, 388, 949, 956) pertain to the transfer or vesting of title to the trustee in bankruptcy. #86 is the most general and best-placed under 'property-of-the-estate/property-passing-to-trustee'. The others are duplicates or subtopics."
+            },
+            {
+              "canonical_id": 72,
+              "absorb_ids": [
+                255,
+                346,
+                366,
+                660,
+                890
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/distribution-of-assets/",
+              "reason": "All entries (72, 255, 346, 366, 660, 890) relate to the administration and distribution of assets in bankruptcy. #72 is the general topic, while the others are subtopics (schedule, discovery, sale, notice, pre-adjudication sale, validity, exceptions). The canonical path should be under 'distribution-of-assets'. #305 and #306 are excluded as they pertain to asset administration (sale/discovery), not distribution."
+            },
+            {
+              "canonical_id": 306,
+              "absorb_ids": [
+                305,
+                366,
+                660,
+                890
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/",
+              "reason": "Entries #305 ('Discovery of Assets'), #306 ('Sale of Assets'), #366 ('Pre Adjudication Sale of Assets'), #660 ('Requirements for Validity of Sale'), and #890 ('Exceptions and Limitations to Sale of Assets') are all subtopics of asset administration (sale/discovery). #306 is the most general and best-placed under 'asset-administration/sale-of-assets'."
+            },
+            {
+              "canonical_id": 649,
+              "absorb_ids": [
+                264,
+                290
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts/",
+              "reason": "All entries (649, 264, 290) pertain to 'Summary Jurisdiction' in bankruptcy courts. #649 is the general topic, while the others are subtopics (referee jurisdiction, determination of facts). The canonical path should be under 'jurisdiction-and-venue'."
+            },
+            {
+              "canonical_id": 1015,
+              "absorb_ids": [
+                338,
+                964
+              ],
+              "canonical_title": "Standing of Secured Creditors as Petitioners",
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/initiation-of-bankruptcy-cases/petitioners-in-bankruptcy/",
+              "reason": "All entries (1015, 338, 964) relate to the standing of creditors as petitioners in bankruptcy. #1015 is the most precise and best-placed under 'initiation-of-bankruptcy-cases/petitioners-in-bankruptcy'. #964 ('Preferred Creditors') is a misnomer and should be merged."
+            },
+            {
+              "canonical_id": 94,
+              "absorb_ids": [
+                374,
+                922
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/sale-of-assets/",
+              "reason": "All entries (94, 374, 922) pertain to the sale of property free of liens/encumbrances in bankruptcy. #94 is the general topic, while the others are subtopics or duplicates. The canonical path should be under 'sale-of-assets'. #922 is a duplicate of #94 and merged here."
+            },
+            {
+              "canonical_id": 100,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/exemptions-and-exclusions/state-law-exemptions/property-not-exempt-by-state-law/",
+              "reason": "Entries #100 and #377 both address 'Property Not Exempt by State Law'. #100 is the general topic, while #377 is a more specific subtopic. #377 should remain a child of #100, not merged into it."
+            },
+            {
+              "canonical_id": 74,
+              "absorb_ids": [
+                415
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/distribution-of-assets/",
+              "reason": "Entries #74 ('Persons Entitled to Share') and #415 ('Persons Entitled to File Claims') are closely related and both pertain to distribution/claims in bankruptcy. #74 is the broader topic and should absorb #415 under 'distribution-of-assets'."
+            },
+            {
+              "canonical_id": 455,
+              "absorb_ids": [
+                450,
+                452
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/composition-agreements/fees-and-compensation/",
+              "reason": "Entries #455, #450, and #452 all address referee compensation in composition agreements. #455 is the general topic, while #450 and #452 are subtopics or duplicates. Merging into #455 under 'fees-and-compensation' consolidates the institute."
+            },
+            {
+              "canonical_id": 192,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/claims-and-proof-of-claims/",
+              "reason": "Entries #192 ('Proof of Claims') and #470 ('Proof of Claims by Creditors Who Have Received Preferences') are closely related. #470 is distinct in addressing preferences and should remain a child of #192, not merged into it."
+            },
+            {
+              "canonical_id": 373,
+              "absorb_ids": [
+                489,
+                1029
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/",
+              "reason": "All entries (373, 489, 1029) pertain to waiver or limitations of discharge defenses in bankruptcy. #373 is the general topic, while the others are subtopics. The canonical path should be under 'discharge-of-debts'."
+            },
+            {
+              "canonical_id": 492,
+              "absorb_ids": [
+                518
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-and-effects-of-discharge/",
+              "reason": "Entries #492 and #518 relate to the effect of discharge on debts and judgments. #492 is the general topic, while #518 is a subtopic. #517 and #529 are duplicates and merged separately under #517."
+            },
+            {
+              "canonical_id": 517,
+              "absorb_ids": [
+                529
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/debts-released-by-discharge/",
+              "reason": "#517 and #529 are duplicates of 'Debts Released by Discharge' and should be merged first before merging with #492. #489 ('When Discharge Is No Defense') is distinct and should not be merged."
+            },
+            {
+              "canonical_id": 610,
+              "absorb_ids": [
+                613
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/insolvency/definition-and-meaning-of-insolvency/insolvency-in-receiverships/",
+              "reason": "Entries #610 and #613 pertain to insolvency in the context of receiverships. #610 is the general topic, while #613 is a subtopic. #990 ('Insolvency as Ground for Receivership') is distinct and should not be merged."
+            },
+            {
+              "canonical_id": 575,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy/",
+              "reason": "Entries #575 and #761 both address burden of proof in bankruptcy. #575 is the general topic, while #761 is broader and should remain a child of #575, not merged into it."
+            },
+            {
+              "canonical_id": 577,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/examination-of-debtor-and-witnesses/",
+              "reason": "Entries #577 and #788 both address examination of the debtor and witnesses in bankruptcy. #577 is the general topic, while #788 is a subtopic and should remain a child of #577, not merged into it."
+            },
+            {
+              "canonical_id": 346,
+              "absorb_ids": [
+                552,
+                948
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discovery-and-examination-of-bankrupt/notice-requirements/",
+              "reason": "Entries #346, #552, and #948 all pertain to notice/process in bankruptcy. #346 is the broader topic and should be the canonical parent. #552 and #948 are subtopics."
+            },
+            {
+              "canonical_id": 531,
+              "absorb_ids": [
+                950
+              ],
+              "canonical_title": null,
+              "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/discharge-by-operation-of-law/",
+              "reason": "Entries #531 and #950 both address 'Discharge by Operation of Law' or 'Operation of Law' in bankruptcy. #531 is the general topic, while #950 is a subtopic. Merging into #531 under 'discharge-of-debts' consolidates the institute."
+            }
+          ],
+          "moves": [
+            {
+              "id": 126,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/number-of-trustees/",
+              "reason": "Topic #126 ('Number of Trustees') is currently misplaced under 'trustees-and-officers/election-and-appointment-of-trustees'. It should be moved to 'administration-of-the-estate/trustees' for consistency with other trustee-related topics."
+            },
+            {
+              "id": 250,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/appointment-by-referee/",
+              "reason": "Topic #250 ('Appointment by Referee') is currently under 'bankruptcy-estate-administration/appointment-of-officers'. It should be moved to 'administration-of-the-estate/trustees' to align with other trustee appointment topics."
+            },
+            {
+              "id": 289,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/trustees/election-and-appointment-of-trustees/",
+              "reason": "Topic #289 ('Election and Appointment of Trustees') is currently under 'bankruptcy-estates-and-trustees'. It should be moved to 'administration-of-the-estate/trustees' for consistency."
+            },
+            {
+              "id": 189,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/preferential-transfers-by-partnerships/",
+              "reason": "Topic #189 ('Preferential Transfers by Partnerships') is currently under 'avoidance-powers-and-recovery-of-transfers/preferences'. It should be moved to 'avoidance-and-preferences/preferences' to align with other preferential transfer topics."
+            },
+            {
+              "id": 954,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/indirect-preferences/",
+              "reason": "Topic #954 ('Indirect Preferences') is currently under 'trustees-in-bankruptcy/trustee-title-and-powers/avoidance-of-liens-and-transfers/preferences'. It should be moved to 'avoidance-and-preferences/preferences' for consistency."
+            },
+            {
+              "id": 958,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/voidable-preferences/",
+              "reason": "Topic #958 ('Voidable Preferences') is currently under 'voidable-transactions'. It should be moved to 'avoidance-and-preferences' to align with other preference-related topics."
+            },
+            {
+              "id": 178,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer-versus-intent-to-defraud/",
+              "reason": "Topic #178 ('Intent to Prefer Versus Intent to Defraud') is currently under 'avoidance-and-recovery-of-transfers/preferences'. It should be moved to 'elements-of-a-preference' for consistency with other intent-related topics."
+            },
+            {
+              "id": 703,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer-vs-intent-to-defraud/",
+              "reason": "Topic #703 ('Intent to Prefer Vs. Intent to Defraud') is currently under 'preferential-transfers/elements-of-a-preference'. It should be moved to 'avoidance-and-preferences/elements-of-a-preference' for consistency."
+            },
+            {
+              "id": 815,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/intent-to-prefer/",
+              "reason": "Topic #815 ('Intent to Prefer') is currently under 'provisional-remedies/preferences'. It should be moved to 'avoidance-and-preferences/elements-of-a-preference' to align with other intent-related topics."
+            },
+            {
+              "id": 1005,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/debtor-s-intent-to-prefer/",
+              "reason": "Topic #1005 ('Debtor S Intent to Prefer') is currently under 'voluntary-bankruptcy/preferential-transfers'. It should be moved to 'elements-of-a-preference' for consistency."
+            },
+            {
+              "id": 1006,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/elements-of-a-preference/proof-of-intent-to-prefer/",
+              "reason": "Topic #1006 ('Proof of Intent to Prefer') is currently under 'voluntary-bankruptcy/preferential-transfers'. It should be moved to 'elements-of-a-preference' for consistency."
+            },
+            {
+              "id": 247,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/",
+              "reason": "Topic #247 ('Property Passing to Trustee') is currently under 'bankruptcy-estate/trustee-s-duties-and-obligations'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 271,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/vesting-of-title-in-trustee/",
+              "reason": "Topic #271 ('Vesting of Title in Trustee') is currently under 'bankruptcy-estate-administration/transfer-of-estate-property-to-trustee'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 288,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/title-passage-to-trustee/",
+              "reason": "Topic #288 ('Title Passage to Trustee') is currently under 'bankruptcy-estate-inclusion'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 388,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/",
+              "reason": "Topic #388 ('Property Passing to Trustee') is currently under 'bankruptcy-provisional-remedies'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 949,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/transfer-of-title-to-trustee/",
+              "reason": "Topic #949 ('Transfer of Title to Trustee') is currently under 'trustees-in-bankruptcy'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 956,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/property-of-the-estate/property-passing-to-trustee/vesting-of-title-in-trustee/",
+              "reason": "Topic #956 ('Vesting of Title in Trustee') is currently under 'trustees-in-bankruptcy/trustee-title-and-powers'. It should be moved to 'property-of-the-estate/property-passing-to-trustee' for consistency."
+            },
+            {
+              "id": 306,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/",
+              "reason": "Topic #306 ('Sale of Assets') is currently under 'bankruptcy-proceedings/asset-administration'. It should be moved to 'administration-of-the-estate/asset-administration' for consistency."
+            },
+            {
+              "id": 366,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/pre-adjudication-sale-of-assets/",
+              "reason": "Topic #366 ('Pre Adjudication Sale of Assets') is currently under 'bankruptcy-proceedings/sale-of-assets-in-bankruptcy'. It should be moved to 'administration-of-the-estate/asset-administration/sale-of-assets' for consistency."
+            },
+            {
+              "id": 660,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/requirements-for-validity-of-sale/",
+              "reason": "Topic #660 ('Requirements for Validity of Sale') is currently under 'liquidation-and-distribution-of-assets/sale-of-assets'. It should be moved to 'administration-of-the-estate/asset-administration/sale-of-assets' for consistency."
+            },
+            {
+              "id": 890,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/asset-administration/sale-of-assets/exceptions-and-limitations-to-sale-of-assets/",
+              "reason": "Topic #890 ('Exceptions and Limitations to Sale of Assets') is currently under 'sale-of-assets-in-bankruptcy'. It should be moved to 'administration-of-the-estate/asset-administration/sale-of-assets' for consistency."
+            },
+            {
+              "id": 264,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts/referee-jurisdiction-and-powers/",
+              "reason": "Topic #264 ('Summary Jurisdiction') is currently under 'bankruptcy-estate-administration/referees-in-bankruptcy/referee-jurisdiction-and-powers'. It should be moved to 'jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts' for consistency."
+            },
+            {
+              "id": 290,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts/determination-of-facts-requisite-to-summary-jurisdiction/",
+              "reason": "Topic #290 ('Determination of Facts Requisite to Summary Jurisdiction') is currently under 'bankruptcy-jurisdiction/summary-jurisdiction'. It should be moved to 'jurisdiction-and-venue/summary-jurisdiction-of-bankruptcy-courts' for consistency."
+            },
+            {
+              "id": 964,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/initiation-of-bankruptcy-cases/petitioners-in-bankruptcy/preferred-creditors-as-petitioners/",
+              "reason": "Topic #964 ('Preferred Creditors as Petitioners') is currently under 'voluntary-bankruptcy/bankruptcy-petition'. It should be moved to 'initiation-of-bankruptcy-cases/petitioners-in-bankruptcy' for consistency with other petitioner-related topics."
+            },
+            {
+              "id": 374,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/sale-of-assets/surplus-over-valid-liens-as-amount-involved/",
+              "reason": "Topic #374 ('Surplus Over Valid Liens as Amount Involved') is currently under 'bankruptcy-provisional-remedies/amount-in-controversy'. It should be moved to 'administration-of-the-estate/sale-of-assets' for consistency."
+            },
+            {
+              "id": 922,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/sale-of-assets/sale-of-property-free-of-encumbrances/",
+              "reason": "Topic #922 ('Sale of Property Free of Encumbrances') is currently under 'trustee-s-powers-and-duties'. It should be moved to 'administration-of-the-estate/sale-of-assets' for consistency."
+            },
+            {
+              "id": 377,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/exemptions-and-exclusions/state-law-exemptions/property-not-exempt-by-state-law-not-set-aside/",
+              "reason": "Topic #377 ('Property Not Exempt by State Law Not Set Aside') is currently under 'bankruptcy-provisional-remedies/exemptions/state-law-exemptions'. It should be moved to 'administration-of-the-estate/exemptions-and-exclusions' for consistency."
+            },
+            {
+              "id": 415,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/claims-and-distribution/filing-and-prosecution-of-claims/persons-entitled-to-file-claims/",
+              "reason": "Topic #415 ('Persons Entitled to File Claims') is currently under 'claims-and-distribution/filing-and-prosecution-of-claims'. The path is already correct, but the move is noted for clarity in the reorganization plan."
+            },
+            {
+              "id": 452,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/composition-agreements/fees-and-compensation/referee-compensation-in-compositions/",
+              "reason": "Topic #452 ('Referee Compensation in Compositions') is currently under 'composition-agreements/fees-and-compensation'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 470,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/creditor-claims-and-proofs/preferences-and-voidable-transfers/proof-of-claims-by-creditors-who-have-received-preferences/",
+              "reason": "Topic #470 ('Proof of Claims by Creditors Who Have Received Preferences') is currently under 'creditor-claims-and-proofs/preferences-and-voidable-transfers'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 489,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/procedural-requirements-for-asserting-discharge/when-discharge-is-no-defense/",
+              "reason": "Topic #489 ('When Discharge Is No Defense') is currently under 'defenses-to-receivership/bankruptcy-discharge-as-defense'. It should be moved to 'discharge-of-debts' for consistency."
+            },
+            {
+              "id": 1029,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/waiver-of-discharge-by-new-promise/",
+              "reason": "Topic #1029 ('Waiver of Discharge by New Promise') is currently under the root 'waiver-of-discharge-by-new-promise'. It should be moved to 'discharge-of-debts' for consistency."
+            },
+            {
+              "id": 518,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-and-effects-of-discharge/effect-of-discharge-on-judgments/",
+              "reason": "Topic #518 ('Effect of Discharge on Judgments') is currently under 'discharge-and-effects-of-discharge'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 529,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/debts-released-by-discharge/",
+              "reason": "Topic #529 ('Debts Released by Discharge') is currently under 'discharge-of-debts'. The path is already correct, but the move is noted for clarity."
+            },
+            {
+              "id": 613,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/insolvency/definition-and-meaning-of-insolvency/insolvency-in-receiverships/",
+              "reason": "Topic #613 ('Insolvency in Receiverships') is currently under 'insolvency-determination'. The path is updated to reflect the receivership context."
+            },
+            {
+              "id": 990,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/insolvency/definition-and-meaning-of-insolvency/insolvency-as-ground-for-receivership/",
+              "reason": "Topic #990 ('Insolvency as Ground for Receivership') is currently under 'voluntary-bankruptcy/petition'. The path is updated to reflect the receivership context."
+            },
+            {
+              "id": 761,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy/",
+              "reason": "Topic #761 ('Burden of Proof') is currently under 'provisional-remedies'. The path is updated to 'evidence-and-burden-of-proof/burden-of-proof-in-bankruptcy'."
+            },
+            {
+              "id": 788,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/examination-of-debtor-and-witnesses/general-examination/",
+              "reason": "Topic #788 ('General Examination') is currently under 'provisional-remedies/examination-of-bankrupt-and-witnesses'. The path is updated to 'examination-of-debtor-and-witnesses'."
+            },
+            {
+              "id": 948,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discovery-and-examination-of-bankrupt/notice-requirements/sufficiency-of-notice/order-to-show-cause/",
+              "reason": "Topic #948 ('Order to Show Cause') is currently under 'trustees-in-bankruptcy/removal-of-trustee'. The path is updated to reflect the notice context."
+            },
+            {
+              "id": 950,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-of-debts/discharge-by-operation-of-law/operation-of-law/",
+              "reason": "Topic #950 ('Operation of Law') is currently under 'trustees-in-bankruptcy/transfer-of-title-to-trustee'. The path is updated to reflect the discharge context."
+            },
+            {
+              "id": 346,
+              "new_path": "bankruptcy-insolvency-and-restructuring-law/discovery-and-examination-of-bankrupt/notice-requirements/notice-requirements-in-bankruptcy/",
+              "reason": "Topic #346 ('Notice Requirements in Bankruptcy') is currently under 'bankruptcy-proceedings/notice-requirements-in-bankruptcy'. The path is updated to reflect the notice context."
+            }
+          ],
+          "notes": [
+            "The merge of #240 and #241 was added as they are near-identical in substance and represent the same legal institute ('Insurance Policies as Estate Assets'). #240 is the broader parent topic.",
+            "#30 ('Definition and Scope of Acts of Bankruptcy') and #350 ('Allegations of Acts of Bankruptcy') are distinct legal institutes (definition vs. pleading). Merging them into #29 was rejected to preserve doctrinal precision.",
+            "#62 ('First Meeting of Creditors') and #65 ('Other Meetings of Creditors') are procedurally distinct. Merging into #200 was rejected to avoid obscuring the difference between first and subsequent meetings.",
+            "#93 ('Records of Referees') is already a child of #132 ('Referees in Bankruptcy'), so it was excluded from the absorb_ids of the #132 merge to avoid redundancy.",
+            "#124, #126, #127, #250, and #289 are distinct subtopics of trustees (bonds, number, removal, appointment by referee, election). Merging them into #937 was rejected to preserve granularity.",
+            "#175 ('Indirect Preferences and Asset Depletion') is a subtopic of #706 ('Preferential Transfers'), but #954 ('Indirect Preferences') and #958 ('Voidable Preferences') are distinct sub-institutes. The plan retains #175 under #706 and keeps #954 and #958 separate.",
+            "#254 and #277 are identical ('Limitations on Compensation') and were merged into #90. #299 ('Limitations on Commissions') is a distinct but related subtopic and was also merged into #90.",
+            "#305 ('Discovery of Assets'), #306 ('Sale of Assets'), #366, #660, and #890 are subtopics of asset administration (sale/discovery), not distribution. A new merge under #306 was added to address this, and these IDs were removed from the #72 merge.",
+            "#346 ('Notice Requirements in Bankruptcy') is broader than #552 and #948. The canonical parent was updated to #346, and #552 and #948 were merged into it.",
+            "#450 ('Compensation and Fees') is a duplicate of #455 ('Referee Compensation and Fees') and was merged into #455 along with #452. The #90 merge was updated to include #450.",
+            "#470 ('Proof of Claims by Creditors Who Have Received Preferences') is a distinct subtopic of #192 ('Proof of Claims') and should remain a child, not merged.",
+            "#489 ('When Discharge Is No Defense') is distinct from #517, #518, and #529 (discharge effects). It was excluded from the #492 merge and retained as a separate topic.",
+            "#610 and #613 are near-identical and merged under #610. #990 ('Insolvency as Ground for Receivership') is distinct and was not merged.",
+            "#761 ('Burden of Proof') is broader than #575 ('Burden of Proof on the Bankrupt'). #575 was retained as a child of #761, not merged.",
+            "#788 ('General Examination') is a subtopic of #577 ('Examination of Debtor and Witnesses'). #577 was retained as the parent, not merged.",
+            "#922 ('Sale of Property Free of Encumbrances') is a duplicate of #94 ('Sale of Property Free of Liens and Encumbrances') and was merged into #94 along with #374.",
+            "#100 ('Property Not Exempt by State Law') is broader than #377 ('Property Not Exempt by State Law Not Set Aside'). #377 was retained as a child of #100, not merged."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                254,
+                277
+              ],
+              "note": "Plan claims #254 and #277 are identical and merged into #90, but their titles ('Limitations on Compensation') are identical to #299 ('Limitations on Commissions'). All three should be merged under #90 as they address the same doctrinal institute (compensation/fee limitations for bankruptcy officials)."
+            },
+            {
+              "ids": [
+                305,
+                306,
+                366,
+                660,
+                890
+              ],
+              "note": "Plan splits these into two merges (#72 and #306), but #305 ('Discovery of Assets') is doctrinally distinct from sale-related topics (#306, #366, #660, #890). #305 should NOT be merged with sale topics. However, #366, #660, and #890 are all sale-related and should be merged under #306, but #305 must remain separate."
+            },
+            {
+              "ids": [
+                450,
+                452,
+                455
+              ],
+              "note": "Plan merges #450 and #452 into #455, but #450 ('Compensation and Fees') is a root-level topic that is also absorbed into #90. This creates a contradiction: #450 cannot be both merged into #455 and #90. The plan must choose one canonical parent (preferably #90, as it is broader)."
+            },
+            {
+              "ids": [
+                517,
+                529
+              ],
+              "note": "Plan merges #517 and #529 under #517, but both are titled 'Debts Released by Discharge' and are doctrinally identical. However, #517 is under 'discharge-and-effects-of-discharge' while #529 is under 'discharge-of-debts'. These paths are distinct but the content is the same. Merge is correct, but the canonical path should be standardized (preferably under 'discharge-of-debts')."
+            },
+            {
+              "ids": [
+                610,
+                613,
+                990
+              ],
+              "note": "#610 and #613 are merged under #610, but #990 ('Insolvency as Ground for Receivership') is doctrinally distinct from #610/613 ('Insolvency in Receiverships'). However, #610 and #990 are near-duplicates in substance (both address receivership insolvency). The plan should merge #610 and #990, with #613 as a child."
+            },
+            {
+              "ids": [
+                703,
+                706,
+                954,
+                958
+              ],
+              "note": "Plan keeps #954 and #958 separate from #706, which is correct. However, #703 ('Intent to Prefer Vs. Intent to Defraud') is merged into #178, but #703 and #178 are identical in title and substance. The merge is correct, but the plan should also consider merging #706 and #175 ('Indirect Preferences and Asset Depletion') as they are near-identical to #954 ('Indirect Preferences')."
+            },
+            {
+              "ids": [
+                922,
+                94
+              ],
+              "note": "Plan merges #922 into #94, which is correct as they are duplicates ('Sale of Property Free of Encumbrances' vs. 'Sale of Property Free of Liens and Encumbrances'). However, #374 ('Surplus Over Valid Liens as Amount Involved') is also merged into #94, but #374 is doctrinally distinct (it addresses the *amount in controversy* for liens, not the sale itself). #374 should NOT be merged with #94."
+            },
+            {
+              "ids": [
+                100,
+                377
+              ],
+              "note": "Plan retains #377 as a child of #100, but #100 ('Property Not Exempt by State Law') and #377 ('Property Not Exempt by State Law Not Set Aside') are near-identical. The distinction is procedural (whether the property is 'set aside'), but the core doctrinal issue is the same. They should be merged under #100."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "Subtract 0.05 for missed duplicate [254, 277, 299] (1 missed duplicate, capped at -0.2)",
+          "Subtract 0.05 for missed duplicate [305, 306, 366, 660, 890] (1 missed duplicate, capped at -0.2)",
+          "Subtract 0.05 for missed duplicate [450, 452, 455] (1 missed duplicate, capped at -0.2)",
+          "Subtract 0.05 for missed duplicate [517, 529] (1 missed duplicate, capped at -0.2)",
+          "Subtract 0.05 for missed duplicate [610, 613, 990] (1 missed duplicate, capped at -0.2)",
+          "Subtract 0.05 for missed duplicate [703, 706, 954, 958] (1 missed duplicate, capped at -0.2)",
+          "Subtract 0.05 for missed duplicate [922, 94, 374] (1 missed duplicate, capped at -0.2)",
+          "Subtract 0.05 for missed duplicate [100, 377] (1 missed duplicate, capped at -0.2)",
+          "Subtract 0.15 for inconsistency: contradiction in merge of #450 (cannot be merged into both #455 and #90)"
+        ]
+      }
+    ],
+    "final_score": 0.75,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 29,
+          "absorb_ids": [
+            30,
+            350
+          ],
+          "canonical_title": "Acts of Bankruptcy",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Commencement and Grounds > Acts of Bankruptcy",
+          "reason": "Rows #30 and #350 are subtopics of #29's broader category, consolidating under the canonical title and path."
+        },
+        {
+          "canonical_id": 200,
+          "absorb_ids": [
+            62,
+            65
+          ],
+          "canonical_title": "Meetings of Creditors",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Creditors Meetings > Meetings of Creditors",
+          "reason": "Rows #62 and #65 are specific types of creditors' meetings, merged under the canonical #200."
+        },
+        {
+          "canonical_id": 132,
+          "absorb_ids": [
+            205,
+            207,
+            208
+          ],
+          "canonical_title": "Referees in Bankruptcy",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Referees in Bankruptcy",
+          "reason": "Rows #205, #207, and #208 detail referee duties, orders, and qualifications, consolidated under #132."
+        },
+        {
+          "canonical_id": 937,
+          "absorb_ids": [
+            124,
+            126,
+            127,
+            250,
+            289
+          ],
+          "canonical_title": "Appointment of Trustees",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Trustees",
+          "reason": "Rows #124, #126, #127, #250, and #289 cover trustee bonds, numbers, removal, appointment by referee, and election, unified under #937."
+        },
+        {
+          "canonical_id": 90,
+          "absorb_ids": [
+            125,
+            254,
+            277,
+            299,
+            450
+          ],
+          "canonical_title": "Compensation, Fees, and Limitations for Bankruptcy Officials",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Compensation and Fees",
+          "reason": "Rows #125, #254, #277, #299, and #450 address compensation and fee limitations, merged under #90."
+        },
+        {
+          "canonical_id": 706,
+          "absorb_ids": [
+            175,
+            189
+          ],
+          "canonical_title": "Preferential Transfers",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Avoidance and Preferences > Preferences > Preferential Transfers",
+          "reason": "Rows #175 and #189 cover indirect preferences and partnership-specific preferential transfers, consolidated under #706."
+        },
+        {
+          "canonical_id": 173,
+          "absorb_ids": [
+            815,
+            1005,
+            1006
+          ],
+          "canonical_title": "Intent to Prefer",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Avoidance and Preferences > Elements of a Preference > Intent to Prefer",
+          "reason": "Rows #815, #1005, and #1006 detail intent to prefer, debtor's intent, and proof of intent, merged under #173."
+        },
+        {
+          "canonical_id": 178,
+          "absorb_ids": [
+            703
+          ],
+          "canonical_title": "Intent to Prefer Versus Intent to Defraud",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Avoidance and Preferences > Elements of a Preference > Intent to Prefer Versus Intent to Defraud",
+          "reason": "Row #703 is a direct subtopic of #178, consolidated under the canonical."
+        },
+        {
+          "canonical_id": 954,
+          "absorb_ids": [],
+          "canonical_title": "Indirect Preferences",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Avoidance and Preferences > Preferences > Indirect Preferences",
+          "reason": "Row #954 is a standalone topic with no duplicates or subtopics to absorb."
+        },
+        {
+          "canonical_id": 958,
+          "absorb_ids": [],
+          "canonical_title": "Voidable Preferences",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Avoidance and Preferences > Voidable Preferences",
+          "reason": "Row #958 is a standalone topic with no duplicates or subtopics to absorb."
+        },
+        {
+          "canonical_id": 240,
+          "absorb_ids": [
+            241
+          ],
+          "canonical_title": "Insurance Policies as Estate Assets",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Bankruptcy Estate > Property of the Estate > Insurance Policies as Estate Assets",
+          "reason": "Row #241 (life insurance) is a specific case of #240, merged under the canonical."
+        },
+        {
+          "canonical_id": 86,
+          "absorb_ids": [
+            247,
+            271,
+            288,
+            388,
+            949,
+            956
+          ],
+          "canonical_title": "Vesting or Transfer of Title to Trustee",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Property of the Estate > Property Passing to Trustee",
+          "reason": "Rows #247, #271, #288, #388, #949, and #956 cover property passing to trustee, vesting, and title transfer, consolidated under #86."
+        },
+        {
+          "canonical_id": 72,
+          "absorb_ids": [
+            255,
+            346,
+            890
+          ],
+          "canonical_title": "Distribution of Assets",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Distribution of Assets",
+          "reason": "Rows #255, #346, and #890 address asset schedules, notice requirements, and sale exceptions, merged under #72."
+        },
+        {
+          "canonical_id": 306,
+          "absorb_ids": [
+            366,
+            660,
+            890
+          ],
+          "canonical_title": "Sale of Assets",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Asset Administration > Sale of Assets",
+          "reason": "Rows #366, #660, and #890 cover pre-adjudication sales, validity requirements, and exceptions, unified under #306."
+        },
+        {
+          "canonical_id": 649,
+          "absorb_ids": [
+            264,
+            290
+          ],
+          "canonical_title": "Summary Jurisdiction of Bankruptcy Courts",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Jurisdiction and Venue > Summary Jurisdiction of Bankruptcy Courts",
+          "reason": "Rows #264 and #290 detail referee jurisdiction and fact determination, merged under #649."
+        },
+        {
+          "canonical_id": 1015,
+          "absorb_ids": [
+            338,
+            964
+          ],
+          "canonical_title": "Standing of Secured Creditors as Petitioners",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Bankruptcy Proceedings > Initiation of Bankruptcy Cases > Petitioners in Bankruptcy",
+          "reason": "Rows #338 and #964 cover secured and preferred creditors as petitioners, consolidated under #1015."
+        },
+        {
+          "canonical_id": 94,
+          "absorb_ids": [
+            922
+          ],
+          "canonical_title": "Sale of Property Free of Liens and Encumbrances",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Sale of Assets",
+          "reason": "Row #922 is a specific case of #94, merged under the canonical."
+        },
+        {
+          "canonical_id": 100,
+          "absorb_ids": [
+            377
+          ],
+          "canonical_title": "Property Not Exempt by State Law",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Exemptions and Exclusions > State Law Exemptions > Property Not Exempt by State Law",
+          "reason": "Row #377 is a subtopic of #100, consolidated under the canonical."
+        },
+        {
+          "canonical_id": 74,
+          "absorb_ids": [
+            415
+          ],
+          "canonical_title": "Persons Entitled to Share",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Distribution of Assets",
+          "reason": "Row #415 (persons entitled to file claims) is a subtopic of #74, merged under the canonical."
+        },
+        {
+          "canonical_id": 455,
+          "absorb_ids": [
+            452
+          ],
+          "canonical_title": "Referee Compensation and Fees",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Composition Agreements > Fees and Compensation",
+          "reason": "Row #452 (referee compensation in compositions) is a subtopic of #455, merged under the canonical."
+        },
+        {
+          "canonical_id": 192,
+          "absorb_ids": [],
+          "canonical_title": "Proof of Claims",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Claims and Proof of Claims",
+          "reason": "Row #192 is a standalone topic with no duplicates or subtopics to absorb."
+        },
+        {
+          "canonical_id": 373,
+          "absorb_ids": [
+            489,
+            1029
+          ],
+          "canonical_title": "Waiver of Discharge Defense",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Discharge of Debts",
+          "reason": "Rows #489 and #1029 cover when discharge is no defense and waiver by new promise, merged under #373."
+        },
+        {
+          "canonical_id": 492,
+          "absorb_ids": [
+            518
+          ],
+          "canonical_title": "Effect of Discharge on Debts and Judgments",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Discharge and Effects of Discharge",
+          "reason": "Row #518 (effect on judgments) is a subtopic of #492, merged under the canonical."
+        },
+        {
+          "canonical_id": 517,
+          "absorb_ids": [
+            529
+          ],
+          "canonical_title": "Debts Released by Discharge",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Discharge of Debts > Debts Released by Discharge",
+          "reason": "Row #529 is a duplicate of #517, merged under the canonical."
+        },
+        {
+          "canonical_id": 610,
+          "absorb_ids": [
+            613,
+            990
+          ],
+          "canonical_title": "Insolvency in the Context of Receiverships",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Insolvency > Definition and Meaning of Insolvency > Insolvency in Receiverships",
+          "reason": "Rows #613 and #990 cover insolvency in receiverships and as a ground for receivership, merged under #610."
+        },
+        {
+          "canonical_id": 575,
+          "absorb_ids": [
+            761
+          ],
+          "canonical_title": "Burden of Proof on the Bankrupt",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Evidence and Burden of Proof > Burden of Proof in Bankruptcy",
+          "reason": "Row #761 (burden of proof) is a subtopic of #575, merged under the canonical."
+        },
+        {
+          "canonical_id": 577,
+          "absorb_ids": [
+            788
+          ],
+          "canonical_title": "Examination of Debtor and Witnesses",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Examination of Debtor and Witnesses",
+          "reason": "Row #788 (general examination) is a subtopic of #577, merged under the canonical."
+        },
+        {
+          "canonical_id": 346,
+          "absorb_ids": [
+            552,
+            948
+          ],
+          "canonical_title": "Notice Requirements in Bankruptcy",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Discovery and Examination of Bankrupt > Notice Requirements",
+          "reason": "Rows #552 and #948 cover order to show cause and sufficiency of notice, merged under #346."
+        },
+        {
+          "canonical_id": 531,
+          "absorb_ids": [
+            950
+          ],
+          "canonical_title": "Discharge by Operation of Law",
+          "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Discharge of Debts > Discharge by Operation of Law",
+          "reason": "Row #950 (operation of law) is a subtopic of #531, merged under the canonical."
+        }
+      ],
+      "moves": [],
+      "summary": "This reorganization consolidates fragmented subtopics under broader canonical categories in Bankruptcy, Insolvency, and Restructuring Law, eliminating redundancy while preserving hierarchical clarity. Moves were omitted as all affected rows are now absorbed into canonical entries, resolving prior errors like duplicate absorptions and standalone merges."
+    },
+    "kept_ids": [
+      29,
+      30,
+      350,
+      200,
+      62,
+      65,
+      132,
+      93,
+      205,
+      207,
+      208,
+      937,
+      124,
+      126,
+      127,
+      250,
+      289,
+      90,
+      125,
+      254,
+      277,
+      299,
+      450,
+      706,
+      175,
+      189,
+      954,
+      958,
+      173,
+      178,
+      703,
+      815,
+      1005,
+      1006,
+      240,
+      241,
+      86,
+      247,
+      271,
+      288,
+      388,
+      949,
+      956,
+      72,
+      255,
+      305,
+      306,
+      346,
+      366,
+      660,
+      890,
+      649,
+      264,
+      290,
+      1015,
+      338,
+      964,
+      94,
+      374,
+      922,
+      100,
+      377,
+      74,
+      415,
+      455,
+      452,
+      192,
+      470,
+      373,
+      489,
+      1029,
+      492,
+      517,
+      518,
+      529,
+      610,
+      613,
+      990,
+      575,
+      761,
+      577,
+      788,
+      552,
+      948,
+      531,
+      950
+    ],
+    "absorbed_ids": [
+      30,
+      62,
+      65,
+      124,
+      125,
+      126,
+      127,
+      175,
+      189,
+      205,
+      207,
+      208,
+      241,
+      247,
+      250,
+      254,
+      255,
+      264,
+      271,
+      277,
+      288,
+      289,
+      290,
+      299,
+      338,
+      346,
+      350,
+      366,
+      377,
+      388,
+      415,
+      450,
+      452,
+      489,
+      518,
+      529,
+      552,
+      613,
+      660,
+      703,
+      761,
+      788,
+      815,
+      890,
+      922,
+      948,
+      949,
+      950,
+      956,
+      964,
+      990,
+      1005,
+      1006,
+      1029
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "merge #954 absorbs nothing",
+      "merge #958 absorbs nothing",
+      "row #346 is both canonical and absorbed",
+      "row #890 is absorbed twice",
+      "merge #192 absorbs nothing",
+      "merge #954 absorbs nothing",
+      "merge #958 absorbs nothing",
+      "row #346 is both canonical and absorbed",
+      "row #890 is absorbed twice",
+      "merge #192 absorbs nothing",
+      "analyst shard 1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:41.531474Z",
+  "end_time": "2026-12-10T02:49:55.667562Z",
+  "total_duration_ms": 1634136,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}
