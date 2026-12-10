@@ -1,0 +1,157 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d105878546ecca5678d14452ce9011b0abf0b459a8",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Insurance Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 11404,
+              "absorb_ids": [
+                11407
+              ],
+              "canonical_title": "Misrepresentations by Insurer's Agent",
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (misrepresentations by an insurer's agent) under the same doctrinal area (Insurance Law > Formation and Validity). The canonical title is more precise, and the canonical path (formation-and-validity/misrepresentation-and-nondisclosure) is more accurate than the absorbed path (formation-and-validity/misrepresentations)."
+            },
+            {
+              "canonical_id": 11445,
+              "absorb_ids": [
+                11451
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (identification of an insurer's agents) under Insurance Law. The canonical path (insurance-agency-and-representation) is more doctrinally sound than the absorbed path (insurance-companies-and-insurers/agency-relationships-in-insurance), as agency representation is the core issue."
+            },
+            {
+              "canonical_id": 11630,
+              "absorb_ids": [
+                11723
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same marine insurance institute (deviation and change of voyage). The canonical path (attachment-and-duration-of-risk) is more precise for this doctrinal issue than the absorbed path (voyage-and-route-provisions)."
+            }
+          ],
+          "moves": [],
+          "notes": [
+            "Cluster [11407, 11404] merged: same institute (misrepresentations by insurer's agent) with minor title/path variations.",
+            "Cluster [11445, 11451] merged: same institute (identification of insurer's agents) with redundant hierarchy paths.",
+            "Cluster [11630, 11723] merged: same marine insurance institute (deviation and change of voyage) with overlapping but less precise path in the absorbed row."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                11404,
+                11407
+              ],
+              "note": "Cluster already addressed in plan, but see critique for potential false merge."
+            },
+            {
+              "ids": [
+                11445,
+                11451
+              ],
+              "note": "Cluster already addressed in plan, but see critique for potential false merge."
+            },
+            {
+              "ids": [
+                11630,
+                11723
+              ],
+              "note": "Cluster already addressed in plan, but see critique for potential false merge."
+            }
+          ]
+        },
+        "score": 1,
+        "score_reasons": [
+          "No adversarial critique verdicts reject any merges as false merges.",
+          "No missed duplicates were justifiably identified by the critique (all claimed missed duplicates were already addressed in the plan).",
+          "No upheld bad canonical choices, unsafe moves, or incoherences were identified.",
+          "Overall reorganization judgment is consistent and justified."
+        ]
+      }
+    ],
+    "final_score": 1,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 11404,
+          "absorb_ids": [
+            11407
+          ],
+          "canonical_title": "Misrepresentations by Insurer's Agent",
+          "canonical_path": "Formation and Validity > Misrepresentation and Nondisclosure",
+          "reason": "Both rows address the same legal institute (misrepresentations by an insurer's agent) under Insurance Law > Formation and Validity, with the canonical path being more precise."
+        },
+        {
+          "canonical_id": 11445,
+          "absorb_ids": [
+            11451
+          ],
+          "canonical_title": "Identification of Insurer's Agents",
+          "canonical_path": "Insurance Agency and Representation",
+          "reason": "Both rows refer to the same legal institute (identification of an insurer's agents) under Insurance Law, with the canonical path being more doctrinally sound."
+        },
+        {
+          "canonical_id": 11630,
+          "absorb_ids": [
+            11723
+          ],
+          "canonical_title": "Deviation and Change of Voyage",
+          "canonical_path": "Marine Insurance > Attachment and Duration of Risk",
+          "reason": "Both rows address the same marine insurance institute (deviation and change of voyage), with the canonical path being more precise for the doctrinal issue."
+        }
+      ],
+      "moves": [],
+      "summary": "This reorganization consolidates three duplicate clusters in Insurance Law by merging redundant entries into their most precise canonical forms, improving hierarchical accuracy and eliminating redundancy in agency representation, misrepresentation, and marine insurance doctrines."
+    },
+    "kept_ids": [
+      11407,
+      11404,
+      11445,
+      11451,
+      11630,
+      11723
+    ],
+    "absorbed_ids": [
+      11407,
+      11451,
+      11723
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.430091Z",
+  "end_time": "2026-12-10T02:26:17.484998Z",
+  "total_duration_ms": 215054,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

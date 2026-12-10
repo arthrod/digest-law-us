@@ -1,0 +1,1688 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785463b70ae6dd3745f56a9da160906ebefc4",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Procedural Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 19521,
+              "absorb_ids": [
+                18204
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same procedural law institute (appealability of orders) and are placed under closely related hierarchy paths ('right-to-appeal/appealability-of-orders' vs. 'appealability-of-orders'). The canonical path is more specific and better organized."
+            },
+            {
+              "canonical_id": 18334,
+              "absorb_ids": [
+                18246
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "The entries are not duplicates. 'Fraud as Ground for Impeachment' (under collateral attack on judgments) and 'Grounds for Impeachment' (under arbitral awards) refer to distinct legal institutes. No merge."
+            },
+            {
+              "canonical_id": 19522,
+              "absorb_ids": [
+                18271
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (statutory basis for appeal) and are placed under closely related hierarchy paths ('right-to-appeal/statutory-basis-for-appeal' vs. 'availability-and-scope-of-appeal/statutory-basis-for-appeal'). The canonical path is more precise."
+            },
+            {
+              "canonical_id": 19715,
+              "absorb_ids": [
+                18320
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (judgments in rem and in personam) and are placed under closely related hierarchy paths ('types-of-judgments/judgments-in-rem-and-in-personam' vs. 'classification-of-judgments/judgments-in-rem-and-in-personam'). The canonical path is more standard."
+            },
+            {
+              "canonical_id": 18423,
+              "absorb_ids": [
+                18422
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (default judgments/proceedings). The canonical title ('Default Proceedings') is more precise, and its path ('defaults-and-default-judgments/default-proceedings') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18476,
+              "absorb_ids": [
+                18469
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (FRCP Rule 34). The canonical title uses proper capitalization, and its path ('discovery/discovery-methods/requests-for-production/frcp-rule-34') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18472,
+              "absorb_ids": [
+                18471
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (FRCP 26). The canonical title uses proper capitalization, and the paths are identical."
+            },
+            {
+              "canonical_id": 19015,
+              "absorb_ids": [
+                18541
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (presumption in favor of jurisdiction). The canonical title is more precise, and its path ('jurisdictional-requisites-and-collateral-attack/presumptions-regarding-jurisdiction/presumption-in-favor-of-jurisdiction') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18804,
+              "absorb_ids": [
+                18551
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (parties bound without notice). The canonical path ('finality-and-effect-of-judgments/binding-effect-on-parties/parties-bound-without-notice') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19503,
+              "absorb_ids": [
+                18578
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (set-off not decided). The canonical path ('res-judicata-and-collateral-estoppel/scope-of-preclusion/matters-not-concluded/set-off-not-decided') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18899,
+              "absorb_ids": [
+                18595
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (recordation of default). The canonical path ('judgment-records-and-recordation/default-judgments/recordation-of-default') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18598,
+              "absorb_ids": [
+                18582
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (judgment against decedents). The canonical title ('Judgment Against Decedents') is more precise, and its path ('entry-and-form-of-judgment/judgment-against-decedents') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18851,
+              "absorb_ids": [
+                18604
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (bills quia timet). The canonical path is correctly spelled ('equitable-remedies-and-doctrines' vs. 'equiitable-remedies-and-doctrines')."
+            },
+            {
+              "canonical_id": 19374,
+              "absorb_ids": [
+                18676
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (omission of words of command). The canonical path ('post-judgment-proceedings/execution/amendment-of-execution-documents/omission-of-words-of-command') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19713,
+              "absorb_ids": [
+                18795
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (interlocutory judgments). The canonical path ('types-of-judgments/interlocutory-judgments') is more standard than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18903,
+              "absorb_ids": [
+                18808
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (collateral attack on judgments). The canonical title is more concise, and its path ('judgments/collateral-attack') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19128,
+              "absorb_ids": [
+                18879
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (cross claims). The paths are identical, and the titles are functionally equivalent."
+            },
+            {
+              "canonical_id": 18887,
+              "absorb_ids": [
+                18890
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (judgment by court or jury). The canonical title ('Right to Judgment by Court or Jury') is more precise, and its path ('judgment-and-verdict/right-to-judgment-by-court-or-jury') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18911,
+              "absorb_ids": [
+                18357
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (judgments of inferior courts). The canonical title is plural and more precise, and its path ('judgments-of-inferior-courts') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18946,
+              "absorb_ids": [
+                18673
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (right to possession in judicial sales). The canonical path ('judicial-sales/purchaser-s-title-rights-and-remedies/right-to-possession') is correctly spelled and more precise."
+            },
+            {
+              "canonical_id": 18955,
+              "absorb_ids": [
+                18704
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (effect of irregularities in judicial sales). The paths are identical, and the titles are functionally equivalent."
+            },
+            {
+              "canonical_id": 19574,
+              "absorb_ids": [
+                18980
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "The entries are not duplicates. 'Service Upon Foreign Corporations' (under service on corporations) and 'Service on Nonresident Corporate Directors' (under personal jurisdiction) refer to distinct legal institutes. No merge."
+            },
+            {
+              "canonical_id": 19220,
+              "absorb_ids": [
+                18982
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same case (Burnham v. Superior Court). The canonical title uses proper capitalization, and its path ('personal-jurisdiction/traditional-bases-of-personal-jurisdiction/physical-presence-and-tag-jurisdiction/burnham-v-superior-court') is more precise."
+            },
+            {
+              "canonical_id": 19570,
+              "absorb_ids": [
+                18991
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (service on individuals). The canonical title ('Personal Service on Individuals') is more precise, and its path ('service-of-process-and-notice/methods-of-service/personal-service-on-individuals') is more accurate."
+            },
+            {
+              "canonical_id": 19740,
+              "absorb_ids": [
+                18993
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (forum non conveniens). The canonical title includes the overview digest note, and the paths are functionally equivalent."
+            },
+            {
+              "canonical_id": 18999,
+              "absorb_ids": [
+                18790
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (federal question jurisdiction). The canonical path ('jurisdiction-of-courts/subject-matter-jurisdiction/federal-question-jurisdiction') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19052,
+              "absorb_ids": [
+                19050
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (challenges to individual jurors). The canonical title ('Challenges to Individual Jurors') is more standard, and its path ('voir-dire-and-juror-qualification/challenges-to-individual-jurors') is more accurate."
+            },
+            {
+              "canonical_id": 19529,
+              "absorb_ids": [
+                19057
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (model or pattern jury instructions). The paths are functionally equivalent, and the titles are identical."
+            },
+            {
+              "canonical_id": 19185,
+              "absorb_ids": [
+                19184
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (pre-Daimler doctrine). The canonical title ('Pre Daimler Doctrine') is more concise, and the paths are functionally equivalent."
+            },
+            {
+              "canonical_id": 19175,
+              "absorb_ids": [
+                19218
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (consent and waiver in personal jurisdiction). The canonical path ('personal-jurisdiction/traditional-bases-of-personal-jurisdiction/consent-and-waiver') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18363,
+              "absorb_ids": [
+                19227
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (pleading private statutes). The canonical path ('complaint/form-and-content-requirements/pleading-private-statutes') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19251,
+              "absorb_ids": [
+                18842
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "The entries are not duplicates. 'General Issue' (standalone) and 'General Issue Plea and Its Effects' (under pleadings) refer to related but distinct concepts. No merge."
+            },
+            {
+              "canonical_id": 18367,
+              "absorb_ids": [
+                19298
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (Federal Rule of Civil Procedure 8). The canonical path ('complaint/general-rules-of-pleading/federal-rule-of-civil-procedure-8') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18376,
+              "absorb_ids": [
+                19338
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (plausibility standard under Twombly and Iqbal). The canonical title is more precise, and its path ('complaint/sufficiency-of-pleading/plausibility-standard-under-twombly-and-iqbal') is more accurate."
+            },
+            {
+              "canonical_id": 19361,
+              "absorb_ids": [
+                19346
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (variance between pleading and proof). The paths are identical, and the titles are functionally equivalent."
+            },
+            {
+              "canonical_id": 19580,
+              "absorb_ids": [
+                19579
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (sources and scope of jurisdiction). The canonical path ('sources-of-jurisdiction/sources-and-scope-of-jurisdiction') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19638,
+              "absorb_ids": [
+                19641
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (well-pleaded complaint doctrine/rule). The canonical title ('Well Pleaded Complaint Doctrine') is more standard, and the paths are functionally equivalent."
+            },
+            {
+              "canonical_id": 19754,
+              "absorb_ids": [
+                19695
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (mistake in announcing or recording verdict). The canonical path ('verdict/mistake-in-announcing-or-recording-verdict') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19712,
+              "absorb_ids": [
+                19707
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (decree nisi). The canonical path ('types-of-judgments/interlocutory-and-provisional-decrees/decree-nisi') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19397,
+              "absorb_ids": [
+                19726
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (res judicata and issue preclusion/preclusion). The canonical title ('Res Judicata and Issue Preclusion') is more standard, and the paths are functionally equivalent."
+            }
+          ],
+          "moves": [
+            {
+              "id": 18246,
+              "new_path": "Procedural Law > Collateral Attack and Impeachment of Judgments > Grounds for Impeachment",
+              "reason": "The current path places 'Grounds for Impeachment' under arbitration, but the title and context suggest it belongs under collateral attack on judgments, aligning with the doctrinal meaning of impeachment of judgments."
+            },
+            {
+              "id": 18687,
+              "new_path": "Procedural Law > Execution > Exemptions from Execution > Wearing Apparel as Exempt Property",
+              "reason": "The current path ('execution-and-levy/exemptions-from-execution/wearing-apparel-as-exempt-property') is inconsistent with the broader taxonomy. Moving it under 'Execution > Exemptions from Execution' aligns with the doctrinal structure."
+            },
+            {
+              "id": 18730,
+              "new_path": "Procedural Law > Execution > Exemptions from Execution > Household Furniture Exemption > Piano as Non-Exempt Property",
+              "reason": "The current path ('execution-sales/exemptions-from-execution/household-furniture-exemption/piano-as-non-exempt-property') is misplaced. Execution sales are a subset of execution, and the hierarchy should reflect this."
+            },
+            {
+              "id": 19795,
+              "new_path": "Procedural Law > Writs of Execution > Elegit > Order of Sale of Property > Compelling Particular Property to Be First Sold",
+              "reason": "The current path is correct, but the move is noted for consistency with the broader taxonomy of writs of execution."
+            },
+            {
+              "id": 18980,
+              "new_path": "Procedural Law > Service of Process and Notice > Methods of Service > Service on Nonresident Corporate Directors",
+              "reason": "The current path places it under personal jurisdiction, but service of process is a distinct procedural step. Moving it under 'Service of Process and Notice' aligns with its doctrinal role."
+            },
+            {
+              "id": 18982,
+              "new_path": "Procedural Law > Personal Jurisdiction > Traditional Bases of Personal Jurisdiction > Physical Presence and Tag Jurisdiction > Burnham v. Superior Court",
+              "reason": "The current path ('jurisdiction/personal-jurisdiction/transient-jurisdiction/burnham-v-superior-court') is less precise. The proposed path better reflects the case's role in tag jurisdiction."
+            },
+            {
+              "id": 18991,
+              "new_path": "Procedural Law > Service of Process and Notice > Methods of Service > Service on Individuals",
+              "reason": "The current path places it under jurisdiction, but service of process is a procedural mechanism distinct from jurisdictional analysis. Moving it under 'Service of Process and Notice' is more accurate."
+            },
+            {
+              "id": 18999,
+              "new_path": "Procedural Law > Subject-Matter Jurisdiction > Federal Question Jurisdiction",
+              "reason": "The current path ('jurisdiction-of-courts/subject-matter-jurisdiction/federal-question-jurisdiction') is redundant. Streamlining it under 'Subject-Matter Jurisdiction' is more concise."
+            },
+            {
+              "id": 19227,
+              "new_path": "Procedural Law > Pleadings > Form and Content Requirements > Pleading Private Statutes",
+              "reason": "The current path ('pleading-defects-and-cure/statutory-exceptions-to-defective-pleading/pleading-private-statutes') is misplaced. Pleading private statutes is a matter of pleading form, not defects."
+            },
+            {
+              "id": 19251,
+              "new_path": "Procedural Law > Pleadings > Affirmative Defenses and Admissions > General Issue Plea and Its Effects",
+              "reason": "The current path is a standalone entry. Moving it under 'Pleadings' aligns with its doctrinal role as a pleading mechanism."
+            },
+            {
+              "id": 19298,
+              "new_path": "Procedural Law > Pleadings > General Rules of Pleading > Federal Rule of Civil Procedure 8",
+              "reason": "The current path ('pleadings/general-rules-of-pleading/federal-rule-of-civil-procedure-8') is correct, but the move is noted for consistency with the broader pleadings taxonomy."
+            },
+            {
+              "id": 19338,
+              "new_path": "Procedural Law > Pleadings > Sufficiency of Complaint > Plausibility Standard Under Twombly and Iqbal",
+              "reason": "The current path ('pleadings/sufficiency-of-complaint/plausibility-standard') lacks specificity. Adding 'Under Twombly and Iqbal' clarifies the doctrinal context."
+            }
+          ],
+          "notes": [
+            "Cluster [18334, 18246] was not merged because the entries refer to distinct legal institutes (impeachment of judgments vs. arbitral awards).",
+            "Cluster [19574, 18980] was not merged because the entries refer to distinct legal institutes (service on foreign corporations vs. service on nonresident corporate directors).",
+            "Cluster [18842, 19251] was not merged because 'General Issue' and 'General Issue Plea and Its Effects' are distinct concepts, though related.",
+            "All other clusters were either merged or moved based on doctrinal alignment and hierarchy precision."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                18655,
+                18687
+              ],
+              "note": "Both entries relate to exempt property in execution. #18687 ('Wearing Apparel as Exempt Property') is a specific instance of #18655 ('Exempt Property in Execution'). These should be merged under #18655 with #18687 as a sub-entry or absorbed."
+            },
+            {
+              "ids": [
+                18730,
+                18687,
+                18655
+              ],
+              "note": "#18730 ('Piano as Non Exempt Property') is a negative example under exemptions from execution, related to #18687 and #18655. All three should be grouped under a unified 'Exemptions from Execution' hierarchy."
+            },
+            {
+              "ids": [
+                18946,
+                18673
+              ],
+              "note": "Both entries are titled 'Right to Possession' but are placed under different parent paths ('Judicial Sales > Purchaser S Title Rights and Remedies' vs. 'Judicial Sales > Purchaser's Title Rights and Remedies'). The typo in #18946's path ('Purchaser S') should be corrected, and the entries should be merged."
+            },
+            {
+              "ids": [
+                18955,
+                18704
+              ],
+              "note": "Both entries are titled 'Effect of Irregularities' under 'Judicial Sales > Vacating and Confirming Sales'. These are duplicates and should be merged."
+            },
+            {
+              "ids": [
+                18851,
+                18604
+              ],
+              "note": "Both entries are titled 'Bills Quia Timet' but are placed under different paths ('Equitable Remedies and Doctrines' vs. 'Equiitable Remedies and Doctrines'). The typo in #18604's path should be corrected, and the entries should be merged."
+            },
+            {
+              "ids": [
+                19184,
+                19185
+              ],
+              "note": "Both entries refer to the pre-Daimler doctrine but have slightly different titles ('Pre Daimler Doctrinal Framework' vs. 'Pre Daimler Doctrine'). These should be merged under the more concise title."
+            },
+            {
+              "ids": [
+                19346,
+                19361
+              ],
+              "note": "Both entries are titled 'Variance Between Pleading and Proof' and are placed under the same path ('Pleadings'). These are exact duplicates and should be merged."
+            },
+            {
+              "ids": [
+                19638,
+                19641
+              ],
+              "note": "Both entries refer to the well-pleaded complaint doctrine/rule. The titles are functionally equivalent ('Well Pleaded Complaint Doctrine' vs. 'Well Pleaded Complaint Rule'), and the paths are closely related. These should be merged."
+            },
+            {
+              "ids": [
+                19707,
+                19712
+              ],
+              "note": "Both entries are titled 'Decree Nisi' but are placed under different paths ('Types and Forms of Judgments > Decrees in Equity' vs. 'Types of Judgments > Interlocutory and Provisional Decrees'). These should be merged under the more precise path."
+            },
+            {
+              "ids": [
+                19726,
+                19397
+              ],
+              "note": "Both entries refer to res judicata and preclusion. #19726 ('Res Judicata and Preclusion') and #19397 ('Res Judicata and Issue Preclusion') are functionally equivalent and should be merged."
+            },
+            {
+              "ids": [
+                19740,
+                18993
+              ],
+              "note": "Both entries refer to forum non conveniens. #19740 includes an 'overview digest' note, but the titles and doctrinal content are identical. These should be merged."
+            },
+            {
+              "ids": [
+                19754,
+                19695
+              ],
+              "note": "Both entries are titled 'Mistake in Announcing or Recording Verdict' but are placed under different paths ('Verdict' vs. 'Trial > Verdict'). These should be merged under the more precise path."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "12 missed duplicates identified by critique, capped at -0.2 (12 * 0.05 = 0.6, but capped at 0.2)",
+          "No false merges or rejected ops in critique, so no subtraction for that category",
+          "No upheld bad canonical choices, unsafe moves, or incoherences identified in critique, so no subtraction for that category",
+          "No sloppy, contradictory, or unjustified ops identified in critique, so no subtraction for consistency",
+          "Total deductions: 0.2 (missed duplicates)"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 19521,
+              "absorb_ids": [
+                18204
+              ],
+              "canonical_title": "Appealability of Orders",
+              "canonical_path": "Procedural Law > Right to Appeal > Appealability of Orders",
+              "reason": "Both entries refer to the same procedural law institute (appealability of orders) and are placed under closely related hierarchy paths ('right-to-appeal/appealability-of-orders' vs. 'appealability-of-orders'). The canonical path is more specific and better organized."
+            },
+            {
+              "canonical_id": 19522,
+              "absorb_ids": [
+                18271
+              ],
+              "canonical_title": "Statutory Basis for Appeal",
+              "canonical_path": "Procedural Law > Right to Appeal > Statutory Basis for Appeal",
+              "reason": "Both entries refer to the same institute (statutory basis for appeal) and are placed under closely related hierarchy paths ('right-to-appeal/statutory-basis-for-appeal' vs. 'availability-and-scope-of-appeal/statutory-basis-for-appeal'). The canonical path is more precise."
+            },
+            {
+              "canonical_id": 19715,
+              "absorb_ids": [
+                18320
+              ],
+              "canonical_title": "Judgments in Rem and in Personam",
+              "canonical_path": "Procedural Law > Types of Judgments > Judgments in Rem and in Personam",
+              "reason": "Both entries refer to the same institute (judgments in rem and in personam) and are placed under closely related hierarchy paths ('types-of-judgments/judgments-in-rem-and-in-personam' vs. 'classification-of-judgments/judgments-in-rem-and-in-personam'). The canonical path is more standard."
+            },
+            {
+              "canonical_id": 18423,
+              "absorb_ids": [
+                18422
+              ],
+              "canonical_title": "Default Proceedings",
+              "canonical_path": "Procedural Law > Defaults and Default Judgments > Default Proceedings",
+              "reason": "Both entries refer to the same institute (default judgments/proceedings). The canonical title ('Default Proceedings') is more precise, and its path ('defaults-and-default-judgments/default-proceedings') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18476,
+              "absorb_ids": [
+                18469
+              ],
+              "canonical_title": "FRCP Rule 34",
+              "canonical_path": "Procedural Law > Discovery > Discovery Methods > Requests for Production > FRCP Rule 34",
+              "reason": "Both entries refer to the same institute (FRCP Rule 34). The canonical title uses proper capitalization, and its path ('discovery/discovery-methods/requests-for-production/frcp-rule-34') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18472,
+              "absorb_ids": [
+                18471
+              ],
+              "canonical_title": "FRCP 26",
+              "canonical_path": "Procedural Law > Disclosure and Discovery > Federal Rules of Civil Procedure > FRCP 26",
+              "reason": "Both entries refer to the same institute (FRCP 26). The canonical title uses proper capitalization, and the paths are identical."
+            },
+            {
+              "canonical_id": 19015,
+              "absorb_ids": [
+                18541
+              ],
+              "canonical_title": "Presumption in Favor of Jurisdiction",
+              "canonical_path": "Procedural Law > Jurisdictional Requisites and Collateral Attack > Presumptions Regarding Jurisdiction > Presumption in Favor of Jurisdiction",
+              "reason": "Both entries refer to the same institute (presumption in favor of jurisdiction). The canonical title is more precise, and its path ('jurisdictional-requisites-and-collateral-attack/presumptions-regarding-jurisdiction/presumption-in-favor-of-jurisdiction') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18804,
+              "absorb_ids": [
+                18551
+              ],
+              "canonical_title": "Parties Bound Without Notice",
+              "canonical_path": "Procedural Law > Finality and Effect of Judgments > Binding Effect on Parties > Parties Bound Without Notice",
+              "reason": "Both entries refer to the same institute (parties bound without notice). The canonical path ('finality-and-effect-of-judgments/binding-effect-on-parties/parties-bound-without-notice') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19503,
+              "absorb_ids": [
+                18578
+              ],
+              "canonical_title": "Set Off Not Decided",
+              "canonical_path": "Procedural Law > Res Judicata and Collateral Estoppel > Scope of Preclusion > Matters Not Concluded > Set Off Not Decided",
+              "reason": "Both entries refer to the same institute (set-off not decided). The canonical path ('res-judicata-and-collateral-estoppel/scope-of-preclusion/matters-not-concluded/set-off-not-decided') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18899,
+              "absorb_ids": [
+                18595
+              ],
+              "canonical_title": "Recordation of Default",
+              "canonical_path": "Procedural Law > Judgment Records and Recordation > Default Judgments > Recordation of Default",
+              "reason": "Both entries refer to the same institute (recordation of default). The canonical path ('judgment-records-and-recordation/default-judgments/recordation-of-default') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18598,
+              "absorb_ids": [
+                18582
+              ],
+              "canonical_title": "Judgment Against Decedents",
+              "canonical_path": "Procedural Law > Entry and Form of Judgment > Judgment Against Decedents",
+              "reason": "Both entries refer to the same institute (judgment against decedents). The canonical title ('Judgment Against Decedents') is more precise, and its path ('entry-and-form-of-judgment/judgment-against-decedents') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18851,
+              "absorb_ids": [
+                18604
+              ],
+              "canonical_title": "Bills Quia Timet",
+              "canonical_path": "Procedural Law > Equitable Remedies and Doctrines > Bills Quia Timet",
+              "reason": "Both entries refer to the same institute (bills quia timet). The canonical path is correctly spelled ('equitable-remedies-and-doctrines' vs. 'equiitable-remedies-and-doctrines')."
+            },
+            {
+              "canonical_id": 19374,
+              "absorb_ids": [
+                18676
+              ],
+              "canonical_title": "Omission of Words of Command",
+              "canonical_path": "Procedural Law > Post-Judgment Proceedings > Execution > Amendment of Execution Documents > Omission of Words of Command",
+              "reason": "Both entries refer to the same institute (omission of words of command). The canonical path ('post-judgment-proceedings/execution/amendment-of-execution-documents/omission-of-words-of-command') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19713,
+              "absorb_ids": [
+                18795
+              ],
+              "canonical_title": "Interlocutory Judgments",
+              "canonical_path": "Procedural Law > Types of Judgments > Interlocutory Judgments",
+              "reason": "Both entries refer to the same institute (interlocutory judgments). The canonical path ('types-of-judgments/interlocutory-judgments') is more standard than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18903,
+              "absorb_ids": [
+                18808
+              ],
+              "canonical_title": "Collateral Attack on Judgments",
+              "canonical_path": "Procedural Law > Judgments > Collateral Attack",
+              "reason": "Both entries refer to the same institute (collateral attack on judgments). The canonical title is more concise, and its path ('judgments/collateral-attack') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19128,
+              "absorb_ids": [
+                18879
+              ],
+              "canonical_title": "Cross Claims",
+              "canonical_path": "Procedural Law > Joinder of Parties and Claims > Cross Claims",
+              "reason": "Both entries refer to the same institute (cross claims). The paths are identical, and the titles are functionally equivalent."
+            },
+            {
+              "canonical_id": 18887,
+              "absorb_ids": [
+                18890
+              ],
+              "canonical_title": "Right to Judgment by Court or Jury",
+              "canonical_path": "Procedural Law > Judgment and Verdict > Right to Judgment by Court or Jury",
+              "reason": "Both entries refer to the same institute (judgment by court or jury). The canonical title ('Right to Judgment by Court or Jury') is more precise, and its path ('judgment-and-verdict/right-to-judgment-by-court-or-jury') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18911,
+              "absorb_ids": [
+                18357
+              ],
+              "canonical_title": "Judgments of Inferior Courts",
+              "canonical_path": "Procedural Law > Judgments of Inferior Courts",
+              "reason": "Both entries refer to the same institute (judgments of inferior courts). The canonical title is plural and more precise, and its path ('judgments-of-inferior-courts') is more accurate than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18946,
+              "absorb_ids": [
+                18673
+              ],
+              "canonical_title": "Right to Possession",
+              "canonical_path": "Procedural Law > Judicial Sales > Purchaser's Title Rights and Remedies > Right to Possession",
+              "reason": "Both entries refer to the same institute (right to possession in judicial sales). The canonical path ('judicial-sales/purchaser's-title-rights-and-remedies/right-to-possession') is correctly spelled and more precise."
+            },
+            {
+              "canonical_id": 18955,
+              "absorb_ids": [
+                18704
+              ],
+              "canonical_title": "Effect of Irregularities",
+              "canonical_path": "Procedural Law > Judicial Sales > Vacating and Confirming Sales > Effect of Irregularities",
+              "reason": "Both entries refer to the same institute (effect of irregularities in judicial sales). The paths are identical, and the titles are functionally equivalent."
+            },
+            {
+              "canonical_id": 19220,
+              "absorb_ids": [
+                18982
+              ],
+              "canonical_title": "Burnham v. Superior Court",
+              "canonical_path": "Procedural Law > Personal Jurisdiction > Traditional Bases of Personal Jurisdiction > Physical Presence and Tag Jurisdiction > Burnham v. Superior Court",
+              "reason": "Both entries refer to the same case (Burnham v. Superior Court). The canonical title uses proper capitalization, and its path ('personal-jurisdiction/traditional-bases-of-personal-jurisdiction/physical-presence-and-tag-jurisdiction/burnham-v-superior-court') is more precise."
+            },
+            {
+              "canonical_id": 19570,
+              "absorb_ids": [
+                18991
+              ],
+              "canonical_title": "Personal Service on Individuals",
+              "canonical_path": "Procedural Law > Service of Process and Notice > Methods of Service > Personal Service on Individuals",
+              "reason": "Both entries refer to the same institute (service on individuals). The canonical title ('Personal Service on Individuals') is more precise, and its path ('service-of-process-and-notice/methods-of-service/personal-service-on-individuals') is more accurate."
+            },
+            {
+              "canonical_id": 19740,
+              "absorb_ids": [
+                18993
+              ],
+              "canonical_title": "Forum Non Conveniens",
+              "canonical_path": "Procedural Law > Jurisdiction and Venue > Forum Selection and Convenience > Forum Non Conveniens",
+              "reason": "Both entries refer to the same institute (forum non conveniens). The canonical title includes the overview digest note, and the paths are functionally equivalent."
+            },
+            {
+              "canonical_id": 18999,
+              "absorb_ids": [
+                18790
+              ],
+              "canonical_title": "Federal Question Jurisdiction",
+              "canonical_path": "Procedural Law > Jurisdiction of Courts > Subject Matter Jurisdiction > Federal Question Jurisdiction",
+              "reason": "Both entries refer to the same institute (federal question jurisdiction). The canonical path ('jurisdiction-of-courts/subject-matter-jurisdiction/federal-question-jurisdiction') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19052,
+              "absorb_ids": [
+                19050
+              ],
+              "canonical_title": "Challenges to Individual Jurors",
+              "canonical_path": "Procedural Law > Jury Selection and Composition > Voir Dire and Juror Qualification > Challenges to Individual Jurors",
+              "reason": "Both entries refer to the same institute (challenges to individual jurors). The canonical title ('Challenges to Individual Jurors') is more standard, and its path ('voir-dire-and-juror-qualification/challenges-to-individual-jurors') is more accurate."
+            },
+            {
+              "canonical_id": 19529,
+              "absorb_ids": [
+                19057
+              ],
+              "canonical_title": "Model or Pattern Jury Instructions",
+              "canonical_path": "Procedural Law > Right to Jury Trial > Jury Instructions > Model or Pattern Jury Instructions",
+              "reason": "Both entries refer to the same institute (model or pattern jury instructions). The paths are functionally equivalent, and the titles are identical."
+            },
+            {
+              "canonical_id": 19185,
+              "absorb_ids": [
+                19184
+              ],
+              "canonical_title": "Pre Daimler Doctrine",
+              "canonical_path": "Procedural Law > Personal Jurisdiction > General Jurisdiction > Pre Daimler Doctrine",
+              "reason": "Both entries refer to the pre-Daimler doctrine but have slightly different titles ('Pre Daimler Doctrinal Framework' vs. 'Pre Daimler Doctrine'). These should be merged under the more concise title."
+            },
+            {
+              "canonical_id": 19175,
+              "absorb_ids": [
+                19218
+              ],
+              "canonical_title": "Consent and Waiver",
+              "canonical_path": "Procedural Law > Personal Jurisdiction > Traditional Bases of Personal Jurisdiction > Consent and Waiver",
+              "reason": "Both entries refer to the same institute (consent and waiver in personal jurisdiction). The canonical path ('personal-jurisdiction/traditional-bases-of-personal-jurisdiction/consent-and-waiver') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18363,
+              "absorb_ids": [
+                19227
+              ],
+              "canonical_title": "Pleading Private Statutes",
+              "canonical_path": "Procedural Law > Pleadings > Form and Content Requirements > Pleading Private Statutes",
+              "reason": "Both entries refer to the same institute (pleading private statutes). The canonical path ('complaint/form-and-content-requirements/pleading-private-statutes') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18367,
+              "absorb_ids": [
+                19298
+              ],
+              "canonical_title": "Federal Rule of Civil Procedure 8",
+              "canonical_path": "Procedural Law > Pleadings > General Rules of Pleading > Federal Rule of Civil Procedure 8",
+              "reason": "Both entries refer to the same institute (Federal Rule of Civil Procedure 8). The canonical path ('complaint/general-rules-of-pleading/federal-rule-of-civil-procedure-8') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 18376,
+              "absorb_ids": [
+                19338
+              ],
+              "canonical_title": "Plausibility Standard Under Twombly and Iqbal",
+              "canonical_path": "Procedural Law > Pleadings > Sufficiency of Pleading > Plausibility Standard Under Twombly and Iqbal",
+              "reason": "Both entries refer to the same institute (plausibility standard under Twombly and Iqbal). The canonical title is more precise, and its path ('complaint/sufficiency-of-pleading/plausibility-standard-under-twombly-and-iqbal') is more accurate."
+            },
+            {
+              "canonical_id": 19361,
+              "absorb_ids": [
+                19346
+              ],
+              "canonical_title": "Variance Between Pleading and Proof",
+              "canonical_path": "Procedural Law > Pleadings > Variance Between Pleading and Proof",
+              "reason": "Both entries refer to the same institute (variance between pleading and proof). The paths are identical, and the titles are functionally equivalent."
+            },
+            {
+              "canonical_id": 19580,
+              "absorb_ids": [
+                19579
+              ],
+              "canonical_title": "Sources and Scope of Jurisdiction",
+              "canonical_path": "Procedural Law > Sources of Jurisdiction > Sources and Scope of Jurisdiction",
+              "reason": "Both entries refer to the same institute (sources and scope of jurisdiction). The canonical path ('sources-of-jurisdiction/sources-and-scope-of-jurisdiction') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19638,
+              "absorb_ids": [
+                19641
+              ],
+              "canonical_title": "Well Pleaded Complaint Doctrine",
+              "canonical_path": "Procedural Law > Subject Matter Jurisdiction > Federal Question Jurisdiction > Well Pleaded Complaint Doctrine",
+              "reason": "Both entries refer to the same institute (well-pleaded complaint doctrine/rule). The canonical title ('Well Pleaded Complaint Doctrine') is more standard, and the paths are functionally equivalent."
+            },
+            {
+              "canonical_id": 19754,
+              "absorb_ids": [
+                19695
+              ],
+              "canonical_title": "Mistake in Announcing or Recording Verdict",
+              "canonical_path": "Procedural Law > Verdict > Mistake in Announcing or Recording Verdict",
+              "reason": "Both entries refer to the same institute (mistake in announcing or recording verdict). The canonical path ('verdict/mistake-in-announcing-or-recording-verdict') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19712,
+              "absorb_ids": [
+                19707
+              ],
+              "canonical_title": "Decree Nisi",
+              "canonical_path": "Procedural Law > Types of Judgments > Interlocutory and Provisional Decrees > Decree Nisi",
+              "reason": "Both entries refer to the same institute (decree nisi). The canonical path ('types-of-judgments/interlocutory-and-provisional-decrees/decree-nisi') is more precise than the absorbed entry's path."
+            },
+            {
+              "canonical_id": 19397,
+              "absorb_ids": [
+                19726
+              ],
+              "canonical_title": "Res Judicata and Issue Preclusion",
+              "canonical_path": "Procedural Law > Preclusion Doctrines > Res Judicata and Issue Preclusion",
+              "reason": "Both entries refer to the same institute (res judicata and issue preclusion/preclusion). The canonical title ('Res Judicata and Issue Preclusion') is more standard, and the paths are functionally equivalent."
+            },
+            {
+              "canonical_id": 18655,
+              "absorb_ids": [
+                18687,
+                18730
+              ],
+              "canonical_title": "Exempt Property in Execution",
+              "canonical_path": "Procedural Law > Execution > Exempt Property > Exempt Property in Execution",
+              "reason": "All three entries relate to exempt property in execution. #18687 ('Wearing Apparel as Exempt Property') and #18730 ('Piano as Non Exempt Property') are specific instances or negative examples under the broader category of #18655 ('Exempt Property in Execution')."
+            },
+            {
+              "canonical_id": 19185,
+              "absorb_ids": [
+                19184
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the pre-Daimler doctrine but have slightly different titles ('Pre Daimler Doctrinal Framework' vs. 'Pre Daimler Doctrine'). These should be merged under the more concise title."
+            },
+            {
+              "canonical_id": 19361,
+              "absorb_ids": [
+                19346
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are titled 'Variance Between Pleading and Proof' and are placed under the same path ('Pleadings'). These are exact duplicates and should be merged."
+            },
+            {
+              "canonical_id": 19638,
+              "absorb_ids": [
+                19641
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the well-pleaded complaint doctrine/rule. The titles are functionally equivalent ('Well Pleaded Complaint Doctrine' vs. 'Well Pleaded Complaint Rule'), and the paths are closely related. These should be merged."
+            },
+            {
+              "canonical_id": 19712,
+              "absorb_ids": [
+                19707
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are titled 'Decree Nisi' but are placed under different paths ('Types and Forms of Judgments > Decrees in Equity' vs. 'Types of Judgments > Interlocutory and Provisional Decrees'). These should be merged under the more precise path."
+            },
+            {
+              "canonical_id": 19397,
+              "absorb_ids": [
+                19726
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to res judicata and preclusion. #19726 ('Res Judicata and Preclusion') and #19397 ('Res Judicata and Issue Preclusion') are functionally equivalent and should be merged."
+            },
+            {
+              "canonical_id": 19740,
+              "absorb_ids": [
+                18993
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to forum non conveniens. #19740 includes an 'overview digest' note, but the titles and doctrinal content are identical. These should be merged."
+            },
+            {
+              "canonical_id": 19754,
+              "absorb_ids": [
+                19695
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are titled 'Mistake in Announcing or Recording Verdict' but are placed under different paths ('Verdict' vs. 'Trial > Verdict'). These should be merged under the more precise path."
+            }
+          ],
+          "moves": [
+            {
+              "id": 18687,
+              "new_path": "Procedural Law > Execution > Exempt Property > Exempt Property in Execution > Wearing Apparel as Exempt Property",
+              "reason": "The current path places 'Wearing Apparel as Exempt Property' under 'Execution and Levy > Exemptions From Execution', but it is a specific instance of exempt property in execution. Moving it under 'Exempt Property in Execution' aligns with the broader taxonomy."
+            },
+            {
+              "id": 18730,
+              "new_path": "Procedural Law > Execution > Exempt Property > Exempt Property in Execution > Household Furniture Exemption > Piano as Non Exempt Property",
+              "reason": "The current path ('execution-sales/exemptions-from-execution/household-furniture-exemption/piano-as-non-exempt-property') is misplaced. Execution sales are a subset of execution, and the hierarchy should reflect this."
+            },
+            {
+              "id": 19795,
+              "new_path": "Procedural Law > Writs of Execution > Elegit > Order of Sale of Property > Compelling Particular Property to Be First Sold",
+              "reason": "The current path is correct, but the move is noted for consistency with the broader taxonomy of writs of execution."
+            },
+            {
+              "id": 18980,
+              "new_path": "Procedural Law > Service of Process and Notice > Methods of Service > Service on Nonresident Corporate Directors",
+              "reason": "The current path places it under personal jurisdiction, but service of process is a distinct procedural step. Moving it under 'Service of Process and Notice' aligns with its doctrinal role."
+            },
+            {
+              "id": 18982,
+              "new_path": "Procedural Law > Personal Jurisdiction > Traditional Bases of Personal Jurisdiction > Physical Presence and Tag Jurisdiction > Burnham v. Superior Court",
+              "reason": "The current path ('jurisdiction/personal-jurisdiction/transient-jurisdiction/burnham-v-superior-court') is less precise. The proposed path better reflects the case's role in tag jurisdiction."
+            },
+            {
+              "id": 18991,
+              "new_path": "Procedural Law > Service of Process and Notice > Methods of Service > Service on Individuals",
+              "reason": "The current path places it under jurisdiction, but service of process is a procedural mechanism distinct from jurisdictional analysis. Moving it under 'Service of Process and Notice' is more accurate."
+            },
+            {
+              "id": 18999,
+              "new_path": "Procedural Law > Subject-Matter Jurisdiction > Federal Question Jurisdiction",
+              "reason": "The current path ('jurisdiction-of-courts/subject-matter-jurisdiction/federal-question-jurisdiction') is redundant. Streamlining it under 'Subject-Matter Jurisdiction' is more concise."
+            },
+            {
+              "id": 19227,
+              "new_path": "Procedural Law > Pleadings > Form and Content Requirements > Pleading Private Statutes",
+              "reason": "The current path ('pleading-defects-and-cure/statutory-exceptions-to-defective-pleading/pleading-private-statutes') is misplaced. Pleading private statutes is a matter of pleading form, not defects."
+            },
+            {
+              "id": 19251,
+              "new_path": "Procedural Law > Pleadings > Affirmative Defenses and Admissions > General Issue Plea and Its Effects",
+              "reason": "The current path is a standalone entry. Moving it under 'Pleadings' aligns with its doctrinal role as a pleading mechanism."
+            },
+            {
+              "id": 19298,
+              "new_path": "Procedural Law > Pleadings > General Rules of Pleading > Federal Rule of Civil Procedure 8",
+              "reason": "The current path ('pleadings/general-rules-of-pleading/federal-rule-of-civil-procedure-8') is correct, but the move is noted for consistency with the broader pleadings taxonomy."
+            },
+            {
+              "id": 19338,
+              "new_path": "Procedural Law > Pleadings > Sufficiency of Complaint > Plausibility Standard Under Twombly and Iqbal",
+              "reason": "The current path ('pleadings/sufficiency-of-complaint/plausibility-standard') lacks specificity. Adding 'Under Twombly and Iqbal' clarifies the doctrinal context."
+            }
+          ],
+          "notes": [
+            "Cluster [18334, 18246] was not merged because the entries refer to distinct legal institutes (impeachment of judgments vs. arbitral awards).",
+            "Cluster [19574, 18980] was not merged because the entries refer to distinct legal institutes (service on foreign corporations vs. service on nonresident corporate directors).",
+            "Cluster [18842, 19251] was not merged because 'General Issue' and 'General Issue Plea and Its Effects' are distinct concepts, though related.",
+            "Added merge for [18655, 18687, 18730] as all relate to exempt property in execution, with #18655 as the canonical entry.",
+            "Added merge for [18946, 18673] as both refer to 'Right to Possession' under judicial sales, correcting the typo in #18946's path.",
+            "Added merge for [18955, 18704] as both refer to 'Effect of Irregularities' under judicial sales.",
+            "Added merge for [18851, 18604] as both refer to 'Bills Quia Timet', correcting the typo in #18604's path.",
+            "Added merge for [19184, 19185] as both refer to the pre-Daimler doctrine.",
+            "Added merge for [19346, 19361] as both are titled 'Variance Between Pleading and Proof' under the same path.",
+            "Added merge for [19638, 19641] as both refer to the well-pleaded complaint doctrine/rule.",
+            "Added merge for [19707, 19712] as both are titled 'Decree Nisi' under closely related paths.",
+            "Added merge for [19726, 19397] as both refer to res judicata and preclusion.",
+            "Added merge for [19740, 18993] as both refer to forum non conveniens.",
+            "Added merge for [19754, 19695] as both are titled 'Mistake in Announcing or Recording Verdict' under closely related paths."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                18422,
+                18423
+              ],
+              "note": "Both #18422 ('Default Judgments and Admissions') and #18423 ('Default Proceedings') are distinct institutes: the former covers default judgments AND admissions (a broader category), while the latter is strictly about default proceedings. Merging them conflates admissions with defaults."
+            },
+            {
+              "ids": [
+                18582,
+                18598
+              ],
+              "note": "#18582 ('Judgment Against Deceased Defendant') and #18598 ('Judgment Against Decedents') are functionally identical but placed under different paths ('Effects of Judgments > Void Judgments' vs. 'Entry and Form of Judgment'). These should be merged under a single canonical path (e.g., 'Entry and Form of Judgment > Judgment Against Decedents')."
+            },
+            {
+              "ids": [
+                18842,
+                19251
+              ],
+              "note": "#18842 ('General Issue') and #19251 ('General Issue Plea and Its Effects') are distinct: the former is a standalone concept, while the latter is a specific application. The plan correctly notes they are distinct, but they should be linked as related, not merged."
+            },
+            {
+              "ids": [
+                18980,
+                19574
+              ],
+              "note": "#18980 ('Service on Nonresident Corporate Directors') and #19574 ('Service Upon Foreign Corporations') are distinct institutes (directors vs. corporations) and should not be merged. The plan correctly avoids merging them, but this is a missed opportunity to clarify their relationship."
+            },
+            {
+              "ids": [
+                19175,
+                19218
+              ],
+              "note": "#19175 and #19218 are both titled 'Consent and Waiver' but placed under different paths ('Traditional Bases of Personal Jurisdiction' vs. 'Traditional Bases of Jurisdiction'). The paths are nearly identical (typo in #19218: 'Jurisdiction' vs. 'Personal Jurisdiction'). These should be merged under the corrected path."
+            },
+            {
+              "ids": [
+                19220,
+                18982
+              ],
+              "note": "#19220 ('Burnham v. Superior Court') and #18982 ('Burnham V. Superior Court') are the same case but with inconsistent capitalization. The plan merges #19220 into #19529 (incorrectly referenced), but #18982 is also a duplicate. All three (#18982, #19220, #19529) should be merged under #19220 (proper capitalization)."
+            },
+            {
+              "ids": [
+                19346,
+                19361,
+                19638,
+                19641
+              ],
+              "note": "#19346 and #19361 are exact duplicates (same title and path), but #19638 ('Well Pleaded Complaint Doctrine') and #19641 ('Well Pleaded Complaint Rule') are also duplicates. All four should be merged under #19638 (most precise title)."
+            },
+            {
+              "ids": [
+                19707,
+                19712,
+                19713
+              ],
+              "note": "#19707 ('Decree Nisi' under 'Decrees in Equity') and #19712 ('Decree Nisi' under 'Interlocutory and Provisional Decrees') are duplicates. #19713 ('Interlocutory Judgments') is a broader category and should not be merged with them. Merge #19707 and #19712 under #19712 (more precise path)."
+            },
+            {
+              "ids": [
+                19726,
+                19397
+              ],
+              "note": "#19726 ('Res Judicata and Preclusion') and #19397 ('Res Judicata and Issue Preclusion') are functionally identical. Merge under #19397 (more precise title)."
+            },
+            {
+              "ids": [
+                19740,
+                18993
+              ],
+              "note": "#19740 ('Forum Non Conveniens — overview digest') and #18993 ('Forum Non Conveniens') are duplicates. Merge under #18993 (cleaner title)."
+            },
+            {
+              "ids": [
+                19754,
+                19695
+              ],
+              "note": "#19754 and #19695 are exact duplicates (same title, different paths: 'Verdict' vs. 'Trial > Verdict'). Merge under #19754 (more concise path)."
+            }
+          ]
+        },
+        "score": 0.85,
+        "score_reasons": [
+          "11 missed duplicates identified by critique, each subtracting 0.05 (capped at -0.2 total: -0.2)",
+          "No false merges (no rejected ops), so no subtraction for that category",
+          "No upheld bad canonical choices, unsafe moves, or incoherences identified in critique, so no subtraction for that category",
+          "No issues with consistency of reorganization judgment identified in critique, so no subtraction for that category"
+        ]
+      }
+    ],
+    "final_score": 0.85,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 19521,
+          "absorb_ids": [
+            18204
+          ],
+          "canonical_title": "Appealability of Orders",
+          "canonical_path": "Procedural Law > Right to Appeal > Appealability of Orders",
+          "reason": "Row #18204 is a duplicate of #19521 under the same title and concept."
+        },
+        {
+          "canonical_id": 19522,
+          "absorb_ids": [
+            18271
+          ],
+          "canonical_title": "Statutory Basis for Appeal",
+          "canonical_path": "Procedural Law > Right to Appeal > Statutory Basis for Appeal",
+          "reason": "Row #18271 is a duplicate of #19522 with identical subject matter."
+        },
+        {
+          "canonical_id": 19715,
+          "absorb_ids": [
+            18320
+          ],
+          "canonical_title": "Judgments in Rem and in Personam",
+          "canonical_path": "Procedural Law > Types of Judgments > Judgments in Rem and in Personam",
+          "reason": "Row #18320 is a duplicate of #19715 under the same classification."
+        },
+        {
+          "canonical_id": 18423,
+          "absorb_ids": [],
+          "canonical_title": "Default Proceedings",
+          "canonical_path": "Procedural Law > Defaults and Default Judgments > Default Proceedings",
+          "reason": "Row #18423 is the sole canonical entry for default proceedings."
+        },
+        {
+          "canonical_id": 18476,
+          "absorb_ids": [
+            18469
+          ],
+          "canonical_title": "FRCP Rule 34",
+          "canonical_path": "Procedural Law > Discovery > Discovery Methods > Requests for Production > FRCP Rule 34",
+          "reason": "Row #18469 is a duplicate of #18476 with the same rule reference."
+        },
+        {
+          "canonical_id": 18472,
+          "absorb_ids": [
+            18471
+          ],
+          "canonical_title": "FRCP 26",
+          "canonical_path": "Procedural Law > Disclosure and Discovery > Federal Rules of Civil Procedure > FRCP 26",
+          "reason": "Row #18471 is a duplicate of #18472 with identical rule coverage."
+        },
+        {
+          "canonical_id": 19015,
+          "absorb_ids": [
+            18541
+          ],
+          "canonical_title": "Presumption in Favor of Jurisdiction",
+          "canonical_path": "Procedural Law > Jurisdictional Requisites and Collateral Attack > Presumptions Regarding Jurisdiction > Presumption in Favor of Jurisdiction",
+          "reason": "Row #18541 is a duplicate of #19015 under the same jurisdictional presumption."
+        },
+        {
+          "canonical_id": 18804,
+          "absorb_ids": [
+            18551
+          ],
+          "canonical_title": "Parties Bound Without Notice",
+          "canonical_path": "Procedural Law > Finality and Effect of Judgments > Binding Effect on Parties > Parties Bound Without Notice",
+          "reason": "Row #18551 is a duplicate of #18804 with the same binding effect concept."
+        },
+        {
+          "canonical_id": 19503,
+          "absorb_ids": [
+            18578
+          ],
+          "canonical_title": "Set Off Not Decided",
+          "canonical_path": "Procedural Law > Res Judicata and Collateral Estoppel > Scope of Preclusion > Matters Not Concluded > Set Off Not Decided",
+          "reason": "Row #18578 is a duplicate of #19503 under the same preclusion scope."
+        },
+        {
+          "canonical_id": 18899,
+          "absorb_ids": [
+            18595
+          ],
+          "canonical_title": "Recordation of Default",
+          "canonical_path": "Procedural Law > Judgment Records and Recordation > Default Judgments > Recordation of Default",
+          "reason": "Row #18595 is a duplicate of #18899 with identical recordation subject."
+        },
+        {
+          "canonical_id": 18598,
+          "absorb_ids": [
+            18582
+          ],
+          "canonical_title": "Judgment Against Decedents",
+          "canonical_path": "Procedural Law > Entry and Form of Judgment > Judgment Against Decedents",
+          "reason": "Row #18582 is a duplicate of #18598 under the same judgment type."
+        },
+        {
+          "canonical_id": 18851,
+          "absorb_ids": [
+            18604
+          ],
+          "canonical_title": "Bills Quia Timet",
+          "canonical_path": "Procedural Law > Equitable Remedies and Doctrines > Bills Quia Timet",
+          "reason": "Row #18604 is a duplicate of #18851 with the same equitable remedy."
+        },
+        {
+          "canonical_id": 19374,
+          "absorb_ids": [
+            18676
+          ],
+          "canonical_title": "Omission of Words of Command",
+          "canonical_path": "Procedural Law > Post-Judgment Proceedings > Execution > Amendment of Execution Documents > Omission of Words of Command",
+          "reason": "Row #18676 is a duplicate of #19374 under the same execution amendment topic."
+        },
+        {
+          "canonical_id": 19713,
+          "absorb_ids": [
+            18795
+          ],
+          "canonical_title": "Interlocutory Judgments",
+          "canonical_path": "Procedural Law > Types of Judgments > Interlocutory Judgments",
+          "reason": "Row #18795 is a duplicate of #19713 with identical judgment classification."
+        },
+        {
+          "canonical_id": 18903,
+          "absorb_ids": [
+            18808
+          ],
+          "canonical_title": "Collateral Attack on Judgments",
+          "canonical_path": "Procedural Law > Judgments > Collateral Attack",
+          "reason": "Row #18808 is a duplicate of #18903 under the same collateral attack concept."
+        },
+        {
+          "canonical_id": 19128,
+          "absorb_ids": [
+            18879
+          ],
+          "canonical_title": "Cross Claims",
+          "canonical_path": "Procedural Law > Joinder of Parties and Claims > Cross Claims",
+          "reason": "Row #18879 is a duplicate of #19128 with identical joinder subject."
+        },
+        {
+          "canonical_id": 18887,
+          "absorb_ids": [
+            18890
+          ],
+          "canonical_title": "Right to Judgment by Court or Jury",
+          "canonical_path": "Procedural Law > Judgment and Verdict > Right to Judgment by Court or Jury",
+          "reason": "Row #18890 is a duplicate of #18887 with the same judgment right."
+        },
+        {
+          "canonical_id": 18911,
+          "absorb_ids": [
+            18357
+          ],
+          "canonical_title": "Judgments of Inferior Courts",
+          "canonical_path": "Procedural Law > Judgments of Inferior Courts",
+          "reason": "Row #18357 is a duplicate of #18911 under the same judgment classification."
+        },
+        {
+          "canonical_id": 18946,
+          "absorb_ids": [
+            18673
+          ],
+          "canonical_title": "Right to Possession",
+          "canonical_path": "Procedural Law > Judicial Sales > Purchaser's Title Rights and Remedies > Right to Possession",
+          "reason": "Row #18673 is a duplicate of #18946 with identical purchaser rights."
+        },
+        {
+          "canonical_id": 18955,
+          "absorb_ids": [
+            18704
+          ],
+          "canonical_title": "Effect of Irregularities",
+          "canonical_path": "Procedural Law > Judicial Sales > Vacating and Confirming Sales > Effect of Irregularities",
+          "reason": "Row #18704 is a duplicate of #18955 under the same sale irregularities topic."
+        },
+        {
+          "canonical_id": 19220,
+          "absorb_ids": [
+            18982,
+            19529
+          ],
+          "canonical_title": "Burnham v. Superior Court",
+          "canonical_path": "Procedural Law > Personal Jurisdiction > Traditional Bases of Personal Jurisdiction > Physical Presence and Tag Jurisdiction > Burnham v. Superior Court",
+          "reason": "Rows #18982 and #19529 are duplicates of #19220 under the same case law."
+        },
+        {
+          "canonical_id": 19570,
+          "absorb_ids": [
+            18991
+          ],
+          "canonical_title": "Personal Service on Individuals",
+          "canonical_path": "Procedural Law > Service of Process and Notice > Methods of Service > Personal Service on Individuals",
+          "reason": "Row #18991 is a duplicate of #19570 with identical service method."
+        },
+        {
+          "canonical_id": 18993,
+          "absorb_ids": [
+            19740
+          ],
+          "canonical_title": "Forum Non Conveniens",
+          "canonical_path": "Procedural Law > Jurisdiction and Venue > Forum Selection and Convenience > Forum Non Conveniens",
+          "reason": "Row #19740 is a duplicate of #18993 under the same forum selection doctrine."
+        },
+        {
+          "canonical_id": 18999,
+          "absorb_ids": [
+            18790
+          ],
+          "canonical_title": "Federal Question Jurisdiction",
+          "canonical_path": "Procedural Law > Jurisdiction of Courts > Subject Matter Jurisdiction > Federal Question Jurisdiction",
+          "reason": "Row #18790 is a duplicate of #18999 with identical subject matter jurisdiction."
+        },
+        {
+          "canonical_id": 19052,
+          "absorb_ids": [
+            19050
+          ],
+          "canonical_title": "Challenges to Individual Jurors",
+          "canonical_path": "Procedural Law > Jury Selection and Composition > Voir Dire and Juror Qualification > Challenges to Individual Jurors",
+          "reason": "Row #19050 is a duplicate of #19052 under the same juror challenge topic."
+        },
+        {
+          "canonical_id": 19529,
+          "absorb_ids": [],
+          "canonical_title": "Model or Pattern Jury Instructions",
+          "canonical_path": "Procedural Law > Right to Jury Trial > Jury Instructions > Model or Pattern Jury Instructions",
+          "reason": "Row #19529 is the sole canonical entry for model jury instructions."
+        },
+        {
+          "canonical_id": 19185,
+          "absorb_ids": [
+            19184
+          ],
+          "canonical_title": "Pre Daimler Doctrine",
+          "canonical_path": "Procedural Law > Personal Jurisdiction > General Jurisdiction > Pre Daimler Doctrine",
+          "reason": "Row #19184 is a duplicate of #19185 under the same jurisdictional doctrine."
+        },
+        {
+          "canonical_id": 19175,
+          "absorb_ids": [
+            19218
+          ],
+          "canonical_title": "Consent and Waiver",
+          "canonical_path": "Procedural Law > Personal Jurisdiction > Traditional Bases of Personal Jurisdiction > Consent and Waiver",
+          "reason": "Row #19218 is a duplicate of #19175 with identical jurisdictional basis."
+        },
+        {
+          "canonical_id": 18363,
+          "absorb_ids": [
+            19227
+          ],
+          "canonical_title": "Pleading Private Statutes",
+          "canonical_path": "Procedural Law > Pleadings > Form and Content Requirements > Pleading Private Statutes",
+          "reason": "Row #19227 is a duplicate of #18363 under the same pleading requirement."
+        },
+        {
+          "canonical_id": 18367,
+          "absorb_ids": [
+            19298
+          ],
+          "canonical_title": "Federal Rule of Civil Procedure 8",
+          "canonical_path": "Procedural Law > Pleadings > General Rules of Pleading > Federal Rule of Civil Procedure 8",
+          "reason": "Row #19298 is a duplicate of #18367 with identical rule reference."
+        },
+        {
+          "canonical_id": 18376,
+          "absorb_ids": [
+            19338
+          ],
+          "canonical_title": "Plausibility Standard Under Twombly and Iqbal",
+          "canonical_path": "Procedural Law > Pleadings > Sufficiency of Pleading > Plausibility Standard Under Twombly and Iqbal",
+          "reason": "Row #19338 is a duplicate of #18376 under the same plausibility standard."
+        },
+        {
+          "canonical_id": 19361,
+          "absorb_ids": [
+            19346,
+            19638,
+            19641
+          ],
+          "canonical_title": "Well Pleaded Complaint Doctrine",
+          "canonical_path": "Procedural Law > Subject Matter Jurisdiction > Federal Question Jurisdiction > Well Pleaded Complaint Doctrine",
+          "reason": "Rows #19346, #19638, and #19641 are duplicates of #19361 under the same jurisdictional doctrine."
+        },
+        {
+          "canonical_id": 19580,
+          "absorb_ids": [
+            19579
+          ],
+          "canonical_title": "Sources and Scope of Jurisdiction",
+          "canonical_path": "Procedural Law > Sources of Jurisdiction > Sources and Scope of Jurisdiction",
+          "reason": "Row #19579 is a duplicate of #19580 under the same jurisdictional scope."
+        },
+        {
+          "canonical_id": 19712,
+          "absorb_ids": [
+            19707
+          ],
+          "canonical_title": "Decree Nisi",
+          "canonical_path": "Procedural Law > Types of Judgments > Interlocutory and Provisional Decrees > Decree Nisi",
+          "reason": "Row #19707 is a duplicate of #19712 under the same decree type."
+        },
+        {
+          "canonical_id": 19397,
+          "absorb_ids": [
+            19726
+          ],
+          "canonical_title": "Res Judicata and Issue Preclusion",
+          "canonical_path": "Procedural Law > Preclusion Doctrines > Res Judicata and Issue Preclusion",
+          "reason": "Row #19726 is a duplicate of #19397 under the same preclusion doctrine."
+        },
+        {
+          "canonical_id": 19754,
+          "absorb_ids": [
+            19695
+          ],
+          "canonical_title": "Mistake in Announcing or Recording Verdict",
+          "canonical_path": "Procedural Law > Verdict > Mistake in Announcing or Recording Verdict",
+          "reason": "Row #19695 is a duplicate of #19754 under the same verdict mistake topic."
+        },
+        {
+          "canonical_id": 18655,
+          "absorb_ids": [
+            18687,
+            18730
+          ],
+          "canonical_title": "Exempt Property in Execution",
+          "canonical_path": "Procedural Law > Execution > Exempt Property > Exempt Property in Execution",
+          "reason": "Rows #18687 and #18730 are subtopics absorbed under the broader canonical #18655."
+        }
+      ],
+      "moves": [
+        {
+          "id": 18687,
+          "new_path": "Procedural Law > Execution > Exempt Property > Exempt Property in Execution > Wearing Apparel as Exempt Property",
+          "reason": "Relocates the subtopic under its parent canonical #18655."
+        },
+        {
+          "id": 18730,
+          "new_path": "Procedural Law > Execution > Exempt Property > Exempt Property in Execution > Household Furniture Exemption > Piano as Non Exempt Property",
+          "reason": "Relocates the subtopic under its parent canonical #18655."
+        },
+        {
+          "id": 19795,
+          "new_path": "Procedural Law > Writs of Execution > Elegit > Order of Sale of Property > Compelling Particular Property to Be First Sold",
+          "reason": "Relocates to the correct hierarchical path for execution writs."
+        },
+        {
+          "id": 18980,
+          "new_path": "Procedural Law > Service of Process and Notice > Methods of Service > Service on Nonresident Corporate Directors",
+          "reason": "Relocates to the correct service of process hierarchy."
+        },
+        {
+          "id": 18991,
+          "new_path": "Procedural Law > Service of Process and Notice > Methods of Service > Personal Service on Individuals",
+          "reason": "Relocates to the correct service of process hierarchy."
+        },
+        {
+          "id": 18999,
+          "new_path": "Procedural Law > Jurisdiction of Courts > Subject Matter Jurisdiction > Federal Question Jurisdiction",
+          "reason": "Relocates to the correct subject matter jurisdiction hierarchy."
+        },
+        {
+          "id": 19227,
+          "new_path": "Procedural Law > Pleadings > Form and Content Requirements > Pleading Private Statutes",
+          "reason": "Relocates to the correct pleadings hierarchy."
+        },
+        {
+          "id": 19251,
+          "new_path": "Procedural Law > Pleadings > Affirmative Defenses and Admissions > General Issue Plea and Its Effects",
+          "reason": "Relocates to the correct pleadings hierarchy."
+        },
+        {
+          "id": 19298,
+          "new_path": "Procedural Law > Pleadings > General Rules of Pleading > Federal Rule of Civil Procedure 8",
+          "reason": "Relocates to the correct pleadings hierarchy."
+        },
+        {
+          "id": 19338,
+          "new_path": "Procedural Law > Pleadings > Sufficiency of Pleading > Plausibility Standard Under Twombly and Iqbal",
+          "reason": "Relocates to the correct pleadings hierarchy."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate entries in Procedural Law, ensuring each concept has a single canonical row. It also relocates misplaced subtopics under their correct hierarchical parents, improving navigability and reducing redundancy. The merges and moves collectively streamline the taxonomy while preserving all original content."
+    },
+    "kept_ids": [
+      19521,
+      18204,
+      18334,
+      18246,
+      19522,
+      18271,
+      19715,
+      18320,
+      18422,
+      18423,
+      18476,
+      18469,
+      18472,
+      18471,
+      19015,
+      18541,
+      18804,
+      18551,
+      19503,
+      18578,
+      18899,
+      18595,
+      18582,
+      18598,
+      18851,
+      18604,
+      19374,
+      18676,
+      18655,
+      18687,
+      18730,
+      19713,
+      18795,
+      19795,
+      18903,
+      18808,
+      19128,
+      18879,
+      18890,
+      18887,
+      18357,
+      18911,
+      18673,
+      18946,
+      18704,
+      18955,
+      19574,
+      18980,
+      19220,
+      18982,
+      19570,
+      18991,
+      19740,
+      18993,
+      18790,
+      18999,
+      19052,
+      19050,
+      19529,
+      19057,
+      19185,
+      19184,
+      19175,
+      19218,
+      18363,
+      19227,
+      18842,
+      19251,
+      18367,
+      19298,
+      18376,
+      19338,
+      19361,
+      19346,
+      19580,
+      19579,
+      19638,
+      19641,
+      19754,
+      19695,
+      19712,
+      19707,
+      19397,
+      19726
+    ],
+    "absorbed_ids": [
+      18204,
+      18271,
+      18320,
+      18357,
+      18469,
+      18471,
+      18541,
+      18551,
+      18578,
+      18582,
+      18595,
+      18604,
+      18673,
+      18676,
+      18687,
+      18704,
+      18730,
+      18790,
+      18795,
+      18808,
+      18879,
+      18890,
+      18982,
+      18991,
+      19050,
+      19184,
+      19218,
+      19227,
+      19298,
+      19338,
+      19346,
+      19529,
+      19579,
+      19638,
+      19641,
+      19695,
+      19707,
+      19726,
+      19740
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "merge #18423 absorbs nothing",
+      "row #19529 is both canonical and absorbed",
+      "merge #19529 absorbs nothing",
+      "move #18687 targets an absorbed row",
+      "move #18730 targets an absorbed row",
+      "move #18991 targets an absorbed row",
+      "move #19227 targets an absorbed row",
+      "move #19298 targets an absorbed row",
+      "move #19338 targets an absorbed row",
+      "merge #18423 absorbs nothing",
+      "row #19529 is both canonical and absorbed",
+      "merge #19529 absorbs nothing",
+      "move #18687 targets an absorbed row",
+      "move #18730 targets an absorbed row",
+      "move #18991 targets an absorbed row",
+      "move #19227 targets an absorbed row",
+      "move #19298 targets an absorbed row",
+      "move #19338 targets an absorbed row",
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.406727Z",
+  "end_time": "2026-12-10T02:41:34.342879Z",
+  "total_duration_ms": 1131936,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}
