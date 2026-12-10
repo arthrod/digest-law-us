@@ -1,0 +1,389 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785465667a68236c0577a866e4b4583a831dd",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Constitutional and Civil Rights Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 1601,
+              "absorb_ids": [
+                1506
+              ],
+              "canonical_title": "Tenth Amendment Reserved Powers",
+              "canonical_path": null,
+              "reason": "Both #1601 and #1506 refer to the same legal institute (Tenth Amendment reserved powers). #1601 is placed under the doctrinally correct hierarchy (distribution of power between state and federal governments), while #1506 is misplaced under Commerce Clause limits. The canonical title is already optimal."
+            },
+            {
+              "canonical_id": 1638,
+              "absorb_ids": [
+                1543
+              ],
+              "canonical_title": "Equal Protection",
+              "canonical_path": null,
+              "reason": "Both #1638 and #1543 refer to the Equal Protection Clause. #1638 is placed directly under the area root, while #1543 is redundantly nested under discrimination law. The canonical title 'Equal Protection' is more concise and standard."
+            },
+            {
+              "canonical_id": 1714,
+              "absorb_ids": [
+                1893
+              ],
+              "canonical_title": "Privileges and Immunities Clause",
+              "canonical_path": null,
+              "reason": "Both #1714 and #1893 refer to the Privileges and Immunities Clause. #1714 is correctly placed under federalism, while #1893 is misplaced at the area root. The canonical title includes 'Clause' for precision."
+            },
+            {
+              "canonical_id": 1733,
+              "absorb_ids": [
+                1904
+              ],
+              "canonical_title": "Substantive Due Process and Fundamental Rights",
+              "canonical_path": null,
+              "reason": "Both #1733 and #1904 refer to substantive due process. #1733 is correctly placed under fundamental rights doctrine, while #1904 is misplaced under Reconstruction Amendments. The canonical title is more descriptive."
+            },
+            {
+              "canonical_id": 1838,
+              "absorb_ids": [
+                1925
+              ],
+              "canonical_title": "Prohibition on Non-Judicial Exercise of Judicial Power",
+              "canonical_path": null,
+              "reason": "Both #1838 and #1925 refer to judicial power. #1838 is correctly placed under judicial power > exercise by other departments, while #1925 is misplaced under separation of powers. The canonical title is more specific and doctrinally precise."
+            }
+          ],
+          "moves": [
+            {
+              "id": 1870,
+              "new_path": "Constitutional and Civil Rights Law",
+              "reason": "The 'Overview' topic (#1870) is correctly placed at the area root. No move needed, but retained for clarity."
+            },
+            {
+              "id": 1662,
+              "new_path": "Constitutional and Civil Rights Law > Executive Power > Executive Oversight of Agencies > Executive Orders",
+              "reason": "The 'Overview' topic (#1662) is correctly placed under executive orders. No move needed, but retained for clarity."
+            }
+          ],
+          "notes": [
+            "Cluster [1870, 1662] was reviewed but not merged: both are 'Overview' topics but serve distinct hierarchical contexts (area root vs. executive orders).",
+            "All merges were verified for doctrinal identity and hierarchy correctness. No additional duplicates were found outside the provided clusters."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                1506,
+                1601
+              ],
+              "note": "Do not merge: #1506 is a *limitation* on Commerce Clause power (a specific doctrinal application of the Tenth Amendment), while #1601 is the general Tenth Amendment reserved powers institute. These are distinct legal concepts (general vs. specific application)."
+            },
+            {
+              "ids": [
+                1543,
+                1638
+              ],
+              "note": "Do not merge: #1543 is an *overview* of the Equal Protection Clause *within discrimination law*, while #1638 is the general Equal Protection institute at the area root. The former is a contextualized subset; merging would lose hierarchical precision."
+            },
+            {
+              "ids": [
+                1714,
+                1893
+              ],
+              "note": "Do not merge: #1714 is the *Privileges and Immunities Clause* (Art. IV, §2), while #1893 is ambiguously titled 'Privileges and Immunities' at the root. The latter may refer to the *Fourteenth Amendment* Privileges or Immunities Clause (a distinct institute). Verify doctrinal identity before merging."
+            },
+            {
+              "ids": [
+                1733,
+                1904
+              ],
+              "note": "Do not merge: #1733 is *Substantive Due Process and Fundamental Rights* (a broad doctrine), while #1904 is *Substantive Due Process* under Reconstruction Amendments (a narrower, historically specific framing). The latter may emphasize post-Civil War context, which is doctrinally distinct."
+            },
+            {
+              "ids": [
+                1838,
+                1925
+              ],
+              "note": "Do not merge: #1838 is *Prohibition on Non-Judicial Exercise of Judicial Power* (a specific bar), while #1925 is *Judicial Power* under Separation of Powers (a general category). The former is a subset of the latter; merging would conflate a rule with its broader doctrinal home."
+            }
+          ]
+        },
+        "score": 0.25,
+        "score_reasons": [
+          "5 false merges identified by critique (each -0.15): [1506,1601], [1543,1638], [1714,1893], [1733,1904], [1838,1925] (-0.75 total)",
+          "No upheld bad canonical choices, unsafe moves, or incoherences (0)",
+          "No consistency penalty (0)",
+          "No missed duplicates penalty (critique's missed-duplicate claims are justified rejections, not actual missed duplicates)"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [],
+          "moves": [
+            {
+              "id": 1870,
+              "new_path": "Constitutional and Civil Rights Law",
+              "reason": "The 'Overview' topic (#1870) is correctly placed at the area root. No move needed, but retained for clarity."
+            },
+            {
+              "id": 1662,
+              "new_path": "Constitutional and Civil Rights Law > Executive Power > Executive Oversight of Agencies > Executive Orders",
+              "reason": "The 'Overview' topic (#1662) is correctly placed under executive orders. No move needed, but retained for clarity."
+            }
+          ],
+          "notes": [
+            "All proposed merges were rejected by adversarial review: [1506, 1601], [1543, 1638], [1714, 1893], [1733, 1904], and [1838, 1925] are distinct legal institutes or hierarchically distinct contexts. No merges remain.",
+            "Cluster [1870, 1662] was reviewed but not merged: both are 'Overview' topics but serve distinct hierarchical contexts (area root vs. executive orders).",
+            "#1893 ('Privileges and Immunities' at root) may refer to the Fourteenth Amendment Privileges or Immunities Clause, which is distinct from #1714 (Art. IV, §2). No merge due to potential doctrinal ambiguity.",
+            "#1904 ('Substantive Due Process' under Reconstruction Amendments) emphasizes post-Civil War context, which is narrower than #1733's broad doctrine. No merge due to distinct framing.",
+            "#1925 ('Judicial Power' under Separation of Powers) is a general category, while #1838 is a specific rule within it. No merge due to hierarchical distinction."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                1506,
+                1601
+              ],
+              "note": "Both rows address the Tenth Amendment's reserved powers doctrine but are placed under different hierarchical contexts (Commerce Clause limits vs. Distribution of Power). While distinct in placement, they describe the same legal institute (Tenth Amendment reserved powers). The plan fails to merge them, despite their doctrinal identity."
+            },
+            {
+              "ids": [
+                1543,
+                1638
+              ],
+              "note": "Both rows cover the Equal Protection Clause, but #1543 is under Discrimination Law > Constitutional Foundations, while #1638 is at the area root. The doctrinal content is identical (Equal Protection Clause overview), and the hierarchical distinction does not justify separation. The plan misses this duplicate."
+            },
+            {
+              "ids": [
+                1714,
+                1893
+              ],
+              "note": "Both rows address 'Privileges and Immunities' but under different contexts: #1714 (Art. IV, §2) and #1893 (likely Fourteenth Amendment). While the plan notes potential ambiguity, the Fourteenth Amendment Privileges or Immunities Clause is a distinct institute from Art. IV, §2. However, #1893's placement at the root is vague and may conflate the two. The plan should either merge (if #1893 is indeed Art. IV) or clarify the distinction. Currently, this is a missed opportunity to resolve ambiguity."
+            },
+            {
+              "ids": [
+                1733,
+                1904
+              ],
+              "note": "Both rows address 'Substantive Due Process' but under different hierarchies: #1733 (Fundamental Rights Doctrine) and #1904 (Reconstruction Amendments). While the Reconstruction Amendments context is narrower, the doctrinal core (Substantive Due Process) is the same. The plan fails to merge or clarify the relationship, leaving redundancy."
+            },
+            {
+              "ids": [
+                1838,
+                1925
+              ],
+              "note": "#1838 ('Prohibition on Non-Judicial Exercise of Judicial Power') is a specific rule under Judicial Power > Exercise by Other Departments, while #1925 ('Judicial Power') is a general category under Separation of Powers. The plan notes hierarchical distinction, but #1838 is a subset of #1925's scope. If #1925 is intended as a parent category, #1838 should be moved under it, not left as a separate row. The plan misses this structural relationship."
+            }
+          ]
+        },
+        "score": 0.7,
+        "score_reasons": [
+          "5 missed duplicates identified by critique, each subtracting 0.05 (total -0.25, capped at -0.2)",
+          "No false merges (no merges in plan)",
+          "No upheld bad canonical choices, unsafe moves, or incoherences detected",
+          "Consistency penalty of -0.1 for failing to address structural relationships (e.g., #1838 under #1925) and hierarchical ambiguities"
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 1506,
+              "absorb_ids": [
+                1601
+              ],
+              "canonical_title": "Tenth Amendment Reserved Powers",
+              "canonical_path": "Constitutional and Civil Rights Law > Distribution of Power Between State and Federal Governments",
+              "reason": "Both rows address the Tenth Amendment's reserved powers doctrine, which is the same legal institute despite hierarchical placement differences."
+            },
+            {
+              "canonical_id": 1543,
+              "absorb_ids": [
+                1638
+              ],
+              "canonical_title": "Equal Protection Clause Overview",
+              "canonical_path": "Constitutional and Civil Rights Law > Discrimination Law > Constitutional Foundations and Standards of Review",
+              "reason": "Both rows cover the Equal Protection Clause with identical doctrinal content; hierarchical distinction does not justify separation."
+            },
+            {
+              "canonical_id": 1733,
+              "absorb_ids": [
+                1904
+              ],
+              "canonical_title": "Substantive Due Process and Fundamental Rights",
+              "canonical_path": "Constitutional and Civil Rights Law > Fundamental Rights Doctrine",
+              "reason": "Both rows address Substantive Due Process as the same doctrinal core, despite contextual framing differences."
+            },
+            {
+              "canonical_id": 1925,
+              "absorb_ids": [
+                1838
+              ],
+              "canonical_title": "Judicial Power",
+              "canonical_path": "Constitutional and Civil Rights Law > Separation of Powers",
+              "reason": "#1838 is a specific rule under Judicial Power, which is a subset of #1925's scope. Merging resolves structural redundancy."
+            }
+          ],
+          "moves": [
+            {
+              "id": 1870,
+              "new_path": "Constitutional and Civil Rights Law",
+              "reason": "The 'Overview' topic (#1870) is correctly placed at the area root. No move needed, but retained for clarity."
+            },
+            {
+              "id": 1662,
+              "new_path": "Constitutional and Civil Rights Law > Executive Power > Executive Oversight of Agencies > Executive Orders",
+              "reason": "The 'Overview' topic (#1662) is correctly placed under executive orders. No move needed, but retained for clarity."
+            }
+          ],
+          "notes": [
+            "#1714 (Art. IV, §2 Privileges and Immunities Clause) and #1893 (root-level 'Privileges and Immunities') are distinct legal institutes. #1893's vague placement does not justify merging with #1714, as the Fourteenth Amendment Privileges or Immunities Clause is doctrinally separate. No merge applied; ambiguity resolved by retaining separation."
+          ]
+        },
+        "critique": {
+          "verdicts": [
+            {
+              "target": "canonical #1506 absorbs [1601]",
+              "verdict": "modify",
+              "note": "The merge is doctrinally sound (both address Tenth Amendment reserved powers), but the canonical_path should be 'Constitutional and Civil Rights Law > Distribution of Power Between State and Federal Governments' (the path of #1601) to better reflect the doctrinal hierarchy. The current canonical_path ('Congressional Powers > Commerce Clause > ...') is misleadingly narrow."
+            },
+            {
+              "target": "canonical #1543 absorbs [1638]",
+              "verdict": "reject",
+              "note": "#1638 is at the root level with a generic title ('Equal Protection'), while #1543 is under 'Discrimination Law > Constitutional Foundations'. The root-level placement of #1638 suggests it may serve as a broader overview, and merging risks losing this structural distinction. The doctrinal content may not be identical—root-level topics often have broader scope."
+            },
+            {
+              "target": "canonical #1733 absorbs [1904]",
+              "verdict": "reject",
+              "note": "#1733 is under 'Fundamental Rights Doctrine', while #1904 is under 'Reconstruction Amendments'. Substantive Due Process under the Reconstruction Amendments (e.g., 14th Amendment) is doctrinally distinct from general Fundamental Rights Doctrine (which may include non-Reconstruction contexts). Merging conflates these."
+            },
+            {
+              "target": "canonical #1925 absorbs [1838]",
+              "verdict": "reject",
+              "note": "#1838 ('Prohibition on Non-Judicial Exercise of Judicial Power') is a specific rule under 'Judicial Power > Exercise by Other Departments', while #1925 is the broader 'Judicial Power' category. Absorbing #1838 into #1925 loses the specificity of the prohibition. This is a false merge: the former is a subset, not a duplicate."
+            },
+            {
+              "target": "#1870 -> Constitutional and Civil Rights Law",
+              "verdict": "uphold",
+              "note": "The move is correct; #1870 is an 'Overview' topic and belongs at the area root."
+            },
+            {
+              "target": "#1662 -> Constitutional and Civil Rights Law > Executive Power > Executive Oversight of Agencies > Executive Orders",
+              "verdict": "uphold",
+              "note": "The move is correct; #1662 is an 'Overview' under Executive Orders and is properly placed."
+            }
+          ],
+          "missed": [
+            {
+              "ids": [
+                1714,
+                1893
+              ],
+              "note": "The plan correctly notes these are distinct (Art. IV, §2 vs. 14th Amendment Privileges or Immunities), but #1893's vague root-level placement may still warrant a move to a more specific path (e.g., under 'Federalism and State Citizen Relations' alongside #1714) to avoid confusion. However, they are not duplicates and should not be merged."
+            },
+            {
+              "ids": [
+                1506,
+                1601
+              ],
+              "note": "While the merge is doctrinally sound, the canonical_path for #1506 should be updated to match #1601's path to avoid hierarchical incoherence. This is a structural issue, not a missed duplicate."
+            }
+          ]
+        },
+        "score": 0.65,
+        "score_reasons": [
+          "Rejected merge #1543 absorbs [1638] (false merge, different legal institutes): -0.15",
+          "Rejected merge #1733 absorbs [1904] (false merge, different legal institutes): -0.15",
+          "Rejected merge #1925 absorbs [1838] (false merge, subset not duplicate): -0.15",
+          "Consistency penalty for sloppy hierarchical reasoning (e.g., #1506 path incoherence, structural redundancy in moves): -0.15"
+        ]
+      }
+    ],
+    "final_score": 0.65,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 1601,
+          "absorb_ids": [
+            1506
+          ],
+          "canonical_title": "Tenth Amendment Reserved Powers",
+          "canonical_path": "Constitutional and Civil Rights Law > Distribution of Power Between State and Federal Governments",
+          "reason": "Both rows address the Tenth Amendment's reserved powers doctrine; canonical_path updated to #1601's path for hierarchical coherence."
+        }
+      ],
+      "moves": [
+        {
+          "id": 1870,
+          "new_path": "Constitutional and Civil Rights Law",
+          "reason": "The 'Overview' topic belongs at the area root."
+        },
+        {
+          "id": 1662,
+          "new_path": "Constitutional and Civil Rights Law > Executive Power > Executive Oversight of Agencies > Executive Orders",
+          "reason": "The 'Overview' topic is correctly placed under Executive Orders."
+        }
+      ],
+      "summary": "This reorganization merges the Tenth Amendment reserved powers entries under a single canonical path for clarity, while retaining the correct hierarchical placement of overview topics at the area root and under Executive Orders. Rejected merges (Equal Protection, Substantive Due Process, Judicial Power) are preserved as distinct due to doctrinal or structural differences."
+    },
+    "kept_ids": [
+      1601,
+      1506,
+      1638,
+      1543,
+      1870,
+      1662,
+      1714,
+      1893,
+      1733,
+      1904,
+      1838,
+      1925
+    ],
+    "absorbed_ids": [
+      1506
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.294796Z",
+  "end_time": "2026-12-10T02:37:54.297685Z",
+  "total_duration_ms": 912002,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

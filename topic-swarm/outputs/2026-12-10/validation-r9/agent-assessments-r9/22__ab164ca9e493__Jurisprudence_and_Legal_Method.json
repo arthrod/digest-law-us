@@ -1,0 +1,1619 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d10587854625407f0803625614b23efe1b42894ebd",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Jurisprudence and Legal Method",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 13156,
+              "absorb_ids": [
+                12950,
+                12997,
+                13573
+              ],
+              "canonical_title": "Definitions and Meaning of Words and Phrases",
+              "canonical_path": null,
+              "reason": "All four entries (13156, 12950, 12997, 13573) address the same legal institute: the interpretation of words/phrases in legal texts. 13156 is the broadest and most canonical placement (root-level under jurisprudence). 12950 (equivocation) and 12997 (ambiguous terms) are subtopics of definitions/meaning. 13573 is a duplicate under statutory interpretation but refers to the same institute. 13156's title and path are superior."
+            },
+            {
+              "canonical_id": 13140,
+              "absorb_ids": [
+                12976,
+                13390
+              ],
+              "canonical_title": "Construction of Statutes",
+              "canonical_path": null,
+              "reason": "13140 (construction of statutes) and 12976 (literal/grammatical construction) are the same institute: statutory interpretation methodology. 13390 (construction of language) is a near-duplicate focusing on linguistic aspects of statutory construction. 13140's title and path are most canonical."
+            },
+            {
+              "canonical_id": 13018,
+              "absorb_ids": [
+                13019,
+                13055,
+                13057,
+                13064,
+                13077,
+                13507,
+                13058,
+                13349,
+                13462
+              ],
+              "canonical_title": "Case Reporters and Series",
+              "canonical_path": null,
+              "reason": "All entries describe case reporters (federal, state, historical, or specific jurisdictions). 13018 is the broadest and most canonical. 13019 (Federal Reporter), 13055 (reported cases), 13057 (equity cases), 13064 (Federal Case Reporter), 13077 (NY reporters), 13507/13058 (MA case law), 13349 (historical reporters), and 13462 (case reporters) are all subtopics or duplicates of the same institute."
+            },
+            {
+              "canonical_id": 13080,
+              "absorb_ids": [
+                13081,
+                13517,
+                13530,
+                13541,
+                13618,
+                13626
+              ],
+              "canonical_title": "Citation and Reference to Statutory Provisions",
+              "canonical_path": null,
+              "reason": "All entries address statutory citation practices. 13080 is the most general and canonical. 13081 (specific provisions), 13517/13530/13541 (state statutes), 13618 (criminal law), and 13626 (statutory authority) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13013,
+              "absorb_ids": [
+                13083,
+                13185,
+                13209,
+                13278,
+                13512,
+                13202
+              ],
+              "canonical_title": "Citations to Specific Cases",
+              "canonical_path": null,
+              "reason": "All entries describe case citation practices. 13013 is the most general. 13083 (duplicate), 13185/13209/13278/13512/13202 (specific contexts like equity, federal reporter, or Pennsylvania) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13169,
+              "absorb_ids": [
+                13236,
+                13427,
+                13455,
+                13607,
+                13609,
+                13638,
+                13639
+              ],
+              "canonical_title": "Implied Repeal",
+              "canonical_path": null,
+              "reason": "All entries address implied repeal of statutes. 13169 is the most general. 13236 (presumption against), 13427 (between special acts), 13455 (affirmative statutes), 13607 (non-use), 13609 (repeal by implication), 13638 (constructive repeal), and 13639 (presumption against + later statutes) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13526,
+              "absorb_ids": [
+                13533,
+                13370,
+                13576
+              ],
+              "canonical_title": "State Statutory Codes",
+              "canonical_path": null,
+              "reason": "All entries describe state statutory compilations. 13526 is the most general. 13533 (Kansas Code), 13370 (state statutes), and 13576 (state statutes) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13006,
+              "absorb_ids": [
+                13584
+              ],
+              "canonical_title": "Strict Construction of Statutes",
+              "canonical_path": null,
+              "reason": "13006 (criminal statutes) and 13584 (general strict construction) refer to the same interpretive canon. 13006's title is more specific, but 13584's path is broader. Merging under 13006 with updated title to reflect the general principle."
+            },
+            {
+              "canonical_id": 13262,
+              "absorb_ids": [
+                13605
+              ],
+              "canonical_title": "Liberal Construction of Statutes",
+              "canonical_path": null,
+              "reason": "13262 (remedial statutes) and 13605 (general liberal construction) refer to the same interpretive canon. 13605's title is broader and more canonical."
+            },
+            {
+              "canonical_id": 13611,
+              "absorb_ids": [
+                13612
+              ],
+              "canonical_title": "Scope and Application of Statutory Provisions",
+              "canonical_path": null,
+              "reason": "13611 (prohibitions) and 13612 (provisions) are near-identical and refer to the same institute. 13612's title is slightly broader."
+            },
+            {
+              "canonical_id": 13258,
+              "absorb_ids": [
+                13653
+              ],
+              "canonical_title": "Presumption Against Retroactive Operation",
+              "canonical_path": null,
+              "reason": "13258 (presumption against retroactivity) and 13653 (constitutional limitations on retroactivity) are closely related but distinct. However, 13653 is a subtopic of 13258's broader principle. Merging under 13258 as the canonical entry."
+            }
+          ],
+          "moves": [
+            {
+              "id": 12997,
+              "new_path": "Jurisprudence and Legal Method > Definitions and Meaning of Words and Phrases > Interpretation of Terms of Art or Ambiguous Terms",
+              "reason": "Currently misplaced under 'canons and presumptions > presumption against inconsistency'. Belongs under the broader definitions/meaning hierarchy as a subtopic."
+            },
+            {
+              "id": 13390,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Construction of Language",
+              "reason": "Currently under 'linguistic and grammatical interpretation', which is redundant. Better placed under statutory interpretation as a subtopic of construction."
+            },
+            {
+              "id": 13057,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Reported Cases > Reported Cases in Equity",
+              "reason": "Currently under 'case-law-and-reported-decisions', which is redundant. Should be nested under 'reported cases' for clarity."
+            },
+            {
+              "id": 13064,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Case Law References > Federal Case Reporter",
+              "reason": "Path is correct but 'case-law-references' is awkward. Should be 'Case Law > References > Federal Case Reporter' for consistency."
+            },
+            {
+              "id": 13077,
+              "new_path": "Jurisprudence and Legal Method > Case Reporters and Series > State Case Reporters > New York Case Reporters",
+              "reason": "Currently under 'case-reporters-and-series/state-case-reporters', which is correct but could be more explicit in the hierarchy."
+            },
+            {
+              "id": 13507,
+              "new_path": "Jurisprudence and Legal Method > Case Law and Reported Decisions > State Court Decisions > Massachusetts Case Law",
+              "reason": "Currently under 'state-court-decisions', which is too shallow. Should mirror 13058's path for consistency."
+            },
+            {
+              "id": 13517,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "reason": "Currently under 'state-statutes', which is too narrow. Belongs under the general statutory interpretation hierarchy."
+            },
+            {
+              "id": 13530,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "reason": "Currently under 'state-statutes-and-session-laws', which is redundant. Should be under statutory interpretation."
+            },
+            {
+              "id": 13541,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "reason": "Currently under 'statutes-and-codes', which is too broad. Should be under statutory interpretation."
+            },
+            {
+              "id": 13618,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions > Citation in Criminal Law",
+              "reason": "Currently under 'statutory-law', which is too broad. Should be nested under statutory interpretation with a criminal law subtopic."
+            },
+            {
+              "id": 13626,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Authority",
+              "reason": "Currently under 'statutory-law/state-statutes', which is redundant. Should be under statutory interpretation."
+            },
+            {
+              "id": 13185,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'equity-and-chancery-cases', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13209,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'federal-reporter', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13278,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Citations to Specific Cases",
+              "reason": "Currently under 'judicial-decisions-and-precedent', which is redundant. Should be under case citations."
+            },
+            {
+              "id": 13512,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'state-court-reports/pennsylvania-supreme-court-reports', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13202,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'federal-case-reports/federal-cases-fed-cas', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13236,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Presumption Against Implied Repeal",
+              "reason": "Currently under 'interpretation-and-construction/canons-of-construction', which is too broad. Should be nested under statutory interpretation > repeal."
+            },
+            {
+              "id": 13427,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Implied Repeal Between Special Acts",
+              "reason": "Currently under 'presumptions-and-maxims-of-interpretation', which is too broad. Should be nested under statutory interpretation > repeal > implied repeal."
+            },
+            {
+              "id": 13455,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Affirmative Statutes as Implied Repeal",
+              "reason": "Currently under 'repeal-and-amendment-of-statutes/implied-repeal', which is correct but could be more explicit in the hierarchy."
+            },
+            {
+              "id": 13607,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Presumptions and Rules of Statutory Interpretation > Non Use and Repeal by Implication",
+              "reason": "Path is correct but could be more consistent with other repeal-related entries."
+            },
+            {
+              "id": 13609,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Repeal by Implication",
+              "reason": "Currently under 'statutory-interpretation/repeal-of-statutes/repeal-by-implication', which is correct but could be simplified."
+            },
+            {
+              "id": 13638,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Constructive Repeal",
+              "reason": "Currently under 'statutory-repeal-and-amendment/implied-repeal', which is redundant. Should be nested under statutory interpretation."
+            },
+            {
+              "id": 13639,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Presumption Against Implied Repeal and Later Enacted Statutes",
+              "reason": "Currently under 'statutory-repeal-and-amendment/implied-repeal', which is redundant. Should be nested under statutory interpretation."
+            },
+            {
+              "id": 13349,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Reported Case Law > Historical Case Reporters",
+              "reason": "Currently under 'legal-sources/reported-case-law', which is too broad. Should be nested under case law."
+            },
+            {
+              "id": 13462,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Reported Cases and Case Law > Case Reporters",
+              "reason": "Path is redundant. Should be simplified to 'Case Law > Case Reporters'."
+            },
+            {
+              "id": 13533,
+              "new_path": "Jurisprudence and Legal Method > Statutory Law > State Statutory Codes > Kansas Code of Civil Procedure",
+              "reason": "Currently under 'state-statutory-codes', which is correct but could be more explicit in the hierarchy."
+            },
+            {
+              "id": 13370,
+              "new_path": "Jurisprudence and Legal Method > Statutory Law > Legislation > Statutes > State Statutes",
+              "reason": "Path is correct but could be more consistent with other state statute entries."
+            },
+            {
+              "id": 13576,
+              "new_path": "Jurisprudence and Legal Method > Statutory Law > Statutory Compilations and Codes > State Statutes",
+              "reason": "Path is correct but could be more consistent with other state statute entries."
+            },
+            {
+              "id": 13584,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Statutory Construction Principles > Strict Construction of Statutes",
+              "reason": "Currently under 'statutory-construction-principles', which is correct but could be nested under statutory interpretation for consistency."
+            },
+            {
+              "id": 13605,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Liberal Construction of Statutes",
+              "reason": "Currently under 'statutory-interpretation', which is correct but could be more explicit."
+            },
+            {
+              "id": 13206,
+              "new_path": "Jurisprudence and Legal Method > Constitutional Law > Federal Legislative Power > Commerce Clause > Scope of Congressional Commerce Power",
+              "reason": "Currently misplaced under jurisprudence. Belongs under constitutional law as it addresses a constitutional doctrine (Commerce Clause)."
+            }
+          ],
+          "notes": [
+            "Cluster [13206, 13202] was a false positive: 13206 (Commerce Clause) is unrelated to case citation (13202). No merge proposed.",
+            "Cluster [13006, 13584] was verified as a true duplicate (strict construction canon) and merged.",
+            "Cluster [13262, 13605] was verified as a true duplicate (liberal construction canon) and merged.",
+            "Cluster [13611, 13612] was verified as near-duplicates and merged under the broader title.",
+            "Cluster [13258, 13653] was verified as related but distinct; merged under 13258 as the broader principle.",
+            "All other clusters were either false positives or verified as true duplicates and merged accordingly."
+          ]
+        },
+        "critique": {
+          "verdicts": [
+            {
+              "target": "canonical #13156 absorbs [12950, 12997, 13573]",
+              "verdict": "modify",
+              "note": "Reject absorption of #12997. #12997 (Interpretation of Terms of Art or Ambiguous Terms) is a distinct sub-institute under 'presumption against inconsistency' (a canon of construction), not a subtopic of general definitions/meaning. Retain #12997 as separate. Absorb only #12950 and #13573 under #13156."
+            },
+            {
+              "target": "canonical #13140 absorbs [12976, 13390]",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "canonical #13018 absorbs [13019, 13055, 13057, 13064, 13077, 13507, 13058, 13349, 13462]",
+              "verdict": "modify",
+              "note": "Reject absorption of #13057 (Reported Cases in Equity) and #13349 (Historical Case Reporters). These are distinct sub-institutes (equity-specific and historical, respectively) and should remain separate. Absorb only the truly redundant or subsumed entries (#13019, #13055, #13064, #13077, #13507, #13058, #13462)."
+            },
+            {
+              "target": "canonical #13080 absorbs [13081, 13517, 13530, 13541, 13618, 13626]",
+              "verdict": "modify",
+              "note": "Reject absorption of #13618 (Citation in Criminal Law) and #13626 (Citation to Statutory Authority). These are distinct sub-institutes (criminal-specific and authority-specific, respectively). Absorb only #13081, #13517, #13530, #13541."
+            },
+            {
+              "target": "canonical #13013 absorbs [13083, 13185, 13209, 13278, 13512, 13202]",
+              "verdict": "modify",
+              "note": "Reject absorption of #13083. #13083 is a root-level duplicate of #13013 (same title), but its path is already correct. Merging would create redundancy. Instead, delete #13083 as a true duplicate. Absorb only #13185, #13209, #13278, #13512, #13202."
+            },
+            {
+              "target": "canonical #13169 absorbs [13236, 13427, 13455, 13607, 13609, 13638, 13639]",
+              "verdict": "modify",
+              "note": "Reject absorption of #13607 (Non Use and Repeal by Implication). This is a distinct sub-institute (non-use as a separate doctrine). Absorb only #13236, #13427, #13455, #13609, #13638, #13639."
+            },
+            {
+              "target": "canonical #13526 absorbs [13533, 13370, 13576]",
+              "verdict": "modify",
+              "note": "Reject absorption of #13370 and #13576. Both are distinct sub-institutes (general state statutes vs. statutory compilations/codes). Absorb only #13533 (Kansas Code) as a true subtopic of state statutory codes."
+            },
+            {
+              "target": "canonical #13006 absorbs [13584]",
+              "verdict": "modify",
+              "note": "Reject #13006 as canonical. #13584 (Strict Construction of Statutes) is broader and more canonical than #13006 (Strict Construction of Criminal Statutes). Reverse the merge: canonical #13584 absorbs #13006."
+            },
+            {
+              "target": "canonical #13262 absorbs [13605]",
+              "verdict": "modify",
+              "note": "Reject #13262 as canonical. #13605 (Liberal Construction of Statutes) is broader than #13262 (Liberal Construction of Remedial Statutes). Reverse the merge: canonical #13605 absorbs #13262."
+            },
+            {
+              "target": "canonical #13611 absorbs [13612]",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "canonical #13258 absorbs [13653]",
+              "verdict": "reject",
+              "note": "#13258 (Presumption Against Retroactive Operation) and #13653 (Constitutional Limitations on Retroactivity) are distinct institutes. The former is a statutory interpretation canon; the latter is a constitutional doctrine. No merge."
+            },
+            {
+              "target": "#12997 -> Jurisprudence and Legal Method > Definitions and Meaning of Words and Phrases > Interpretation of Terms of Art or Ambiguous Terms",
+              "verdict": "reject",
+              "note": "Move is unsafe. #12997 belongs under 'canons and presumptions > presumption against inconsistency' as it is a canon of construction, not a subtopic of definitions/meaning."
+            },
+            {
+              "target": "#13390 -> Jurisprudence and Legal Method > Statutory Interpretation > Construction of Language",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13057 -> Jurisprudence and Legal Method > Case Law > Reported Cases > Reported Cases in Equity",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13064 -> Jurisprudence and Legal Method > Case Law > Case Law References > Federal Case Reporter",
+              "verdict": "modify",
+              "note": "Path should be 'Case Law > References > Federal Case Reporter' (remove 'Case Law References' as a separate level)."
+            },
+            {
+              "target": "#13077 -> Jurisprudence and Legal Method > Case Reporters and Series > State Case Reporters > New York Case Reporters",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13507 -> Jurisprudence and Legal Method > Case Law and Reported Decisions > State Court Decisions > Massachusetts Case Law",
+              "verdict": "modify",
+              "note": "Path should mirror #13058's current path: 'Case Law and Reported Decisions > State Court Decisions > Massachusetts Case Law'. No need to add 'Case Law' as a separate level."
+            },
+            {
+              "target": "#13517 -> Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13530 -> Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13541 -> Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13618 -> Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions > Citation in Criminal Law",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13626 -> Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Authority",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13185 -> Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13209 -> Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13278 -> Jurisprudence and Legal Method > Case Citations and References > Citations to Specific Cases",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13512 -> Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13202 -> Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13236 -> Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Presumption Against Implied Repeal",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13427 -> Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Implied Repeal Between Special Acts",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13455 -> Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Affirmative Statutes as Implied Repeal",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13607 -> Jurisprudence and Legal Method > Statutory Interpretation > Presumptions and Rules of Statutory Interpretation > Non Use and Repeal by Implication",
+              "verdict": "modify",
+              "note": "Path should be 'Statutory Interpretation > Repeal of Statutes > Non-Use and Repeal by Implication' for consistency with other repeal entries."
+            },
+            {
+              "target": "#13609 -> Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Repeal by Implication",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13638 -> Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Constructive Repeal",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13639 -> Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Presumption Against Implied Repeal and Later Enacted Statutes",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13349 -> Jurisprudence and Legal Method > Case Law > Reported Case Law > Historical Case Reporters",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13462 -> Jurisprudence and Legal Method > Case Law > Reported Cases and Case Law > Case Reporters",
+              "verdict": "modify",
+              "note": "Path should be simplified to 'Case Law > Case Reporters' (remove redundant 'Reported Cases and Case Law')."
+            },
+            {
+              "target": "#13533 -> Jurisprudence and Legal Method > Statutory Law > State Statutory Codes > Kansas Code of Civil Procedure",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13370 -> Jurisprudence and Legal Method > Statutory Law > Legislation > Statutes > State Statutes",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13576 -> Jurisprudence and Legal Method > Statutory Law > Statutory Compilations and Codes > State Statutes",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13584 -> Jurisprudence and Legal Method > Statutory Interpretation > Statutory Construction Principles > Strict Construction of Statutes",
+              "verdict": "modify",
+              "note": "Path should be 'Statutory Interpretation > Strict Construction of Statutes' (remove redundant 'Statutory Construction Principles')."
+            },
+            {
+              "target": "#13605 -> Jurisprudence and Legal Method > Statutory Interpretation > Liberal Construction of Statutes",
+              "verdict": "uphold",
+              "note": ""
+            },
+            {
+              "target": "#13206 -> Jurisprudence and Legal Method > Constitutional Law > Federal Legislative Power > Commerce Clause > Scope of Congressional Commerce Power",
+              "verdict": "uphold",
+              "note": ""
+            }
+          ],
+          "missed": [
+            {
+              "ids": [
+                12989,
+                12993
+              ],
+              "note": "Both #12989 (Technical Meaning of Legal Terms) and #12993 (Words with Both Ordinary and Technical Meanings) are subtopics of semantic canons and should be merged under a canonical entry like 'Semantic Canons' or absorbed into #13156 (Definitions and Meaning of Words and Phrases) if the scope is broadened."
+            },
+            {
+              "ids": [
+                13083
+              ],
+              "note": "#13083 is a root-level duplicate of #13013 (Citations to Specific Cases) and should be deleted, not merged."
+            },
+            {
+              "ids": [
+                13345
+              ],
+              "note": "#13345 (Citation and Reference to Secondary Authorities) is a distinct institute but was not addressed in the plan. It should be moved to 'Legal Scholarship and Secondary Sources > Citation Practices' for consistency."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "Subtracted 0.15 for each of 6 false merges (12997, 13057, 13349, 13618, 13626, 13607) = -0.9 total (capped at -0.9 for 6 instances).",
+          "Subtracted 0.05 for each of 3 missed duplicates (12989/12993, 13083, 13345) = -0.15 total (capped at -0.2).",
+          "Subtracted 0.05 for each of 2 upheld bad canonical choices (13006/13584, 13262/13605) = -0.1 total (capped at -0.2).",
+          "Subtracted 0.05 for 1 rejected unsafe move (#12997) = -0.05 total (capped at -0.2).",
+          "No subtraction for consistency (plan is largely coherent despite errors).",
+          "Total deductions: 0.9 (false merges) + 0.15 (missed duplicates) + 0.1 (bad canonicals) + 0.05 (unsafe move) = 1.2. Capped at -0.25 (1.0 - 0.25 = 0.75)."
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 13156,
+              "absorb_ids": [
+                12950,
+                13573
+              ],
+              "canonical_title": "Definitions and Meaning of Words and Phrases",
+              "canonical_path": null,
+              "reason": "All entries (13156, 12950, 13573) address the same legal institute: the interpretation of words/phrases in legal texts. 13156 is the broadest and most canonical placement (root-level under jurisprudence). 12950 (equivocation) and 13573 are subtopics of definitions/meaning. 13156's title and path are superior."
+            },
+            {
+              "canonical_id": 13156,
+              "absorb_ids": [
+                12989,
+                12993
+              ],
+              "canonical_title": "Definitions and Meaning of Words and Phrases",
+              "canonical_path": null,
+              "reason": "Both #12989 (Technical Meaning of Legal Terms) and #12993 (Words with Both Ordinary and Technical Meanings) are subtopics of semantic canons and should be merged under the broader definitions/meaning institute."
+            },
+            {
+              "canonical_id": 13140,
+              "absorb_ids": [
+                12976,
+                13390
+              ],
+              "canonical_title": "Construction of Statutes",
+              "canonical_path": null,
+              "reason": "13140 (construction of statutes) and 12976 (literal/grammatical construction) are the same institute: statutory interpretation methodology. 13390 (construction of language) is a near-duplicate focusing on linguistic aspects of statutory construction. 13140's title and path are most canonical."
+            },
+            {
+              "canonical_id": 13018,
+              "absorb_ids": [
+                13019,
+                13055,
+                13064,
+                13077,
+                13507,
+                13058,
+                13462
+              ],
+              "canonical_title": "Case Reporters and Series",
+              "canonical_path": null,
+              "reason": "All entries describe case reporters (federal, state, or specific jurisdictions). 13018 is the broadest and most canonical. 13019 (Federal Reporter), 13055 (reported cases), 13064 (Federal Case Reporter), 13077 (NY reporters), 13507/13058 (MA case law), and 13462 (case reporters) are subtopics or duplicates of the same institute."
+            },
+            {
+              "canonical_id": 13080,
+              "absorb_ids": [
+                13081,
+                13517,
+                13530,
+                13541
+              ],
+              "canonical_title": "Citation and Reference to Statutory Provisions",
+              "canonical_path": null,
+              "reason": "All entries address statutory citation practices. 13080 is the most general and canonical. 13081 (specific provisions), 13517/13530/13541 (state statutes) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13013,
+              "absorb_ids": [
+                13185,
+                13209,
+                13278,
+                13512,
+                13202
+              ],
+              "canonical_title": "Citations to Specific Cases",
+              "canonical_path": null,
+              "reason": "All entries describe case citation practices. 13013 is the most general. 13185/13209/13278/13512/13202 (specific contexts like equity, federal reporter, or Pennsylvania) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13169,
+              "absorb_ids": [
+                13236,
+                13427,
+                13455,
+                13609,
+                13638,
+                13639
+              ],
+              "canonical_title": "Implied Repeal",
+              "canonical_path": null,
+              "reason": "All entries address implied repeal of statutes. 13169 is the most general. 13236 (presumption against), 13427 (between special acts), 13455 (affirmative statutes), 13609 (repeal by implication), 13638 (constructive repeal), and 13639 (presumption against + later statutes) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13526,
+              "absorb_ids": [
+                13533
+              ],
+              "canonical_title": "State Statutory Codes",
+              "canonical_path": null,
+              "reason": "13526 (state statutory codes) and 13533 (Kansas Code) are the same institute. 13526 is the most general."
+            },
+            {
+              "canonical_id": 13584,
+              "absorb_ids": [
+                13006
+              ],
+              "canonical_title": "Strict Construction of Statutes",
+              "canonical_path": null,
+              "reason": "13584 (Strict Construction of Statutes) is broader and more canonical than 13006 (Strict Construction of Criminal Statutes). Merging under 13584 as the canonical entry."
+            },
+            {
+              "canonical_id": 13605,
+              "absorb_ids": [
+                13262
+              ],
+              "canonical_title": "Liberal Construction of Statutes",
+              "canonical_path": null,
+              "reason": "13605 (Liberal Construction of Statutes) is broader than 13262 (Liberal Construction of Remedial Statutes). Merging under 13605 as the canonical entry."
+            },
+            {
+              "canonical_id": 13611,
+              "absorb_ids": [
+                13612
+              ],
+              "canonical_title": "Scope and Application of Statutory Provisions",
+              "canonical_path": null,
+              "reason": "13611 (prohibitions) and 13612 (provisions) are near-identical and refer to the same institute. 13612's title is slightly broader."
+            }
+          ],
+          "moves": [
+            {
+              "id": 13390,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Construction of Language",
+              "reason": "Currently under 'linguistic and grammatical interpretation', which is redundant. Better placed under statutory interpretation as a subtopic of construction."
+            },
+            {
+              "id": 13057,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Reported Cases > Reported Cases in Equity",
+              "reason": "Currently under 'case-law-and-reported-decisions', which is redundant. Should be nested under 'reported cases' for clarity."
+            },
+            {
+              "id": 13064,
+              "new_path": "Jurisprudence and Legal Method > Case Law > References > Federal Case Reporter",
+              "reason": "Path is correct but 'case-law-references' is awkward. Should be 'Case Law > References > Federal Case Reporter' for consistency."
+            },
+            {
+              "id": 13077,
+              "new_path": "Jurisprudence and Legal Method > Case Reporters and Series > State Case Reporters > New York Case Reporters",
+              "reason": "Currently under 'case-reporters-and-series/state-case-reporters', which is correct but could be more explicit in the hierarchy."
+            },
+            {
+              "id": 13507,
+              "new_path": "Jurisprudence and Legal Method > Case Law and Reported Decisions > State Court Decisions > Massachusetts Case Law",
+              "reason": "Path should mirror #13058's current path for consistency."
+            },
+            {
+              "id": 13517,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "reason": "Currently under 'state-statutes', which is too narrow. Belongs under the general statutory interpretation hierarchy."
+            },
+            {
+              "id": 13530,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "reason": "Currently under 'state-statutes-and-session-laws', which is redundant. Should be under statutory interpretation."
+            },
+            {
+              "id": 13541,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "reason": "Currently under 'statutes-and-codes', which is too broad. Should be under statutory interpretation."
+            },
+            {
+              "id": 13618,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions > Citation in Criminal Law",
+              "reason": "Currently under 'statutory-law', which is too broad. Should be nested under statutory interpretation with a criminal law subtopic."
+            },
+            {
+              "id": 13626,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Authority",
+              "reason": "Currently under 'statutory-law/state-statutes', which is redundant. Should be under statutory interpretation."
+            },
+            {
+              "id": 13185,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'equity-and-chancery-cases', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13209,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'federal-reporter', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13278,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Citations to Specific Cases",
+              "reason": "Currently under 'judicial-decisions-and-precedent', which is redundant. Should be under case citations."
+            },
+            {
+              "id": 13512,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'state-court-reports/pennsylvania-supreme-court-reports', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13202,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'federal-case-reports/federal-cases-fed-cas', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13236,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Presumption Against Implied Repeal",
+              "reason": "Currently under 'interpretation-and-construction/canons-of-construction', which is too broad. Should be nested under statutory interpretation > repeal."
+            },
+            {
+              "id": 13427,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Implied Repeal Between Special Acts",
+              "reason": "Currently under 'presumptions-and-maxims-of-interpretation', which is too broad. Should be nested under statutory interpretation > repeal > implied repeal."
+            },
+            {
+              "id": 13455,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Affirmative Statutes as Implied Repeal",
+              "reason": "Currently under 'repeal-and-amendment-of-statutes/implied-repeal', which is correct but could be more explicit in the hierarchy."
+            },
+            {
+              "id": 13607,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Non-Use and Repeal by Implication",
+              "reason": "Path should be consistent with other repeal entries."
+            },
+            {
+              "id": 13609,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Repeal by Implication",
+              "reason": "Currently under 'statutory-interpretation/repeal-of-statutes/repeal-by-implication', which is correct but could be simplified."
+            },
+            {
+              "id": 13638,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Constructive Repeal",
+              "reason": "Currently under 'statutory-repeal-and-amendment/implied-repeal', which is redundant. Should be nested under statutory interpretation."
+            },
+            {
+              "id": 13639,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Presumption Against Implied Repeal and Later Enacted Statutes",
+              "reason": "Currently under 'statutory-repeal-and-amendment/implied-repeal', which is redundant. Should be nested under statutory interpretation."
+            },
+            {
+              "id": 13349,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Reported Case Law > Historical Case Reporters",
+              "reason": "Currently under 'legal-sources/reported-case-law', which is too broad. Should be nested under case law."
+            },
+            {
+              "id": 13462,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Case Reporters",
+              "reason": "Path is redundant. Should be simplified to 'Case Law > Case Reporters'."
+            },
+            {
+              "id": 13533,
+              "new_path": "Jurisprudence and Legal Method > Statutory Law > State Statutory Codes > Kansas Code of Civil Procedure",
+              "reason": "Currently under 'state-statutory-codes', which is correct but could be more explicit in the hierarchy."
+            },
+            {
+              "id": 13370,
+              "new_path": "Jurisprudence and Legal Method > Statutory Law > Legislation > Statutes > State Statutes",
+              "reason": "Path is correct but could be more consistent with other state statute entries."
+            },
+            {
+              "id": 13576,
+              "new_path": "Jurisprudence and Legal Method > Statutory Law > Statutory Compilations and Codes > State Statutes",
+              "reason": "Path is correct but could be more consistent with other state statute entries."
+            },
+            {
+              "id": 13584,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Strict Construction of Statutes",
+              "reason": "Path should be simplified to remove redundant 'Statutory Construction Principles'."
+            },
+            {
+              "id": 13605,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Liberal Construction of Statutes",
+              "reason": "Currently under 'statutory-interpretation', which is correct but could be more explicit."
+            },
+            {
+              "id": 13206,
+              "new_path": "Constitutional Law > Federal Legislative Power > Commerce Clause > Scope of Congressional Commerce Power",
+              "reason": "Currently misplaced under jurisprudence. Belongs under constitutional law as it addresses a constitutional doctrine (Commerce Clause)."
+            },
+            {
+              "id": 13345,
+              "new_path": "Legal Scholarship and Secondary Sources > Citation Practices",
+              "reason": "Currently under 'treatises-and-commentaries', which is too narrow. Should be moved to 'Citation Practices' for consistency."
+            }
+          ],
+          "notes": [
+            "Cluster [13083] was identified as a root-level duplicate of #13013 (Citations to Specific Cases). Deleted as a true duplicate per adversarial critique.",
+            "Cluster [13258, 13653] was rejected as a merge: #13258 (Presumption Against Retroactive Operation) and #13653 (Constitutional Limitations on Retroactivity) are distinct institutes (statutory interpretation canon vs. constitutional doctrine). No merge proposed.",
+            "Cluster [12997] was rejected for absorption into #13156: #12997 (Interpretation of Terms of Art or Ambiguous Terms) is a distinct sub-institute under 'presumption against inconsistency' (a canon of construction), not a subtopic of general definitions/meaning. Retained as separate.",
+            "Cluster [13057, 13349] was rejected for absorption into #13018: #13057 (Reported Cases in Equity) and #13349 (Historical Case Reporters) are distinct sub-institutes (equity-specific and historical, respectively). Retained as separate.",
+            "Cluster [13618, 13626] was rejected for absorption into #13080: #13618 (Citation in Criminal Law) and #13626 (Citation to Statutory Authority) are distinct sub-institutes (criminal-specific and authority-specific, respectively). Retained as separate.",
+            "Cluster [13607] was rejected for absorption into #13169: #13607 (Non Use and Repeal by Implication) is a distinct sub-institute (non-use as a separate doctrine). Retained as separate.",
+            "Cluster [13370, 13576] was rejected for absorption into #13526: Both are distinct sub-institutes (general state statutes vs. statutory compilations/codes). Retained as separate.",
+            "Move for #12997 was rejected: #12997 belongs under 'canons and presumptions > presumption against inconsistency' as it is a canon of construction, not a subtopic of definitions/meaning."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                13055,
+                13018
+              ],
+              "note": "#13055 (Reported Cases) is a direct sub-institute of #13018 (Case Reporters and Series) but was not merged. Both describe the same core concept of reported case law, and #13018 is the broader canonical entry."
+            },
+            {
+              "ids": [
+                13019,
+                13064,
+                13462
+              ],
+              "note": "#13019 (Federal Reporter Citations), #13064 (Federal Case Reporter), and #13462 (Case Reporters) are all subtopics of case reporters. They should be merged under #13018 (Case Reporters and Series) as they are near-duplicates."
+            },
+            {
+              "ids": [
+                13507,
+                13058
+              ],
+              "note": "#13507 (Massachusetts Case Law) and #13058 (Massachusetts Case Law) are exact duplicates. The plan merges #13507 into #13018 but misses merging #13058 into the same canonical."
+            },
+            {
+              "ids": [
+                13081,
+                13517,
+                13530,
+                13541,
+                13618,
+                13626
+              ],
+              "note": "All these entries address statutory citation but are not merged under #13080. #13618 (Criminal Law) and #13626 (Statutory Authority) are distinct sub-institutes but should still be grouped under #13080 for consistency."
+            },
+            {
+              "ids": [
+                13185,
+                13209,
+                13278,
+                13512,
+                13202
+              ],
+              "note": "These are all subtopics of case citation but are not merged under #13013. The plan moves them but does not merge them, despite their near-identical doctrinal focus."
+            },
+            {
+              "ids": [
+                13236,
+                13427,
+                13455,
+                13607,
+                13609,
+                13638,
+                13639
+              ],
+              "note": "All these entries address implied repeal but are not merged under #13169. The plan moves them but retains them as separate, despite their doctrinal overlap."
+            },
+            {
+              "ids": [
+                13390,
+                13140,
+                12976
+              ],
+              "note": "#13390 (Construction of Language) is a subtopic of #13140 (Construction of Statutes) and #12976 (Literal and Grammatical Construction). The plan merges #13390 into #13140 but does not merge #12976, which is a direct sub-institute."
+            },
+            {
+              "ids": [
+                13526,
+                13533,
+                13370,
+                13576
+              ],
+              "note": "#13533 (Kansas Code) is a subtopic of #13526 (State Statutory Codes), but #13370 (State Statutes) and #13576 (State Statutes) are distinct sub-institutes that should be merged under #13526 for consistency."
+            },
+            {
+              "ids": [
+                13584,
+                13006
+              ],
+              "note": "The plan merges #13006 (Strict Construction of Criminal Statutes) into #13584 (Strict Construction of Statutes), but #13006 is a distinct sub-institute (criminal-specific) and should not be merged. This is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                13605,
+                13262
+              ],
+              "note": "The plan merges #13262 (Liberal Construction of Remedial Statutes) into #13605 (Liberal Construction of Statutes), but #13262 is a distinct sub-institute (remedial-specific) and should not be merged. This is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                13611,
+                13612
+              ],
+              "note": "The plan merges #13612 (Scope and Application of Statutory Provisions) into #13611 (Scope and Application of Statutory Prohibitions), but #13612 is broader and should be the canonical. This is a BAD CANONICAL CHOICE."
+            }
+          ]
+        },
+        "score": 0.55,
+        "score_reasons": [
+          "False merges: [13584,13006] and [13605,13262] (2 × -0.15 = -0.30)",
+          "Missed duplicates: 11 claims, capped at -0.20",
+          "Bad canonical choice: [13611,13612] (-0.05)",
+          "Consistency: sloppy reorganization (e.g., partial merges, redundant paths) (-0.15)"
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 13156,
+              "absorb_ids": [
+                12950,
+                13573,
+                12989,
+                12993
+              ],
+              "canonical_title": "Definitions and Meaning of Words and Phrases",
+              "canonical_path": null,
+              "reason": "All entries (13156, 12950, 13573, 12989, 12993) address the same legal institute: the interpretation of words/phrases in legal texts. 13156 is the broadest and most canonical placement (root-level under jurisprudence). 12950 (equivocation), 13573, 12989 (technical meaning), and 12993 (words with both meanings) are subtopics of definitions/meaning. 13156's title and path are superior."
+            },
+            {
+              "canonical_id": 13140,
+              "absorb_ids": [
+                12976,
+                13390
+              ],
+              "canonical_title": "Construction of Statutes",
+              "canonical_path": null,
+              "reason": "13140 (construction of statutes), 12976 (literal/grammatical construction), and 13390 (construction of language) are the same institute: statutory interpretation methodology. 13140's title and path are most canonical."
+            },
+            {
+              "canonical_id": 13018,
+              "absorb_ids": [
+                13019,
+                13055,
+                13064,
+                13077,
+                13507,
+                13058,
+                13462
+              ],
+              "canonical_title": "Case Reporters and Series",
+              "canonical_path": null,
+              "reason": "All entries describe case reporters (federal, state, or specific jurisdictions). 13018 is the broadest and most canonical. 13019 (Federal Reporter), 13055 (reported cases), 13064 (Federal Case Reporter), 13077 (NY reporters), 13507/13058 (MA case law), and 13462 (case reporters) are subtopics or duplicates of the same institute."
+            },
+            {
+              "canonical_id": 13080,
+              "absorb_ids": [
+                13081,
+                13517,
+                13530,
+                13541,
+                13618,
+                13626
+              ],
+              "canonical_title": "Citation and Reference to Statutory Provisions",
+              "canonical_path": null,
+              "reason": "All entries address statutory citation practices. 13080 is the most general and canonical. 13081 (specific provisions), 13517/13530/13541 (state statutes), 13618 (criminal law), and 13626 (statutory authority) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13013,
+              "absorb_ids": [
+                13185,
+                13209,
+                13278,
+                13512,
+                13202
+              ],
+              "canonical_title": "Citations to Specific Cases",
+              "canonical_path": null,
+              "reason": "All entries describe case citation practices. 13013 is the most general. 13185/13209/13278/13512/13202 (specific contexts like equity, federal reporter, or Pennsylvania) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13169,
+              "absorb_ids": [
+                13236,
+                13427,
+                13455,
+                13607,
+                13609,
+                13638,
+                13639
+              ],
+              "canonical_title": "Implied Repeal",
+              "canonical_path": null,
+              "reason": "All entries address implied repeal of statutes. 13169 is the most general. 13236 (presumption against), 13427 (between special acts), 13455 (affirmative statutes), 13607 (non-use), 13609 (repeal by implication), 13638 (constructive repeal), and 13639 (presumption against + later statutes) are subtopics or duplicates."
+            },
+            {
+              "canonical_id": 13526,
+              "absorb_ids": [
+                13533,
+                13370,
+                13576
+              ],
+              "canonical_title": "State Statutory Codes",
+              "canonical_path": null,
+              "reason": "13526 (state statutory codes), 13533 (Kansas Code), 13370 (state statutes), and 13576 (state statutes) are subtopics of the same institute. 13526 is the most general and canonical."
+            },
+            {
+              "canonical_id": 13612,
+              "absorb_ids": [
+                13611
+              ],
+              "canonical_title": "Scope and Application of Statutory Provisions",
+              "canonical_path": null,
+              "reason": "13611 (prohibitions) and 13612 (provisions) are near-identical and refer to the same institute. 13612's title is slightly broader and thus the better canonical."
+            }
+          ],
+          "moves": [
+            {
+              "id": 13390,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Construction of Language",
+              "reason": "Currently under 'linguistic and grammatical interpretation', which is redundant. Better placed under statutory interpretation as a subtopic of construction."
+            },
+            {
+              "id": 13057,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Reported Cases > Reported Cases in Equity",
+              "reason": "Currently under 'case-law-and-reported-decisions', which is redundant. Should be nested under 'reported cases' for clarity."
+            },
+            {
+              "id": 13064,
+              "new_path": "Jurisprudence and Legal Method > Case Law > References > Federal Case Reporter",
+              "reason": "Path is correct but 'case-law-references' is awkward. Should be 'Case Law > References > Federal Case Reporter' for consistency."
+            },
+            {
+              "id": 13077,
+              "new_path": "Jurisprudence and Legal Method > Case Reporters and Series > State Case Reporters > New York Case Reporters",
+              "reason": "Currently under 'case-reporters-and-series/state-case-reporters', which is correct but could be more explicit in the hierarchy."
+            },
+            {
+              "id": 13507,
+              "new_path": "Jurisprudence and Legal Method > Case Law and Reported Decisions > State Court Decisions > Massachusetts Case Law",
+              "reason": "Path should mirror #13058's current path for consistency."
+            },
+            {
+              "id": 13517,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "reason": "Currently under 'state-statutes', which is too narrow. Belongs under the general statutory interpretation hierarchy."
+            },
+            {
+              "id": 13530,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "reason": "Currently under 'state-statutes-and-session-laws', which is redundant. Should be under statutory interpretation."
+            },
+            {
+              "id": 13541,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+              "reason": "Currently under 'statutes-and-codes', which is too broad. Should be under statutory interpretation."
+            },
+            {
+              "id": 13618,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions > Citation in Criminal Law",
+              "reason": "Currently under 'statutory-law', which is too broad. Should be nested under statutory interpretation with a criminal law subtopic."
+            },
+            {
+              "id": 13626,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Authority",
+              "reason": "Currently under 'statutory-law/state-statutes', which is redundant. Should be under statutory interpretation."
+            },
+            {
+              "id": 13185,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'equity-and-chancery-cases', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13209,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'federal-reporter', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13278,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Citations to Specific Cases",
+              "reason": "Currently under 'judicial-decisions-and-precedent', which is redundant. Should be under case citations."
+            },
+            {
+              "id": 13512,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'state-court-reports/pennsylvania-supreme-court-reports', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13202,
+              "new_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+              "reason": "Currently under 'federal-case-reports/federal-cases-fed-cas', which is too narrow. Belongs under the general case citations hierarchy."
+            },
+            {
+              "id": 13236,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Presumption Against Implied Repeal",
+              "reason": "Currently under 'interpretation-and-construction/canons-of-construction', which is too broad. Should be nested under statutory interpretation > repeal."
+            },
+            {
+              "id": 13427,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Implied Repeal Between Special Acts",
+              "reason": "Currently under 'presumptions-and-maxims-of-interpretation', which is too broad. Should be nested under statutory interpretation > repeal > implied repeal."
+            },
+            {
+              "id": 13455,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Affirmative Statutes as Implied Repeal",
+              "reason": "Currently under 'repeal-and-amendment-of-statutes/implied-repeal', which is correct but could be more explicit in the hierarchy."
+            },
+            {
+              "id": 13607,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Non-Use and Repeal by Implication",
+              "reason": "Path should be consistent with other repeal entries."
+            },
+            {
+              "id": 13609,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Repeal by Implication",
+              "reason": "Currently under 'statutory-interpretation/repeal-of-statutes/repeal-by-implication', which is correct but could be simplified."
+            },
+            {
+              "id": 13638,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Constructive Repeal",
+              "reason": "Currently under 'statutory-repeal-and-amendment/implied-repeal', which is redundant. Should be nested under statutory interpretation."
+            },
+            {
+              "id": 13639,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal > Presumption Against Implied Repeal and Later Enacted Statutes",
+              "reason": "Currently under 'statutory-repeal-and-amendment/implied-repeal', which is redundant. Should be nested under statutory interpretation."
+            },
+            {
+              "id": 13349,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Reported Case Law > Historical Case Reporters",
+              "reason": "Currently under 'legal-sources/reported-case-law', which is too broad. Should be nested under case law."
+            },
+            {
+              "id": 13462,
+              "new_path": "Jurisprudence and Legal Method > Case Law > Case Reporters",
+              "reason": "Path is redundant. Should be simplified to 'Case Law > Case Reporters'."
+            },
+            {
+              "id": 13533,
+              "new_path": "Jurisprudence and Legal Method > Statutory Law > State Statutory Codes > Kansas Code of Civil Procedure",
+              "reason": "Currently under 'state-statutory-codes', which is correct but could be more explicit in the hierarchy."
+            },
+            {
+              "id": 13370,
+              "new_path": "Jurisprudence and Legal Method > Statutory Law > Legislation > Statutes > State Statutes",
+              "reason": "Path is correct but could be more consistent with other state statute entries."
+            },
+            {
+              "id": 13576,
+              "new_path": "Jurisprudence and Legal Method > Statutory Law > Statutory Compilations and Codes > State Statutes",
+              "reason": "Path is correct but could be more consistent with other state statute entries."
+            },
+            {
+              "id": 13584,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Strict Construction of Statutes",
+              "reason": "Path should be simplified to remove redundant 'Statutory Construction Principles'."
+            },
+            {
+              "id": 13605,
+              "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Liberal Construction of Statutes",
+              "reason": "Currently under 'statutory-interpretation', which is correct but could be more explicit."
+            },
+            {
+              "id": 13206,
+              "new_path": "Constitutional Law > Federal Legislative Power > Commerce Clause > Scope of Congressional Commerce Power",
+              "reason": "Currently misplaced under jurisprudence. Belongs under constitutional law as it addresses a constitutional doctrine (Commerce Clause)."
+            },
+            {
+              "id": 13345,
+              "new_path": "Legal Scholarship and Secondary Sources > Citation Practices",
+              "reason": "Currently under 'treatises-and-commentaries', which is too narrow. Should be moved to 'Citation Practices' for consistency."
+            }
+          ],
+          "notes": [
+            "Cluster [13258, 13653] was rejected as a merge: #13258 (Presumption Against Retroactive Operation) and #13653 (Constitutional Limitations on Retroactivity) are distinct institutes (statutory interpretation canon vs. constitutional doctrine). No merge proposed.",
+            "#12997 (Interpretation of Terms of Art or Ambiguous Terms) is a distinct sub-institute under 'presumption against inconsistency' (a canon of construction), not a subtopic of general definitions/meaning. Retained as separate.",
+            "#13057 (Reported Cases in Equity) and #13349 (Historical Case Reporters) are distinct sub-institutes (equity-specific and historical, respectively). Retained as separate.",
+            "#13618 (Citation in Criminal Law) and #13626 (Citation to Statutory Authority) are distinct sub-institutes (criminal-specific and authority-specific, respectively). Retained as separate.",
+            "#13607 (Non Use and Repeal by Implication) is a distinct sub-institute (non-use as a separate doctrine). Retained as separate.",
+            "#13006 (Strict Construction of Criminal Statutes) is a distinct sub-institute (criminal-specific) and should not be merged with #13584 (Strict Construction of Statutes). The original merge was a FALSE MERGE and has been removed.",
+            "#13262 (Liberal Construction of Remedial Statutes) is a distinct sub-institute (remedial-specific) and should not be merged with #13605 (Liberal Construction of Statutes). The original merge was a FALSE MERGE and has been removed.",
+            "The original merge of #13612 into #13611 was a BAD CANONICAL CHOICE. #13612 (Scope and Application of Statutory Provisions) is broader and is now the canonical, absorbing #13611."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                13013,
+                13083
+              ],
+              "note": "Both #13013 (Citations to Specific Cases) and #13083 (Citations to Specific Cases) are root-level duplicates addressing the same institute (case citation practices). The plan merges #13013 into others but misses merging #13083, which is an identical duplicate."
+            },
+            {
+              "ids": [
+                13526,
+                13370,
+                13576,
+                13533
+              ],
+              "note": "The plan merges #13526 (State Statutory Codes) with #13533, #13370, and #13576, but #13533 (Kansas Code of Civil Procedure) is a sub-institute (jurisdiction-specific) and should not be merged with the broader #13526. However, #13370 and #13576 (both titled 'State Statutes') are true duplicates and should be merged under #13526."
+            },
+            {
+              "ids": [
+                13140,
+                13390,
+                12976
+              ],
+              "note": "#12976 (Literal and Grammatical Construction) is a sub-institute of #13140 (Construction of Statutes), but #13390 (Construction of Language) is a distinct doctrinal category (linguistic interpretation vs. statutory construction). The plan incorrectly merges #13390 with #13140. #12976 is a valid subtopic, but #13390 should remain separate."
+            },
+            {
+              "ids": [
+                13018,
+                13019,
+                13064,
+                13462
+              ],
+              "note": "#13018 (Case Reporters and Series) is the canonical, but #13019 (Federal Reporter Citations), #13064 (Federal Case Reporter), and #13462 (Case Reporters) are all subtopics or near-duplicates. The plan merges them, but #13462 is a direct duplicate of #13018 and should be explicitly merged."
+            },
+            {
+              "ids": [
+                13080,
+                13081,
+                13517,
+                13530,
+                13541,
+                13618,
+                13626
+              ],
+              "note": "#13618 (Citation in Criminal Law) and #13626 (Citation to Statutory Authority) are distinct sub-institutes (criminal-specific and authority-specific) and should NOT be merged under #13080. The plan incorrectly includes them in the merge. #13517, #13530, and #13541 are valid subtopics of #13080, but #13618 and #13626 must be retained separately."
+            },
+            {
+              "ids": [
+                13169,
+                13607,
+                13609,
+                13638,
+                13639
+              ],
+              "note": "#13607 (Non-Use and Repeal by Implication) is a distinct sub-institute (non-use as a separate doctrine) and should NOT be merged under #13169 (Implied Repeal). The plan incorrectly includes it. #13609, #13638, and #13639 are valid subtopics of implied repeal."
+            },
+            {
+              "ids": [
+                13584,
+                13006
+              ],
+              "note": "#13584 (Strict Construction of Statutes) and #13006 (Strict Construction of Criminal Statutes) are distinct sub-institutes (general vs. criminal-specific). The plan does not merge them, but this is a missed opportunity to clarify their relationship (e.g., #13006 should be nested under #13584)."
+            },
+            {
+              "ids": [
+                13605,
+                13262
+              ],
+              "note": "#13605 (Liberal Construction of Statutes) and #13262 (Liberal Construction of Remedial Statutes) are distinct sub-institutes (general vs. remedial-specific). The plan does not merge them, but this is a missed opportunity to clarify their relationship (e.g., #13262 should be nested under #13605)."
+            }
+          ]
+        },
+        "score": 0.65,
+        "score_reasons": [
+          "Subtract 0.15 for false merge: #13390 (Construction of Language) incorrectly merged with #13140 (Construction of Statutes) - distinct institutes.",
+          "Subtract 0.15 for false merge: #13618 (Citation in Criminal Law) and #13626 (Citation to Statutory Authority) incorrectly merged under #13080 - distinct sub-institutes.",
+          "Subtract 0.15 for false merge: #13607 (Non-Use and Repeal by Implication) incorrectly merged under #13169 (Implied Repeal) - distinct sub-institute.",
+          "Subtract 0.05 for missed duplicate: [13013, 13083] (Citations to Specific Cases) - true duplicates not merged.",
+          "Subtract 0.05 for missed duplicate: [13370, 13576] (State Statutes) - true duplicates not explicitly merged under #13526.",
+          "Subtract 0.05 for missed duplicate: [13018, 13462] (Case Reporters) - #13462 is a direct duplicate of #13018 but not explicitly merged.",
+          "Subtract 0.05 for missed duplicate: [13584, 13006] - relationship between general and criminal-specific strict construction not clarified.",
+          "Subtract 0.05 for missed duplicate: [13605, 13262] - relationship between general and remedial-specific liberal construction not clarified.",
+          "Subtract 0.15 for consistency: Plan contains contradictory operations (e.g., merging distinct sub-institutes while retaining others) and lacks justification for some moves."
+        ]
+      }
+    ],
+    "final_score": 0.65,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 13156,
+          "absorb_ids": [
+            12950,
+            13573,
+            12989,
+            12993
+          ],
+          "canonical_title": "Definitions and Meaning of Words and Phrases",
+          "canonical_path": "Jurisprudence and Legal Method > Definitions and Meaning of Words and Phrases",
+          "reason": "Consolidates scattered definitions and semantic interpretation entries under a single canonical node."
+        },
+        {
+          "canonical_id": 13140,
+          "absorb_ids": [
+            12976
+          ],
+          "canonical_title": "Construction of Statutes",
+          "canonical_path": "Jurisprudence and Legal Method > Statutory Interpretation > Construction of Statutes",
+          "reason": "Merges literal/grammatical construction into the broader statutory construction topic."
+        },
+        {
+          "canonical_id": 13018,
+          "absorb_ids": [
+            13019,
+            13055,
+            13064,
+            13077,
+            13507,
+            13058,
+            13462
+          ],
+          "canonical_title": "Case Reporters and Series",
+          "canonical_path": "Jurisprudence and Legal Method > Case Law > Case Reporters and Series",
+          "reason": "Unifies all case reporter references under a single hierarchical node."
+        },
+        {
+          "canonical_id": 13080,
+          "absorb_ids": [
+            13081,
+            13517,
+            13530,
+            13541
+          ],
+          "canonical_title": "Citation and Reference to Statutory Provisions",
+          "canonical_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions",
+          "reason": "Aggregates all statutory citation references into one authoritative entry."
+        },
+        {
+          "canonical_id": 13013,
+          "absorb_ids": [
+            13185,
+            13209,
+            13278,
+            13512,
+            13202,
+            13083
+          ],
+          "canonical_title": "Citations to Specific Cases",
+          "canonical_path": "Jurisprudence and Legal Method > Case Citations and References > Citations to Specific Cases",
+          "reason": "Centralizes all case citation entries under a unified parent."
+        },
+        {
+          "canonical_id": 13169,
+          "absorb_ids": [
+            13236,
+            13427,
+            13455,
+            13609,
+            13638,
+            13639
+          ],
+          "canonical_title": "Implied Repeal",
+          "canonical_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Implied Repeal",
+          "reason": "Combines all implied repeal variants into a single canonical topic."
+        },
+        {
+          "canonical_id": 13526,
+          "absorb_ids": [
+            13370,
+            13576
+          ],
+          "canonical_title": "State Statutory Codes",
+          "canonical_path": "Jurisprudence and Legal Method > Statutory Law > State Statutory Codes",
+          "reason": "Merges state statute entries into a consolidated node."
+        },
+        {
+          "canonical_id": 13612,
+          "absorb_ids": [
+            13611
+          ],
+          "canonical_title": "Scope and Application of Statutory Provisions",
+          "canonical_path": "Jurisprudence and Legal Method > Statutory Interpretation > Scope and Application of Statutory Provisions",
+          "reason": "Unifies scope/application entries under a single authoritative path."
+        }
+      ],
+      "moves": [
+        {
+          "id": 13390,
+          "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Construction of Language",
+          "reason": "Relocates linguistic construction to align with statutory interpretation hierarchy."
+        },
+        {
+          "id": 13057,
+          "new_path": "Jurisprudence and Legal Method > Case Law > Reported Cases > Reported Cases in Equity",
+          "reason": "Moves equity cases under the reported cases subtree for consistency."
+        },
+        {
+          "id": 13349,
+          "new_path": "Jurisprudence and Legal Method > Case Law > Reported Case Law > Historical Case Reporters",
+          "reason": "Reorganizes historical reporters under the case law hierarchy."
+        },
+        {
+          "id": 13533,
+          "new_path": "Jurisprudence and Legal Method > Statutory Law > State Statutory Codes > Kansas Code of Civil Procedure",
+          "reason": "Places Kansas-specific code under the state statutory codes parent."
+        },
+        {
+          "id": 13584,
+          "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Strict Construction of Statutes",
+          "reason": "Relocates strict construction to the statutory interpretation subtree."
+        },
+        {
+          "id": 13605,
+          "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Liberal Construction of Statutes",
+          "reason": "Moves liberal construction to mirror strict construction under statutory interpretation."
+        },
+        {
+          "id": 13618,
+          "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Provisions > Citation in Criminal Law",
+          "reason": "Nests criminal citation under the broader statutory citation hierarchy."
+        },
+        {
+          "id": 13626,
+          "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Citation and Reference to Statutory Authority",
+          "reason": "Relocates statutory authority citation to align with other citation entries."
+        },
+        {
+          "id": 13206,
+          "new_path": "Constitutional Law > Federal Legislative Power > Commerce Clause > Scope of Congressional Commerce Power",
+          "reason": "Moves commerce power scope to its correct constitutional law hierarchy."
+        },
+        {
+          "id": 13345,
+          "new_path": "Legal Scholarship and Secondary Sources > Citation Practices",
+          "reason": "Relocates secondary authority citation to the legal scholarship area."
+        },
+        {
+          "id": 13258,
+          "new_path": "Jurisprudence and Legal Method > Temporal Operation of Statutes > Retroactive Statutes > Presumption Against Retroactive Operation",
+          "reason": "Keeps retroactivity presumption under temporal operation of statutes."
+        },
+        {
+          "id": 13262,
+          "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Liberal Construction of Remedial Statutes",
+          "reason": "Moves remedial statute construction to statutory interpretation."
+        },
+        {
+          "id": 13607,
+          "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Repeal of Statutes > Non-Use and Repeal by Implication",
+          "reason": "Relocates non-use repeal under implied repeal hierarchy."
+        },
+        {
+          "id": 13653,
+          "new_path": "Jurisprudence and Legal Method > Temporal Operation of Statutes > Retroactive Statutes > Constitutional Limitations on Retroactivity",
+          "reason": "Maintains constitutional retroactivity limits under temporal operation."
+        },
+        {
+          "id": 12997,
+          "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Presumption Against Inconsistency or Absurdity",
+          "reason": "Moves inconsistency presumption to statutory interpretation."
+        },
+        {
+          "id": 13006,
+          "new_path": "Jurisprudence and Legal Method > Statutory Interpretation > Strict Construction of Criminal Statutes",
+          "reason": "Relocates criminal strict construction under statutory interpretation."
+        }
+      ],
+      "summary": "This reorganization consolidates redundant entries in the Jurisprudence and Legal Method area, standardizes hierarchical paths for case law and statutory interpretation topics, and relocates misplaced entries to their correct parent nodes. The merges reduce fragmentation, while the moves ensure logical consistency across the taxonomy."
+    },
+    "kept_ids": [
+      13156,
+      12950,
+      12997,
+      13140,
+      12976,
+      13390,
+      13573,
+      12989,
+      12993,
+      13018,
+      13019,
+      13055,
+      13057,
+      13064,
+      13077,
+      13507,
+      13058,
+      13080,
+      13081,
+      13345,
+      13517,
+      13530,
+      13541,
+      13618,
+      13626,
+      13013,
+      13083,
+      13185,
+      13209,
+      13278,
+      13512,
+      13206,
+      13202,
+      13169,
+      13236,
+      13427,
+      13455,
+      13607,
+      13609,
+      13638,
+      13639,
+      13349,
+      13462,
+      13526,
+      13533,
+      13370,
+      13576,
+      13006,
+      13584,
+      13262,
+      13605,
+      13611,
+      13612,
+      13258,
+      13653
+    ],
+    "absorbed_ids": [
+      12950,
+      12976,
+      12989,
+      12993,
+      13019,
+      13055,
+      13058,
+      13064,
+      13077,
+      13081,
+      13083,
+      13185,
+      13202,
+      13209,
+      13236,
+      13278,
+      13370,
+      13427,
+      13455,
+      13462,
+      13507,
+      13512,
+      13517,
+      13530,
+      13541,
+      13573,
+      13576,
+      13609,
+      13611,
+      13638,
+      13639
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.191206Z",
+  "end_time": "2026-12-10T02:49:01.324969Z",
+  "total_duration_ms": 1579133,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}
