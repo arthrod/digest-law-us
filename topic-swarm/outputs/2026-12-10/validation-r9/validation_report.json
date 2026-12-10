@@ -1,0 +1,52 @@
+[
+  {
+    "check": "every r8-REVERSE_MERGE id (1,012) has exactly one r9 verdict",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "no topic simultaneously retained and removed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "no canonical chains cyclic or dangling",
+    "ok": true,
+    "detail": "[]"
+  },
+  {
+    "check": "no topic absorbed more than once",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "counts reconcile",
+    "ok": true,
+    "detail": "live=23036 removed=1826"
+  },
+  {
+    "check": "no new deduplication candidates introduced beyond r8 proposal",
+    "ok": true,
+    "detail": "new vs r7 baseline: ['1638', '1997', '2135', '3045', '3711', '3713', '3944', '3959', '4008', '4042']"
+  },
+  {
+    "check": "r9 flips only re-remove r8-reversed ids (no previously-confirmed removal reopened)",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "check": "proposed snapshot: no duplicate locations (restored collision rows re-slugged with -alt)",
+    "ok": true,
+    "detail": "[]"
+  },
+  {
+    "check": "URL convention holds for unchanged live rows",
+    "ok": true,
+    "detail": "[]"
+  },
+  {
+    "check": "regression cases preserved (1662, 3542, 3539 stay REVERSE_MERGE; 3337 r8 CHANGE_CANONICAL untouched)",
+    "ok": true,
+    "detail": ""
+  }
+]
