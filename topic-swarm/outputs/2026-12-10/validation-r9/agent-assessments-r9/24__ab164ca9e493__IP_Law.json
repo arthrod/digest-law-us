@@ -1,0 +1,210 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d105878546ed4c33b4fd3d51d1a2a56393b751a89a",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "IP Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12618,
+              "absorb_ids": [
+                12472
+              ],
+              "canonical_title": "Originality Requirement",
+              "canonical_path": "IP Law > Copyright Law > Subject Matter of Copyright > Originality Requirement",
+              "reason": "Both topics address the same legal institute (originality requirement for copyright protection). The canonical path (12618) is more precise and doctrinally sound, as 'originality requirement' is a subset of 'subject matter of copyright' rather than 'copyrightable subject matter.' The title 'Originality Requirement' is more concise and standard."
+            },
+            {
+              "canonical_id": 12534,
+              "absorb_ids": [
+                12575
+              ],
+              "canonical_title": "First Sale Doctrine in Digital Context",
+              "canonical_path": "IP Law > Copyright Law > Infringement > Reproduction and Distribution Rights > First Sale Doctrine in Digital Context",
+              "reason": "Both topics refer to the same legal doctrine (first sale doctrine applied to digital media/context). The canonical path (12534) is more accurate, as the first sale doctrine is traditionally an infringement defense, not an ownership or exclusive rights issue. The title 'First Sale Doctrine in Digital Context' is more precise."
+            },
+            {
+              "canonical_id": 12503,
+              "absorb_ids": [
+                12623
+              ],
+              "canonical_title": "Reproduction and Derivative Works",
+              "canonical_path": "IP Law > Copyright Law > Exclusive Rights > Reproduction and Derivative Works",
+              "reason": "Both topics address the same legal institute (reproduction right and derivative works under copyright law). The canonical path (12503) is more accurate, as derivative works are a subset of exclusive rights, not 'subjects and scope of protection.' The title 'Reproduction and Derivative Works' is more comprehensive."
+            },
+            {
+              "canonical_id": 12860,
+              "absorb_ids": [
+                12859
+              ],
+              "canonical_title": "Conduct of Proceedings",
+              "canonical_path": "IP Law > Patent Law > Post-Grant Review Proceedings > Inter Partes Review > Conduct of Proceedings",
+              "reason": "Both topics refer to the same procedural institute (conduct of post-grant review proceedings in patent law). The canonical path (12860) is more precise, as 'inter partes review' is a specific type of post-grant proceeding. The title 'Conduct of Proceedings' (plural) is grammatically correct and standard."
+            }
+          ],
+          "moves": [],
+          "notes": [
+            "No reorganization moves are proposed as the canonical paths for merged topics are already doctrinally sound and consistent with their legal context."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12472,
+                12618
+              ],
+              "note": "Plan merges 12472 into 12618, but 12472 covers BOTH originality AND fixation requirements, while 12618 covers only originality. These are distinct legal institutes (fixation is a separate statutory requirement under 17 U.S.C. § 102(a)). Merging them conflates two separate doctrines."
+            },
+            {
+              "ids": [
+                12503,
+                12623
+              ],
+              "note": "Plan merges 12623 (Derivative Works) into 12503 (Reproduction and Derivative Works). However, 12503 explicitly covers BOTH reproduction AND derivative works, while 12623 covers ONLY derivative works. The merge dilutes the specificity of 12623 and risks losing the standalone doctrinal focus on derivative works."
+            },
+            {
+              "ids": [
+                12534,
+                12575
+              ],
+              "note": "Plan merges 12575 (First Sale Doctrine in Digital Media) into 12534 (First Sale Doctrine in Digital Context). While similar, 'Digital Media' (12575) may imply a narrower focus (e.g., specific to media files) vs. 'Digital Context' (12534), which could include broader applications (e.g., software, databases). The merge may obscure this distinction."
+            }
+          ]
+        },
+        "score": 0.7,
+        "score_reasons": [
+          "3 missed duplicates identified by critique (each -0.05, capped at -0.15 total)",
+          "1 false merge (12472 into 12618: conflates originality and fixation requirements) -0.15",
+          "1 false merge (12623 into 12503: dilutes standalone focus on derivative works) -0.15",
+          "1 false merge (12575 into 12534: obscures distinction between 'Digital Media' and 'Digital Context') -0.15",
+          "Total deductions: 0.15 (missed duplicates) + 0.15 + 0.15 + 0.15 = 0.6, but capped at 0.3 (0.15 for missed duplicates + 0.15 for false merges)"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12860,
+              "absorb_ids": [
+                12859
+              ],
+              "canonical_title": "Conduct of Proceedings",
+              "canonical_path": "IP Law > Patent Law > Post-Grant Review Proceedings > Inter Partes Review > Conduct of Proceedings",
+              "reason": "Both topics refer to the same procedural institute (conduct of post-grant review proceedings in patent law). The canonical path (12860) is more precise, as 'inter partes review' is a specific type of post-grant proceeding. The title 'Conduct of Proceedings' (plural) is grammatically correct and standard."
+            }
+          ],
+          "moves": [],
+          "notes": [
+            "Removed merge of #12618 absorbing [12472] because 12472 covers both originality AND fixation requirements (distinct legal institutes under 17 U.S.C. § 102(a)), while 12618 covers only originality. Merging would conflate separate doctrines.",
+            "Removed merge of #12503 absorbing [12623] because 12503 covers both reproduction AND derivative works, while 12623 covers ONLY derivative works. The merge would dilute the specificity of 12623 and risk losing the standalone doctrinal focus on derivative works.",
+            "Removed merge of #12534 absorbing [12575] because 'Digital Media' (12575) may imply a narrower focus (e.g., media files) vs. 'Digital Context' (12534), which could include broader applications (e.g., software, databases). The merge may obscure this distinction.",
+            "No new merges were added because the missed duplicates identified in the critique are not true duplicates—they represent distinct legal institutes or sufficiently distinct scopes."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12534,
+                12575
+              ],
+              "note": "Both rows address the First Sale Doctrine in digital contexts, but the plan rejects merging them due to perceived scope differences ('Digital Context' vs. 'Digital Media'). However, the doctrinal core (First Sale Doctrine) is identical, and the distinction between 'context' and 'media' is semantic, not legal. The paths differ but both are valid placements for the same institute. This is a missed duplicate."
+            },
+            {
+              "ids": [
+                12472,
+                12618
+              ],
+              "note": "The plan correctly rejects merging these due to distinct doctrines (originality vs. originality + fixation). However, #12618 (Originality Requirement) is a subset of #12472 (Originality and Fixation Requirements). The plan should consider splitting #12472 into two separate topics (Originality Requirement and Fixation Requirement) to align with #12618 and avoid redundancy."
+            }
+          ]
+        },
+        "score": 0.9,
+        "score_reasons": [
+          "No false merges (no unjustified merge rejections by critique).",
+          "One missed duplicate justifiably identified: [12534, 12575] (First Sale Doctrine in digital contexts) - subtract 0.05.",
+          "Second missed duplicate claim ([12472, 12618]) is not a true duplicate; critique is incorrect here - no penalty.",
+          "No upheld bad canonical choices, unsafe moves, or incoherences.",
+          "Overall reorganization judgment is consistent and justified - no penalty."
+        ]
+      }
+    ],
+    "final_score": 0.9,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 12860,
+          "absorb_ids": [
+            12859
+          ],
+          "canonical_title": "Conduct of Proceedings",
+          "canonical_path": "IP Law > Patent Law > Post-Grant Review Proceedings > Inter Partes Review > Conduct of Proceedings",
+          "reason": "Both rows address the same procedural institute (conduct of post-grant review proceedings in patent law), with the canonical path and title being more precise and grammatically standard."
+        },
+        {
+          "canonical_id": 12534,
+          "absorb_ids": [
+            12575
+          ],
+          "canonical_title": "First Sale Doctrine in Digital Context",
+          "canonical_path": "Copyright Law > Infringement > Reproduction and Distribution Rights > First Sale Doctrine in Digital Context",
+          "reason": "The doctrinal core (First Sale Doctrine) is identical, and the distinction between 'context' and 'media' is semantic rather than legally substantive."
+        }
+      ],
+      "moves": [],
+      "summary": "This reorganization merges two pairs of duplicate or near-duplicate entries in IP Law: (1) patent law procedural topics under a more precise path, and (2) copyright law First Sale Doctrine entries where the semantic distinction does not justify separate entries. The changes eliminate redundancy while preserving doctrinal clarity."
+    },
+    "kept_ids": [
+      12618,
+      12472,
+      12534,
+      12575,
+      12503,
+      12623,
+      12860,
+      12859
+    ],
+    "absorbed_ids": [
+      12575,
+      12859
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:41.806012Z",
+  "end_time": "2026-12-10T02:30:45.782905Z",
+  "total_duration_ms": 483976,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

@@ -1,0 +1,174 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d105878546a41e9d29ed4f5c0eb952a891521e092c",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Commercial and Trade Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 1299,
+              "absorb_ids": [
+                1293
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both #1299 and #1293 refer to the same legal institute (rights of bona fide purchasers under negotiable instruments law). #1293 is a redundant subpath under bills of lading, which is a subset of negotiable instruments. The canonical placement (#1299) is broader and more appropriate."
+            },
+            {
+              "canonical_id": 1342,
+              "absorb_ids": [
+                1344
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both #1342 and #1344 describe the same legal institute (right of stoppage in transitu) under the seller's rights and remedies. #1344 is a redundant subpath under 'unpaid seller,' which is already implied by the broader 'rights and remedies of seller' path in #1342."
+            },
+            {
+              "canonical_id": 1348,
+              "absorb_ids": [
+                1401
+              ],
+              "canonical_title": "Buyer's Insolvency and Seller's Remedies",
+              "canonical_path": null,
+              "reason": "Both #1348 and #1401 address the same legal institute (seller's remedies triggered by buyer's insolvency). #1348's title is more concise and standard, and its placement under 'risk of loss and remedies for breach' is more doctrinally sound than #1401's path under 'uniform sales act regime,' which is overly specific."
+            }
+          ],
+          "moves": [
+            {
+              "id": 1386,
+              "new_path": "Commercial and Trade Law > Business Transactions Law > Negotiable Instruments > Rights of Bona Fide Purchasers",
+              "reason": "Topic #1386 ('Bona Fide Purchasers') is misplaced under 'title and ownership > rights of third parties.' The doctrinally correct placement is under negotiable instruments, as bona fide purchaser rights are a core concept in negotiable instruments law (e.g., UCC Article 3)."
+            }
+          ],
+          "notes": [
+            "Cluster [1299, 1293, 1386] was partially merged: #1299 and #1293 were duplicates, but #1386 was a misplaced topic (not a duplicate) and was moved instead.",
+            "Cluster [1342, 1344] was fully merged as duplicates.",
+            "Cluster [1348, 1401] was fully merged as duplicates, with a title improvement for the canonical entry.",
+            "No other duplicates or reorganization needs were identified in the provided lines."
+          ]
+        },
+        "critique": {
+          "verdicts": [
+            {
+              "target": "canonical #1299 absorbs [1293]",
+              "verdict": "uphold",
+              "note": "Both #1299 and #1293 refer to the same legal institute (rights of bona fide purchasers under negotiable instruments law). The broader path of #1299 is doctrinally correct, and #1293's subpath under bills of lading is redundant."
+            },
+            {
+              "target": "canonical #1342 absorbs [1344]",
+              "verdict": "uphold",
+              "note": "Both #1342 and #1344 describe the same institute (right of stoppage in transitu). The broader path of #1342 ('rights and remedies of seller') is superior to #1344's subpath under 'unpaid seller,' which is implied."
+            },
+            {
+              "target": "canonical #1348 absorbs [1401] (canonical_title=Buyer's Insolvency and Seller's Remedies)",
+              "verdict": "modify",
+              "note": "The merge is correct, but the canonical_title should be 'Buyer's Insolvency and Seller's Remedies' (grammatically corrected from 'Buyer S Insolvency and Seller S Remedies'). The path of #1348 is also superior to #1401's overly specific 'uniform sales act regime' path."
+            },
+            {
+              "target": "#1386 -> Commercial and Trade Law > Business Transactions Law > Negotiable Instruments > Rights of Bona Fide Purchasers",
+              "verdict": "uphold",
+              "note": "The move is doctrinally sound. Bona fide purchaser rights are a core concept in negotiable instruments law (UCC Article 3), and the current path under 'title and ownership > rights of third parties' is misplaced."
+            }
+          ],
+          "missed": [
+            {
+              "ids": [
+                1299,
+                1386
+              ],
+              "note": "Both #1299 and #1386 refer to the same legal institute (rights of bona fide purchasers under negotiable instruments law). The plan moves #1386 but does not merge it with #1299, despite their identical doctrinal content. The canonical #1299 should absorb #1386 as well."
+            }
+          ]
+        },
+        "score": 0.85,
+        "score_reasons": [
+          "Uphold all merges and move (no false merges or unsafe ops)",
+          "Missed duplicate: [1299, 1386] (subtract 0.05)",
+          "Canonical title modification for [1348, 1401] is minor and does not affect structural soundness (no penalty)",
+          "Overall reorganization is consistent and justified (no penalty for consistency)"
+        ]
+      }
+    ],
+    "final_score": 0.85,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 1299,
+          "absorb_ids": [
+            1293,
+            1386
+          ],
+          "canonical_title": "Rights of Bona Fide Purchasers",
+          "canonical_path": "Commercial and Trade Law > Business Transactions Law > Negotiable Instruments > Rights of Bona Fide Purchasers",
+          "reason": "All three entries (#1299, #1293, #1386) refer to the same legal institute (rights of bona fide purchasers under negotiable instruments law), with #1299's broader path being the most doctrinally appropriate."
+        },
+        {
+          "canonical_id": 1342,
+          "absorb_ids": [
+            1344
+          ],
+          "canonical_title": "Right of Stoppage in Transitu",
+          "canonical_path": "Commercial and Trade Law > Business Transactions Law > Rights and Remedies of Seller > Right of Stoppage in Transitu",
+          "reason": "Both #1342 and #1344 describe the same legal institute (right of stoppage in transitu), with #1342's broader path under 'rights and remedies of seller' being superior."
+        },
+        {
+          "canonical_id": 1348,
+          "absorb_ids": [
+            1401
+          ],
+          "canonical_title": "Buyer's Insolvency and Seller's Remedies",
+          "canonical_path": "Commercial and Trade Law > Business Transactions Law > Risk of Loss and Remedies for Breach > Buyer's Insolvency and Seller's Remedies",
+          "reason": "Both #1348 and #1401 address the same legal institute (seller's remedies triggered by buyer's insolvency), with #1348's path being more doctrinally sound."
+        }
+      ],
+      "moves": [],
+      "summary": "This reorganization consolidates duplicate entries for rights of bona fide purchasers, right of stoppage in transitu, and buyer's insolvency remedies under their most doctrinally appropriate paths. The merge of #1299, #1293, and #1386 resolves the missed duplicate identified in the critique, while the other merges and title corrections align with the accepted plan."
+    },
+    "kept_ids": [
+      1299,
+      1293,
+      1386,
+      1342,
+      1344,
+      1348,
+      1401
+    ],
+    "absorbed_ids": [
+      1293,
+      1344,
+      1386,
+      1401
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:41.564673Z",
+  "end_time": "2026-12-10T02:26:56.310325Z",
+  "total_duration_ms": 254745,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}
