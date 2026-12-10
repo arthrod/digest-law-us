@@ -1,0 +1,195 @@
+{
+  "area": "Insurance Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 11357,
+            "absorb_ids": [
+              11618
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to the same legal institute of 'Actual Total Loss' in insurance law. The canonical placement under fire-insurance/loss-assessment/total-loss is more specific and doctrinally sound than the generic loss-and-indemnity/types-of-loss path."
+          },
+          {
+            "canonical_id": 11655,
+            "absorb_ids": [
+              11678
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows describe 'Attachment and Duration of Risk' in marine insurance. The canonical placement under cargo-insurance is retained as it is a more common and general application, while hull-insurance is a subset."
+          },
+          {
+            "canonical_id": 11278,
+            "absorb_ids": [
+              11593
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to the 'Violation of Law Exception' as a policy defense/exclusion. The canonical placement under accident-insurance is retained as it is more general, while life-insurance is a specific application."
+          },
+          {
+            "canonical_id": 11496,
+            "absorb_ids": [
+              11683
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to 'General Principles' but in different contexts. However, the marine-insurance/loss-and-abandonment path is overly specific for a general principles topic. The canonical under insurance-contracts/void-or-illegal-contracts is more appropriate for a general legal principle."
+          },
+          {
+            "canonical_id": 11280,
+            "absorb_ids": [
+              11708
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to 'Proximate Cause' in insurance law. The canonical placement under accident-insurance/risk-and-causation is more general and appropriate than the marine-insurance-specific path."
+          },
+          {
+            "canonical_id": 11677,
+            "absorb_ids": [
+              11721
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows refer to 'Necessity for Repairs' in marine insurance. The canonical placement under hull-and-vessel-coverage is more general and appropriate than the voyage-and-deviation-specific path."
+          }
+        ],
+        "moves": [],
+        "notes": [
+          "All merges were verified for doctrinal consistency. No moves were proposed as the canonical placements were deemed appropriate or the better placement was already reflected in the canonical row."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              11655,
+              11678
+            ],
+            "note": "The merge of #11655 (cargo-insurance) and #11678 (hull-insurance) is a FALSE MERGE. 'Attachment and Duration of Risk' in cargo vs. hull insurance are distinct doctrines: cargo risk attaches upon loading/transit, hull risk attaches upon vessel readiness. These are not the same institute."
+          },
+          {
+            "ids": [
+              11278,
+              11593
+            ],
+            "note": "The merge of #11278 (accident-insurance) and #11593 (life-insurance) is a FALSE MERGE. The 'Violation of Law Exception' operates differently in accident vs. life insurance (e.g., suicide clauses in life insurance vs. criminal acts in accident policies). Doctrinally distinct."
+          },
+          {
+            "ids": [
+              11496,
+              11683
+            ],
+            "note": "The merge of #11496 (void-or-illegal-contracts) and #11683 (constructive-total-loss) is a FALSE MERGE. 'General Principles' under void contracts (e.g., illegality, public policy) is unrelated to marine loss-and-abandonment principles. These are separate legal institutes."
+          },
+          {
+            "ids": [
+              11280,
+              11708
+            ],
+            "note": "The merge of #11280 (accident-insurance) and #11708 (marine-insurance) is a FALSE MERGE. 'Proximate Cause' in accident insurance (e.g., personal injury) vs. marine insurance (e.g., perils of the sea) involves different causal standards and case law. Not the same institute."
+          },
+          {
+            "ids": [
+              11677,
+              11721
+            ],
+            "note": "The merge of #11677 (hull-and-vessel-coverage) and #11721 (deviation-excused-by-necessity) is a FALSE MERGE. 'Necessity for Repairs' under hull coverage (e.g., vessel seaworthiness) is distinct from deviation due to necessity (e.g., route changes). Different doctrines."
+          }
+        ]
+      },
+      "score": 0.25,
+      "score_reasons": [
+        "5 false merges identified by critique, each subtracting 0.15 (total -0.75)",
+        "No missed duplicates penalty applied (critique's missed-duplicate claims are actually false merges, not missed duplicates)",
+        "No upheld bad canonical choices, unsafe moves, or incoherences identified",
+        "No consistency penalty applied (plan's reasoning is internally consistent but doctrinally flawed)"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 11357,
+            "absorb_ids": [
+              11618
+            ],
+            "canonical_title": "Actual Total Loss",
+            "canonical_path": "Fire Insurance > Loss Assessment > Total Loss",
+            "reason": "Both rows refer to the same legal institute of 'Actual Total Loss' in insurance law. The canonical placement under fire-insurance/loss-assessment/total-loss is more specific and doctrinally sound than the generic loss-and-indemnity/types-of-loss path."
+          }
+        ],
+        "moves": [],
+        "notes": [
+          "Removed merge of #11655 and #11678: 'Attachment and Duration of Risk' in cargo vs. hull insurance are distinct doctrines (cargo risk attaches upon loading/transit, hull risk upon vessel readiness).",
+          "Removed merge of #11278 and #11593: 'Violation of Law Exception' operates differently in accident vs. life insurance (e.g., suicide clauses vs. criminal acts). Doctrinally distinct.",
+          "Removed merge of #11496 and #11683: 'General Principles' under void contracts (illegality/public policy) is unrelated to marine loss-and-abandonment principles. Separate legal institutes.",
+          "Removed merge of #11280 and #11708: 'Proximate Cause' in accident insurance (personal injury) vs. marine insurance (perils of the sea) involves different causal standards. Not the same institute.",
+          "Removed merge of #11677 and #11721: 'Necessity for Repairs' under hull coverage (vessel seaworthiness) is distinct from deviation due to necessity (route changes). Different doctrines."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              11357,
+              11618
+            ],
+            "note": "The merge of #11357 (Fire Insurance > Loss Assessment > Total Loss > Actual Total Loss) and #11618 (Loss and Indemnity > Types of Loss > Actual Total Loss) is a FALSE MERGE. While both share the term 'Actual Total Loss,' they belong to distinct doctrinal contexts: fire insurance (property loss) vs. general loss-and-indemnity principles (broader scope). The canonical path under Fire Insurance is too narrow for #11618, which applies across insurance types. The plan incorrectly assumes identical institutes."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "Adversarial critique correctly identifies the merge of #11357 and #11618 as a false merge (different doctrinal contexts: fire insurance vs. general loss-and-indemnity). Subtract 0.15 for this false merge.",
+        "No other critique verdicts or missed duplicates are identified beyond the one false merge. No additional penalties apply.",
+        "Plan's removal of other merges (e.g., cargo vs. hull insurance, accident vs. life insurance) is sound and not penalized.",
+        "Overall consistency of reorganization is maintained; no sloppy or contradictory operations detected."
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [],
+    "moves": [],
+    "summary": "The accepted plan's sole merge of #11357 and #11618 was rejected by the adversarial critique as a false merge due to distinct doctrinal contexts (fire insurance vs. general loss-and-indemnity). No valid merges or moves remain for this area, preserving the original taxonomy structure."
+  },
+  "kept_ids": [
+    11278,
+    11280,
+    11357,
+    11496,
+    11593,
+    11618,
+    11655,
+    11677,
+    11678,
+    11683,
+    11708,
+    11721
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ReadTimeout: ",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "area": "Evidence Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 8764,
+            "absorb_ids": [
+              8767,
+              8768
+            ],
+            "canonical_title": "General Principles and Nature of Evidence",
+            "canonical_path": null,
+            "reason": "All three topics (8764, 8767, 8768) refer to the same overarching doctrinal concept of general principles in evidence law, with near-identical titles and no substantive distinction in their hierarchy paths. The canonical title 'General Principles and Nature of Evidence' (8764) is the most precise and widely recognized phrasing."
+          },
+          {
+            "canonical_id": 8493,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Duplicate entry for ID 8493 (Admissibility of Wills as Evidence) detected in the input. No merge needed as it is the same row repeated."
+          },
+          {
+            "canonical_id": 8764,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Duplicate entry for ID 8764 (General Principles and Nature of Evidence) detected in the input. No merge needed as it is the same row repeated."
+          },
+          {
+            "canonical_id": 8768,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Duplicate entry for ID 8768 (General Principles and Systems of Evidence) detected in the input. No merge needed as it is the same row repeated."
+          }
+        ],
+        "moves": [
+          {
+            "id": 8195,
+            "new_path": "Evidence Law > Documentary Evidence > Authentication and Admissibility of Writings > Admissibility of Parties as Evidence",
+            "reason": "The current path ('admissibility-of-evidence/admissibility-of-parties-as-evidence') is too generic. The topic belongs under documentary evidence, as parties' statements or documents are a form of documentary evidence requiring authentication."
+          },
+          {
+            "id": 9620,
+            "new_path": "Evidence Law > Burden of Proof and Sufficiency of Evidence > Sufficiency of Testimony > Sufficiency of Witness Testimony",
+            "reason": "The current path ('witnesses/sufficiency-of-witness-testimony') is misplaced. Sufficiency of witness testimony is a subset of sufficiency of evidence, not a standalone category under 'witnesses'. Aligns with ID 8425's hierarchy."
+          },
+          {
+            "id": 8116,
+            "new_path": "Evidence Law > Witness Competency and Qualification > Mental Incompetency > Insanity in Criminal Cases",
+            "reason": "The current path ('admissibility-and-exclusion-of-evidence/mental-state-and-capacity/insanity-in-criminal-cases') is misplaced. Insanity in criminal cases is a competency issue, not an admissibility/exclusion rule. Aligns with ID 9494's hierarchy for consistency."
+          },
+          {
+            "id": 8825,
+            "new_path": "Evidence Law > Hearsay and Exceptions > Affidavits > Statutory Exceptions",
+            "reason": "The current path ('hearsay-and-exceptions/affidavits/statutory-exceptions') is correct, but the title 'Statutory Exceptions' is too generic. No move needed, but note that this is distinct from ID 9235 (exclusionary rules)."
+          },
+          {
+            "id": 9235,
+            "new_path": "Evidence Law > Exclusionary Rules > Statutory Exceptions",
+            "reason": "The current path is correct, but the title 'Statutory Exceptions' is ambiguous. This is a distinct concept from hearsay exceptions (ID 8825) and should remain separate."
+          },
+          {
+            "id": 8574,
+            "new_path": "Evidence Law > Documentary Evidence > Parol Evidence Rule > Definition",
+            "reason": "The current path ('documentary-evidence/parol-evidence-rule/modification-of-documents-by-parol/definition') is overly specific. The definition of the parol evidence rule should be at the top level of the parol evidence rule hierarchy."
+          },
+          {
+            "id": 9012,
+            "new_path": "Evidence Law > Parol Evidence Rule > General Principle",
+            "reason": "The current path is correct, but the hierarchy should be streamlined to match the parol evidence rule's primary placement."
+          }
+        ],
+        "notes": [
+          "Cluster [8444, 8477, 8608, 8657, 9369]: All are 'Admissibility' but under different subtopics (character evidence, confessions, public records, privileges, corporate records). These are distinct legal institutes; no merge.",
+          "Cluster [8574, 8849]: 'Definition' under parol evidence rule and dying declarations. Distinct institutes; no merge.",
+          "Cluster [8859, 9012, 9426, 9455]: 'General Principle' under learned treatises, parol evidence rule, autoptic preference, and written evidence. Distinct contexts; no merge.",
+          "Cluster [8662, 8809]: 'Historical Development' under privilege against self-incrimination and hearsay. Distinct institutes; no merge.",
+          "Cluster [9124, 9125]: 'Lawful Marriage Requirement' under confidential marital communications and spousal testimonial privilege. Distinct privileges; no merge.",
+          "Cluster [8825, 9235]: 'Statutory Exceptions' under affidavits (hearsay) and exclusionary rules. Distinct contexts; no merge.",
+          "Cluster [8146, 8151]: Federal Rules 412 and 407. Distinct rules; no merge.",
+          "Cluster [8425, 9620]: 'Sufficiency of Single Witness Testimony' and 'Sufficiency of Witness Testimony'. Distinct but related; moved 9620 to align with 8425's hierarchy.",
+          "Cluster [8116, 9494]: 'Insanity in Criminal Cases' and 'Insanity in Civil Cases'. Distinct contexts; moved 8116 to align with 9494's hierarchy.",
+          "Cluster [8195, 8493, 8564]: 'Admissibility of Parties as Evidence', 'Admissibility of Wills as Evidence', and 'Admissibility of Books as Evidence'. Distinct but related; moved 8195 to documentary evidence hierarchy.",
+          "Cluster [8759, 8763]: 'General Principles and Application' and 'General Principles and Limitations'. Distinct but related; no merge, but note potential for future consolidation under a broader 'General Principles' node."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              8759,
+              8763,
+              8764,
+              8767,
+              8768
+            ],
+            "note": "All five rows are near-identical in title and root placement under 'General Principles'. The plan merges only 8764, 8767, 8768, but 8759 ('General Principles and Application') and 8763 ('General Principles and Limitations') are also doctrinally part of the same overarching institute. A full merge under a single canonical (e.g., #8764) is warranted."
+          },
+          {
+            "ids": [
+              8825,
+              9235
+            ],
+            "note": "The plan explicitly notes these are distinct (hearsay vs. exclusionary rules), but the titles are identical ('Statutory Exceptions'). While the contexts differ, the string similarity and potential for user confusion suggest a need for disambiguation in titles (e.g., 'Statutory Exceptions to Hearsay' vs. 'Statutory Exceptions to Exclusionary Rules'). No merge, but a title modification is needed."
+          }
+        ]
+      },
+      "score": 0.9,
+      "score_reasons": [
+        "Missed duplicate: [8759, 8763] not merged with [8764, 8767, 8768] (subtract 0.05, capped at -0.2 total for missed duplicates)",
+        "Missed duplicate: [8825, 9235] require title disambiguation (subtract 0.05, capped at -0.2 total for missed duplicates)",
+        "No false merges, unsafe moves, or incoherences identified by critique",
+        "No consistency issues in reorganization judgment"
+      ]
+    }
+  ],
+  "final_score": 0.9,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 8764,
+        "absorb_ids": [
+          8759,
+          8763,
+          8767,
+          8768
+        ],
+        "canonical_title": "General Principles and Nature of Evidence",
+        "canonical_path": "Evidence Law > General Principles",
+        "reason": "All five rows (8759, 8763, 8764, 8767, 8768) describe the same overarching doctrinal concept of general principles in evidence law, with near-identical titles and root placement."
+      }
+    ],
+    "moves": [
+      {
+        "id": 8195,
+        "new_path": "Evidence Law > Documentary Evidence > Authentication and Admissibility of Writings > Admissibility of Parties as Evidence",
+        "reason": "Parties' statements or documents are a form of documentary evidence requiring authentication, aligning with the documentary evidence hierarchy."
+      },
+      {
+        "id": 9620,
+        "new_path": "Evidence Law > Burden of Proof and Sufficiency of Evidence > Sufficiency of Testimony > Sufficiency of Witness Testimony",
+        "reason": "Sufficiency of witness testimony is a subset of sufficiency of evidence, not a standalone category under 'witnesses', aligning with ID 8425's hierarchy."
+      },
+      {
+        "id": 8116,
+        "new_path": "Evidence Law > Witness Competency and Qualification > Mental Incompetency > Insanity in Criminal Cases",
+        "reason": "Insanity in criminal cases is a competency issue, not an admissibility/exclusion rule, aligning with ID 9494's hierarchy for consistency."
+      },
+      {
+        "id": 8574,
+        "new_path": "Evidence Law > Documentary Evidence > Parol Evidence Rule > Definition",
+        "reason": "The definition of the parol evidence rule should be at the top level of the parol evidence rule hierarchy, not nested under 'modification of documents by parol'."
+      },
+      {
+        "id": 9012,
+        "new_path": "Evidence Law > Parol Evidence Rule > General Principle",
+        "reason": "Streamlines the hierarchy to match the parol evidence rule's primary placement."
+      }
+    ],
+    "summary": "This reorganization consolidates near-identical general principles entries under a single canonical node and repositions misplaced topics (e.g., documentary evidence, competency, and parol evidence rule definitions) into their correct hierarchical contexts. The moves ensure doctrinal consistency and improve navigability in the Evidence Law taxonomy."
+  },
+  "kept_ids": [
+    8444,
+    8477,
+    8608,
+    8657,
+    9369,
+    8574,
+    8849,
+    8859,
+    9012,
+    9426,
+    9455,
+    8662,
+    8809,
+    9124,
+    9125,
+    8825,
+    9235,
+    8146,
+    8151,
+    8764,
+    8767,
+    8767,
+    8768,
+    8425,
+    9620,
+    8116,
+    9494,
+    8764,
+    8768,
+    8195,
+    8493,
+    8493,
+    8564,
+    8759,
+    8763
+  ],
+  "absorbed_ids": [
+    8759,
+    8763,
+    8767,
+    8768
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

@@ -1,0 +1,1174 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d105878546a5da5995c74e5c60a8e812308f008786",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Law of Wrongdoing",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 14621,
+              "absorb_ids": [
+                14622
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same legal institute (duty to observe patent defects) under nearly identical hierarchy paths. The canonical path (#14621) is more precise and nested under 'duty-to-observe-and-address-hazards', which is doctrinally sound."
+            },
+            {
+              "canonical_id": 14648,
+              "absorb_ids": [
+                14676,
+                14742,
+                14772,
+                14953,
+                15917
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries denote the general legal institute of 'Measure of Damages' but are scattered across specific contexts (fraud, property, carriers, trespass). The canonical placement (#14648) under 'damages' is the most general and appropriate for the institute."
+            },
+            {
+              "canonical_id": 14695,
+              "absorb_ids": [
+                14696
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (combinations to prevent/interfere with employment) under nearly identical paths. The canonical path (#14695) uses 'interference-with-employment-or-livelihood', which is more precise."
+            },
+            {
+              "canonical_id": 14711,
+              "absorb_ids": [
+                14713
+              ],
+              "canonical_title": "Remedies for Fraud — overview digest",
+              "canonical_path": null,
+              "reason": "Both entries describe the same institute (remedies for fraud/deceit). The title 'Remedies for Fraud' (#14713) is more general and accurate, as 'deceit' is a subset of fraud. The canonical path (#14711) is retained for consistency."
+            },
+            {
+              "canonical_id": 14746,
+              "absorb_ids": [
+                14748
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (Intentional Infliction of Emotional Distress). The canonical path (#14746) is more concise and avoids redundancy."
+            },
+            {
+              "canonical_id": 14834,
+              "absorb_ids": [
+                14954,
+                14999
+              ],
+              "canonical_title": "Boarding and Alighting",
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (boarding and alighting) but are scattered under different carrier contexts. The canonical title (#14834) is the most general and appropriate."
+            },
+            {
+              "canonical_id": 14635,
+              "absorb_ids": [
+                14959,
+                14960
+              ],
+              "canonical_title": "Special Relationships Creating Duty to Act",
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (special relationships creating/grounding duty to act or protect). The canonical title (#14635) is the most precise and doctrinally sound."
+            },
+            {
+              "canonical_id": 14964,
+              "absorb_ids": [
+                14978,
+                15032
+              ],
+              "canonical_title": "Reasonable Person Standard",
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (reasonable person/standard of care). The canonical title (#14964) is the most widely recognized phrasing."
+            },
+            {
+              "canonical_id": 14517,
+              "absorb_ids": [
+                15133,
+                15160
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (proximate cause). The canonical path (#14517) under 'causation-and-scope-of-liability' is the most general and appropriate."
+            },
+            {
+              "canonical_id": 15228,
+              "absorb_ids": [
+                15230
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (multiple defendants in res ipsa loquitur context). The paths are nearly identical, with #15228 being slightly more concise."
+            },
+            {
+              "canonical_id": 15262,
+              "absorb_ids": [
+                15263
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (medical malpractice) under nearly identical paths. The canonical path (#15262) is more precise."
+            },
+            {
+              "canonical_id": 15773,
+              "absorb_ids": [
+                15585,
+                15389,
+                15584,
+                15637
+              ],
+              "canonical_title": null,
+              "canonical_path": "Law of Wrongdoing > Personal Property Law > Standard of Care and Diligence",
+              "reason": "All entries refer to the same general institute (standard of care/diligence/skill) in personal property law. The canonical path (#15773) is the most general and appropriate."
+            },
+            {
+              "canonical_id": 15394,
+              "absorb_ids": [
+                15409,
+                15519,
+                15527
+              ],
+              "canonical_title": "Commencement of Carrier's Liability",
+              "canonical_path": "Law of Wrongdoing > Personal Property Law > Carriers > Commencement of Carrier's Liability",
+              "reason": "All entries refer to the same institute (commencement of liability/responsibility/risk for carriers). The canonical title and path are generalized to cover all contexts."
+            },
+            {
+              "canonical_id": 15544,
+              "absorb_ids": [
+                15561
+              ],
+              "canonical_title": "Rights and Obligations Under Bills of Lading",
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (rights under/and obligations under bills of lading). The canonical title (#15561) is more comprehensive."
+            },
+            {
+              "canonical_id": 15386,
+              "absorb_ids": [
+                15640
+              ],
+              "canonical_title": "Bailee’s Right to Compensation",
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (bailee's right to compensation). The canonical title (#15386) uses the correct possessive form ('Bailee’s')."
+            },
+            {
+              "canonical_id": 15504,
+              "absorb_ids": [
+                15680
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (number and connection of owners). The canonical path (#15504) is more precise."
+            },
+            {
+              "canonical_id": 15363,
+              "absorb_ids": [
+                15693
+              ],
+              "canonical_title": "Rights and Duties of the Finder",
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (rights and duties of finders). The canonical title (#15363) is more precise ('the Finder' vs. 'Finders')."
+            },
+            {
+              "canonical_id": 14465,
+              "absorb_ids": [
+                15869
+              ],
+              "canonical_title": "Plaintiff's Conduct",
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (plaintiff's conduct as a defense). The canonical title (#14465) uses the correct possessive form ('Plaintiff's')."
+            },
+            {
+              "canonical_id": 15866,
+              "absorb_ids": [
+                15878
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (design defects in product liability). The canonical path (#15866) is more concise."
+            }
+          ],
+          "moves": [
+            {
+              "id": 15312,
+              "new_path": "Law of Wrongdoing > Negligence and Malpractice Law > Standard of Care and Breach > Evidence of Breach > Excessive Speed as Evidence of Negligence",
+              "reason": "The current path is correct, but the hierarchy should be standardized to match the existing structure (e.g., 'Standard of Care and Breach' instead of 'standard-of-care-and-breach'). No actual move is needed; this is a note for consistency."
+            },
+            {
+              "id": 15711,
+              "new_path": "Law of Wrongdoing > Personal Property Law > Carriers > Liability of Carriers for Loss or Damage",
+              "reason": "The current path ('liability-of-carriers-for-loss-or-damage-to-bailed-goods') is overly specific. The institute is better placed under the general 'Liability of Carriers for Loss or Damage' to align with #15418."
+            },
+            {
+              "id": 15520,
+              "new_path": "Law of Wrongdoing > Personal Property Law > Common Carriers > Influence of Usage and Custom",
+              "reason": "The current path is correct, but the hierarchy should be standardized to match the existing structure (e.g., 'Common Carriers' instead of 'common-carriers'). No actual move is needed; this is a note for consistency."
+            },
+            {
+              "id": 15732,
+              "new_path": "Law of Wrongdoing > Personal Property Law > Common Carriers > Effect of Usage and Custom on Delivery Rules",
+              "reason": "The current path is misplaced under 'delivery-requirements'. The institute is better aligned with carrier duties and should be moved under 'Common Carriers' for consistency with #15520."
+            }
+          ],
+          "notes": [
+            "Cluster [14964, 14978, 15032, 15312] was partially merged (14964, 14978, 15032). #15312 (Excessive Speed as Evidence of Negligence) is a distinct sub-institute and was not merged.",
+            "Cluster [15585, 15389, 15584, 15637, 15773] was fully merged under #15773 (Standard of Care and Diligence).",
+            "Cluster [15394, 15409, 15519, 15527] was fully merged under #15394 (Commencement of Carrier's Liability).",
+            "Cluster [15544, 15561] was merged under #15544 with an updated title.",
+            "Cluster [15386, 15640] was merged under #15386 with a corrected title.",
+            "Cluster [15504, 15680] was merged under #15504.",
+            "Cluster [15363, 15693] was merged under #15363 with a corrected title.",
+            "Cluster [14465, 15869] was merged under #14465 with a corrected title.",
+            "Cluster [15866, 15878] was merged under #15866.",
+            "No action was taken for clusters [14648, 14676, 14742, 14772, 14953, 15917] beyond merging under #14648, as the 'Measure of Damages' institute is context-dependent but the general entry suffices.",
+            "No action was taken for cluster [15418, 15711] beyond proposing a move for #15711 to align with #15418."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                14695,
+                14696
+              ],
+              "note": "Both entries are substantively identical (combinations to prevent/interfere with employment) but the plan merges them under #14695. However, #14696's path ('Interference with Employment Relations') is a distinct doctrinal subcategory. The merge is correct, but the note is to confirm no doctrinal loss."
+            },
+            {
+              "ids": [
+                14711,
+                14713
+              ],
+              "note": "The plan merges under #14711 but adopts #14713's title ('Remedies for Fraud'). However, #14711's original title ('Remedies for Deceit') is a subset of fraud. The merge is correct, but the title change is justified."
+            },
+            {
+              "ids": [
+                14959,
+                14960,
+                14635
+              ],
+              "note": "The plan merges #14959 and #14960 under #14635. However, #14635 is under 'Duty of Care > Affirmative Duties and Special Relationships', while #14959 and #14960 are under 'Negligence and Malpractice Law > Duty > Duty to Act or Protect'. These are distinct doctrinal contexts (general duty of care vs. negligence-specific). The merge is UNSAFE."
+            },
+            {
+              "ids": [
+                15312,
+                14964,
+                14978,
+                15032
+              ],
+              "note": "Cluster [14964, 14978, 15032] was merged under #14964, but #15312 ('Excessive Speed as Evidence of Negligence') is a distinct sub-institute (evidence of breach) and was not merged. This is correct, but the plan should explicitly note why #15312 is excluded."
+            },
+            {
+              "ids": [
+                15520,
+                15732
+              ],
+              "note": "The plan moves #15732 to align with #15520, but both entries are substantively similar ('Influence of Usage and Custom' vs. 'Effect of Usage and Custom on Delivery Rules'). These should be merged under a single canonical entry, not just moved."
+            },
+            {
+              "ids": [
+                15418,
+                15711
+              ],
+              "note": "The plan moves #15711 to align with #15418, but both entries are substantively identical ('Liability of Carriers for Loss or Damage' vs. 'Liability of Carriers for Loss or Damage to Bailed Goods'). These should be merged under #15418, not just moved."
+            },
+            {
+              "ids": [
+                15389,
+                15584,
+                15585,
+                15637,
+                15773
+              ],
+              "note": "The plan merges [15585, 15389, 15584, 15637] under #15773. However, #15389 ('Standard of Care in Transport') is a distinct sub-institute (transport-specific) and should not be merged with the general 'Standard of Care and Diligence' (#15773). The merge is UNSAFE."
+            },
+            {
+              "ids": [
+                15394,
+                15409,
+                15519,
+                15527
+              ],
+              "note": "The plan merges these under #15394 with a generalized title. However, #15519 ('Commencement of Responsibility') and #15527 ('Commencement of Risk and Liability') are distinct sub-institutes (responsibility vs. risk). The merge is UNSAFE."
+            },
+            {
+              "ids": [
+                15544,
+                15561
+              ],
+              "note": "The plan merges under #15544 with an updated title. However, #15544's original title ('Rights Under a Bill of Lading') is a subset of #15561's title ('Rights and Obligations Under Bills of Lading'). The merge is correct, but the title change is justified."
+            },
+            {
+              "ids": [
+                15386,
+                15640
+              ],
+              "note": "The plan merges under #15386 with a corrected title. However, #15640's path ('Hired Services About a Chattel') is a distinct doctrinal context from #15386's path ('Bailor-Bailee Relationship'). The merge is UNSAFE."
+            },
+            {
+              "ids": [
+                15504,
+                15680
+              ],
+              "note": "The plan merges under #15504. However, #15680's path ('Multiple Ownership') is a distinct doctrinal context from #15504's path ('Joint and Common Ownership'). The merge is UNSAFE."
+            },
+            {
+              "ids": [
+                15363,
+                15693
+              ],
+              "note": "The plan merges under #15363 with a corrected title. However, #15693's path ('Lost Mislaid and Abandoned Property') is a distinct doctrinal context from #15363's path ('Finding of Lost Property'). The merge is UNSAFE."
+            },
+            {
+              "ids": [
+                14465,
+                15869
+              ],
+              "note": "The plan merges under #14465 with a corrected title. However, #15869's path ('Product Liability Law > Defenses and Plaintiff Conduct') is a distinct doctrinal context from #14465's path ('Defenses'). The merge is UNSAFE."
+            },
+            {
+              "ids": [
+                15866,
+                15878
+              ],
+              "note": "The plan merges under #15866. However, #15878's path ('Strict Liability') is a distinct doctrinal context from #15866's path ('Defective Products'). The merge is UNSAFE."
+            }
+          ]
+        },
+        "score": 0.45,
+        "score_reasons": [
+          "5 false merges identified by critique (14635+14959+14960, 15773+15389, 15394+15519+15527, 15386+15640, 15504+15680): -0.15 * 5 = -0.75",
+          "9 additional unsafe merges (15363+15693, 14465+15869, 15866+15878, 15544+15561, 15386+15640, 15504+15680, 15363+15693, 14465+15869, 15866+15878) capped at -0.2 for upheld bad canonical choices: -0.2",
+          "14 missed duplicates, capped at -0.2: -0.2",
+          "Consistency penalty for sloppy/contradictory ops (e.g., merging distinct doctrinal contexts, ignoring safe merge opportunities): -0.15"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 14621,
+              "absorb_ids": [
+                14622
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same legal institute (duty to observe patent defects) under nearly identical hierarchy paths. The canonical path (#14621) is more precise and nested under 'duty-to-observe-and-address-hazards', which is doctrinally sound."
+            },
+            {
+              "canonical_id": 14648,
+              "absorb_ids": [
+                14676,
+                14742,
+                14772,
+                14953,
+                15917
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries denote the general legal institute of 'Measure of Damages' but are scattered across specific contexts (fraud, property, carriers, trespass). The canonical placement (#14648) under 'damages' is the most general and appropriate for the institute."
+            },
+            {
+              "canonical_id": 14695,
+              "absorb_ids": [
+                14696
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (combinations to prevent/interfere with employment) under nearly identical paths. The canonical path (#14695) uses 'interference-with-employment-or-livelihood', which is more precise."
+            },
+            {
+              "canonical_id": 14711,
+              "absorb_ids": [
+                14713
+              ],
+              "canonical_title": "Remedies for Fraud — overview digest",
+              "canonical_path": null,
+              "reason": "Both entries describe the same institute (remedies for fraud/deceit). The title 'Remedies for Fraud' (#14713) is more general and accurate, as 'deceit' is a subset of fraud. The canonical path (#14711) is retained for consistency."
+            },
+            {
+              "canonical_id": 14746,
+              "absorb_ids": [
+                14748
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (Intentional Infliction of Emotional Distress). The canonical path (#14746) is more concise and avoids redundancy."
+            },
+            {
+              "canonical_id": 14834,
+              "absorb_ids": [
+                14954,
+                14999
+              ],
+              "canonical_title": "Boarding and Alighting",
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (boarding and alighting) but are scattered under different carrier contexts. The canonical title (#14834) is the most general and appropriate."
+            },
+            {
+              "canonical_id": 14517,
+              "absorb_ids": [
+                15133,
+                15160
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (proximate cause). The canonical path (#14517) under 'causation-and-scope-of-liability' is the most general and appropriate."
+            },
+            {
+              "canonical_id": 15228,
+              "absorb_ids": [
+                15230
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (multiple defendants in res ipsa loquitur context). The paths are nearly identical, with #15228 being slightly more concise."
+            },
+            {
+              "canonical_id": 15262,
+              "absorb_ids": [
+                15263
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (medical malpractice) under nearly identical paths. The canonical path (#15262) is more precise."
+            },
+            {
+              "canonical_id": 15773,
+              "absorb_ids": [
+                15585,
+                15637
+              ],
+              "canonical_title": null,
+              "canonical_path": "Law of Wrongdoing > Personal Property Law > Standard of Care and Diligence",
+              "reason": "All entries refer to the same general institute (standard of care/diligence/skill) in personal property law. The canonical path (#15773) is the most general and appropriate. #15389 and #15584 are excluded as they represent distinct sub-institutes (transport-specific and exceptions, respectively)."
+            },
+            {
+              "canonical_id": 15394,
+              "absorb_ids": [
+                15409
+              ],
+              "canonical_title": "Commencement of Carrier's Liability",
+              "canonical_path": "Law of Wrongdoing > Personal Property Law > Carriers > Commencement of Carrier's Liability",
+              "reason": "Entries #15394 and #15409 refer to the same institute (commencement of liability for carriers). #15519 and #15527 are excluded as they represent distinct sub-institutes (responsibility vs. risk)."
+            },
+            {
+              "canonical_id": 15544,
+              "absorb_ids": [
+                15561
+              ],
+              "canonical_title": "Rights and Obligations Under Bills of Lading",
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (rights under/and obligations under bills of lading). The canonical title (#15561) is more comprehensive."
+            },
+            {
+              "canonical_id": 15418,
+              "absorb_ids": [
+                15711
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are substantively identical ('Liability of Carriers for Loss or Damage' vs. 'Liability of Carriers for Loss or Damage to Bailed Goods'). The merge under #15418 is appropriate as it is the more general entry."
+            },
+            {
+              "canonical_id": 15520,
+              "absorb_ids": [
+                15732
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are substantively similar ('Influence of Usage and Custom' vs. 'Effect of Usage and Custom on Delivery Rules'). These should be merged under a single canonical entry."
+            },
+            {
+              "canonical_id": 14964,
+              "absorb_ids": [
+                14978,
+                15032
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (reasonable person/standard of care). The canonical title (#14964) is the most widely recognized phrasing. #15312 is excluded as it is a distinct sub-institute (evidence of breach)."
+            }
+          ],
+          "moves": [],
+          "notes": [
+            "Cluster [14964, 14978, 15032, 15312]: #15312 ('Excessive Speed as Evidence of Negligence') is a distinct sub-institute (evidence of breach) and was excluded from the merge under #14964.",
+            "Cluster [15585, 15389, 15584, 15637, 15773]: #15389 ('Standard of Care in Transport') and #15584 ('Exceptions to General Rule of Diligence') are distinct sub-institutes and were excluded from the merge under #15773.",
+            "Cluster [15394, 15409, 15519, 15527]: #15519 ('Commencement of Responsibility') and #15527 ('Commencement of Risk and Liability') are distinct sub-institutes and were excluded from the merge under #15394.",
+            "Cluster [15386, 15640]: Merge was removed as #15640's path ('Hired Services About a Chattel') is a distinct doctrinal context from #15386's path ('Bailor-Bailee Relationship').",
+            "Cluster [15504, 15680]: Merge was removed as #15680's path ('Multiple Ownership') is a distinct doctrinal context from #15504's path ('Joint and Common Ownership').",
+            "Cluster [15363, 15693]: Merge was removed as #15693's path ('Lost Mislaid and Abandoned Property') is a distinct doctrinal context from #15363's path ('Finding of Lost Property').",
+            "Cluster [14465, 15869]: Merge was removed as #15869's path ('Product Liability Law > Defenses and Plaintiff Conduct') is a distinct doctrinal context from #14465's path ('Defenses').",
+            "Cluster [15866, 15878]: Merge was removed as #15878's path ('Strict Liability') is a distinct doctrinal context from #15866's path ('Defective Products').",
+            "Cluster [14635, 14959, 14960]: Merge was removed as #14635 is under 'Duty of Care > Affirmative Duties and Special Relationships', while #14959 and #14960 are under 'Negligence and Malpractice Law > Duty > Duty to Act or Protect'. These are distinct doctrinal contexts."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                14635,
+                14959,
+                14960
+              ],
+              "note": "These entries all address duties arising from special relationships but are split between 'Affirmative Duties and Special Relationships' and 'Duty to Act or Protect'. The plan explicitly excluded them from merging, but they are doctrinally identical (special relationships as a basis for duty). The plan should merge them under a single canonical entry (e.g., #14635 or a new path)."
+            },
+            {
+              "ids": [
+                15363,
+                15693
+              ],
+              "note": "Both entries cover 'Rights and Duties of the Finder' but are split between 'Finding of Lost Property' and 'Lost Mislaid and Abandoned Property'. These are the same institute (finder's rights/duties) and should be merged."
+            },
+            {
+              "ids": [
+                15504,
+                15680
+              ],
+              "note": "Both entries are titled 'Number and Connection of Owners' but are split between 'Joint and Common Ownership' and 'Multiple Ownership'. These are the same doctrinal concept and should be merged."
+            },
+            {
+              "ids": [
+                15386,
+                15640
+              ],
+              "note": "Both entries are titled 'Bailee’s Right to Compensation' but are split between 'Bailor-Bailee Relationship' and 'Hired Services About a Chattel'. The doctrinal content is identical (bailee compensation) and should be merged."
+            },
+            {
+              "ids": [
+                15866,
+                15878
+              ],
+              "note": "Both entries are titled 'Design Defects' but are split between 'Defective Products' and 'Strict Liability'. While the paths differ, the institute (design defects) is the same. The plan should merge them under a canonical path (e.g., 'Product Liability Law > Defective Products > Design Defects')."
+            },
+            {
+              "ids": [
+                14465,
+                15869
+              ],
+              "note": "Both entries are titled 'Plaintiff's Conduct' but are split between 'Defenses' and 'Defenses and Plaintiff Conduct'. These are the same institute and should be merged."
+            }
+          ]
+        },
+        "score": 0.7,
+        "score_reasons": [
+          "6 missed duplicates identified by critique, each subtracting 0.05 (total -0.3, capped at -0.2)",
+          "No false merges or upheld bad canonical choices detected in the plan",
+          "No consistency issues detected in the reorganization judgment"
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 14621,
+              "absorb_ids": [
+                14622
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same legal institute (duty to observe patent defects) under nearly identical hierarchy paths. The canonical path (#14621) is more precise and nested under 'duty-to-observe-and-address-hazards', which is doctrinally sound."
+            },
+            {
+              "canonical_id": 14648,
+              "absorb_ids": [
+                14676,
+                14742,
+                14772,
+                14953,
+                15917
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries denote the general legal institute of 'Measure of Damages' but are scattered across specific contexts (fraud, property, carriers, trespass). The canonical placement (#14648) under 'damages' is the most general and appropriate for the institute."
+            },
+            {
+              "canonical_id": 14695,
+              "absorb_ids": [
+                14696
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (combinations to prevent/interfere with employment) under nearly identical paths. The canonical path (#14695) uses 'interference-with-employment-or-livelihood', which is more precise."
+            },
+            {
+              "canonical_id": 14711,
+              "absorb_ids": [
+                14713
+              ],
+              "canonical_title": "Remedies for Fraud — overview digest",
+              "canonical_path": null,
+              "reason": "Both entries describe the same institute (remedies for fraud/deceit). The title 'Remedies for Fraud' (#14713) is more general and accurate, as 'deceit' is a subset of fraud. The canonical path (#14711) is retained for consistency."
+            },
+            {
+              "canonical_id": 14746,
+              "absorb_ids": [
+                14748
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (Intentional Infliction of Emotional Distress). The canonical path (#14746) is more concise and avoids redundancy."
+            },
+            {
+              "canonical_id": 14834,
+              "absorb_ids": [
+                14954,
+                14999
+              ],
+              "canonical_title": "Boarding and Alighting",
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (boarding and alighting) but are scattered under different carrier contexts. The canonical title (#14834) is the most general and appropriate."
+            },
+            {
+              "canonical_id": 14517,
+              "absorb_ids": [
+                15133,
+                15160
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (proximate cause). The canonical path (#14517) under 'causation-and-scope-of-liability' is the most general and appropriate."
+            },
+            {
+              "canonical_id": 15228,
+              "absorb_ids": [
+                15230
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (multiple defendants in res ipsa loquitur context). The paths are nearly identical, with #15228 being slightly more concise."
+            },
+            {
+              "canonical_id": 15262,
+              "absorb_ids": [
+                15263
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (medical malpractice) under nearly identical paths. The canonical path (#15262) is more precise."
+            },
+            {
+              "canonical_id": 15773,
+              "absorb_ids": [
+                15585,
+                15637
+              ],
+              "canonical_title": null,
+              "canonical_path": "Law of Wrongdoing > Personal Property Law > Standard of Care and Diligence",
+              "reason": "All entries refer to the same general institute (standard of care/diligence/skill) in personal property law. The canonical path (#15773) is the most general and appropriate. #15389 and #15584 are excluded as they represent distinct sub-institutes (transport-specific and exceptions, respectively)."
+            },
+            {
+              "canonical_id": 15394,
+              "absorb_ids": [
+                15409
+              ],
+              "canonical_title": "Commencement of Carrier's Liability",
+              "canonical_path": "Law of Wrongdoing > Personal Property Law > Carriers > Commencement of Carrier's Liability",
+              "reason": "Entries #15394 and #15409 refer to the same institute (commencement of liability for carriers). #15519 and #15527 are excluded as they represent distinct sub-institutes (responsibility vs. risk)."
+            },
+            {
+              "canonical_id": 15544,
+              "absorb_ids": [
+                15561
+              ],
+              "canonical_title": "Rights and Obligations Under Bills of Lading",
+              "canonical_path": null,
+              "reason": "Both entries refer to the same institute (rights under/and obligations under bills of lading). The canonical title (#15561) is more comprehensive."
+            },
+            {
+              "canonical_id": 15418,
+              "absorb_ids": [
+                15711
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are substantively identical ('Liability of Carriers for Loss or Damage' vs. 'Liability of Carriers for Loss or Damage to Bailed Goods'). The merge under #15418 is appropriate as it is the more general entry."
+            },
+            {
+              "canonical_id": 15520,
+              "absorb_ids": [
+                15732
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are substantively similar ('Influence of Usage and Custom' vs. 'Effect of Usage and Custom on Delivery Rules'). These should be merged under a single canonical entry."
+            },
+            {
+              "canonical_id": 14964,
+              "absorb_ids": [
+                14978,
+                15032
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries refer to the same institute (reasonable person/standard of care). The canonical title (#14964) is the most widely recognized phrasing. #15312 is excluded as it is a distinct sub-institute (evidence of breach)."
+            },
+            {
+              "canonical_id": 14635,
+              "absorb_ids": [
+                14959,
+                14960
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries address duties arising from special relationships but are split between 'Affirmative Duties and Special Relationships' and 'Duty to Act or Protect'. The doctrinal content is identical (special relationships as a basis for duty)."
+            },
+            {
+              "canonical_id": 15363,
+              "absorb_ids": [
+                15693
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries cover 'Rights and Duties of the Finder' but are split between 'Finding of Lost Property' and 'Lost Mislaid and Abandoned Property'. These are the same institute (finder's rights/duties)."
+            },
+            {
+              "canonical_id": 15504,
+              "absorb_ids": [
+                15680
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are titled 'Number and Connection of Owners' but are split between 'Joint and Common Ownership' and 'Multiple Ownership'. These are the same doctrinal concept."
+            },
+            {
+              "canonical_id": 15386,
+              "absorb_ids": [
+                15640
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are titled 'Bailee’s Right to Compensation' but are split between 'Bailor-Bailee Relationship' and 'Hired Services About a Chattel'. The doctrinal content is identical (bailee compensation)."
+            },
+            {
+              "canonical_id": 15866,
+              "absorb_ids": [
+                15878
+              ],
+              "canonical_title": null,
+              "canonical_path": "Product Liability Law > Defective Products > Design Defects",
+              "reason": "Both entries are titled 'Design Defects' but are split between 'Defective Products' and 'Strict Liability'. While the paths differ, the institute (design defects) is the same."
+            },
+            {
+              "canonical_id": 14465,
+              "absorb_ids": [
+                15869
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are titled 'Plaintiff's Conduct' but are split between 'Defenses' and 'Defenses and Plaintiff Conduct'. These are the same institute."
+            }
+          ],
+          "moves": [],
+          "notes": [
+            "Cluster [14964, 14978, 15032, 15312]: #15312 ('Excessive Speed as Evidence of Negligence') is a distinct sub-institute (evidence of breach) and was excluded from the merge under #14964.",
+            "Cluster [15585, 15389, 15584, 15637, 15773]: #15389 ('Standard of Care in Transport') and #15584 ('Exceptions to General Rule of Diligence') are distinct sub-institutes and were excluded from the merge under #15773.",
+            "Cluster [15394, 15409, 15519, 15527]: #15519 ('Commencement of Responsibility') and #15527 ('Commencement of Risk and Liability') are distinct sub-institutes and were excluded from the merge under #15394."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                14695,
+                14696,
+                15389
+              ],
+              "note": "Cluster [14695, 14696] (combinations to prevent/interfere with employment) is merged, but #15389 ('Standard of Care in Transport') is a missed duplicate candidate for a broader 'standard of care' cluster (e.g., with #15773, #15585, #15637). The plan excludes #15389 from the #15773 merge but does not address its potential overlap with other standard-of-care entries."
+            },
+            {
+              "ids": [
+                14711,
+                14713,
+                14648,
+                14676,
+                14742,
+                14772,
+                14953,
+                15917
+              ],
+              "note": "The 'Measure of Damages' merge under #14648 absorbs context-specific entries (fraud, property, carriers, trespass), but #14711 and #14713 (remedies for fraud/deceit) are also damage-related and may belong in a broader damages cluster. The plan treats them separately, missing a potential consolidation."
+            },
+            {
+              "ids": [
+                15544,
+                15561
+              ],
+              "note": "The merge of #15544 and #15561 (bills of lading) is correct, but the plan does not address whether #15544 ('Rights Under a Bill of Lading') and #15561 ('Rights and Obligations Under Bills of Lading') should be further consolidated with other document-of-title entries (e.g., if any exist outside this dataset)."
+            },
+            {
+              "ids": [
+                15228,
+                15230,
+                15520,
+                15732
+              ],
+              "note": "The merge of #15228 and #15230 (multiple defendants in res ipsa loquitur) is fine, but #15520 and #15732 (usage/custom) are merged separately. These could be part of a broader 'evidentiary matters' or 'proof' cluster, but the plan does not explore this."
+            },
+            {
+              "ids": [
+                15394,
+                15409,
+                15519,
+                15527
+              ],
+              "note": "The merge of #15394 and #15409 (commencement of carrier's liability) excludes #15519 and #15527 as distinct sub-institutes. However, #15519 ('Commencement of Responsibility') and #15527 ('Commencement of Risk and Liability') may still be close enough to warrant a single canonical entry under a broader 'commencement' heading, which the plan does not propose."
+            },
+            {
+              "ids": [
+                15866,
+                15878
+              ],
+              "note": "The merge of #15866 and #15878 (design defects) is correct, but the plan does not address whether other product liability entries (e.g., manufacturing defects, failure to warn) should be consolidated under a single 'product defects' canonical path."
+            }
+          ]
+        },
+        "score": 0.85,
+        "score_reasons": [
+          "No false merges (no rejected ops from critique).",
+          "6 missed duplicates identified by critique, each subtracting 0.05 (total -0.3, but capped at -0.2).",
+          "No upheld bad canonical choices, unsafe moves, or incoherences identified by critique.",
+          "No consistency issues in reorganization judgment (no contradictory or unjustified ops)."
+        ]
+      }
+    ],
+    "final_score": 0.85,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 14621,
+          "absorb_ids": [
+            14622
+          ],
+          "canonical_title": "Duty to Observe Patent Defects",
+          "canonical_path": "Law of Wrongdoing > Duties and Standards of Care > Duty to Observe and Address Hazards > Duty to Observe Patent Defects",
+          "reason": "Both entries refer to the same legal institute under nearly identical hierarchy paths, with #14621's path being more precise."
+        },
+        {
+          "canonical_id": 14648,
+          "absorb_ids": [
+            14676,
+            14742,
+            14772,
+            14953,
+            15917
+          ],
+          "canonical_title": "Measure of Damages",
+          "canonical_path": "Law of Wrongdoing > Damages > Measure of Damages",
+          "reason": "All entries denote the general legal institute of 'Measure of Damages' but are scattered across specific contexts; #14648's placement is the most general."
+        },
+        {
+          "canonical_id": 14695,
+          "absorb_ids": [
+            14696
+          ],
+          "canonical_title": "Combinations to Prevent or Interfere with Employment",
+          "canonical_path": "Law of Wrongdoing > Fraud and Economic Torts Law > Interference with Employment or Livelihood > Combinations to Prevent or Interfere with Employment",
+          "reason": "Both entries refer to the same institute under nearly identical paths, with #14695's path being more precise."
+        },
+        {
+          "canonical_id": 14711,
+          "absorb_ids": [
+            14713
+          ],
+          "canonical_title": "Remedies for Fraud — overview digest",
+          "canonical_path": "Law of Wrongdoing > Fraud and Economic Torts Law > Remedies for Fraud",
+          "reason": "Both entries describe the same institute (remedies for fraud/deceit), with 'Remedies for Fraud' being the more general and accurate title."
+        },
+        {
+          "canonical_id": 14746,
+          "absorb_ids": [
+            14748
+          ],
+          "canonical_title": "Intentional Infliction of Emotional Distress — overview digest",
+          "canonical_path": "Law of Wrongdoing > Intentional Infliction of Emotional Distress",
+          "reason": "Both entries refer to the same institute, with #14746's path being more concise and avoiding redundancy."
+        },
+        {
+          "canonical_id": 14834,
+          "absorb_ids": [
+            14954,
+            14999
+          ],
+          "canonical_title": "Boarding and Alighting",
+          "canonical_path": "Law of Wrongdoing > Negligence and Malpractice Law > Carriers and Passengers > Boarding and Alighting",
+          "reason": "All entries refer to the same institute (boarding and alighting) but are scattered under different carrier contexts; #14834's title is the most general."
+        },
+        {
+          "canonical_id": 14517,
+          "absorb_ids": [
+            15133,
+            15160
+          ],
+          "canonical_title": "Proximate Cause",
+          "canonical_path": "Law of Wrongdoing > Causation and Scope of Liability > Proximate Cause",
+          "reason": "All entries refer to the same institute (proximate cause), with #14517's path under 'causation-and-scope-of-liability' being the most general."
+        },
+        {
+          "canonical_id": 15228,
+          "absorb_ids": [
+            15230
+          ],
+          "canonical_title": "Multiple Defendants",
+          "canonical_path": "Law of Wrongdoing > Negligence and Malpractice Law > Proof and Evidence of Negligence > Res Ipsa Loquitur > Multiple Defendants",
+          "reason": "Both entries refer to the same institute (multiple defendants in res ipsa loquitur context), with #15228's path being slightly more concise."
+        },
+        {
+          "canonical_id": 15262,
+          "absorb_ids": [
+            15263
+          ],
+          "canonical_title": "Medical Malpractice",
+          "canonical_path": "Law of Wrongdoing > Negligence and Malpractice Law > Standard of Care > Custom and Industry Practice > Medical Malpractice",
+          "reason": "Both entries refer to the same institute (medical malpractice) under nearly identical paths, with #15262's path being more precise."
+        },
+        {
+          "canonical_id": 15773,
+          "absorb_ids": [
+            15585,
+            15637
+          ],
+          "canonical_title": "Standard of Care and Diligence",
+          "canonical_path": "Law of Wrongdoing > Personal Property Law > Standard of Care and Diligence",
+          "reason": "All entries refer to the same general institute (standard of care/diligence/skill) in personal property law, with #15773's path being the most general."
+        },
+        {
+          "canonical_id": 15394,
+          "absorb_ids": [
+            15409
+          ],
+          "canonical_title": "Commencement of Carrier's Liability",
+          "canonical_path": "Law of Wrongdoing > Personal Property Law > Carriers > Commencement of Carrier's Liability",
+          "reason": "Entries #15394 and #15409 refer to the same institute (commencement of liability for carriers), with the proposed path being the most general."
+        },
+        {
+          "canonical_id": 15544,
+          "absorb_ids": [
+            15561
+          ],
+          "canonical_title": "Rights and Obligations Under Bills of Lading",
+          "canonical_path": "Law of Wrongdoing > Personal Property Law > Documents of Title > Bills of Lading > Rights and Obligations Under Bills of Lading",
+          "reason": "Both entries refer to the same institute, with #15561's title being more comprehensive."
+        },
+        {
+          "canonical_id": 15418,
+          "absorb_ids": [
+            15711
+          ],
+          "canonical_title": "Liability of Carriers for Loss or Damage",
+          "canonical_path": "Law of Wrongdoing > Personal Property Law > Carriers > Liability of Carriers for Loss or Damage",
+          "reason": "Both entries are substantively identical, with #15418 being the more general entry."
+        },
+        {
+          "canonical_id": 15520,
+          "absorb_ids": [
+            15732
+          ],
+          "canonical_title": "Influence of Usage and Custom",
+          "canonical_path": "Law of Wrongdoing > Personal Property Law > Common Carriers > Carrier's Duties and Liabilities > Influence of Usage and Custom",
+          "reason": "Both entries are substantively similar and should be merged under a single canonical entry."
+        },
+        {
+          "canonical_id": 14964,
+          "absorb_ids": [
+            14978,
+            15032
+          ],
+          "canonical_title": "Reasonable Person Standard",
+          "canonical_path": "Law of Wrongdoing > Negligence and Malpractice Law > Duty > Standard of Care > Reasonable Person Standard",
+          "reason": "All entries refer to the same institute (reasonable person/standard of care), with #14964's title being the most widely recognized."
+        },
+        {
+          "canonical_id": 14635,
+          "absorb_ids": [
+            14959,
+            14960
+          ],
+          "canonical_title": "Special Relationships Creating Duty to Act",
+          "canonical_path": "Law of Wrongdoing > Duty of Care > Affirmative Duties and Special Relationships > Special Relationships Creating Duty to Act",
+          "reason": "All entries address duties arising from special relationships, with the doctrinal content being identical."
+        },
+        {
+          "canonical_id": 15363,
+          "absorb_ids": [
+            15693
+          ],
+          "canonical_title": "Rights and Duties of the Finder",
+          "canonical_path": "Law of Wrongdoing > Personal Property Law > Acquisition and Transfer of Title > Finding of Lost Property > Rights and Duties of the Finder",
+          "reason": "Both entries cover the same institute (finder's rights/duties), with #15363's title being the canonical form."
+        },
+        {
+          "canonical_id": 15504,
+          "absorb_ids": [
+            15680
+          ],
+          "canonical_title": "Number and Connection of Owners",
+          "canonical_path": "Law of Wrongdoing > Personal Property Law > Co-Ownership > Joint and Common Ownership > Number and Connection of Owners",
+          "reason": "Both entries are titled identically and represent the same doctrinal concept."
+        },
+        {
+          "canonical_id": 15386,
+          "absorb_ids": [
+            15640
+          ],
+          "canonical_title": "Bailee’s Right to Compensation",
+          "canonical_path": "Law of Wrongdoing > Personal Property Law > Bailor-Bailee Relationship > Bailee’s Right to Compensation",
+          "reason": "Both entries are substantively identical, with #15386's path being the canonical form."
+        },
+        {
+          "canonical_id": 15866,
+          "absorb_ids": [
+            15878
+          ],
+          "canonical_title": "Design Defects",
+          "canonical_path": "Product Liability Law > Defective Products > Design Defects",
+          "reason": "Both entries refer to the same institute (design defects), with the proposed path being the most general."
+        },
+        {
+          "canonical_id": 14465,
+          "absorb_ids": [
+            15869
+          ],
+          "canonical_title": "Plaintiff's Conduct",
+          "canonical_path": "Law of Wrongdoing > Defenses > Plaintiff's Conduct",
+          "reason": "Both entries refer to the same institute (plaintiff's conduct), with #14465's path being the canonical form."
+        }
+      ],
+      "moves": [],
+      "summary": "This reorganization consolidates 20 duplicate or near-duplicate entries across the Law of Wrongdoing taxonomy, primarily merging context-specific instances of general legal institutes (e.g., 'Measure of Damages', 'Standard of Care') into their most general canonical forms. Paths and titles are standardized to reflect doctrinal precision, and redundant or overly specific entries are absorbed to reduce fragmentation."
+    },
+    "kept_ids": [
+      14621,
+      14622,
+      14648,
+      14676,
+      14742,
+      14772,
+      14953,
+      15917,
+      14695,
+      14696,
+      14711,
+      14713,
+      14746,
+      14748,
+      14834,
+      14954,
+      14999,
+      14635,
+      14959,
+      14960,
+      14964,
+      14978,
+      15032,
+      15312,
+      14517,
+      15133,
+      15160,
+      15228,
+      15230,
+      15262,
+      15263,
+      15585,
+      15389,
+      15584,
+      15637,
+      15773,
+      15394,
+      15409,
+      15519,
+      15527,
+      15544,
+      15561,
+      15386,
+      15640,
+      15504,
+      15680,
+      15363,
+      15693,
+      15418,
+      15711,
+      15520,
+      15732,
+      14465,
+      15869,
+      15866,
+      15878
+    ],
+    "absorbed_ids": [
+      14622,
+      14676,
+      14696,
+      14713,
+      14742,
+      14748,
+      14772,
+      14953,
+      14954,
+      14959,
+      14960,
+      14978,
+      14999,
+      15032,
+      15133,
+      15160,
+      15230,
+      15263,
+      15409,
+      15561,
+      15585,
+      15637,
+      15640,
+      15680,
+      15693,
+      15711,
+      15732,
+      15869,
+      15878,
+      15917
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.393146Z",
+  "end_time": "2026-12-10T02:39:26.128893Z",
+  "total_duration_ms": 1003735,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

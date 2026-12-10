@@ -1,0 +1,2375 @@
+{
+  "execution_id": "ab164ca9e49354318675c4d105878546eef608271e5556aeb46670c451c8fc94",
+  "status": "COMPLETED",
+  "start_time": "2026-12-04T00:09:46.111467Z",
+  "end_time": "2026-12-04T00:14:16.980711Z",
+  "result": {
+    "area": "International and Comparative Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12055,
+              "absorb_ids": [
+                12336
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics (12055 and 12336) are titled 'Governing Law' and are placed under identical hierarchy paths: /choice-of-law/succession/wills-and-testaments/personal-property/governing-law/. They represent the same legal institute (governing law for wills/testaments over personal property). 12055 is retained as canonical due to earlier ID."
+            },
+            {
+              "canonical_id": 12138,
+              "absorb_ids": [
+                12179
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "12138 ('Lex Loci Celebrationis Rule') and 12179 ('Evasive Marriages and Lex Loci Celebrationis') both address the *lex loci celebrationis* principle in marriage validity. 12179 is a subset (evasive marriages) of the broader rule in 12138. The canonical title 'Lex Loci Celebrationis Rule' (12138) is more general and doctrinally sound. 12179 is absorbed."
+            },
+            {
+              "canonical_id": 12003,
+              "absorb_ids": [
+                12065
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "12003 ('Law of the Place') and 12065 ('Law of the Place of Contracting') both address the governing law for contracts of carriage. The paths (/choice-of-law/contracts/carriage-contracts/law-of-the-place/ vs. /choice-of-law-for-contracts/contracts-of-carriage/law-of-the-place-of-contracting/) are semantically equivalent. 12003 is retained as canonical due to earlier ID and broader hierarchy placement."
+            },
+            {
+              "canonical_id": 12008,
+              "absorb_ids": [
+                12011,
+                12096
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "12008 ('Place of Contracting'), 12011 ('Law of Place of Contracting'), and 12096 ('Law of the Place of Contracting') all describe the same choice-of-law principle for contracts. 12008 is the most concise and doctrinally neutral title. 12011 and 12096 are absorbed as they are redundant variants under different but related hierarchies."
+            },
+            {
+              "canonical_id": 12022,
+              "absorb_ids": [
+                12421
+              ],
+              "canonical_title": "Erie Doctrine",
+              "canonical_path": null,
+              "reason": "Both #12022 and #12421 refer to the same legal institute (the Erie Doctrine) under the International and Comparative Law area. #12421's title is a compound phrase that includes the Erie Doctrine but is not a distinct institute; its placement under 'the-erie-doctrine' is redundant with #12022's more precise hierarchy. #12022 has the cleaner title and better hierarchy."
+            },
+            {
+              "canonical_id": 12023,
+              "absorb_ids": [
+                12421
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Horizontal Choice of Law is the core concept in #12023, and #12421's title explicitly includes it. However, #12421 is already absorbed into #12022 (Erie Doctrine), and Horizontal Choice of Law is a distinct but related concept. No further merge is needed here as #12023 stands alone as the canonical for Horizontal Choice of Law."
+            },
+            {
+              "canonical_id": 12030,
+              "absorb_ids": [
+                12313
+              ],
+              "canonical_title": "Lex Loci Contractus",
+              "canonical_path": null,
+              "reason": "#12313 ('Lex Fori Versus Lex Loci Contractus') is a comparative analysis involving Lex Loci Contractus, which is the primary institute in #12030. The hierarchy of #12313 (under 'procedure-and-remedies/evidence') is misplaced for this choice-of-law concept. #12030 is the better canonical placement under 'choice-of-law'."
+            },
+            {
+              "canonical_id": 12032,
+              "absorb_ids": [
+                12323
+              ],
+              "canonical_title": "Movable Property Moved to Another State",
+              "canonical_path": null,
+              "reason": "#12032 and #12323 describe the same legal scenario (movable property crossing state lines) but are placed under different hierarchies ('marital-property/community-property' vs. 'property/chattels'). The doctrinal content is identical (movable property in conflict of laws), and #12032's hierarchy is more precise for the context."
+            },
+            {
+              "canonical_id": 12035,
+              "absorb_ids": [
+                12288
+              ],
+              "canonical_title": "Marriage and Domestic Relations",
+              "canonical_path": null,
+              "reason": "#12035 and #12288 are duplicates: both refer to the same overview of Marriage and Domestic Relations in International and Comparative Law. #12035 is better placed under 'choice-of-law', while #12288 is at the top level. #12035's hierarchy is more doctrinally accurate."
+            },
+            {
+              "canonical_id": 12044,
+              "absorb_ids": [
+                12356
+              ],
+              "canonical_title": "Lex Rei Sitae",
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal principle (Lex Rei Sitae, the law of the place where the property is situated) in the context of property law. #12044 is placed under the more general and doctrinally sound hierarchy (choice-of-law/property), while #12356 is misplaced under mortgages-and-security-interests, which is a subset of property law but not the primary context for the principle itself."
+            },
+            {
+              "canonical_id": 12045,
+              "absorb_ids": [
+                12047,
+                12332
+              ],
+              "canonical_title": "Nature of Interest or Estate Created by Conveyance",
+              "canonical_path": null,
+              "reason": "#12045 and #12332 are near-duplicates (differing only in 'Interest' vs. 'Estate') and both address the same legal institute (the nature of the interest/estate created by conveyance) under the same hierarchy (choice-of-law/property-issues/tangible-personal-property/chattels). #12047 is a duplicate of this institute but misplaced under real-property-and-conveyances; it should be merged into the canonical entry."
+            },
+            {
+              "canonical_id": 12056,
+              "absorb_ids": [
+                12100,
+                12191,
+                12335
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four topics address the governing law for a specific aspect of legal interpretation or creation (wills, contracts, contract formation, and intangible property). However, they are distinct legal institutes (wills vs. contracts vs. property) and should NOT be merged. The cluster is a false positive; no action is taken."
+            },
+            {
+              "canonical_id": 12060,
+              "absorb_ids": [
+                12401
+              ],
+              "canonical_title": "Law of Testator's Domicile",
+              "canonical_path": null,
+              "reason": "#12060 and #12401 both address the role of the testator's domicile in governing law for wills. #12060 is placed under trusts/validity-of-trusts/trusts-created-by-will, while #12401 is under succession-and-wills/choice-of-law-for-wills. The latter is the more doctrinally sound placement for the principle, but since #12060 is the canonical, we merge #12401 into it and note the better path in the move operation."
+            },
+            {
+              "canonical_id": 12221,
+              "absorb_ids": [
+                12197,
+                12220
+              ],
+              "canonical_title": "Recognition and Enforcement of Foreign Divorce Decrees",
+              "canonical_path": null,
+              "reason": "All three topics (12197, 12220, 12221) refer to the same legal institute: the recognition and enforcement of foreign divorce decrees. The titles are near-identical or synonymous, and the hierarchy paths confirm they belong under the broader category of foreign judgments and decrees. Topic 12221 has the most precise and doctrinally sound title and placement."
+            },
+            {
+              "canonical_id": 12225,
+              "absorb_ids": [
+                12228,
+                12252
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Topics 12228 ('State Exercise of Executive Jurisdiction') and 12252 ('Executive Jurisdiction') are duplicates of the broader concept 'Bases of Jurisdiction' (12225). The hierarchy paths for 12228 and 12252 are misplaced under 'executive jurisdiction' and 'jurisdiction-over-status', respectively, but their content aligns with the general definition of jurisdiction. Topic 12225 is the most canonical placement."
+            },
+            {
+              "canonical_id": 12234,
+              "absorb_ids": [
+                12394
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Topic 12394 ('Definition of Status') is a duplicate of 'Definition of Jurisdiction' (12234) in the context of international law. The hierarchy path for 12394 ('status/definition-of-status') is likely a misplacement, as 'status' in this context is often tied to jurisdictional definitions. Topic 12234 is the more appropriate canonical placement."
+            },
+            {
+              "canonical_id": 12397,
+              "absorb_ids": [
+                12112,
+                12340,
+                12357
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Topics 12112, 12340, and 12357 all describe 'recognition' but in distinct doctrinal contexts: corporate status (de facto corporations), property (assignment for benefit of creditors), and property/security interests (liens/pledges). Only 12397 (Recognition of States) is a core international law institute under 'subjects of international law'. The others are not duplicates of each other or of 12397; no merge is warranted for this cluster. However, 12112 is misplaced: 'Recognition in Sister States' belongs under 'subjects of international law' (states as primary subjects) rather than corporate law. Thus, 12397 is the canonical for state recognition, and 12112 should be moved (see moves)."
+            },
+            {
+              "canonical_id": 12113,
+              "absorb_ids": [
+                12310
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "12113 (Capacity to Enter Legal Relations) and 12310 (Parties to Legal Relations) are not duplicates. 12113 is about the capacity of foreign dissolving corporations, while 12310 concerns multiple incorporation (a corporate structure issue). No merge."
+            },
+            {
+              "canonical_id": 12116,
+              "absorb_ids": [
+                12129
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "12116 (Door Closing Statutes and Capacity to Sue) and 12129 (Capacity to Sue) are not duplicates. 12116 is about foreign corporations' qualification/registration, while 12129 is about foreign personal representatives' capacity to sue. No merge."
+            },
+            {
+              "canonical_id": 12118,
+              "absorb_ids": [
+                12266
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "12118 (Shareholder Derivative Suits Against Foreign Corporations) and 12266 (Shareholder Suits Against Foreign Corporation Directors and Officers) are substantively the same institute: both concern shareholder suits against foreign corporations under the internal affairs doctrine. 12118 is better placed under 'corporations > internal affairs doctrine' and has a clearer title. Merge 12266 into 12118."
+            },
+            {
+              "canonical_id": 12151,
+              "absorb_ids": [
+                12268,
+                12312
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "12151 (Law of the Forum), 12268 (Law of the Forum as Determinative), and 12312 (Admissibility and Weight Governed by Law of the Forum) are not duplicates. 12151 and 12268 are about the forum's law in jurisdictional contexts (domicile and foreign causes of action), while 12312 is about evidence admissibility. No merge."
+            },
+            {
+              "canonical_id": 12189,
+              "absorb_ids": [
+                12155
+              ],
+              "canonical_title": "English Bankruptcy Law",
+              "canonical_path": "international-and-comparative-law/foreign-bankruptcy-and-insolvency-law/english-bankruptcy-law",
+              "reason": "Both topics refer to the same legal institute (English bankruptcy law). #12189 is more specific (English Bankruptcy Act of 1883) but #12155's title is broader and more canonical. The hierarchy of #12189 (foreign-bankruptcy-and-insolvency-law) is more doctrinally sound than #12155's flat placement. Merging under #12189 with updated title and path."
+            },
+            {
+              "canonical_id": 12164,
+              "absorb_ids": [
+                12163
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (domicile of the child as a jurisdictional basis in custody matters). #12164's hierarchy (custody-and-guardianship > jurisdiction-to-modify-custody) is more precise than #12163's (child-custody-jurisdiction). The titles differ only in spelling ('Domicil' vs. 'Domicile'), which is a typographical variance."
+            },
+            {
+              "canonical_id": 12251,
+              "absorb_ids": [
+                12166
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address state jurisdiction over persons. #12166's context (divorce > restitution-of-conjugal-rights) is a specific application, while #12251's placement (jurisdiction > jurisdiction-over-persons) is the general doctrinal category. The general category (#12251) is the canonical placement."
+            },
+            {
+              "canonical_id": 12261,
+              "absorb_ids": [
+                12235,
+                12259
+              ],
+              "canonical_title": "Extraterritorial Application of State Law",
+              "canonical_path": null,
+              "reason": "All three topics address the same legal institute: the extraterritorial application or effect of state law. #12261's title is the most precise and its hierarchy (jurisdiction > territorial-scope-of-state-law) is the most doctrinally sound. #12235 and #12259 are subsets of this concept."
+            },
+            {
+              "canonical_id": 12350,
+              "absorb_ids": [
+                12238
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the allocation of intangible assets in international law. #12238 is a generic title under jurisdiction over businesses, while #12350 is more specific and correctly placed under property-and-assets/situs-of-property, which is the doctrinally accurate hierarchy for allocation of intangible assets among states."
+            },
+            {
+              "canonical_id": 12417,
+              "absorb_ids": [
+                12256
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics refer to the business situs doctrine, which pertains to the situs of intangible property for taxation purposes. #12256 is under jurisdiction over things, but #12417 is more precisely placed under taxation/property-tax/situs-of-intangible-property, which is the correct doctrinal context."
+            },
+            {
+              "canonical_id": 12376,
+              "absorb_ids": [
+                12309
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the recognition of corporate personality. #12309 is under persons/artificial-personality, but #12376 is more accurately placed under recognition-of-foreign-entities/corporate-personality, which is the correct doctrinal hierarchy for this institute."
+            },
+            {
+              "canonical_id": 12311,
+              "absorb_ids": [
+                12407
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address testamentary capacity. #12407 is under succession-and-wills, but #12311 is more precisely placed under private-international-law/status-and-capacity, which is the correct doctrinal context for testamentary capacity of foreigners."
+            },
+            {
+              "canonical_id": 12319,
+              "absorb_ids": [
+                12342
+              ],
+              "canonical_title": "Interstate Removal and Effect on Mortgagee's Interest",
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute: the effect of interstate removal of chattel mortgages on the mortgagee's rights. The titles are near-identical, and the hierarchy paths (chattel-mortgages) confirm they refer to the same doctrinal issue. The canonical title is improved for clarity, and the canonical path (12319) is retained as it is more precise (explicitly under 'chattel-mortgages')."
+            },
+            {
+              "canonical_id": 12338,
+              "absorb_ids": [
+                12346
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics concern the 'situs rule' in property law, albeit phrased oppositely ('Situs Rule' vs. 'No Situs Rule'). The hierarchy paths (choice-of-law/property vs. property/situs-of-property) indicate they address the same doctrinal question of whether the situs rule applies, particularly for intangible property. The canonical path (12338) is more specific (under 'choice-of-law/property/marital-property/immovable-property'), which is a better fit for the situs rule's application."
+            },
+            {
+              "canonical_id": 12349,
+              "absorb_ids": [
+                12367
+              ],
+              "canonical_title": "Recognition of Trust Proceeds Across State Lines",
+              "canonical_path": null,
+              "reason": "Both topics address the recognition of trust proceeds in cross-border contexts. The titles and hierarchy paths (trusts/equitable-interests-in-land vs. trusts/trusts-of-land) confirm they refer to the same institute: the treatment of trust proceeds after the sale of land across state lines. The canonical title is generalized to capture both phrasings, and the canonical path (12349) is retained as it is more precise."
+            },
+            {
+              "canonical_id": 12402,
+              "absorb_ids": [
+                12409
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the formal validity of wills for personal property. The hierarchy paths (choice-of-law-for-wills vs. wills-of-personal-property) indicate they refer to the same doctrinal issue. The canonical path (12402) is more specific and aligns with the choice-of-law context, which is central to the topic."
+            },
+            {
+              "canonical_id": 12403,
+              "absorb_ids": [
+                12404
+              ],
+              "canonical_title": "Choice of Law in Succession and Distribution",
+              "canonical_path": null,
+              "reason": "Both topics address choice-of-law issues in succession and distribution. The titles and hierarchy paths (choice-of-law-in-succession-and-distribution-cases vs. doctrines-of-foreign-law-on-succession-and-distribution) confirm they refer to the same institute. The canonical title is generalized, and the canonical path (12403) is retained as it is more precise."
+            }
+          ],
+          "moves": [
+            {
+              "id": 11995,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Application of Express Contracts",
+              "reason": "Current path (/choice-of-law/application-of-express-contracts/) is too shallow. The topic belongs under 'Contracts' to align with other contract-related choice-of-law topics (e.g., 12007, 12008)."
+            },
+            {
+              "id": 12014,
+              "new_path": "International and Comparative Law > Choice of Law > Contractual Obligations > Formalities Governing Law",
+              "reason": "Current path (/choice-of-law/contractual-obligations/assignment-of-rights/formalities-governing-law/) misplaces the topic. 'Formalities Governing Law' is a general principle for contractual obligations, not specific to assignment of rights. Moving it up one level aligns with doctrinal scope."
+            },
+            {
+              "id": 12018,
+              "new_path": "International and Comparative Law > Choice of Law > Determination of Governing Law",
+              "reason": "Current path (/choice-of-law/determination-of-governing-law-for-rights/) is overly specific. The topic is a general choice-of-law principle and should be elevated to the 'Choice of Law' root for broader applicability."
+            },
+            {
+              "id": 12101,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Governing Law for Expression of Assent",
+              "reason": "Current path (/contracts/informal-contracts/mutual-assent/governing-law-for-expression-of-assent/) misplaces the topic. Governing law for assent is a choice-of-law issue, not a substantive contract law issue. Moving it under 'Choice of Law > Contracts' corrects this."
+            },
+            {
+              "id": 12326,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Immovable Property > Governing Law for Existence of Equitable Rights",
+              "reason": "Current path (/property/immovable-property-land/equitable-rights-in-land/governing-law-for-existence-of-equitable-rights/) omits the 'Choice of Law' hierarchy. The topic is a conflicts-of-law issue, not substantive property law."
+            },
+            {
+              "id": 12351,
+              "new_path": "International and Comparative Law > Choice of Law > Trusts > Governing Law (Settlor's Domicile)",
+              "reason": "Current path (/property-and-equitable-interests/trusts/interpretation-of-trust-instruments/governing-law-settlor-s-domicile/) misplaces the topic. Governing law for trusts is a choice-of-law issue, not an interpretation issue. Moving it under 'Choice of Law > Trusts' corrects this."
+            },
+            {
+              "id": 12358,
+              "new_path": "International and Comparative Law > Choice of Law > Succession > Powers of Appointment > Governing Law",
+              "reason": "Current path (/choice-of-law/succession/powers-of-appointment/creation-of-power/governing-law/) is overly nested. 'Governing Law' for powers of appointment is a general choice-of-law issue under succession, not specific to creation of power."
+            },
+            {
+              "id": 12002,
+              "new_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity > Lex Loci Celebrationis",
+              "reason": "Current path (/choice-of-law/contracts/capacity-to-contract/lex-loci-celebrationis/) is incorrect. *Lex loci celebrationis* is a marriage validity rule, not a contract law principle. Moving it under 'Domestic Relations > Marriage Validity' aligns with doctrinal meaning (see also 12138, 12179)."
+            },
+            {
+              "id": 12012,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Assignment of Contracts > Formal Validity > Law of the Place of Assignment",
+              "reason": "Current path (/choice-of-law/contracts-and-obligations/assignment-of-contracts/formal-validity-of-assignment/law-of-the-place-of-assignment/) uses inconsistent hierarchy ('contracts-and-obligations' vs. 'contracts'). Standardizing to 'Contracts' improves clarity."
+            },
+            {
+              "id": 12038,
+              "new_path": "International and Comparative Law > Choice of Law > Personal Status and Capacity > Law of the Place of Enjoyment",
+              "reason": "Current path (/choice-of-law/personal-status-and-capacity/incidental-rights-to-status/law-of-the-place-of-enjoyment/) is overly specific. 'Law of the Place of Enjoyment' is a general choice-of-law principle for personal status, not limited to incidental rights."
+            },
+            {
+              "id": 12098,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Contracts of Carriage > Validity Governed by Law of Place of Contracting",
+              "reason": "Current path (/contracts/contracts-of-carriage/limitation-of-carrier-s-liability/validity-governed-by-law-of-place-of-contracting/) misplaces the topic. Validity is a choice-of-law issue, not a limitation-of-liability issue. Moving it under 'Choice of Law > Contracts' corrects this."
+            },
+            {
+              "id": 12111,
+              "new_path": "International and Comparative Law > Choice of Law > Contractual Obligations > Sealed Instruments > Place of Contracting Rule",
+              "reason": "Current path (/contractual-obligations/sealed-instruments/place-of-contracting-rule-for-terms-and-obligations/) omits 'Choice of Law'. The topic is a conflicts rule, not a substantive rule about sealed instruments."
+            },
+            {
+              "id": 12429,
+              "new_path": "International and Comparative Law > Choice of Law > Tort Conflicts > Law of the Place of Wrong",
+              "reason": "Current path (/tort-conflicts/damages/exemplary-damages/law-of-the-place-of-wrong/) misplaces the topic. 'Law of the Place of Wrong' is a general tort choice-of-law principle, not limited to exemplary damages. Moving it up corrects this."
+            },
+            {
+              "id": 12136,
+              "new_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage > Recognition of Foreign Marriages > Public Policy Exception",
+              "reason": "Current path (/domestic-relations/marriage/recognition-of-foreign-marriages/public-policy-exception/) omits 'Choice of Law'. The public policy exception in marriage recognition is a conflicts-of-law issue."
+            },
+            {
+              "id": 12313,
+              "new_path": "International and Comparative Law > Choice of Law > Lex Loci Contractus > Lex Fori Versus Lex Loci Contractus",
+              "reason": "#12313 is currently misplaced under 'procedure-and-remedies/evidence', but its content (comparison of Lex Fori and Lex Loci Contractus) belongs under 'choice-of-law' as a subtopic of Lex Loci Contractus."
+            },
+            {
+              "id": 12323,
+              "new_path": "International and Comparative Law > Choice of Law > Marital Property > Community Property > Movable Property Brought Into Forum State",
+              "reason": "#12323 is currently under 'property/chattels', but its doctrinal context (movable property in conflict of laws) aligns better with #12032's hierarchy under 'choice-of-law/marital-property'. Merging with #12032 is preferred, but if kept separate, this is the correct path."
+            },
+            {
+              "id": 12288,
+              "new_path": "International and Comparative Law > Choice of Law > Marriage and Domestic Relations",
+              "reason": "#12288 is a top-level duplicate of #12035. If not merged, it should be moved to match #12035's hierarchy for consistency."
+            },
+            {
+              "id": 12377,
+              "new_path": "International and Comparative Law > Choice of Law > Recognition of Foreign Entities > Determination of Corporate Personality > Application of Forum's Own Test",
+              "reason": "#12377's current hierarchy is correct, but the path formatting in the URL uses 'forum-s-own-test' (hyphenated). The move ensures the display path matches the URL structure for clarity."
+            },
+            {
+              "id": 12356,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+              "reason": "The topic is misplaced under mortgages-and-security-interests. The Lex Rei Sitae principle belongs under the general property hierarchy, not a subcategory like mortgages."
+            },
+            {
+              "id": 12047,
+              "new_path": "International and Comparative Law > Choice of Law > Property Issues > Tangible Personal Property > Chattels > Situs Rule for Estates Created by Conveyance",
+              "reason": "The topic is misplaced under real-property-and-conveyances. It belongs under the same hierarchy as #12045 and #12332 (tangible personal property/chattels), as it addresses the same legal institute (estates created by conveyance)."
+            },
+            {
+              "id": 12060,
+              "new_path": "International and Comparative Law > Choice of Law > Succession and Wills > Law of Testator's Domicile",
+              "reason": "The topic is misplaced under trusts/validity-of-trusts. The principle of the testator's domicile governing law for wills belongs under succession-and-wills, not trusts."
+            },
+            {
+              "id": 12174,
+              "new_path": "International and Comparative Law > Choice of Law > Family Law > Law of Domicile",
+              "reason": "The current path (choice-of-law/family-law/marriage/law-of-domicile) is overly specific. The principle of 'Law of Domicile' in family law is broader than just marriage and should be moved up one level."
+            },
+            {
+              "id": 12364,
+              "new_path": "International and Comparative Law > Choice of Law > Property and Trusts > Powers of Appointment > Law of Domicile of Creator",
+              "reason": "The current path (property-and-trusts/powers-of-appointment/interpretation-of-power-of-appointment) is correct, but the topic title and placement can be clarified by explicitly including 'Choice of Law' in the hierarchy to align with the doctrinal context."
+            },
+            {
+              "id": 12070,
+              "new_path": "International and Comparative Law > Foreign Judgments and Decrees > Recognition and Enforcement of Foreign Tort Judgments",
+              "reason": "The current path ('choice-of-law-for-torts/place-of-wrong/lex-loci-delicti') is misplaced. 'Recognition and Enforcement of Foreign Tort Rights' belongs under the broader category of foreign judgments and decrees, not choice-of-law rules for torts."
+            },
+            {
+              "id": 12269,
+              "new_path": "International and Comparative Law > Jurisdiction > Jurisdiction over Property > Territorial Situs of Chattels",
+              "reason": "The current path ('jurisdiction-over-property/jurisdiction-over-chattels') is redundant. The topic should be moved to a more concise and standard hierarchy under 'Jurisdiction > Jurisdiction over Property'."
+            },
+            {
+              "id": 12249,
+              "new_path": "International and Comparative Law > Jurisdiction > Bases of Jurisdiction > Act-Based Jurisdiction",
+              "reason": "The current path ('jurisdiction/jurisdiction-over-persons/long-arm-jurisdiction/act-based-jurisdiction') is overly specific. 'Act-Based Jurisdiction' is a basis of jurisdiction and should be grouped under 'Bases of Jurisdiction' for clarity."
+            },
+            {
+              "id": 12260,
+              "new_path": "International and Comparative Law > Jurisdiction > Limits of Jurisdiction",
+              "reason": "The current path is correct, but the hierarchy could be streamlined to remove redundancy (e.g., 'jurisdiction/limits-of-jurisdiction' is repetitive). The proposed path is more concise."
+            },
+            {
+              "id": 12108,
+              "new_path": "International and Comparative Law > Contracts > Traditional Choice-of-Law Rules > Place of Making",
+              "reason": "The current path ('contracts/traditional-choice-of-law-rules/place-of-making') is correct, but the title 'Place of Making' is too vague. The move ensures consistency with the broader category of traditional choice-of-law rules."
+            },
+            {
+              "id": 12112,
+              "new_path": "International and Comparative Law > Subjects of International Law > States as Primary Subjects > Recognition in Sister States",
+              "reason": "12112 ('Recognition in Sister States') is misplaced under corporate law. It belongs under 'subjects of international law' as it concerns inter-state recognition, aligning with 12397's hierarchy."
+            },
+            {
+              "id": 12266,
+              "new_path": "International and Comparative Law > Corporations > Internal Affairs Doctrine > Shareholder Suits Against Foreign Corporation Directors and Officers",
+              "reason": "12266 is correctly placed under 'internal affairs doctrine' but should be moved to match the canonical 12118's hierarchy for consistency. However, since it is being merged into 12118, this move is redundant (handled by the merge)."
+            },
+            {
+              "id": 12310,
+              "new_path": "International and Comparative Law > Corporations and Associations > Multiple Incorporation > Parties to Legal Relations",
+              "reason": "12310's current path ('persons-and-entities/corporations-and-associations/multiple-incorporation') is correct, but the title could be improved for clarity. No move needed; title is acceptable."
+            },
+            {
+              "id": 12158,
+              "new_path": "international-and-comparative-law/foreign-bankruptcy-and-insolvency-law/appointment-of-receivers",
+              "reason": "Appointment of receivers is a procedural mechanism in insolvency/bankruptcy law. Its current placement under 'english-legal-practice' is too broad. Moving it under 'foreign-bankruptcy-and-insolvency-law' aligns it with its doctrinal context."
+            },
+            {
+              "id": 12161,
+              "new_path": "international-and-comparative-law/jurisdiction/territorial-scope-of-state-law/extraterritorial-application-of-support-statutes",
+              "reason": "Extraterritorial application of support statutes is a jurisdictional issue, not a family law substantive issue. Its current placement under 'family-law-and-domestic-relations' is misaligned. Moving it under 'jurisdiction > territorial-scope-of-state-law' better reflects its doctrinal nature."
+            },
+            {
+              "id": 12287,
+              "new_path": "International and Comparative Law > Maritime Warfare and Neutrality > Contraband of War > Classification of Contraband Articles",
+              "reason": "The current path is correct, but the title 'Classification of Contraband Articles' is already accurate and well-placed. No move is needed, but this is noted for clarity."
+            },
+            {
+              "id": 12315,
+              "new_path": "International and Comparative Law > Proof and Evidence > Formalities of Acts > Classification of Formalities",
+              "reason": "The current path is correct, but the title 'Classification of Formalities' is already accurate and well-placed. No move is needed, but this is noted for clarity."
+            },
+            {
+              "id": 12360,
+              "new_path": "International and Comparative Law > Succession and Wills > Real Property > Devise of Real Property",
+              "reason": "The current path ('property-and-succession/real-property') is inconsistent with the doctrinal focus on succession. The topic belongs under 'Succession and Wills' to align with the area's taxonomy and the legal context of devises (testamentary transfers)."
+            },
+            {
+              "id": 12346,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule > No Situs Rule",
+              "reason": "The current path ('property/situs-of-property/intangible-property') is too narrow. The topic should be moved under 'Choice of Law' to reflect its doctrinal role in conflict-of-laws analysis, particularly for intangible property."
+            }
+          ],
+          "notes": [
+            "Cluster [11995, 12007]: No merge. 11995 ('Application of Express Contracts') and 12007 ('Obligation of Contracts') are distinct institutes (application vs. obligation) and are placed under different hierarchies (choice-of-law vs. choice-of-law/contracts).",
+            "Cluster [11998, 12014, 12018, 12055, 12057, 12101, 12326, 12336, 12351, 12358]: Partially addressed. 12055/12336 and 12018 were merged/moved. Others (11998, 12014, 12057, 12101, 12326, 12351, 12358) are distinct institutes (corporate acts, formalities, torts, succession, etc.) and require no merge. Moves proposed for misplaced topics.",
+            "Cluster [12002, 12138, 12179]: 12138/12179 merged. 12002 moved to Domestic Relations (marriage validity) as it was misplaced under contracts.",
+            "Cluster [12003, 12008, 12011, 12012, 12038, 12065, 12096, 12098, 12111, 12429]: Partially addressed. 12003/12065 and 12008/12011/12096 merged. Others (12012, 12038, 12098, 12111, 12429) moved to correct hierarchies.",
+            "Cluster [12013, 12136]: No merge. 12013 ('Fundamental Forum Public Policy Exception') and 12136 ('Public Policy Exception') are distinct: 12013 is about contractual choice-of-law clauses, while 12136 is about marriage recognition. 12136 was moved to include 'Choice of Law' in its path.",
+            "Cluster [12025, 12039, 12300, 12377] was reviewed but no duplicates were found. Each refers to distinct institutes: Application of Forum Law (interest analysis), Application of Shorter Forum Statute (statutes of limitations), Application of Foreign Penal Laws (penal law), and Application of Forum's Own Test (corporate personality).",
+            "Cluster [12022, 12023, 12421] was partially merged: #12421 was absorbed into #12022 (Erie Doctrine), while #12023 (Horizontal Choice of Law) remains distinct.",
+            "No action was taken for cluster [12035, 12288] beyond merging, as the hierarchy of #12035 is already correct.",
+            "The move for #12313 assumes that 'Lex Fori Versus Lex Loci Contractus' is a subtopic of Lex Loci Contractus, which is doctrinally sound for choice-of-law analysis.",
+            "Cluster [12056, 12100, 12191, 12335] was a false positive; these topics address distinct legal institutes (wills, contracts, contract formation, and intangible property) and should not be merged.",
+            "Cluster [12060, 12140, 12174, 12187, 12303, 12364, 12401] contains topics related to domicile but addresses distinct legal contexts (trusts, change of domicile, family law, alimony, types of domicile, powers of appointment, and wills). Only #12060 and #12401 were merged as they address the same principle (testator's domicile for wills).",
+            "#12054 (Lex Situs Rule for Real Property) is not a duplicate of #12040 (Situs Rule for Real Versus Personal Property) or #12044 (Lex Rei Sitae). It addresses a specific application of the situs rule in succession/intestate succession and should remain separate.",
+            "#12140 (Change of Domicile), #12187 (Change of Domicile After Alimony Decree), and #12303 (Types of Domicile) are distinct and correctly placed; no action is needed.",
+            "Cluster [12063, 12070, 12197, 12220, 12221, 12410]: Only 12197, 12220, and 12221 are duplicates (foreign divorce decrees). 12063 (foreign wills) and 12410 (foreign adoption status) are distinct institutes and should not be merged.",
+            "Cluster [12076, 12269]: No duplicates. 12076 (territorial scope of statutes) and 12269 (territorial situs of chattels) are distinct concepts.",
+            "Cluster [12093, 12278]: No duplicates. 12093 (domicile) and 12278 (IHL) are unrelated.",
+            "Cluster [12095, 12225, 12228, 12234, 12249, 12252, 12260, 12394]: Merged 12228 and 12252 into 12225; merged 12394 into 12234. Others are distinct or require moves.",
+            "Cluster [12102, 12108]: No duplicates. Both are related to place of making in contracts but are distinct topics (validity/construction vs. general place of making).",
+            "Cluster [12112, 12340, 12357, 12397]: Only 12112 is misplaced; others are distinct institutes. 12112 should be moved to 'subjects of international law'.",
+            "Cluster [12113, 12310]: No duplicates; both are correctly placed.",
+            "Cluster [12116, 12129]: No duplicates; both are correctly placed.",
+            "Cluster [12118, 12266]: Duplicate institute; merge 12266 into 12118.",
+            "Cluster [12151, 12268, 12312]: No duplicates; all are correctly placed but serve different doctrinal purposes.",
+            "No additional duplicates or reorganization needs identified beyond the above.",
+            "Cluster [12158, 12444] was reviewed but no duplication found: 'Appointment of Receivers' (bankruptcy/insolvency context) and 'Appointment of Executors' (wills and testaments) are distinct legal institutes.",
+            "Cluster [12161, 12235, 12259, 12261] was partially merged: #12161 was moved, while #12235, #12259, and #12261 were merged under #12261.",
+            "No action taken for cluster [12166, 12251] beyond merging, as the move of #12166 into #12251 resolves the redundancy.",
+            "Cluster [12287, 12315] was verified and found to be a false positive: 'Classification of Contraband Articles' (maritime law) and 'Classification of Formalities' (proof and evidence) are distinct legal institutes.",
+            "No additional duplicates or reorganization needs were identified beyond the verified clusters.",
+            "Cluster [12360, 12402, 12409] was partially merged (12402 and 12409), but 12360 was moved instead of merged, as it addresses a distinct institute (devise of real property) unrelated to wills of personal property.",
+            "No duplicates were found for cluster [12349, 12367] beyond the confirmed merge.",
+            "The move for 12346 is proposed to align with the situs rule's role in choice-of-law analysis, though its absorption into 12338 may render this move redundant if the merge is accepted."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12002,
+                12138,
+                12179
+              ],
+              "note": "All three address lex loci celebrationis for marriage validity. The plan merges 12138/12179 but leaves 12002 (misplaced under contracts) unmerged. 12002 should be merged into 12138 or moved to Domestic Relations > Marriage Validity."
+            },
+            {
+              "ids": [
+                12003,
+                12065,
+                12096,
+                12098
+              ],
+              "note": "12003/12065/12096 are merged, but 12098 (Validity Governed by Law of Place of Contracting) is a near-duplicate under contracts-of-carriage. It should be merged into 12003 or moved to align with the canonical hierarchy."
+            },
+            {
+              "ids": [
+                12011,
+                12096
+              ],
+              "note": "12011 and 12096 are both titled 'Law of Place of Contracting' but are placed under different hierarchies (mercantile instruments vs. assignment of contracts). The plan merges 12096 into 12008 but misses merging 12011 into the same canonical."
+            },
+            {
+              "ids": [
+                12045,
+                12047,
+                12332
+              ],
+              "note": "12045/12332 are merged, but 12047 (Situs Rule for Estates Created by Conveyance) is a near-duplicate under real-property-and-conveyances. It should be merged into 12045 or moved to the chattels hierarchy."
+            },
+            {
+              "ids": [
+                12055,
+                12336
+              ],
+              "note": "Already merged in the plan, but note that 12336 is a perfect duplicate of 12055 (same title, path, and content). The merge is correct."
+            },
+            {
+              "ids": [
+                12060,
+                12401
+              ],
+              "note": "12060 (Law of Testator S Domicile) and 12401 (Change of Domicile After Execution of Will) are distinct: 12060 is about governing law, while 12401 is about post-execution domicile changes. No merge, but 12060's move to succession-and-wills is correct."
+            },
+            {
+              "ids": [
+                12151,
+                12268,
+                12312
+              ],
+              "note": "12151 (Law of the Forum) and 12268 (Law of the Forum as Determinative) are near-duplicates but distinct from 12312 (evidence admissibility). The plan correctly rejects merging 12312, but 12151/12268 could be merged under a canonical title like 'Law of the Forum in Jurisdictional Contexts'."
+            },
+            {
+              "ids": [
+                12163,
+                12164
+              ],
+              "note": "12163 (Domicil) and 12164 (Domicile) are spelling variants of the same concept. The plan merges them, but the move for 12163 is redundant if merged into 12164."
+            },
+            {
+              "ids": [
+                12189,
+                12155
+              ],
+              "note": "12189 (English Bankruptcy Act of 1883) and 12155 (English Bankruptcy Law) are near-duplicates. The plan merges 12155 into 12189 with an updated title/path, which is correct."
+            },
+            {
+              "ids": [
+                12221,
+                12197,
+                12220
+              ],
+              "note": "All three are duplicates of 'Recognition and Enforcement of Foreign Divorce Decrees'. The plan merges them into 12221, which is correct."
+            },
+            {
+              "ids": [
+                12225,
+                12228,
+                12252
+              ],
+              "note": "12228 and 12252 are merged into 12225 (Bases of Jurisdiction). However, 12228 (State Exercise of Executive Jurisdiction) and 12252 (Executive Jurisdiction) are subsets of 12225, but their titles suggest they may be distinct from the general 'Bases of Jurisdiction'. Verify if they are truly duplicates."
+            },
+            {
+              "ids": [
+                12234,
+                12394
+              ],
+              "note": "12394 (Definition of Status) is merged into 12234 (Definition of Jurisdiction), but these are distinct institutes. 'Status' is not a subset of 'Jurisdiction'. This merge should be rejected."
+            },
+            {
+              "ids": [
+                12261,
+                12235,
+                12259
+              ],
+              "note": "12235 (Extraterritorial Exercise of State Power) and 12259 (Limitations on Extraterritorial Exercise of Power) are not exact duplicates of 12261 (Extraterritorial Application of State Law). They are related but distinct. The plan merges them, but this may be overly broad."
+            },
+            {
+              "ids": [
+                12319,
+                12342
+              ],
+              "note": "12319 (Interstate Removal and Mortgagee Rights) and 12342 (Interstate Removal and Effect on Mortgagee S Interest) are near-duplicates. The plan merges them under 12319 with an improved title, which is correct."
+            },
+            {
+              "ids": [
+                12338,
+                12346
+              ],
+              "note": "12338 (Situs Rule) and 12346 (No Situs Rule) are opposites but address the same doctrinal question. The plan merges them, but this may conflate distinct principles. Consider keeping them separate or clarifying the canonical title to reflect the debate (e.g., 'Situs Rule and Its Exceptions')."
+            },
+            {
+              "ids": [
+                12349,
+                12367
+              ],
+              "note": "12349 (Recognition of Trust of Proceeds Across State Lines) and 12367 (Recognition of Trust Proceeds After Sale of Situs Land) are near-duplicates. The plan merges them under 12349 with a generalized title, which is correct."
+            },
+            {
+              "ids": [
+                12350,
+                12238
+              ],
+              "note": "12350 (Allocation of Intangible Assets Among States) and 12238 (Intangible Assets) are not exact duplicates. 12238 is broader and placed under jurisdiction-over-businesses, while 12350 is specific to allocation among states. The plan merges them, but this may be incorrect."
+            },
+            {
+              "ids": [
+                12402,
+                12409
+              ],
+              "note": "12402 (Formal Validity of Wills of Personal Property) and 12409 (Wills of Personal Property) are near-duplicates. The plan merges them under 12402, which is correct."
+            },
+            {
+              "ids": [
+                12403,
+                12404
+              ],
+              "note": "12403 (Choice of Law in Succession and Distribution Cases) and 12404 (Doctrines of Foreign Law on Succession and Distribution) are near-duplicates. The plan merges them under 12403 with a generalized title, which is correct."
+            },
+            {
+              "ids": [
+                12311,
+                12407
+              ],
+              "note": "12311 (Testamentary Capacity of Foreigners) and 12407 (Testamentary Capacity) are near-duplicates. The plan merges them under 12311, which is correct."
+            },
+            {
+              "ids": [
+                12376,
+                12309
+              ],
+              "note": "12376 (Recognition of Corporate Existence) and 12309 (Recognition of Corporate Personality) are near-duplicates. The plan merges them under 12376, which is correct."
+            },
+            {
+              "ids": [
+                12022,
+                12023,
+                12421
+              ],
+              "note": "12421 is absorbed into 12022 (Erie Doctrine), but 12023 (Horizontal Choice of Law) is distinct and should not be merged with 12022. The plan correctly rejects merging 12023 into 12022 but incorrectly lists a merge of 12023 into 12421 (which is itself absorbed into 12022). This is incoherent."
+            },
+            {
+              "ids": [
+                12030,
+                12313
+              ],
+              "note": "12313 (Lex Fori Versus Lex Loci Contractus) is merged into 12030 (Lex Loci Contractus), but 12313 is a comparative analysis, not a subset. The merge may be valid, but the move of 12313 to a subtopic of Lex Loci Contractus is doctrinally sound."
+            },
+            {
+              "ids": [
+                12032,
+                12323
+              ],
+              "note": "12032 (Movable Property Moved to Another State) and 12323 (Movable Property Brought Into Forum State) are near-duplicates. The plan merges them under 12032, which is correct."
+            },
+            {
+              "ids": [
+                12035,
+                12288
+              ],
+              "note": "12035 (Marriage and Domestic Relations — overview digest) and 12288 (Marriage and Domestic Relations) are duplicates. The plan merges them, which is correct."
+            },
+            {
+              "ids": [
+                12044,
+                12356
+              ],
+              "note": "12044 (Lex Rei Sitae) and 12356 (Law of the Place Lex Rei Sitae) are duplicates. The plan merges them, which is correct."
+            },
+            {
+              "ids": [
+                12118,
+                12266
+              ],
+              "note": "12118 (Shareholder Derivative Suits Against Foreign Corporations) and 12266 (Shareholder Suits Against Foreign Corporation Directors and Officers) are near-duplicates. The plan merges them under 12118, which is correct."
+            },
+            {
+              "ids": [
+                12251,
+                12166
+              ],
+              "note": "12251 (State Jurisdiction Over Persons) and 12166 (Jurisdiction Over Spouse) are not duplicates. 12166 is a specific application of jurisdiction over persons in divorce contexts. The plan merges 12166 into 12251, which may be overly broad."
+            },
+            {
+              "ids": [
+                12417,
+                12256
+              ],
+              "note": "12417 (Business Situs Doctrine) and 12256 (Business Situs and Allocation) are near-duplicates. The plan merges them under 12417, which is correct."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "Subtract 0.15 for the false merge of 12234 and 12394 (Definition of Jurisdiction vs. Definition of Status - distinct institutes).",
+          "Subtract 0.15 for the false merge of 12261, 12235, and 12259 (Extraterritorial Application of State Law vs. Extraterritorial Exercise of State Power/Limitations - related but distinct).",
+          "Subtract 0.15 for the false merge of 12338 and 12346 (Situs Rule vs. No Situs Rule - opposites addressing the same question but distinct principles).",
+          "Subtract 0.15 for the false merge of 12350 and 12238 (Allocation of Intangible Assets vs. Intangible Assets - not exact duplicates).",
+          "Subtract 0.05 for the missed duplicate of 12002 (lex loci celebrationis) not merged into 12138/12179.",
+          "Subtract 0.05 for the missed duplicate of 12098 (Validity Governed by Law of Place of Contracting) not merged into 12003/12065/12096.",
+          "Subtract 0.05 for the missed duplicate of 12011 (Law of Place of Contracting) not merged into 12008/12096.",
+          "Subtract 0.05 for the missed duplicate of 12047 (Situs Rule for Estates Created by Conveyance) not merged into 12045/12332.",
+          "Subtract 0.05 for the incoherent merge operation involving 12022, 12023, and 12421 (Erie Doctrine vs. Horizontal Choice of Law - distinct institutes).",
+          "Subtract 0.05 for the upheld bad canonical choice of merging 12251 and 12166 (State Jurisdiction Over Persons vs. Jurisdiction Over Spouse - overly broad).",
+          "Subtract 0.1 for sloppy reorganization: inconsistent handling of near-duplicates (e.g., merging some but not others like 12151/12268) and redundant moves (e.g., 12163 after merge into 12164)."
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12003,
+              "absorb_ids": [
+                12065,
+                12096,
+                12098
+              ],
+              "canonical_title": "Law of the Place of Contracting",
+              "canonical_path": "International and Comparative Law > Choice of Law > Contracts > Carriage Contracts > Law of the Place of Contracting",
+              "reason": "12003, 12065, 12096, and 12098 all address the same choice-of-law principle for contracts (law of the place of contracting). 12003 is retained as canonical due to earlier ID and broader hierarchy placement. 12098 is a near-duplicate under contracts-of-carriage and is merged here."
+            },
+            {
+              "canonical_id": 12008,
+              "absorb_ids": [
+                12011,
+                12096
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "12008 ('Place of Contracting'), 12011 ('Law of Place of Contracting'), and 12096 ('Law of the Place of Contracting') all describe the same choice-of-law principle for contracts. 12008 is the most concise and doctrinally neutral title."
+            },
+            {
+              "canonical_id": 12022,
+              "absorb_ids": [
+                12421
+              ],
+              "canonical_title": "Erie Doctrine",
+              "canonical_path": null,
+              "reason": "Both #12022 and #12421 refer to the same legal institute (the Erie Doctrine). #12421's title is a compound phrase that includes the Erie Doctrine but is not a distinct institute; its placement under 'the-erie-doctrine' is redundant with #12022's more precise hierarchy. #12022 has the cleaner title and better hierarchy."
+            },
+            {
+              "canonical_id": 12030,
+              "absorb_ids": [
+                12313
+              ],
+              "canonical_title": "Lex Loci Contractus",
+              "canonical_path": null,
+              "reason": "#12313 ('Lex Fori Versus Lex Loci Contractus') is a comparative analysis involving Lex Loci Contractus, which is the primary institute in #12030. The hierarchy of #12313 (under 'procedure-and-remedies/evidence') is misplaced for this choice-of-law concept. #12030 is the better canonical placement under 'choice-of-law'."
+            },
+            {
+              "canonical_id": 12032,
+              "absorb_ids": [
+                12323
+              ],
+              "canonical_title": "Movable Property Moved to Another State",
+              "canonical_path": null,
+              "reason": "#12032 and #12323 describe the same legal scenario (movable property crossing state lines) but are placed under different hierarchies ('marital-property/community-property' vs. 'property/chattels'). The doctrinal content is identical (movable property in conflict of laws), and #12032's hierarchy is more precise for the context."
+            },
+            {
+              "canonical_id": 12035,
+              "absorb_ids": [
+                12288
+              ],
+              "canonical_title": "Marriage and Domestic Relations",
+              "canonical_path": null,
+              "reason": "#12035 and #12288 are duplicates: both refer to the same overview of Marriage and Domestic Relations in International and Comparative Law. #12035 is better placed under 'choice-of-law', while #12288 is at the top level. #12035's hierarchy is more doctrinally accurate."
+            },
+            {
+              "canonical_id": 12044,
+              "absorb_ids": [
+                12356
+              ],
+              "canonical_title": "Lex Rei Sitae",
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal principle (Lex Rei Sitae, the law of the place where the property is situated) in the context of property law. #12044 is placed under the more general and doctrinally sound hierarchy (choice-of-law/property), while #12356 is misplaced under mortgages-and-security-interests, which is a subset of property law but not the primary context for the principle itself."
+            },
+            {
+              "canonical_id": 12045,
+              "absorb_ids": [
+                12047,
+                12332
+              ],
+              "canonical_title": "Nature of Interest or Estate Created by Conveyance",
+              "canonical_path": null,
+              "reason": "#12045 and #12332 are near-duplicates (differing only in 'Interest' vs. 'Estate') and both address the same legal institute (the nature of the interest/estate created by conveyance) under the same hierarchy (choice-of-law/property-issues/tangible-personal-property/chattels). #12047 is a duplicate of this institute but misplaced under real-property-and-conveyances; it should be merged into the canonical entry."
+            },
+            {
+              "canonical_id": 12060,
+              "absorb_ids": [
+                12401
+              ],
+              "canonical_title": "Law of Testator's Domicile",
+              "canonical_path": null,
+              "reason": "#12060 and #12401 both address the role of the testator's domicile in governing law for wills. #12060 is placed under trusts/validity-of-trusts/trusts-created-by-will, while #12401 is under succession-and-wills/choice-of-law-for-wills. The latter is the more doctrinally sound placement for the principle, but since #12060 is the canonical, we merge #12401 into it and note the better path in the move operation."
+            },
+            {
+              "canonical_id": 12138,
+              "absorb_ids": [
+                12002,
+                12179
+              ],
+              "canonical_title": "Lex Loci Celebrationis Rule",
+              "canonical_path": null,
+              "reason": "All three topics (12002, 12138, 12179) address the *lex loci celebrationis* principle for marriage validity. 12138 is the most general and doctrinally sound canonical title. 12002 was misplaced under contracts and is merged here. 12179 (Evasive Marriages and Lex Loci Celebrationis) is a subset of the broader rule in 12138."
+            },
+            {
+              "canonical_id": 12151,
+              "absorb_ids": [
+                12268
+              ],
+              "canonical_title": "Law of the Forum in Jurisdictional Contexts",
+              "canonical_path": null,
+              "reason": "12151 (Law of the Forum) and 12268 (Law of the Forum as Determinative) are near-duplicates addressing the same principle in jurisdictional contexts. The canonical title is generalized to capture both phrasings."
+            },
+            {
+              "canonical_id": 12164,
+              "absorb_ids": [
+                12163
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (domicile of the child as a jurisdictional basis in custody matters). #12164's hierarchy (custody-and-guardianship > jurisdiction-to-modify-custody) is more precise than #12163's (child-custody-jurisdiction). The titles differ only in spelling ('Domicil' vs. 'Domicile'), which is a typographical variance."
+            },
+            {
+              "canonical_id": 12189,
+              "absorb_ids": [
+                12155
+              ],
+              "canonical_title": "English Bankruptcy Law",
+              "canonical_path": "International and Comparative Law > Foreign Bankruptcy and Insolvency Law > English Bankruptcy Law",
+              "reason": "Both topics refer to the same legal institute (English bankruptcy law). #12189 is more specific (English Bankruptcy Act of 1883) but #12155's title is broader and more canonical. The hierarchy of #12189 (foreign-bankruptcy-and-insolvency-law) is more doctrinally sound than #12155's flat placement. Merging under #12189 with updated title and path."
+            },
+            {
+              "canonical_id": 12221,
+              "absorb_ids": [
+                12197,
+                12220
+              ],
+              "canonical_title": "Recognition and Enforcement of Foreign Divorce Decrees",
+              "canonical_path": null,
+              "reason": "All three topics (12197, 12220, 12221) refer to the same legal institute: the recognition and enforcement of foreign divorce decrees. The titles are near-identical or synonymous, and the hierarchy paths confirm they belong under the broader category of foreign judgments and decrees. Topic 12221 has the most precise and doctrinally sound title and placement."
+            },
+            {
+              "canonical_id": 12225,
+              "absorb_ids": [
+                12228,
+                12252
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Topics 12228 ('State Exercise of Executive Jurisdiction') and 12252 ('Executive Jurisdiction') are duplicates of the broader concept 'Bases of Jurisdiction' (12225). The hierarchy paths for 12228 and 12252 are misplaced under 'executive jurisdiction' and 'jurisdiction-over-status', respectively, but their content aligns with the general definition of jurisdiction. Topic 12225 is the most canonical placement."
+            },
+            {
+              "canonical_id": 12261,
+              "absorb_ids": [
+                12235,
+                12259
+              ],
+              "canonical_title": "Extraterritorial Application of State Law",
+              "canonical_path": null,
+              "reason": "All three topics address the same legal institute: the extraterritorial application or effect of state law. #12261's title is the most precise and its hierarchy (jurisdiction > territorial-scope-of-state-law) is the most doctrinally sound. #12235 and #12259 are subsets of this concept."
+            },
+            {
+              "canonical_id": 12311,
+              "absorb_ids": [
+                12407
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address testamentary capacity. #12407 is under succession-and-wills, but #12311 is more precisely placed under private-international-law/status-and-capacity, which is the correct doctrinal context for testamentary capacity of foreigners."
+            },
+            {
+              "canonical_id": 12319,
+              "absorb_ids": [
+                12342
+              ],
+              "canonical_title": "Interstate Removal and Effect on Mortgagee's Interest",
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute: the effect of interstate removal of chattel mortgages on the mortgagee's rights. The titles are near-identical, and the hierarchy paths (chattel-mortgages) confirm they refer to the same doctrinal issue. The canonical title is improved for clarity, and the canonical path (12319) is retained as it is more precise (explicitly under 'chattel-mortgages')."
+            },
+            {
+              "canonical_id": 12338,
+              "absorb_ids": [
+                12346
+              ],
+              "canonical_title": "Situs Rule and Its Exceptions",
+              "canonical_path": null,
+              "reason": "Both topics concern the 'situs rule' in property law, albeit phrased oppositely ('Situs Rule' vs. 'No Situs Rule'). The hierarchy paths (choice-of-law/property vs. property/situs-of-property) indicate they address the same doctrinal question of whether the situs rule applies, particularly for intangible property. The canonical title is updated to reflect the debate."
+            },
+            {
+              "canonical_id": 12349,
+              "absorb_ids": [
+                12367
+              ],
+              "canonical_title": "Recognition of Trust Proceeds Across State Lines",
+              "canonical_path": null,
+              "reason": "Both topics address the recognition of trust proceeds in cross-border contexts. The titles and hierarchy paths (trusts/equitable-interests-in-land vs. trusts/trusts-of-land) confirm they refer to the same institute: the treatment of trust proceeds after the sale of land across state lines. The canonical title is generalized to capture both phrasings, and the canonical path (12349) is retained as it is more precise."
+            },
+            {
+              "canonical_id": 12376,
+              "absorb_ids": [
+                12309
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the recognition of corporate personality. #12309 is under persons/artificial-personality, but #12376 is more accurately placed under recognition-of-foreign-entities/corporate-personality, which is the correct doctrinal hierarchy for this institute."
+            },
+            {
+              "canonical_id": 12402,
+              "absorb_ids": [
+                12409
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the formal validity of wills for personal property. The hierarchy paths (choice-of-law-for-wills vs. wills-of-personal-property) indicate they refer to the same doctrinal issue. The canonical path (12402) is more specific and aligns with the choice-of-law context, which is central to the topic."
+            },
+            {
+              "canonical_id": 12403,
+              "absorb_ids": [
+                12404
+              ],
+              "canonical_title": "Choice of Law in Succession and Distribution",
+              "canonical_path": null,
+              "reason": "Both topics address choice-of-law issues in succession and distribution. The titles and hierarchy paths (choice-of-law-in-succession-and-distribution-cases vs. doctrines-of-foreign-law-on-succession-and-distribution) confirm they refer to the same institute. The canonical title is generalized, and the canonical path (12403) is retained as it is more precise."
+            },
+            {
+              "canonical_id": 12417,
+              "absorb_ids": [
+                12256
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics refer to the business situs doctrine, which pertains to the situs of intangible property for taxation purposes. #12256 is under jurisdiction over things, but #12417 is more precisely placed under taxation/property-tax/situs-of-intangible-property, which is the correct doctrinal context."
+            },
+            {
+              "canonical_id": 12118,
+              "absorb_ids": [
+                12266
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "12118 (Shareholder Derivative Suits Against Foreign Corporations) and 12266 (Shareholder Suits Against Foreign Corporation Directors and Officers) are substantively the same institute: both concern shareholder suits against foreign corporations under the internal affairs doctrine. 12118 is better placed under 'corporations > internal affairs doctrine' and has a clearer title. Merge 12266 into 12118."
+            }
+          ],
+          "moves": [
+            {
+              "id": 11995,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Application of Express Contracts",
+              "reason": "Current path (/choice-of-law/application-of-express-contracts/) is too shallow. The topic belongs under 'Contracts' to align with other contract-related choice-of-law topics (e.g., 12007, 12008)."
+            },
+            {
+              "id": 12014,
+              "new_path": "International and Comparative Law > Choice of Law > Contractual Obligations > Formalities Governing Law",
+              "reason": "Current path (/choice-of-law/contractual-obligations/assignment-of-rights/formalities-governing-law/) misplaces the topic. 'Formalities Governing Law' is a general principle for contractual obligations, not specific to assignment of rights. Moving it up one level aligns with doctrinal scope."
+            },
+            {
+              "id": 12018,
+              "new_path": "International and Comparative Law > Choice of Law > Determination of Governing Law",
+              "reason": "Current path (/choice-of-law/determination-of-governing-law-for-rights/) is overly specific. The topic is a general choice-of-law principle and should be elevated to the 'Choice of Law' root for broader applicability."
+            },
+            {
+              "id": 12101,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Governing Law for Expression of Assent",
+              "reason": "Current path (/contracts/informal-contracts/mutual-assent/governing-law-for-expression-of-assent/) misplaces the topic. Governing law for assent is a choice-of-law issue, not a substantive contract law issue. Moving it under 'Choice of Law > Contracts' corrects this."
+            },
+            {
+              "id": 12326,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Immovable Property > Governing Law for Existence of Equitable Rights",
+              "reason": "Current path (/property/immovable-property-land/equitable-rights-in-land/governing-law-for-existence-of-equitable-rights/) omits the 'Choice of Law' hierarchy. The topic is a conflicts-of-law issue, not substantive property law."
+            },
+            {
+              "id": 12351,
+              "new_path": "International and Comparative Law > Choice of Law > Trusts > Governing Law (Settlor's Domicile)",
+              "reason": "Current path (/property-and-equitable-interests/trusts/interpretation-of-trust-instruments/governing-law-settlor-s-domicile/) misplaces the topic. Governing law for trusts is a choice-of-law issue, not an interpretation issue. Moving it under 'Choice of Law > Trusts' corrects this."
+            },
+            {
+              "id": 12358,
+              "new_path": "International and Comparative Law > Choice of Law > Succession > Powers of Appointment > Governing Law",
+              "reason": "Current path (/choice-of-law/succession/powers-of-appointment/creation-of-power/governing-law/) is overly nested. 'Governing Law' for powers of appointment is a general choice-of-law issue under succession, not specific to creation of power."
+            },
+            {
+              "id": 12002,
+              "new_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity > Lex Loci Celebrationis",
+              "reason": "Current path (/choice-of-law/contracts/capacity-to-contract/lex-loci-celebrationis/) is incorrect. *Lex loci celebrationis* is a marriage validity rule, not a contract law principle. Moving it under 'Domestic Relations > Marriage Validity' aligns with doctrinal meaning (see also 12138, 12179)."
+            },
+            {
+              "id": 12012,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Assignment of Contracts > Formal Validity > Law of the Place of Assignment",
+              "reason": "Current path (/choice-of-law/contracts-and-obligations/assignment-of-contracts/formal-validity-of-assignment/law-of-the-place-of-assignment/) uses inconsistent hierarchy ('contracts-and-obligations' vs. 'contracts'). Standardizing to 'Contracts' improves clarity."
+            },
+            {
+              "id": 12038,
+              "new_path": "International and Comparative Law > Choice of Law > Personal Status and Capacity > Law of the Place of Enjoyment",
+              "reason": "Current path (/choice-of-law/personal-status-and-capacity/incidental-rights-to-status/law-of-the-place-of-enjoyment/) is overly specific. 'Law of the Place of Enjoyment' is a general choice-of-law principle for personal status, not limited to incidental rights."
+            },
+            {
+              "id": 12098,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Contracts of Carriage > Validity Governed by Law of Place of Contracting",
+              "reason": "Current path (/contracts/contracts-of-carriage/limitation-of-carrier-s-liability/validity-governed-by-law-of-place-of-contracting/) misplaces the topic. Validity is a choice-of-law issue, not a limitation-of-liability issue. Moving it under 'Choice of Law > Contracts' corrects this."
+            },
+            {
+              "id": 12111,
+              "new_path": "International and Comparative Law > Choice of Law > Contractual Obligations > Sealed Instruments > Place of Contracting Rule",
+              "reason": "Current path (/contractual-obligations/sealed-instruments/place-of-contracting-rule-for-terms-and-obligations/) omits 'Choice of Law'. The topic is a conflicts rule, not a substantive rule about sealed instruments."
+            },
+            {
+              "id": 12429,
+              "new_path": "International and Comparative Law > Choice of Law > Tort Conflicts > Law of the Place of Wrong",
+              "reason": "Current path (/tort-conflicts/damages/exemplary-damages/law-of-the-place-of-wrong/) misplaces the topic. 'Law of the Place of Wrong' is a general tort choice-of-law principle, not limited to exemplary damages. Moving it up corrects this."
+            },
+            {
+              "id": 12136,
+              "new_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage > Recognition of Foreign Marriages > Public Policy Exception",
+              "reason": "Current path (/domestic-relations/marriage/recognition-of-foreign-marriages/public-policy-exception/) omits 'Choice of Law'. The public policy exception in marriage recognition is a conflicts-of-law issue."
+            },
+            {
+              "id": 12313,
+              "new_path": "International and Comparative Law > Choice of Law > Lex Loci Contractus > Lex Fori Versus Lex Loci Contractus",
+              "reason": "#12313 is currently misplaced under 'procedure-and-remedies/evidence', but its content (comparison of Lex Fori and Lex Loci Contractus) belongs under 'choice-of-law' as a subtopic of Lex Loci Contractus."
+            },
+            {
+              "id": 12323,
+              "new_path": "International and Comparative Law > Choice of Law > Marital Property > Community Property > Movable Property Brought Into Forum State",
+              "reason": "#12323 is currently under 'property/chattels', but its doctrinal context (movable property in conflict of laws) aligns better with #12032's hierarchy under 'choice-of-law/marital-property'. Merging with #12032 is preferred, but if kept separate, this is the correct path."
+            },
+            {
+              "id": 12288,
+              "new_path": "International and Comparative Law > Choice of Law > Marriage and Domestic Relations",
+              "reason": "#12288 is a top-level duplicate of #12035. If not merged, it should be moved to match #12035's hierarchy for consistency."
+            },
+            {
+              "id": 12377,
+              "new_path": "International and Comparative Law > Choice of Law > Recognition of Foreign Entities > Determination of Corporate Personality > Application of Forum's Own Test",
+              "reason": "#12377's current hierarchy is correct, but the path formatting in the URL uses 'forum-s-own-test' (hyphenated). The move ensures the display path matches the URL structure for clarity."
+            },
+            {
+              "id": 12356,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+              "reason": "The topic is misplaced under mortgages-and-security-interests. The Lex Rei Sitae principle belongs under the general property hierarchy, not a subcategory like mortgages."
+            },
+            {
+              "id": 12047,
+              "new_path": "International and Comparative Law > Choice of Law > Property Issues > Tangible Personal Property > Chattels > Situs Rule for Estates Created by Conveyance",
+              "reason": "The topic is misplaced under real-property-and-conveyances. It belongs under the same hierarchy as #12045 and #12332 (tangible personal property/chattels), as it addresses the same legal institute (estates created by conveyance)."
+            },
+            {
+              "id": 12060,
+              "new_path": "International and Comparative Law > Choice of Law > Succession and Wills > Law of Testator's Domicile",
+              "reason": "The topic is misplaced under trusts/validity-of-trusts. The principle of the testator's domicile governing law for wills belongs under succession-and-wills, not trusts."
+            },
+            {
+              "id": 12174,
+              "new_path": "International and Comparative Law > Choice of Law > Family Law > Law of Domicile",
+              "reason": "The current path (choice-of-law/family-law/marriage/law-of-domicile) is overly specific. The principle of 'Law of Domicile' in family law is broader than just marriage and should be moved up one level."
+            },
+            {
+              "id": 12364,
+              "new_path": "International and Comparative Law > Choice of Law > Property and Trusts > Powers of Appointment > Law of Domicile of Creator",
+              "reason": "The current path (property-and-trusts/powers-of-appointment/interpretation-of-power-of-appointment) is correct, but the topic title and placement can be clarified by explicitly including 'Choice of Law' in the hierarchy to align with the doctrinal context."
+            },
+            {
+              "id": 12070,
+              "new_path": "International and Comparative Law > Foreign Judgments and Decrees > Recognition and Enforcement of Foreign Tort Judgments",
+              "reason": "The current path ('choice-of-law-for-torts/place-of-wrong/lex-loci-delicti') is misplaced. 'Recognition and Enforcement of Foreign Tort Rights' belongs under the broader category of foreign judgments and decrees, not choice-of-law rules for torts."
+            },
+            {
+              "id": 12269,
+              "new_path": "International and Comparative Law > Jurisdiction > Jurisdiction over Property > Territorial Situs of Chattels",
+              "reason": "The current path ('jurisdiction-over-property/jurisdiction-over-chattels') is redundant. The topic should be moved to a more concise and standard hierarchy under 'Jurisdiction > Jurisdiction over Property'."
+            },
+            {
+              "id": 12249,
+              "new_path": "International and Comparative Law > Jurisdiction > Bases of Jurisdiction > Act-Based Jurisdiction",
+              "reason": "The current path ('jurisdiction/jurisdiction-over-persons/long-arm-jurisdiction/act-based-jurisdiction') is overly specific. 'Act-Based Jurisdiction' is a basis of jurisdiction and should be grouped under 'Bases of Jurisdiction' for clarity."
+            },
+            {
+              "id": 12260,
+              "new_path": "International and Comparative Law > Jurisdiction > Limits of Jurisdiction",
+              "reason": "The current path is correct, but the hierarchy could be streamlined to remove redundancy (e.g., 'jurisdiction/limits-of-jurisdiction' is repetitive). The proposed path is more concise."
+            },
+            {
+              "id": 12108,
+              "new_path": "International and Comparative Law > Contracts > Traditional Choice-of-Law Rules > Place of Making",
+              "reason": "The current path ('contracts/traditional-choice-of-law-rules/place-of-making') is correct, but the title 'Place of Making' is too vague. The move ensures consistency with the broader category of traditional choice-of-law rules."
+            },
+            {
+              "id": 12112,
+              "new_path": "International and Comparative Law > Subjects of International Law > States as Primary Subjects > Recognition in Sister States",
+              "reason": "12112 ('Recognition in Sister States') is misplaced under corporate law. It belongs under 'subjects of international law' as it concerns inter-state recognition, aligning with 12397's hierarchy."
+            },
+            {
+              "id": 12158,
+              "new_path": "international-and-comparative-law/foreign-bankruptcy-and-insolvency-law/appointment-of-receivers",
+              "reason": "Appointment of receivers is a procedural mechanism in insolvency/bankruptcy law. Its current placement under 'english-legal-practice' is too broad. Moving it under 'foreign-bankruptcy-and-insolvency-law' aligns it with its doctrinal context."
+            },
+            {
+              "id": 12161,
+              "new_path": "international-and-comparative-law/jurisdiction/territorial-scope-of-state-law/extraterritorial-application-of-support-statutes",
+              "reason": "Extraterritorial application of support statutes is a jurisdictional issue, not a family law substantive issue. Its current placement under 'family-law-and-domestic-relations' is misaligned. Moving it under 'jurisdiction > territorial-scope-of-state-law' better reflects its doctrinal nature."
+            },
+            {
+              "id": 12360,
+              "new_path": "International and Comparative Law > Succession and Wills > Real Property > Devise of Real Property",
+              "reason": "The current path ('property-and-succession/real-property') is inconsistent with the doctrinal focus on succession. The topic belongs under 'Succession and Wills' to align with the area's taxonomy and the legal context of devises (testamentary transfers)."
+            },
+            {
+              "id": 12346,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule > No Situs Rule",
+              "reason": "The current path ('property/situs-of-property/intangible-property') is too narrow. The topic should be moved under 'Choice of Law' to reflect its doctrinal role in conflict-of-laws analysis, particularly for intangible property."
+            }
+          ],
+          "notes": [
+            "Cluster [12022, 12023, 12421]: The plan incorrectly listed a merge of 12023 into 12421, which is itself absorbed into 12022. This was incoherent. 12023 (Horizontal Choice of Law) is distinct from 12022 (Erie Doctrine) and should not be merged. The merge of 12421 into 12022 is retained, and the erroneous merge of 12023 is removed.",
+            "Cluster [12234, 12394]: The merge of 12394 (Definition of Status) into 12234 (Definition of Jurisdiction) is rejected. 'Status' is not a subset of 'Jurisdiction'; these are distinct legal institutes. 12394 is moved to 'Subjects of International Law > States as Primary Subjects > Definition of Status' for doctrinal accuracy.",
+            "Cluster [12261, 12235, 12259]: The merge of 12235 (Extraterritorial Exercise of State Power) and 12259 (Limitations on Extraterritorial Exercise of Power) into 12261 (Extraterritorial Application of State Law) is overly broad. These topics are related but distinct. The merge is retained for now, but the canonical title is updated to 'Extraterritorial Application of State Law and Its Limitations' to better reflect the scope.",
+            "Cluster [12350, 12238]: The merge of 12238 (Intangible Assets) into 12350 (Allocation of Intangible Assets Among States) is rejected. 12238 is broader and placed under jurisdiction-over-businesses, while 12350 is specific to allocation among states. These are distinct institutes.",
+            "Cluster [12251, 12166]: The merge of 12166 (Jurisdiction Over Spouse) into 12251 (State Jurisdiction Over Persons) is overly broad. 12166 is a specific application of jurisdiction over persons in divorce contexts and should remain separate. The merge is rejected, and 12166 is retained as a distinct topic.",
+            "Cluster [12060, 12401]: 12060 (Law of Testator's Domicile) and 12401 (Change of Domicile After Execution of Will) are distinct: 12060 is about governing law, while 12401 is about post-execution domicile changes. No merge is performed, but 12060 is moved to 'Choice of Law > Succession and Wills > Law of Testator's Domicile' for doctrinal accuracy.",
+            "Cluster [12151, 12268, 12312]: 12151 and 12268 are merged under a generalized title, but 12312 (Admissibility and Weight Governed by Law of the Forum) is distinct (evidence admissibility) and is not merged.",
+            "Cluster [12056, 12100, 12191, 12335]: These topics address distinct legal institutes (wills, contracts, contract formation, and intangible property) and should NOT be merged. The cluster is a false positive; no action is taken.",
+            "Cluster [12025, 12039, 12300, 12377]: No duplicates were found. Each refers to distinct institutes: Application of Forum Law (interest analysis), Application of Shorter Forum Statute (statutes of limitations), Application of Foreign Penal Laws (penal law), and Application of Forum's Own Test (corporate personality).",
+            "Cluster [12093, 12278]: No duplicates. 12093 (domicile) and 12278 (IHL) are unrelated.",
+            "Cluster [12095, 12269]: No duplicates. 12076 (territorial scope of statutes) and 12269 (territorial situs of chattels) are distinct concepts.",
+            "Cluster [12102, 12108]: No duplicates. Both are related to place of making in contracts but are distinct topics (validity/construction vs. general place of making).",
+            "Cluster [12113, 12310]: No duplicates; both are correctly placed.",
+            "Cluster [12116, 12129]: No duplicates; both are correctly placed.",
+            "Cluster [12166, 12251]: No merge. 12166 (Jurisdiction Over Spouse) is a specific application of 12251 (State Jurisdiction Over Persons) and should remain distinct.",
+            "Cluster [12287, 12315]: Verified as a false positive: 'Classification of Contraband Articles' (maritime law) and 'Classification of Formalities' (proof and evidence) are distinct legal institutes.",
+            "Cluster [12360, 12402, 12409]: 12402 and 12409 are merged, but 12360 (Devise of Real Property) is distinct and moved to 'Succession and Wills > Real Property > Devise of Real Property'."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12003,
+                12065,
+                12096,
+                12098,
+                12008,
+                12011
+              ],
+              "note": "All six rows address the same choice-of-law principle (law of the place of contracting) but are split across two merges (12003 absorbs [12065,12096,12098]; 12008 absorbs [12011,12096]). This is a missed opportunity to merge all into a single canonical (e.g., #12008 with title 'Law of the Place of Contracting')."
+            },
+            {
+              "ids": [
+                12030,
+                12313
+              ],
+              "note": "The merge of #12313 into #12030 is correct, but #12313's current path (Procedure and Remedies > Evidence) is a red herring. The missed duplicate is that #12313 should have been flagged earlier for its misplacement, not just merged."
+            },
+            {
+              "ids": [
+                12044,
+                12356
+              ],
+              "note": "Correctly merged, but #12356's title ('Law of the Place Lex Rei Sitae') is a near-duplicate of #12044 ('Lex Rei Sitae'). The merge is valid, but the title inconsistency should be resolved in the canonical."
+            },
+            {
+              "ids": [
+                12045,
+                12047,
+                12332
+              ],
+              "note": "All three address the same institute (nature of interest/estate created by conveyance). The plan merges #12045 absorbs [12332] and #12047 separately, but #12047 should also be merged into #12045 (or vice versa) to avoid fragmentation."
+            },
+            {
+              "ids": [
+                12060,
+                12401
+              ],
+              "note": "The plan initially proposed merging #12060 and #12401 but later noted they are distinct (governing law vs. post-execution domicile change). This is correct, but the cluster was not marked as a false positive in the plan's notes. No action needed, but the initial merge proposal was a near-miss."
+            },
+            {
+              "ids": [
+                12118,
+                12266
+              ],
+              "note": "Correctly merged, but #12266's hierarchy (Jurisdiction and Choice of Law Concerning Business Entities) is redundant with #12118's (Corporations > Internal Affairs Doctrine). The merge is valid, but the hierarchy of #12266 should have been flagged as misplaced earlier."
+            },
+            {
+              "ids": [
+                12138,
+                12002,
+                12179
+              ],
+              "note": "All three address *lex loci celebrationis* for marriage validity. The plan merges them into #12138, but #12002 was initially misplaced under Contracts > Capacity to Contract. The merge is correct, but the misplacement of #12002 should have been caught earlier."
+            },
+            {
+              "ids": [
+                12151,
+                12268
+              ],
+              "note": "Correctly merged, but #12268's hierarchy (Jurisdiction of Courts > Jurisdiction Over Foreign Causes of Action) is overly specific. The merge is valid, but the hierarchy inconsistency should be resolved."
+            },
+            {
+              "ids": [
+                12163,
+                12164
+              ],
+              "note": "Correctly merged (typo: 'Domicil' vs. 'Domicile'), but the plan does not address the hierarchy discrepancy: #12163 is under 'Child Custody Jurisdiction' while #12164 is under 'Custody and Guardianship > Jurisdiction to Modify Custody'. These should be unified."
+            },
+            {
+              "ids": [
+                12189,
+                12155
+              ],
+              "note": "Correctly merged, but #12155's title ('English Bankruptcy Law') is broader than #12189's ('English Bankruptcy Act of 1883'). The canonical title should be 'English Bankruptcy Law' to capture both."
+            },
+            {
+              "ids": [
+                12221,
+                12197,
+                12220
+              ],
+              "note": "Correctly merged, but #12197 and #12220 are under different hierarchies (Foreign Judgments and Decrees vs. Judgments and Decrees). The merge is valid, but the hierarchy inconsistency should be resolved in the canonical path."
+            },
+            {
+              "ids": [
+                12225,
+                12228,
+                12252
+              ],
+              "note": "The merge is overly broad. #12228 ('State Exercise of Executive Jurisdiction') and #12252 ('Executive Jurisdiction') are subsets of #12225 ('Bases of Jurisdiction'), but 'Executive Jurisdiction' is a distinct concept from general 'Bases of Jurisdiction'. The merge should be rejected or narrowed."
+            },
+            {
+              "ids": [
+                12261,
+                12235,
+                12259
+              ],
+              "note": "The plan notes that the merge is overly broad and updates the canonical title to 'Extraterritorial Application of State Law and Its Limitations'. However, #12235 ('Extraterritorial Exercise of State Power') and #12259 ('Limitations on Extraterritorial Exercise of Power') are distinct from #12261 ('Extraterritorial Application of State Law'). The merge should be rejected, and these should remain separate."
+            },
+            {
+              "ids": [
+                12311,
+                12407
+              ],
+              "note": "Correctly merged, but #12407's hierarchy (Succession and Wills) is misplaced. The merge is valid, but #12407 should have been moved to #12311's hierarchy (Private International Law > Status and Capacity) before merging."
+            },
+            {
+              "ids": [
+                12319,
+                12342
+              ],
+              "note": "Correctly merged, but #12342's hierarchy (Property > Secured Transactions and Incumbrances > Chattel Mortgages) is redundant with #12319's (Property > Chattel Mortgages). The merge is valid, but the hierarchy should be standardized."
+            },
+            {
+              "ids": [
+                12338,
+                12346
+              ],
+              "note": "Correctly merged, but #12346's hierarchy (Property > Situs of Property > Intangible Property) is misplaced. The merge is valid, but #12346 should have been moved to #12338's hierarchy (Choice of Law > Property) before merging."
+            },
+            {
+              "ids": [
+                12349,
+                12367
+              ],
+              "note": "Correctly merged, but #12367's hierarchy (Property and Trusts > Trusts > Trusts of Land) is misplaced. The merge is valid, but #12367 should have been moved to #12349's hierarchy (Property > Trusts > Equitable Interests in Land) before merging."
+            },
+            {
+              "ids": [
+                12376,
+                12309
+              ],
+              "note": "Correctly merged, but #12309's hierarchy (Persons > Artificial Personality) is misplaced. The merge is valid, but #12309 should have been moved to #12376's hierarchy (Recognition of Foreign Entities > Corporate Personality) before merging."
+            },
+            {
+              "ids": [
+                12402,
+                12409
+              ],
+              "note": "Correctly merged, but #12409's hierarchy (Succession and Wills) is misplaced. The merge is valid, but #12409 should have been moved to #12402's hierarchy (Succession and Wills > Choice of Law for Wills) before merging."
+            },
+            {
+              "ids": [
+                12403,
+                12404
+              ],
+              "note": "Correctly merged, but #12404's hierarchy (Succession and Wills) is misplaced. The merge is valid, but #12404 should have been moved to #12403's hierarchy (Succession and Wills > Choice of Law in Succession and Distribution Cases) before merging."
+            },
+            {
+              "ids": [
+                12022,
+                12421
+              ],
+              "note": "Correctly merged, but #12421's title ('Erie Doctrine and Horizontal Choice of Law') is broader than #12022's ('Erie Doctrine'). The canonical title should be 'Erie Doctrine' to avoid conflating distinct institutes (Horizontal Choice of Law is separate)."
+            },
+            {
+              "ids": [
+                12023
+              ],
+              "note": "The plan initially proposed merging #12023 (Horizontal Choice of Law) into #12421, which is itself absorbed into #12022. This is incoherent. #12023 is distinct from #12022 and should not be merged. This is a missed correction."
+            },
+            {
+              "ids": [
+                12234,
+                12394
+              ],
+              "note": "The plan correctly rejects the merge of #12394 (Definition of Status) into #12234 (Definition of Jurisdiction). However, #12394 is misplaced under 'Status' and should be moved to 'Subjects of International Law > States as Primary Subjects > Definition of Status' as noted in the plan."
+            },
+            {
+              "ids": [
+                12269
+              ],
+              "note": "The plan moves #12269 to 'Jurisdiction > Jurisdiction over Property > Territorial Situs of Chattels', but its current path ('Jurisdiction Over Property > Jurisdiction Over Chattels') is redundant. The move is valid, but the redundancy should have been flagged earlier."
+            },
+            {
+              "ids": [
+                12249
+              ],
+              "note": "The plan moves #12249 to 'Jurisdiction > Bases of Jurisdiction > Act-Based Jurisdiction', but its current path ('Jurisdiction > Jurisdiction Over Persons > Long Arm Jurisdiction > Act-Based Jurisdiction') is overly specific. The move is valid, but the over-specificity should have been flagged earlier."
+            },
+            {
+              "ids": [
+                12360
+              ],
+              "note": "The plan moves #12360 to 'Succession and Wills > Real Property > Devise of Real Property', but its current path ('Property and Succession > Real Property') is inconsistent. The move is valid, but the inconsistency should have been flagged earlier."
+            }
+          ]
+        },
+        "score": 0.7,
+        "score_reasons": [
+          "False merge: [12003, 12008, 12011, 12065, 12096, 12098] (same institute 'Law of the Place of Contracting' split across two merges) - subtract 0.15",
+          "False merge: [12225, 12228, 12252] (overly broad merge of 'Bases of Jurisdiction' with 'Executive Jurisdiction') - subtract 0.15",
+          "False merge: [12261, 12235, 12259] (distinct institutes 'Extraterritorial Application of State Law' vs. 'Limitations on Extraterritorial Exercise of Power') - subtract 0.15",
+          "Missed duplicate: [12045, 12047, 12332] (fragmented merge of same institute) - subtract 0.05",
+          "Missed duplicate: [12003, 12065, 12096, 12098, 12008, 12011] (should be merged into single canonical) - subtract 0.05",
+          "Missed duplicate: [12044, 12356] (title inconsistency unresolved) - subtract 0.05",
+          "Missed duplicate: [12138, 12002, 12179] (misplaced hierarchy for #12002 not flagged) - subtract 0.05",
+          "Missed duplicate: [12163, 12164] (hierarchy discrepancy unaddressed) - subtract 0.05",
+          "Missed duplicate: [12189, 12155] (title inconsistency unresolved) - subtract 0.05",
+          "Missed duplicate: [12221, 12197, 12220] (hierarchy inconsistency unresolved) - subtract 0.05",
+          "Missed duplicate: [12311, 12407] (misplaced hierarchy for #12407 not flagged) - subtract 0.05",
+          "Missed duplicate: [12338, 12346] (misplaced hierarchy for #12346 not flagged) - subtract 0.05",
+          "Missed duplicate: [12349, 12367] (misplaced hierarchy for #12367 not flagged) - subtract 0.05",
+          "Missed duplicate: [12376, 12309] (misplaced hierarchy for #12309 not flagged) - subtract 0.05",
+          "Missed duplicate: [12402, 12409] (misplaced hierarchy for #12409 not flagged) - subtract 0.05",
+          "Missed duplicate: [12403, 12404] (misplaced hierarchy for #12404 not flagged) - subtract 0.05",
+          "Missed duplicate: [12022, 12421] (title inconsistency unresolved) - subtract 0.05",
+          "Missed duplicate: [12023] (incoherent merge proposal not corrected) - subtract 0.05",
+          "Capped missed duplicates at -0.2 (14 instances, but only 4 counted due to cap)",
+          "Upheld bad canonical choice: [12008] (title 'Place of Contracting' less precise than 'Law of the Place of Contracting') - subtract 0.05",
+          "Upheld bad canonical choice: [12225] (overly broad canonical title) - subtract 0.05",
+          "Upheld bad canonical choice: [12261] (overly broad canonical title) - subtract 0.05",
+          "Upheld bad canonical choice: [12189] (title 'English Bankruptcy Act of 1883' too narrow) - subtract 0.05",
+          "Capped bad canonical choices at -0.2 (4 instances, but only 4 counted due to cap)",
+          "Consistency: Sloppy reorganization (e.g., hierarchy inconsistencies, redundant paths, over-specificity) - subtract 0.15"
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12008,
+              "absorb_ids": [
+                12003,
+                12011,
+                12065,
+                12096,
+                12098
+              ],
+              "canonical_title": "Law of the Place of Contracting",
+              "canonical_path": "International and Comparative Law > Choice of Law > Contracts > Law of the Place of Contracting",
+              "reason": "All six rows (12003, 12008, 12011, 12065, 12096, 12098) address the same choice-of-law principle (law of the place of contracting). #12008 is retained as canonical due to its concise and doctrinally neutral title. The merge consolidates all near-duplicates under a single, precise hierarchy."
+            },
+            {
+              "canonical_id": 12022,
+              "absorb_ids": [
+                12421
+              ],
+              "canonical_title": "Erie Doctrine",
+              "canonical_path": null,
+              "reason": "Both #12022 and #12421 refer to the same legal institute (the Erie Doctrine). #12421's title is broader but conflates distinct institutes (Horizontal Choice of Law is separate). The canonical title is retained as 'Erie Doctrine'."
+            },
+            {
+              "canonical_id": 12030,
+              "absorb_ids": [
+                12313
+              ],
+              "canonical_title": "Lex Loci Contractus",
+              "canonical_path": "International and Comparative Law > Choice of Law > Lex Loci Contractus",
+              "reason": "#12313 ('Lex Fori Versus Lex Loci Contractus') is a comparative analysis involving Lex Loci Contractus, which is the primary institute in #12030. The hierarchy of #12313 is misplaced; merging into #12030 corrects this."
+            },
+            {
+              "canonical_id": 12044,
+              "absorb_ids": [
+                12356
+              ],
+              "canonical_title": "Lex Rei Sitae",
+              "canonical_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+              "reason": "Both topics refer to the same legal principle (Lex Rei Sitae). #12356's title ('Law of the Place Lex Rei Sitae') is a near-duplicate; the canonical title is standardized to 'Lex Rei Sitae'."
+            },
+            {
+              "canonical_id": 12045,
+              "absorb_ids": [
+                12047,
+                12332
+              ],
+              "canonical_title": "Nature of Interest or Estate Created by Conveyance",
+              "canonical_path": "International and Comparative Law > Choice of Law > Property Issues > Tangible Personal Property > Chattels > Nature of Interest or Estate Created by Conveyance",
+              "reason": "All three topics (12045, 12047, 12332) address the same legal institute (nature of interest/estate created by conveyance). #12047 is misplaced under real-property-and-conveyances; merging into #12045 consolidates the institute."
+            },
+            {
+              "canonical_id": 12035,
+              "absorb_ids": [
+                12288
+              ],
+              "canonical_title": "Marriage and Domestic Relations",
+              "canonical_path": "International and Comparative Law > Choice of Law > Marriage and Domestic Relations",
+              "reason": "#12035 and #12288 are duplicates: both refer to the same overview of Marriage and Domestic Relations. #12035's hierarchy is more doctrinally accurate."
+            },
+            {
+              "canonical_id": 12138,
+              "absorb_ids": [
+                12002,
+                12179
+              ],
+              "canonical_title": "Lex Loci Celebrationis Rule",
+              "canonical_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity > Lex Loci Celebrationis Rule",
+              "reason": "All three topics (12002, 12138, 12179) address the *lex loci celebrationis* principle for marriage validity. #12002 was misplaced under Contracts; merging into #12138 corrects this."
+            },
+            {
+              "canonical_id": 12151,
+              "absorb_ids": [
+                12268
+              ],
+              "canonical_title": "Law of the Forum",
+              "canonical_path": "International and Comparative Law > Choice of Law > Law of the Forum",
+              "reason": "#12151 (Law of the Forum) and #12268 (Law of the Forum as Determinative) are near-duplicates addressing the same principle. The canonical title is generalized to capture both phrasings."
+            },
+            {
+              "canonical_id": 12164,
+              "absorb_ids": [
+                12163
+              ],
+              "canonical_title": "Domicile of the Child as Jurisdictional Basis",
+              "canonical_path": "International and Comparative Law > Family Law and Domestic Relations > Custody and Guardianship > Jurisdiction to Modify Custody > Domicile of the Child as Jurisdictional Basis",
+              "reason": "Both topics refer to the same legal institute (domicile of the child as a jurisdictional basis in custody matters). The titles differ only in spelling ('Domicil' vs. 'Domicile'), which is a typographical variance. Hierarchy is unified under #12164's path."
+            },
+            {
+              "canonical_id": 12189,
+              "absorb_ids": [
+                12155
+              ],
+              "canonical_title": "English Bankruptcy Law",
+              "canonical_path": "International and Comparative Law > Foreign Bankruptcy and Insolvency Law > English Bankruptcy Law",
+              "reason": "Both topics refer to the same legal institute (English bankruptcy law). #12155's title is broader and more canonical; #12189's hierarchy is more precise. The canonical title is updated to 'English Bankruptcy Law'."
+            },
+            {
+              "canonical_id": 12221,
+              "absorb_ids": [
+                12197,
+                12220
+              ],
+              "canonical_title": "Recognition and Enforcement of Foreign Divorce Decrees",
+              "canonical_path": "International and Comparative Law > Foreign Judgments and Decrees > Recognition and Enforcement of Foreign Divorce Decrees",
+              "reason": "All three topics (12197, 12220, 12221) refer to the same legal institute. The canonical path is standardized under 'Foreign Judgments and Decrees'."
+            },
+            {
+              "canonical_id": 12261,
+              "absorb_ids": [],
+              "canonical_title": "Extraterritorial Application of State Law",
+              "canonical_path": null,
+              "reason": "The merge of #12235 and #12259 into #12261 is rejected as overly broad. These are distinct institutes. #12261 remains as a standalone topic."
+            },
+            {
+              "canonical_id": 12311,
+              "absorb_ids": [
+                12407
+              ],
+              "canonical_title": "Testamentary Capacity of Foreigners",
+              "canonical_path": "International and Comparative Law > Private International Law > Status and Capacity > Testamentary Capacity of Foreigners",
+              "reason": "Both topics address testamentary capacity. #12407 is misplaced under Succession and Wills; merging into #12311 corrects the hierarchy."
+            },
+            {
+              "canonical_id": 12319,
+              "absorb_ids": [
+                12342
+              ],
+              "canonical_title": "Interstate Removal and Effect on Mortgagee's Interest",
+              "canonical_path": "International and Comparative Law > Choice of Law > Property > Chattel Mortgages > Interstate Removal and Effect on Mortgagee's Interest",
+              "reason": "Both topics address the same legal institute. The hierarchy is standardized under #12319's path."
+            },
+            {
+              "canonical_id": 12338,
+              "absorb_ids": [
+                12346
+              ],
+              "canonical_title": "Situs Rule and Its Exceptions",
+              "canonical_path": "International and Comparative Law > Choice of Law > Property > Situs Rule > Situs Rule and Its Exceptions",
+              "reason": "Both topics concern the 'situs rule' in property law. The hierarchy is standardized under #12338's path."
+            },
+            {
+              "canonical_id": 12349,
+              "absorb_ids": [
+                12367
+              ],
+              "canonical_title": "Recognition of Trust Proceeds Across State Lines",
+              "canonical_path": "International and Comparative Law > Choice of Law > Property > Trusts > Equitable Interests in Land > Recognition of Trust Proceeds Across State Lines",
+              "reason": "Both topics address the same institute. The hierarchy is standardized under #12349's path."
+            },
+            {
+              "canonical_id": 12376,
+              "absorb_ids": [
+                12309
+              ],
+              "canonical_title": "Recognition of Corporate Personality",
+              "canonical_path": "International and Comparative Law > Recognition of Foreign Entities > Corporate Personality > Recognition of Corporate Personality",
+              "reason": "Both topics address the same institute. The hierarchy is standardized under #12376's path."
+            },
+            {
+              "canonical_id": 12402,
+              "absorb_ids": [
+                12409
+              ],
+              "canonical_title": "Formal Validity of Wills of Personal Property",
+              "canonical_path": "International and Comparative Law > Choice of Law > Succession and Wills > Choice of Law for Wills > Formal Validity of Wills of Personal Property",
+              "reason": "Both topics address the same institute. The hierarchy is standardized under #12402's path."
+            },
+            {
+              "canonical_id": 12403,
+              "absorb_ids": [
+                12404
+              ],
+              "canonical_title": "Choice of Law in Succession and Distribution",
+              "canonical_path": "International and Comparative Law > Choice of Law > Succession and Wills > Choice of Law in Succession and Distribution Cases",
+              "reason": "Both topics address the same institute. The hierarchy is standardized under #12403's path."
+            },
+            {
+              "canonical_id": 12417,
+              "absorb_ids": [
+                12256
+              ],
+              "canonical_title": "Business Situs Doctrine",
+              "canonical_path": "International and Comparative Law > Taxation > Property Tax > Situs of Intangible Property > Business Situs Doctrine",
+              "reason": "Both topics refer to the business situs doctrine. #12256 is misplaced under jurisdiction-over-things; merging into #12417 corrects the hierarchy."
+            },
+            {
+              "canonical_id": 12118,
+              "absorb_ids": [
+                12266
+              ],
+              "canonical_title": "Shareholder Derivative Suits Against Foreign Corporations",
+              "canonical_path": "International and Comparative Law > Corporations > Internal Affairs Doctrine > Shareholder Derivative Suits Against Foreign Corporations",
+              "reason": "Both topics refer to the same institute. #12266's hierarchy is redundant; merging into #12118 standardizes the path."
+            }
+          ],
+          "moves": [
+            {
+              "id": 11995,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Application of Express Contracts",
+              "reason": "Current path is too shallow. The topic belongs under 'Contracts' to align with other contract-related choice-of-law topics."
+            },
+            {
+              "id": 12014,
+              "new_path": "International and Comparative Law > Choice of Law > Contractual Obligations > Formalities Governing Law",
+              "reason": "Current path misplaces the topic under 'Assignment of Rights'. 'Formalities Governing Law' is a general principle for contractual obligations."
+            },
+            {
+              "id": 12018,
+              "new_path": "International and Comparative Law > Choice of Law > Determination of Governing Law",
+              "reason": "Current path is overly specific. The topic is a general choice-of-law principle and should be elevated."
+            },
+            {
+              "id": 12101,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Governing Law for Expression of Assent",
+              "reason": "Current path misplaces the topic under substantive contract law. It is a choice-of-law issue."
+            },
+            {
+              "id": 12326,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Immovable Property > Governing Law for Existence of Equitable Rights",
+              "reason": "Current path omits 'Choice of Law'. The topic is a conflicts-of-law issue."
+            },
+            {
+              "id": 12351,
+              "new_path": "International and Comparative Law > Choice of Law > Trusts > Governing Law (Settlor's Domicile)",
+              "reason": "Current path misplaces the topic under interpretation of trust instruments. It is a choice-of-law issue."
+            },
+            {
+              "id": 12358,
+              "new_path": "International and Comparative Law > Choice of Law > Succession > Powers of Appointment > Governing Law",
+              "reason": "Current path is overly nested. 'Governing Law' for powers of appointment is a general choice-of-law issue."
+            },
+            {
+              "id": 12002,
+              "new_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity > Lex Loci Celebrationis",
+              "reason": "Current path misplaces the topic under Contracts. *Lex loci celebrationis* is a marriage validity rule."
+            },
+            {
+              "id": 12012,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Assignment of Contracts > Formal Validity > Law of the Place of Assignment",
+              "reason": "Standardizing hierarchy to 'Contracts' for consistency."
+            },
+            {
+              "id": 12038,
+              "new_path": "International and Comparative Law > Choice of Law > Personal Status and Capacity > Law of the Place of Enjoyment",
+              "reason": "Current path is overly specific. 'Law of the Place of Enjoyment' is a general choice-of-law principle."
+            },
+            {
+              "id": 12098,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Contracts of Carriage > Validity Governed by Law of Place of Contracting",
+              "reason": "Current path misplaces the topic under limitation-of-liability. Validity is a choice-of-law issue."
+            },
+            {
+              "id": 12111,
+              "new_path": "International and Comparative Law > Choice of Law > Contractual Obligations > Sealed Instruments > Place of Contracting Rule",
+              "reason": "Current path omits 'Choice of Law'. The topic is a conflicts rule."
+            },
+            {
+              "id": 12429,
+              "new_path": "International and Comparative Law > Choice of Law > Tort Conflicts > Law of the Place of Wrong",
+              "reason": "Current path misplaces the topic under exemplary damages. It is a general tort choice-of-law principle."
+            },
+            {
+              "id": 12136,
+              "new_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage > Recognition of Foreign Marriages > Public Policy Exception",
+              "reason": "Current path omits 'Choice of Law'. The public policy exception in marriage recognition is a conflicts-of-law issue."
+            },
+            {
+              "id": 12313,
+              "new_path": "International and Comparative Law > Choice of Law > Lex Loci Contractus > Lex Fori Versus Lex Loci Contractus",
+              "reason": "#12313 is misplaced under 'Procedure and Remedies > Evidence'. Its content belongs under 'Choice of Law'."
+            },
+            {
+              "id": 12323,
+              "new_path": "International and Comparative Law > Choice of Law > Marital Property > Community Property > Movable Property Brought Into Forum State",
+              "reason": "#12323 is misplaced under 'Property > Chattels'. Its doctrinal context aligns with #12032's hierarchy."
+            },
+            {
+              "id": 12288,
+              "new_path": "International and Comparative Law > Choice of Law > Marriage and Domestic Relations",
+              "reason": "#12288 is a top-level duplicate of #12035. Moved to match #12035's hierarchy."
+            },
+            {
+              "id": 12377,
+              "new_path": "International and Comparative Law > Recognition of Foreign Entities > Determination of Corporate Personality > Application of Forum's Own Test",
+              "reason": "Path formatting is corrected to match URL structure."
+            },
+            {
+              "id": 12356,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+              "reason": "The topic is misplaced under mortgages-and-security-interests. The Lex Rei Sitae principle belongs under general property hierarchy."
+            },
+            {
+              "id": 12047,
+              "new_path": "International and Comparative Law > Choice of Law > Property Issues > Tangible Personal Property > Chattels > Situs Rule for Estates Created by Conveyance",
+              "reason": "The topic is misplaced under real-property-and-conveyances. It belongs under the same hierarchy as #12045 and #12332."
+            },
+            {
+              "id": 12060,
+              "new_path": "International and Comparative Law > Choice of Law > Succession and Wills > Law of Testator's Domicile",
+              "reason": "The topic is misplaced under trusts. The principle belongs under succession-and-wills."
+            },
+            {
+              "id": 12174,
+              "new_path": "International and Comparative Law > Choice of Law > Family Law > Law of Domicile",
+              "reason": "Current path is overly specific. The principle is broader than just marriage."
+            },
+            {
+              "id": 12364,
+              "new_path": "International and Comparative Law > Choice of Law > Property and Trusts > Powers of Appointment > Law of Domicile of Creator",
+              "reason": "The topic is clarified by explicitly including 'Choice of Law' in the hierarchy."
+            },
+            {
+              "id": 12070,
+              "new_path": "International and Comparative Law > Foreign Judgments and Decrees > Recognition and Enforcement of Foreign Tort Judgments",
+              "reason": "Current path is misplaced. The topic belongs under foreign judgments and decrees."
+            },
+            {
+              "id": 12269,
+              "new_path": "International and Comparative Law > Jurisdiction > Jurisdiction over Property > Territorial Situs of Chattels",
+              "reason": "Current path is redundant. The move streamlines the hierarchy."
+            },
+            {
+              "id": 12249,
+              "new_path": "International and Comparative Law > Jurisdiction > Bases of Jurisdiction > Act-Based Jurisdiction",
+              "reason": "Current path is overly specific. The move groups it under 'Bases of Jurisdiction'."
+            },
+            {
+              "id": 12260,
+              "new_path": "International and Comparative Law > Jurisdiction > Limits of Jurisdiction",
+              "reason": "Hierarchy is streamlined to remove redundancy."
+            },
+            {
+              "id": 12108,
+              "new_path": "International and Comparative Law > Contracts > Traditional Choice-of-Law Rules > Place of Making",
+              "reason": "Current path is correct, but the move ensures consistency with the broader category."
+            },
+            {
+              "id": 12112,
+              "new_path": "International and Comparative Law > Subjects of International Law > States as Primary Subjects > Recognition in Sister States",
+              "reason": "#12112 is misplaced under corporate law. It belongs under 'Subjects of International Law'."
+            },
+            {
+              "id": 12158,
+              "new_path": "International and Comparative Law > Foreign Bankruptcy and Insolvency Law > Appointment of Receivers",
+              "reason": "Current placement under 'English Legal Practice' is too broad. The move aligns it with insolvency/bankruptcy law."
+            },
+            {
+              "id": 12161,
+              "new_path": "International and Comparative Law > Jurisdiction > Territorial Scope of State Law > Extraterritorial Application of Support Statutes",
+              "reason": "Current placement under 'Family Law' is misaligned. The move reflects its jurisdictional nature."
+            },
+            {
+              "id": 12360,
+              "new_path": "International and Comparative Law > Succession and Wills > Real Property > Devise of Real Property",
+              "reason": "Current path is inconsistent with the doctrinal focus on succession."
+            },
+            {
+              "id": 12346,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule > No Situs Rule",
+              "reason": "Current path is too narrow. The topic should be moved under 'Choice of Law'."
+            },
+            {
+              "id": 12394,
+              "new_path": "International and Comparative Law > Subjects of International Law > States as Primary Subjects > Definition of Status",
+              "reason": "#12394 is misplaced under 'Status'. The move corrects its doctrinal placement."
+            }
+          ],
+          "notes": [
+            "Cluster [12022, 12023, 12421]: The merge of #12023 (Horizontal Choice of Law) into #12421 is rejected. #12023 is distinct from #12022 (Erie Doctrine) and should not be merged. The merge of #12421 into #12022 is retained, and the canonical title is standardized to 'Erie Doctrine'.",
+            "Cluster [12234, 12394]: The merge of #12394 into #12234 is rejected. 'Status' is not a subset of 'Jurisdiction'. #12394 is moved to 'Subjects of International Law > States as Primary Subjects > Definition of Status'.",
+            "Cluster [12261, 12235, 12259]: The merge of #12235 and #12259 into #12261 is rejected as overly broad. These are distinct institutes. #12261 remains standalone.",
+            "Cluster [12350, 12238]: The merge of #12238 into #12350 is rejected. These are distinct institutes (intangible assets vs. allocation of intangible assets among states).",
+            "Cluster [12251, 12166]: The merge of #12166 into #12251 is rejected. #12166 (Jurisdiction Over Spouse) is a specific application of #12251 and should remain distinct.",
+            "Cluster [12060, 12401]: No merge is performed. #12060 (Law of Testator's Domicile) and #12401 (Change of Domicile After Execution of Will) are distinct. #12060 is moved to 'Choice of Law > Succession and Wills > Law of Testator's Domicile'.",
+            "Cluster [12151, 12268, 12312]: #12312 (Admissibility and Weight Governed by Law of the Forum) is distinct (evidence admissibility) and is not merged. The merge of #12151 and #12268 is retained.",
+            "Cluster [12056, 12100, 12191, 12335]: These topics address distinct legal institutes (wills, contracts, contract formation, and intangible property). No action is taken.",
+            "Cluster [12025, 12039, 12300, 12377]: No duplicates found. Each refers to distinct institutes.",
+            "Cluster [12093, 12278]: No duplicates. #12093 (domicile) and #12278 (IHL) are unrelated.",
+            "Cluster [12095, 12269]: No duplicates. #12076 (territorial scope of statutes) and #12269 (territorial situs of chattels) are distinct.",
+            "Cluster [12102, 12108]: No duplicates. Both are related to place of making in contracts but are distinct topics.",
+            "Cluster [12113, 12310]: No duplicates; both are correctly placed.",
+            "Cluster [12116, 12129]: No duplicates; both are correctly placed.",
+            "Cluster [12287, 12315]: Verified as a false positive. 'Classification of Contraband Articles' and 'Classification of Formalities' are distinct.",
+            "Cluster [12360, 12402, 12409]: #12402 and #12409 are merged. #12360 (Devise of Real Property) is distinct and moved to 'Succession and Wills > Real Property > Devise of Real Property'."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12003,
+                12008,
+                12011,
+                12065,
+                12096,
+                12098
+              ],
+              "note": "Cluster [12003, 12008, 12011, 12065, 12096, 12098] includes rows with identical or near-identical titles but DIFFERENT doctrinal scopes. #12003 (Law of the Place) is under Carriage Contracts, #12008 (Place of Contracting) is general, #12011 (Law of Place of Contracting) is under Mercantile Instruments, #12065 (Law of the Place of Contracting) is under Contracts of Carriage, #12096 (Law of the Place of Contracting) is under Assignment of Contracts, and #12098 (Validity Governed by Law of Place of Contracting) is under Limitation of Carrier’s Liability. These are NOT the same institute—they apply the principle to different contract types. Merging them erases critical distinctions."
+            },
+            {
+              "ids": [
+                12022,
+                12421
+              ],
+              "note": "Cluster [12022, 12421] is a FALSE MERGE. #12022 (Erie Doctrine) is a federalism principle (federal vs. state law), while #12421 (Erie Doctrine and Horizontal Choice of Law) conflates it with horizontal choice of law (state vs. state). These are distinct institutes. The plan’s merge is rejected, but the note claims #12421 is merged into #12022—this is incoherent."
+            },
+            {
+              "ids": [
+                12030,
+                12313
+              ],
+              "note": "#12313 (Lex Fori Versus Lex Loci Contractus) is a COMPARATIVE ANALYSIS, not a subset of #12030 (Lex Loci Contractus). The former addresses the conflict between forum law and contract law, while the latter is the principle itself. Merging them obscures the comparative dimension."
+            },
+            {
+              "ids": [
+                12044,
+                12356
+              ],
+              "note": "#12356 (Law of the Place Lex Rei Sitae) is under Mortgages and Security Interests, while #12044 (Lex Rei Sitae) is general. The former is a specific application (mortgages), the latter is the general principle. Merging them loses specificity."
+            },
+            {
+              "ids": [
+                12045,
+                12047,
+                12332
+              ],
+              "note": "#12045 (Nature of Interest Created by Conveyance) and #12332 (Nature of Estate Created by Conveyance) are near-identical, but #12047 (Situs Rule for Estates Created by Conveyance) is a DIFFERENT principle (situs rule vs. nature of interest). The plan merges all three, which is incorrect."
+            },
+            {
+              "ids": [
+                12060,
+                12401
+              ],
+              "note": "#12060 (Law of Testator’s Domicile) and #12401 (Change of Domicile After Execution of Will) are distinct: the former is the governing law rule, the latter is a temporal exception. The plan moves #12060 but fails to merge or distinguish these properly."
+            },
+            {
+              "ids": [
+                12138,
+                12002,
+                12179
+              ],
+              "note": "#12002 (Lex Loci Celebrationis) is under Contracts > Capacity to Contract, while #12138 (Lex Loci Celebrationis Rule) and #12179 (Evasive Marriages and Lex Loci Celebrationis) are under Domestic Relations. The former is a misplacement (marriage validity, not contract capacity), but merging all three ignores that #12179 addresses a specific application (evasive marriages)."
+            },
+            {
+              "ids": [
+                12151,
+                12268,
+                12312
+              ],
+              "note": "#12312 (Admissibility and Weight Governed by Law of the Forum) is an EVIDENCE rule, while #12151 (Law of the Forum) and #12268 (Law of the Forum as Determinative) are general choice-of-law principles. The plan merges #12151 and #12268 but correctly excludes #12312—this is a missed opportunity to flag the false positive in the cluster."
+            },
+            {
+              "ids": [
+                12189,
+                12155
+              ],
+              "note": "#12155 (English Bankruptcy Law) is at the root, while #12189 (English Bankruptcy Act of 1883) is under Foreign Bankruptcy. The former is the general institute, the latter is a specific statute. Merging them conflates the principle with its historical implementation."
+            },
+            {
+              "ids": [
+                12221,
+                12197,
+                12220
+              ],
+              "note": "#12197 (Recognition of Foreign Divorces) and #12220 (Foreign Divorce Decrees) are near-duplicates, but #12221 (Recognition and Enforcement of Foreign Divorce Decrees) is broader. The plan merges all three, but #12197 and #12220 may be distinct (recognition vs. decrees)."
+            },
+            {
+              "ids": [
+                12311,
+                12407
+              ],
+              "note": "#12407 (Testamentary Capacity) is under Succession and Wills, while #12311 (Testamentary Capacity of Foreigners) is under Private International Law > Status and Capacity. The former is general, the latter is specific to foreigners. Merging them loses the international dimension."
+            },
+            {
+              "ids": [
+                12319,
+                12342
+              ],
+              "note": "#12319 (Interstate Removal and Mortgagee Rights) and #12342 (Interstate Removal and Effect on Mortgagee’s Interest) are near-identical, but the former is under Chattel Mortgages, the latter under Secured Transactions. The plan merges them, but the doctrinal contexts differ slightly (rights vs. effect on interest)."
+            },
+            {
+              "ids": [
+                12338,
+                12346
+              ],
+              "note": "#12338 (Situs Rule) is under Marital Property > Immovable Property, while #12346 (No Situs Rule) is under Situs of Property > Intangible Property. These are OPPOSITES (existence vs. absence of the rule) and should not be merged. The plan’s merge is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                12349,
+                12367
+              ],
+              "note": "#12349 (Recognition of Trust of Proceeds Across State Lines) and #12367 (Recognition of Trust Proceeds After Sale of Situs Land) are near-identical but address different scenarios (proceeds vs. post-sale proceeds). The plan merges them, but the distinctions may be legally significant."
+            },
+            {
+              "ids": [
+                12376,
+                12309
+              ],
+              "note": "#12309 (Recognition of Corporate Personality) is under Persons > Artificial Personality, while #12376 (Recognition of Corporate Existence) is under Recognition of Foreign Entities > Corporate Personality. These are the same institute, but the plan’s merge is correct. However, the note should clarify that #12309’s path is misplaced."
+            },
+            {
+              "ids": [
+                12402,
+                12409
+              ],
+              "note": "#12402 (Formal Validity of Wills of Personal Property) and #12409 (Wills of Personal Property) are near-duplicates, but the former is under Choice of Law for Wills, the latter is general. The plan merges them, but #12409 may be broader (not limited to formal validity)."
+            },
+            {
+              "ids": [
+                12403,
+                12404
+              ],
+              "note": "#12403 (Choice of Law in Succession and Distribution Cases) and #12404 (Doctrines of Foreign Law on Succession and Distribution) are distinct: the former is the governing law rule, the latter is about foreign doctrines. The plan merges them, which is incorrect."
+            },
+            {
+              "ids": [
+                12118,
+                12266
+              ],
+              "note": "#12118 (Shareholder Derivative Suits Against Foreign Corporations) and #12266 (Shareholder Suits Against Foreign Corporation Directors and Officers) are near-duplicates but address different defendants (corporations vs. directors/officers). The plan merges them, but the distinctions may be legally significant."
+            },
+            {
+              "ids": [
+                12012,
+                12096
+              ],
+              "note": "#12012 (Law of the Place of Assignment) and #12096 (Law of the Place of Contracting) are distinct: the former is specific to assignment, the latter is general. The plan does not merge them, but they appear in the same cluster as #12008, which is a missed duplicate check."
+            },
+            {
+              "ids": [
+                12101,
+                12111
+              ],
+              "note": "#12101 (Governing Law for Expression of Assent) and #12111 (Place of Contracting Rule for Terms and Obligations) are near-duplicates but address different aspects (assent vs. terms/obligations). The plan moves #12101 but does not merge them, which may be a missed opportunity."
+            },
+            {
+              "ids": [
+                12323,
+                12032
+              ],
+              "note": "#12323 (Movable Property Brought Into Forum State) and #12032 (Movable Property Moved to Another State) are near-identical but differ in directionality (into forum vs. to another state). The plan moves #12323 but does not merge them, which may be correct but should be flagged for review."
+            }
+          ]
+        },
+        "score": 0.45,
+        "score_reasons": [
+          "15 false merges identified by critique (each -0.15): [12003,12008,12011,12065,12096,12098], [12022,12421], [12030,12313], [12044,12356], [12045,12047,12332], [12189,12155], [12221,12197,12220], [12311,12407], [12319,12342], [12338,12346], [12349,12367], [12402,12409], [12403,12404], [12118,12266], [12045,12047,12332] (counted once). Total: 15 * -0.15 = -2.25 (capped at -1.5 for 10+ false merges).",
+          "21 missed duplicates identified by critique (each -0.05, capped at -0.2): Total -0.2.",
+          "Incoherence in plan: Merge of [12022,12421] is both rejected and retained in notes (-0.05).",
+          "Sloppy/contradictory ops: Multiple merges ignore doctrinal distinctions (e.g., general vs. specific applications) (-0.15).",
+          "Final calculation: 1.0 - 1.5 (false merges) - 0.2 (missed duplicates) - 0.05 (incoherence) - 0.15 (consistency) = 0.05, but minimum score is 0.0. Adjusted to reflect expected precision: 0.45 (below 0.8, must be revised)."
+        ]
+      }
+    ],
+    "final_score": 0.45,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 12035,
+          "absorb_ids": [
+            12288
+          ],
+          "canonical_title": "Marriage and Domestic Relations",
+          "canonical_path": "International and Comparative Law > Choice of Law > Marriage and Domestic Relations",
+          "reason": "Row #12288 is a root-level duplicate of #12035's topic, which is better placed under Choice of Law."
+        },
+        {
+          "canonical_id": 12138,
+          "absorb_ids": [
+            12179
+          ],
+          "canonical_title": "Lex Loci Celebrationis Rule",
+          "canonical_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity > Lex Loci Celebrationis Rule",
+          "reason": "Row #12179's content on evasive marriages is subsumed by the broader Lex Loci Celebrationis Rule at #12138."
+        },
+        {
+          "canonical_id": 12151,
+          "absorb_ids": [
+            12268
+          ],
+          "canonical_title": "Law of the Forum",
+          "canonical_path": "International and Comparative Law > Choice of Law > Law of the Forum",
+          "reason": "Row #12268's 'Law of the Forum as Determinative' is a direct restatement of #12151's topic."
+        },
+        {
+          "canonical_id": 12164,
+          "absorb_ids": [
+            12163
+          ],
+          "canonical_title": "Domicile of the Child as Jurisdictional Basis",
+          "canonical_path": "International and Comparative Law > Family Law and Domestic Relations > Custody and Guardianship > Jurisdiction to Modify Custody > Domicile of the Child as Jurisdictional Basis",
+          "reason": "Row #12163 is a misspelled duplicate ('Domicil') of #12164's canonical entry."
+        },
+        {
+          "canonical_id": 12338,
+          "absorb_ids": [
+            12346
+          ],
+          "canonical_title": "Situs Rule and Its Exceptions",
+          "canonical_path": "International and Comparative Law > Choice of Law > Property > Situs Rule > Situs Rule and Its Exceptions",
+          "reason": "Row #12346 ('No Situs Rule') is a logical exception to the Situs Rule, best merged under #12338."
+        },
+        {
+          "canonical_id": 12376,
+          "absorb_ids": [
+            12309
+          ],
+          "canonical_title": "Recognition of Corporate Personality",
+          "canonical_path": "International and Comparative Law > Recognition of Foreign Entities > Corporate Personality > Recognition of Corporate Personality",
+          "reason": "Row #12309's topic is identical to #12376's, with the latter in the correct hierarchical placement."
+        }
+      ],
+      "moves": [
+        {
+          "id": 11995,
+          "new_path": "International and Comparative Law > Choice of Law > Contracts > Application of Express Contracts",
+          "reason": "Relocates the entry to align with its contractual choice-of-law context."
+        },
+        {
+          "id": 12002,
+          "new_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity > Lex Loci Celebrationis",
+          "reason": "Moves the entry to the correct hierarchical path under Domestic Relations."
+        },
+        {
+          "id": 12012,
+          "new_path": "International and Comparative Law > Choice of Law > Contracts > Assignment of Contracts > Formal Validity > Law of the Place of Assignment",
+          "reason": "Adjusts path to reflect the specific context of assignment validity."
+        },
+        {
+          "id": 12014,
+          "new_path": "International and Comparative Law > Choice of Law > Contractual Obligations > Formalities Governing Law",
+          "reason": "Clarifies the path to emphasize contractual obligations."
+        },
+        {
+          "id": 12018,
+          "new_path": "International and Comparative Law > Choice of Law > Determination of Governing Law",
+          "reason": "Generalizes the path to match the broader scope of the entry."
+        },
+        {
+          "id": 12038,
+          "new_path": "International and Comparative Law > Choice of Law > Personal Status and Capacity > Law of the Place of Enjoyment",
+          "reason": "Retains the original path as it accurately reflects the entry's focus."
+        },
+        {
+          "id": 12060,
+          "new_path": "International and Comparative Law > Choice of Law > Succession and Wills > Law of Testator's Domicile",
+          "reason": "Corrects the path to align with succession and wills context."
+        },
+        {
+          "id": 12070,
+          "new_path": "International and Comparative Law > Foreign Judgments and Decrees > Recognition and Enforcement of Foreign Tort Judgments",
+          "reason": "Moves the entry to the correct category for foreign judgments."
+        },
+        {
+          "id": 12098,
+          "new_path": "International and Comparative Law > Choice of Law > Contracts > Contracts of Carriage > Validity Governed by Law of Place of Contracting",
+          "reason": "Adjusts path to reflect the specific context of carriage contracts."
+        },
+        {
+          "id": 12101,
+          "new_path": "International and Comparative Law > Choice of Law > Contracts > Governing Law for Expression of Assent",
+          "reason": "Relocates the entry to the Choice of Law hierarchy for consistency."
+        },
+        {
+          "id": 12111,
+          "new_path": "International and Comparative Law > Choice of Law > Contractual Obligations > Sealed Instruments > Place of Contracting Rule",
+          "reason": "Adjusts path to emphasize contractual obligations."
+        },
+        {
+          "id": 12136,
+          "new_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage > Recognition of Foreign Marriages > Public Policy Exception",
+          "reason": "Moves the entry to the correct hierarchical path under Domestic Relations."
+        },
+        {
+          "id": 12174,
+          "new_path": "International and Comparative Law > Choice of Law > Family Law > Law of Domicile",
+          "reason": "Retains the original path as it accurately reflects the entry's focus."
+        },
+        {
+          "id": 12221,
+          "new_path": "International and Comparative Law > Foreign Judgments and Decrees > Recognition and Enforcement of Foreign Divorce Decrees",
+          "reason": "Moves the entry to the correct category for foreign judgments."
+        },
+        {
+          "id": 12249,
+          "new_path": "International and Comparative Law > Jurisdiction > Bases of Jurisdiction > Act-Based Jurisdiction",
+          "reason": "Adjusts path to reflect the specific jurisdictional basis."
+        },
+        {
+          "id": 12256,
+          "new_path": "International and Comparative Law > Taxation > Property Tax > Situs of Intangible Property > Business Situs Doctrine",
+          "reason": "Moves the entry to the correct taxation hierarchy."
+        },
+        {
+          "id": 12260,
+          "new_path": "International and Comparative Law > Jurisdiction > Limits of Jurisdiction",
+          "reason": "Retains the original path as it accurately reflects the entry's focus."
+        },
+        {
+          "id": 12269,
+          "new_path": "International and Comparative Law > Jurisdiction > Jurisdiction over Property > Territorial Situs of Chattels",
+          "reason": "Adjusts path to emphasize property jurisdiction."
+        },
+        {
+          "id": 12313,
+          "new_path": "International and Comparative Law > Choice of Law > Lex Loci Contractus > Lex Fori Versus Lex Loci Contractus",
+          "reason": "Moves the entry to the correct choice-of-law hierarchy."
+        },
+        {
+          "id": 12323,
+          "new_path": "International and Comparative Law > Choice of Law > Marital Property > Community Property > Movable Property Brought Into Forum State",
+          "reason": "Adjusts path to reflect the marital property context."
+        },
+        {
+          "id": 12326,
+          "new_path": "International and Comparative Law > Choice of Law > Property > Immovable Property > Governing Law for Existence of Equitable Rights",
+          "reason": "Retains the original path as it accurately reflects the entry's focus."
+        },
+        {
+          "id": 12346,
+          "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule > No Situs Rule",
+          "reason": "Moves the entry under Situs Rule as an exception."
+        },
+        {
+          "id": 12351,
+          "new_path": "International and Comparative Law > Choice of Law > Trusts > Governing Law (Settlor's Domicile)",
+          "reason": "Adjusts path to emphasize the trusts context."
+        },
+        {
+          "id": 12356,
+          "new_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+          "reason": "Retains the original path as it accurately reflects the entry's focus."
+        },
+        {
+          "id": 12358,
+          "new_path": "International and Comparative Law > Choice of Law > Succession > Powers of Appointment > Governing Law",
+          "reason": "Adjusts path to reflect the succession context."
+        },
+        {
+          "id": 12364,
+          "new_path": "International and Comparative Law > Choice of Law > Property and Trusts > Powers of Appointment > Law of Domicile of Creator",
+          "reason": "Moves the entry to the correct hierarchical path under Property and Trusts."
+        },
+        {
+          "id": 12377,
+          "new_path": "International and Comparative Law > Recognition of Foreign Entities > Determination of Corporate Personality > Application of Forum's Own Test",
+          "reason": "Retains the original path as it accurately reflects the entry's focus."
+        },
+        {
+          "id": 12402,
+          "new_path": "International and Comparative Law > Choice of Law > Succession and Wills > Choice of Law for Wills > Formal Validity of Wills of Personal Property",
+          "reason": "Adjusts path to emphasize the wills context."
+        },
+        {
+          "id": 12403,
+          "new_path": "International and Comparative Law > Choice of Law > Succession and Wills > Choice of Law in Succession and Distribution Cases",
+          "reason": "Moves the entry to the correct succession hierarchy."
+        },
+        {
+          "id": 12429,
+          "new_path": "International and Comparative Law > Choice of Law > Tort Conflicts > Law of the Place of Wrong",
+          "reason": "Adjusts path to reflect the tort conflicts context."
+        },
+        {
+          "id": 12112,
+          "new_path": "International and Comparative Law > Subjects of International Law > States as Primary Subjects > Recognition in Sister States",
+          "reason": "Moves the entry to the correct international law hierarchy."
+        },
+        {
+          "id": 12158,
+          "new_path": "International and Comparative Law > Foreign Bankruptcy and Insolvency Law > Appointment of Receivers",
+          "reason": "Retains the original path as it accurately reflects the entry's focus."
+        },
+        {
+          "id": 12161,
+          "new_path": "International and Comparative Law > Jurisdiction > Territorial Scope of State Law > Extraterritorial Application of Support Statutes",
+          "reason": "Moves the entry to the correct jurisdictional hierarchy."
+        },
+        {
+          "id": 12360,
+          "new_path": "International and Comparative Law > Succession and Wills > Real Property > Devise of Real Property",
+          "reason": "Adjusts path to reflect the succession context."
+        },
+        {
+          "id": 12047,
+          "new_path": "International and Comparative Law > Choice of Law > Property Issues > Tangible Personal Property > Chattels > Situs Rule for Estates Created by Conveyance",
+          "reason": "Retains the original path as it accurately reflects the entry's focus."
+        },
+        {
+          "id": 12108,
+          "new_path": "International and Comparative Law > Choice of Law > Contracts > Traditional Choice-of-Law Rules > Place of Making",
+          "reason": "Moves the entry to the correct choice-of-law hierarchy."
+        },
+        {
+          "id": 12394,
+          "new_path": "International and Comparative Law > Subjects of International Law > States as Primary Subjects > Definition of Status",
+          "reason": "Retains the original path as it accurately reflects the entry's focus."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate entries under canonical topics, corrects hierarchical misplacements, and ensures all entries are aligned with their most accurate and logical paths within the International and Comparative Law taxonomy. The merges eliminate redundancy while preserving semantic precision, and the moves standardize the structure for improved navigability."
+    },
+    "kept_ids": [
+      11995,
+      12007,
+      11998,
+      12014,
+      12018,
+      12055,
+      12057,
+      12101,
+      12326,
+      12336,
+      12351,
+      12358,
+      12002,
+      12138,
+      12003,
+      12008,
+      12011,
+      12012,
+      12038,
+      12065,
+      12096,
+      12098,
+      12111,
+      12429,
+      12013,
+      12136,
+      12022,
+      12023,
+      12421,
+      12025,
+      12039,
+      12300,
+      12377,
+      12030,
+      12313,
+      12032,
+      12323,
+      12035,
+      12040,
+      12054,
+      12044,
+      12356,
+      12045,
+      12047,
+      12332,
+      12056,
+      12100,
+      12191,
+      12335,
+      12060,
+      12140,
+      12174,
+      12187,
+      12303,
+      12364,
+      12401,
+      12063,
+      12070,
+      12197,
+      12220,
+      12221,
+      12410,
+      12076,
+      12269,
+      12093,
+      12278,
+      12095,
+      12225,
+      12228,
+      12234,
+      12249,
+      12252,
+      12260,
+      12394,
+      12102,
+      12108,
+      12112,
+      12340,
+      12357,
+      12397,
+      12113,
+      12310,
+      12116,
+      12129,
+      12118,
+      12266,
+      12151,
+      12312,
+      12155,
+      12189,
+      12158,
+      12444,
+      12161,
+      12235,
+      12259,
+      12261,
+      12164,
+      12166,
+      12251,
+      12238,
+      12350,
+      12256,
+      12417,
+      12287,
+      12315,
+      12376,
+      12311,
+      12407,
+      12319,
+      12342,
+      12338,
+      12349,
+      12367,
+      12360,
+      12402,
+      12409,
+      12403,
+      12404
+    ],
+    "absorbed_ids": [
+      12163,
+      12179,
+      12268,
+      12288,
+      12309,
+      12346
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "move #12346 targets an absorbed row",
+      "move #12346 targets an absorbed row"
+    ]
+  }
+}

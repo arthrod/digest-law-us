@@ -1,0 +1,201 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d105878546498cbdb427615c33b2b79a2b5b656d4e",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Remedies Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 23221,
+              "absorb_ids": [
+                24077
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (appointment of a receiver) under the broader category of receivership. The difference in singular/plural ('Receiver' vs 'Receivers') and path ('receivership' vs 'receivers') is a taxonomic inconsistency, not a doctrinal distinction."
+            },
+            {
+              "canonical_id": 23485,
+              "absorb_ids": [
+                24270
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the 'Right to Possession' but in different contexts (sales under execution vs. receivership). However, the doctrinal meaning of 'right to possession' in remedies law is the same: the legal entitlement to physical control of property. The placement under different subcategories is a taxonomic error, not a substantive difference."
+            },
+            {
+              "canonical_id": 23674,
+              "absorb_ids": [
+                24316
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics describe fraudulent transfers by a judgment debtor to hinder creditors. The difference in terminology ('Conveyances' vs 'Assignments') and placement (injunctions vs. receivership) does not reflect a doctrinal distinction; both are instances of fraudulent transfers under remedies law."
+            },
+            {
+              "canonical_id": 24347,
+              "absorb_ids": [
+                24346
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "The topic 'Remedies at Law' (24346) is a subset of 'Remedies at Law or in Equity' (24347). The latter is the broader and more accurate doctrinal category, and the former is redundant as a standalone topic."
+            }
+          ],
+          "moves": [
+            {
+              "id": 23111,
+              "new_path": "Remedies Law > Civil Remedies > Types of Remedies",
+              "reason": "The current path 'types-and-availability-of-remedies' is awkwardly phrased. The topic is better placed under a clearer hierarchical structure that separates 'Types' from 'Availability' for doctrinal precision."
+            },
+            {
+              "id": 24077,
+              "new_path": "Remedies Law > Receivership > Appointment of Receiver",
+              "reason": "The path 'receivers' is inconsistent with the broader category 'receivership'. Standardizing the path to 'Receivership > Appointment of Receiver' aligns with the doctrinal hierarchy."
+            },
+            {
+              "id": 24270,
+              "new_path": "Remedies Law > Executions > Sales Under Execution > Rights of Purchasers > Right to Possession",
+              "reason": "The topic 'Right to Possession' under receivership is misplaced. The doctrinal context of possession rights in remedies law is more accurately tied to executions and sales, not receivership."
+            },
+            {
+              "id": 24316,
+              "new_path": "Remedies Law > Injunctions > Injunctions in Aid of Execution or Judgment Enforcement > Fraudulent Transfers by Judgment Debtor",
+              "reason": "The topic is misplaced under 'receivership/receivers-over-railways'. Fraudulent transfers by judgment debtors are a general remedies issue, not specific to railways, and belong under injunctions in aid of execution."
+            }
+          ],
+          "notes": [
+            "Cluster [23265, 23111] was reviewed but no merge was proposed. 'Inadequacy of Legal Remedy' (23265) is a distinct doctrinal concept (equitable remedy prerequisite) and not a duplicate of 'Types and Availability of Remedies' (23111).",
+            "The merge of 23485 and 24270 assumes that the 'Right to Possession' in both contexts refers to the same legal principle. If further review reveals contextual differences (e.g., statutory vs. equitable possession), this merge should be reconsidered.",
+            "The move of 24270 to the executions hierarchy is speculative but grounded in the broader remedies law doctrine. If the topic is specifically about receivership possession, it should remain under receivership."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                23111,
+                23265
+              ],
+              "note": "Both topics address foundational principles of remedies law: 'Types and Availability of Remedies' (23111) and 'Inadequacy of Legal Remedy' (23265). While not identical, they are closely related doctrinally (equitable remedies often hinge on the inadequacy of legal ones). The plan explicitly reviewed but rejected merging them, but this is a missed opportunity for consolidation under a broader 'Prerequisites and Classification of Remedies' category."
+            },
+            {
+              "ids": [
+                23674,
+                24316
+              ],
+              "note": "The plan merges 23674 and 24316, but the move of 24316 to 'Injunctions > Injunctions in Aid of Execution' is redundant if merged. However, the cluster also reveals a missed duplicate: the doctrinal overlap between 'Fraudulent Conveyances' (23674) and 'Fraudulent Assignments' (24316) is clear, but the plan fails to address whether other near-identical rows (e.g., hypothetical 'Fraudulent Transfers' under other paths) exist. No other rows are provided, but the pattern suggests a broader cluster may exist."
+            }
+          ]
+        },
+        "score": 0.9,
+        "score_reasons": [
+          "No critique verdicts reject any merges as false (0 * -0.15 = 0)",
+          "2 missed duplicates identified by critique: -0.05 each, total -0.1 (capped at -0.2)",
+          "No upheld bad canonical choices, unsafe moves, or incoherences identified (0 * -0.05 = 0)",
+          "No sloppy, contradictory, or unjustified reorganization operations identified (0 * -0.15 = 0)"
+        ]
+      }
+    ],
+    "final_score": 0.9,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 23221,
+          "absorb_ids": [
+            24077
+          ],
+          "canonical_title": "Appointment of Receivers",
+          "canonical_path": "Remedies Law > Receivership > Appointment of Receiver",
+          "reason": "Row #24077 ('Appointment of a Receiver') is a near-duplicate of #23221 with identical semantic scope under Receivership."
+        },
+        {
+          "canonical_id": 23485,
+          "absorb_ids": [
+            24270
+          ],
+          "canonical_title": "Right to Possession",
+          "canonical_path": "Remedies Law > Executions > Sales Under Execution > Rights of Purchasers > Right to Possession",
+          "reason": "Row #24270 ('Right to Possession') is misplaced under Receivership but semantically matches #23485 under Executions."
+        },
+        {
+          "canonical_id": 23674,
+          "absorb_ids": [
+            24316
+          ],
+          "canonical_title": "Fraudulent Conveyances by Judgment Debtor",
+          "canonical_path": "Remedies Law > Injunctions > Injunctions in Aid of Execution or Judgment Enforcement > Fraudulent Transfers by Judgment Debtor",
+          "reason": "Row #24316 ('Fraudulent Assignments by Judgment Debtor') is a semantic duplicate of #23674, better placed under Injunctions in Aid of Execution."
+        },
+        {
+          "canonical_id": 24347,
+          "absorb_ids": [
+            24346
+          ],
+          "canonical_title": "Remedies at Law or in Equity",
+          "canonical_path": "Remedies Law",
+          "reason": "Row #24346 ('Remedies at Law') is subsumed by the broader #24347 at the root of Remedies Law."
+        }
+      ],
+      "moves": [
+        {
+          "id": 23111,
+          "new_path": "Remedies Law > Civil Remedies > Types of Remedies",
+          "reason": "Relocates 'Types and Availability of Remedies' to a more precise hierarchical position under Civil Remedies."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate entries under their most semantically accurate paths in Remedies Law, removes redundant moves targeting absorbed rows, and clarifies the taxonomy by relocating misplaced or overly broad entries. The merges resolve near-duplicates while preserving the most authoritative canonical titles and paths."
+    },
+    "kept_ids": [
+      23265,
+      23111,
+      23221,
+      24077,
+      23485,
+      24270,
+      23674,
+      24316,
+      24347,
+      24346
+    ],
+    "absorbed_ids": [
+      24077,
+      24270,
+      24316,
+      24346
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.560356Z",
+  "end_time": "2026-12-10T02:29:24.511156Z",
+  "total_duration_ms": 401950,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

@@ -1,0 +1,78 @@
+{
+  "area": "Municipal Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 16166,
+            "absorb_ids": [
+              16173
+            ],
+            "canonical_title": "Delegation of Powers",
+            "canonical_path": null,
+            "reason": "Both topics refer to the same legal institute of delegation of municipal powers. The canonical topic (16166) is placed under the general 'municipal-corporations' hierarchy, which is the correct doctrinal placement for the general principle of delegation of powers. The absorbed topic (16173) is a duplicate but misplaced under 'eminent-domain-power', where delegation is a subset but not the primary doctrinal focus. The canonical title 'Delegation of Powers' (plural) is more precise and standard in legal terminology."
+          }
+        ],
+        "moves": [],
+        "notes": [
+          "Topic #16173 is a duplicate of #16166 and is misplaced under 'eminent-domain-power'. The merge resolves both duplication and misplacement."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              16166,
+              16173
+            ],
+            "note": "No other near-identical rows are visible in the provided data, but the merge itself is problematic (see verdicts)."
+          }
+        ]
+      },
+      "score": 1,
+      "score_reasons": [
+        "No adversarial verdicts reject the merge as a false merge.",
+        "No justifiable missed duplicates identified by the critique (the claim is itself incorrect).",
+        "No upheld bad canonical choices, unsafe moves, or incoherences.",
+        "Overall reorganization judgment is consistent and justified."
+      ]
+    }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 16166,
+        "absorb_ids": [
+          16173
+        ],
+        "canonical_title": "Delegation of Powers",
+        "canonical_path": "Municipal Corporations",
+        "reason": "Topic #16173 is a duplicate of #16166 and misplaced under 'Eminent Domain Power'; the canonical title 'Delegation of Powers' (plural) is the standard legal term."
+      }
+    ],
+    "moves": [],
+    "summary": "This reorganization merges the duplicate topic #16173 into the canonical #16166, correcting both the duplication and the misplacement of the absorbed topic under 'Eminent Domain Power'. The canonical title and path remain unchanged as they are already correctly placed and standard."
+  },
+  "kept_ids": [
+    16166,
+    16173
+  ],
+  "absorbed_ids": [
+    16173
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

@@ -1,0 +1,3299 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785461294b518163d5804a3d941a5cca42724",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Law of Obligations",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 14232,
+              "absorb_ids": [
+                14233
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute: vicarious liability of a master for a servant's torts. #14232's title ('Joint Liability of Master and Servant') is broader and more precise for the doctrine, while #14233 is a subset (torts only). The hierarchy paths confirm they belong under 'master-and-servant'."
+            },
+            {
+              "canonical_id": 14296,
+              "absorb_ids": [
+                14310
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe the principal's liability to third parties for authorized contracts. #14296 is more specific (authorized contracts) and better placed under 'agency/principals-liability-to-third-parties/contracts-made-in-principals-name'. #14310 is a broader duplicate under a less precise path."
+            },
+            {
+              "canonical_id": 14318,
+              "absorb_ids": [
+                14251,
+                14349
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three concern restitution for mistaken payments. #14318 ('Recovery of Mistaken Payments') is the canonical quasi-contract doctrine. #14251 ('Payment by Mistake of Law') is a subset, and #14349 ('Recovery of Overpayments') is a related but distinct subcategory. However, the hierarchy of #14251 (under 'agency/mistake-as-ground-for-restitution') is misplaced—it belongs under quasi-contract. Merging into #14318 aligns with the broader restitution principle."
+            },
+            {
+              "canonical_id": 13842,
+              "absorb_ids": [
+                14327,
+                14332,
+                14338
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four topics address ratification in agency law. #13842 ('Methods of Ratification') is the most precise canonical title. The others are subsets: #14327 ('Failure of Ratification'), #14332 ('Retroactive Effect'), and #14338 ('Instances'). The hierarchy of #14338 is slightly off (missing 'agency' parent), but the institute is the same."
+            },
+            {
+              "canonical_id": 14103,
+              "absorb_ids": [
+                14350
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe the rights/duties between principal and agent. #14103 ('Equitable Accounting') is more specific, but #14350 is a broader overview. However, #14350's path ('relations-of-parties') is less precise than #14103's ('agency/duties-of-agent-to-principal'). Merging into #14103 preserves the agency-specific context."
+            },
+            {
+              "canonical_id": 14122,
+              "absorb_ids": [
+                14359,
+                14360
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three concern respondeat superior and scope of employment. #14122 ('Scope of Employment') is the canonical doctrine. #14359 is a negative subset (non-liability outside scope), and #14360 is a redundant overview. The hierarchy of #14360 is misplaced (lacks 'agency' parent)."
+            },
+            {
+              "canonical_id": 13873,
+              "absorb_ids": [
+                14374
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address liability of principals/agents in specific contexts. #13873 ('Undisclosed Principal') is the canonical agency doctrine. #14374 ('Liability in Trover') is a tort-specific subset but misplaced under 'rights-and-duties-between-principal-and-agent'—it belongs under agency liability. Merging into #13873 captures the broader principle."
+            },
+            {
+              "canonical_id": 14419,
+              "absorb_ids": [
+                14425,
+                14428
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three are notices related to agency termination. #14419 ('Notice of Termination') is the canonical overview. #14425 ('Notice of Renunciation') and #14428 ('Notice of Revocation') are subsets. The hierarchy of #14425 and #14428 is slightly inconsistent (missing 'agency' parent), but the institute is the same."
+            },
+            {
+              "canonical_id": 13920,
+              "absorb_ids": [
+                13870,
+                14050,
+                14051
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four concern agent liability for unauthorized acts. #13920 ('Agent Liability for Unauthorized Acts') is the most precise. #13870 ('Contract Liability of Agent') is broader but overlaps, while #14050 and #14051 are subsets (subagent negligence). The hierarchy of #13870 is misplaced (under 'authority-and-liability' instead of 'agency')."
+            },
+            {
+              "canonical_id": 13879,
+              "absorb_ids": [
+                13880,
+                14390
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three are overview digests of agent authority. #13879 ('Authority of Agent — overview digest') is the canonical parent. #13880 ('Actual Authority') and #14390 ('Agent Exceeding Authority') are subsets. The hierarchy is consistent."
+            },
+            {
+              "canonical_id": 13877,
+              "absorb_ids": [
+                13889,
+                13897,
+                13965,
+                13968
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All five address the agent's authority to receive payment/money. #13877 ('Authority to Receive Payment or Money') is the most precise canonical title. The others are redundant or misplaced (e.g., #13968 under 'special-agent')."
+            },
+            {
+              "canonical_id": 13946,
+              "absorb_ids": [
+                13960
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe the agent's power to bind the principal. #13946 is better placed under 'agency/authority-of-agent', while #13960 is under a less precise path ('authority-of-agent/scope-and-extent-of-authority'). The institute is identical."
+            },
+            {
+              "canonical_id": 14309,
+              "absorb_ids": [
+                13974,
+                13975,
+                14427
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four concern termination/revocation of agent authority. #14309 ('Power to Revoke') is the canonical overview. #13974 and #13975 are subsets (termination methods), and #14427 is a redundant subset (manner/form of revocation). The hierarchy of #14427 is misplaced (under 'termination-of-agency' instead of 'authority-of-agent')."
+            },
+            {
+              "canonical_id": 13844,
+              "absorb_ids": [
+                13989,
+                13992
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address the classification of agents (general vs. special). #13844 ('Special Agent') is the most specific, but #13989 ('General and Special Agents') is the canonical overview. Merging into #13989 better captures the full classification. The hierarchy of #13844 is misplaced (under 'types-of-agents' instead of 'classification-of-agents')."
+            },
+            {
+              "canonical_id": 13933,
+              "absorb_ids": [
+                14003,
+                14394
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three concern implied authority in agency. #13933 ('Limitations on Implied Authority to Sell') is the most specific, but #14003 ('Implied Authority') is the canonical overview. #14394 is a subset (limits/exclusions). Merging into #14003 preserves the broader doctrine."
+            },
+            {
+              "canonical_id": 13832,
+              "absorb_ids": [
+                14020,
+                14021,
+                14405,
+                14436
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All five address special/specialty authority of agents. #13832 ('Special Authority') is the canonical title. The others are redundant or misplaced (e.g., #14405 under 'factors-and-commission-merchants' is a subset but belongs under agency authority)."
+            },
+            {
+              "canonical_id": 14005,
+              "absorb_ids": [
+                14022,
+                14044
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three concern conflicts of interest in agency. #14005 ('Conflict of Interest and Fiduciary Duties') is the canonical overview. #14022 and #14044 are subsets (duty vs. interest, dual agency). The hierarchy of #14044 is misplaced (under 'dual-agency' instead of 'agency/duties-of-agents')."
+            },
+            {
+              "canonical_id": 13886,
+              "absorb_ids": [
+                14034
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address ratification in agency. #13886 ('Authority by Ratification') is the canonical doctrine. #14034 ('Liability of Principal by Ratification') is a subset. The hierarchy of #14034 is misplaced (under 'creation-of-agency-relationship' instead of 'agency/authority-of-agent')."
+            },
+            {
+              "canonical_id": 13833,
+              "absorb_ids": [
+                14035
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern agents acting for multiple principals. #13833 ('Agent Acting for Multiple Principals') is the canonical title. #14035 ('Subagency and Multiple Principals') is a broader but overlapping subset. The hierarchy of #14035 is misplaced (under 'creation-of-agency-relationship')."
+            },
+            {
+              "canonical_id": 14053,
+              "absorb_ids": [
+                14055
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address obligations of gratuitous agents. #14053 ('Liability of Gratuitous Agents') is the canonical title. #14055 is a redundant subset. The hierarchy of #14055 is misplaced (under 'duties-and-liabilities' instead of 'agency/duties-of-agent-to-principal')."
+            },
+            {
+              "canonical_id": 13951,
+              "absorb_ids": [
+                14067
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe the effect of ratification in agency. #13951 is better placed under 'agency/ratification-of-agent-acts', while #14067 is under a less precise path. The institute is identical."
+            },
+            {
+              "canonical_id": 14052,
+              "absorb_ids": [
+                14098
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern forfeiture of compensation for agents. #14052 ('Forfeiture of Compensation') is the canonical title. #14098 is a redundant subset with a misplaced hierarchy (under 'mingling-or-commingling-of-goods')."
+            },
+            {
+              "canonical_id": 13837,
+              "absorb_ids": [
+                14099,
+                14100
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address the duty of obedience in agency. #13837 ('Duty of Obedience') is the canonical overview. #14099 and #14100 are subsets (exceptions, presumption). The hierarchy is consistent."
+            },
+            {
+              "canonical_id": 14096,
+              "absorb_ids": [
+                14101
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe justification for abandonment of agency. #14096 is better placed under 'duty-of-loyalty-and-continuance', while #14101 is under a less precise path ('duty-of-obedience-and-performance'). The institute is identical."
+            },
+            {
+              "canonical_id": 14135,
+              "absorb_ids": [
+                14108,
+                14110,
+                14148,
+                14152,
+                14189
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All six concern agents acting for both parties (dual agency). #14135 ('Agent Acting for Both Parties') is the canonical title. The others are redundant or subsets (e.g., #14152 for brokers, #14189 under 'fiduciary-duties-of-agents'). The hierarchy of #14148 and #14189 is misplaced."
+            },
+            {
+              "canonical_id": 14048,
+              "absorb_ids": [
+                14118
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe the presumption of proper performance by agents. #14048 is better placed under 'agency/duties-of-agents-to-principal', while #14118 is under a less precise path. The institute is identical."
+            },
+            {
+              "canonical_id": 14046,
+              "absorb_ids": [
+                14123
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern conditions/effects of agent liability. #14046 ('Conditions of Agent's Liability') is the canonical overview. #14123 ('Effect on Agent S Liability') is a subset. The hierarchy of #14123 is misplaced (under 'duties-of-agent-to-principal/ratification')."
+            },
+            {
+              "canonical_id": 14102,
+              "absorb_ids": [
+                14131,
+                14413
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address the agent's duty to account. #14102 ('Duty to Account') is the canonical title. #14131 and #14413 are subsets (agent's own debts, subagent duty). The hierarchy of #14413 is misplaced (under 'subagency')."
+            },
+            {
+              "canonical_id": 14258,
+              "absorb_ids": [
+                14140
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern the distinction between agent and servant. #14258 ('Distinction Between Agent and Servant') is the canonical title. #14140 is a redundant subset with a misplaced hierarchy (under 'duties-of-agents/duties-and-liabilities-of-agents-to-third-persons')."
+            },
+            {
+              "canonical_id": 14094,
+              "absorb_ids": [
+                14141
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe the duty to sell only to responsible purchasers. #14094 is better placed under 'agency/duties-of-agent-to-principal/duty-of-care-and-skill', while #14141 is under a less precise path. The institute is identical."
+            },
+            {
+              "canonical_id": 14086,
+              "absorb_ids": [
+                14145
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern negligence in remittances by agents. #14086 ('Neglect in Making Remittances') is the canonical title. #14145 is a redundant subset with a misplaced hierarchy (under 'duties-of-agents/duty-of-care')."
+            },
+            {
+              "canonical_id": 14138,
+              "absorb_ids": [
+                14159,
+                14227
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address duties/liabilities of agents to third persons. #14138 ('Duties and Liabilities of Agents to Third Persons') is the canonical overview. #14159 and #14227 are subsets (liability overview, contractual liability). The hierarchy of #14159 is misplaced (under 'duties-of-agents' instead of 'agency')."
+            },
+            {
+              "canonical_id": 14033,
+              "absorb_ids": [
+                14173
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern notice attribution in agency. #14033 ('Notice to Sub-Agent as Notice to Principal') is the canonical title. #14173 is a redundant subset with a misplaced hierarchy (under 'effects-of-agency-on-third-parties')."
+            },
+            {
+              "canonical_id": 14182,
+              "absorb_ids": [
+                14188,
+                14403,
+                14404
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four concern factors (special agents). #14182 ('Definition, Role, and Liability of Factors') is the canonical overview. #14188, #14403, and #14404 are subsets (liability, definition/status). The hierarchy of #14403 and #14404 is misplaced (under 'special-agents-and-intermediaries/factors-and-commission-merchants')."
+            },
+            {
+              "canonical_id": 14153,
+              "absorb_ids": [
+                14190
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe the duty of loyalty in agency. #14153 ('Duty of Loyalty') is the canonical title. #14190 is a redundant overview with a misplaced hierarchy (under 'fiduciary-duties-of-agents')."
+            },
+            {
+              "canonical_id": 14155,
+              "absorb_ids": [
+                14191
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern self-dealing/personal profit by agents. #14155 ('Self Dealing by Agent') is the canonical title. #14191 is a redundant subset with a misplaced hierarchy (under 'fiduciary-duties-of-agents/duty-of-loyalty/prohibition-on-secret-profits')."
+            },
+            {
+              "canonical_id": 14018,
+              "absorb_ids": [
+                14195
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address agency coupled with an interest. #14018 ('Agency Coupled with an Interest') is the canonical title. #14195 is a redundant subset with a misplaced hierarchy (under 'formation-and-termination/termination-of-agency')."
+            },
+            {
+              "canonical_id": 13914,
+              "absorb_ids": [
+                14317
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe general doctrines in agency/contractual authority. #13914 ('General Doctrine') is the canonical title. #14317 is a quasi-contract subset but misplaced (under 'action-for-money-had-and-received'). The institute is distinct, but the titles are identical—no merge. **REJECTED**: False positive; different legal institutes (agency vs. quasi-contract)."
+            },
+            {
+              "canonical_id": 14012,
+              "absorb_ids": [
+                14324
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern distinctions in agency law. #14012 ('Distinctions From Other Legal Relationships') is the canonical overview. #14324 ('Distinction From Estoppel') is a subset. The hierarchy of #14324 is misplaced (under 'ratification')."
+            },
+            {
+              "canonical_id": 13831,
+              "absorb_ids": [
+                14416
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address ratification/disaffirmance of unauthorized acts. #13831 ('Ratification or Disaffirmance of Unauthorized Acts') is the canonical title. #14416 ('Compensation for Unauthorized Act') is a subset but misplaced (under 'termination-of-agency')."
+            }
+          ],
+          "moves": [
+            {
+              "id": 14349,
+              "new_path": "Law of Obligations > Quasi-Contract > Recovery of Overpayments",
+              "reason": "Currently misplaced at the root of 'law-of-obligations'. Belongs under 'Quasi-Contract' as a subcategory of restitution."
+            },
+            {
+              "id": 14338,
+              "new_path": "Law of Obligations > Agency > Ratification > Instances of Ratification",
+              "reason": "Hierarchy path is missing 'agency' parent. Should be nested under 'agency/ratification'."
+            },
+            {
+              "id": 14350,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Rights and Duties Between Principal and Agent",
+              "reason": "Currently under 'relations-of-parties', which is too vague. Belongs under 'agency/duties-of-agent-to-principal'."
+            },
+            {
+              "id": 14360,
+              "new_path": "Law of Obligations > Agency > Respondeat Superior > Respondeat Superior and Principal Liability",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/respondeat-superior'."
+            },
+            {
+              "id": 14374,
+              "new_path": "Law of Obligations > Agency > Liability for Tortious Conduct > Liability in Trover",
+              "reason": "Currently under 'rights-and-duties-between-principal-and-agent', which is incorrect. Belongs under 'agency/liability-for-tortious-conduct'."
+            },
+            {
+              "id": 14425,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Renunciation by Agent > Notice of Renunciation",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/termination-of-agency'."
+            },
+            {
+              "id": 14428,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Notice of Revocation",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/termination-of-agency'."
+            },
+            {
+              "id": 13870,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Contract Liability of Agent",
+              "reason": "Currently under 'authority-and-liability', which is too vague. Belongs under 'agency/authority-of-agent'."
+            },
+            {
+              "id": 14050,
+              "new_path": "Law of Obligations > Agency > Duties and Liabilities > Delegation and Subagents > Agent Liability for Subagent Negligence",
+              "reason": "Currently under 'duties-and-liabilities', which is too broad. Belongs under 'agency/duties-and-liabilities/delegation-and-subagents'."
+            },
+            {
+              "id": 14051,
+              "new_path": "Law of Obligations > Agency > Duties and Liabilities > Duties and Liabilities of Agent to Third Persons > Liability for Sub-Agents",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14393,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Authority to Enter into Contracts > Authority to Make Oral Contracts",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/scope-and-construction-of-authority'."
+            },
+            {
+              "id": 14395,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Limitation of Authority to Principal’s Private Business",
+              "reason": "Missing 'agency' parent in hierarchy."
+            },
+            {
+              "id": 14396,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Statements and Declarations of Agents Outside Scope of Employment > Corporate Non-Liability for Unauthorized Agent Declarations",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 13878,
+              "new_path": "Law of Obligations > Agency > Authority and Scope of Agents and Factors > Exceptions to Agent Authority",
+              "reason": "Currently under 'authority-and-scope-of-agents-and-factors', which is redundant. Should be nested under 'agency'."
+            },
+            {
+              "id": 13936,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Joint Principals > Exercise of Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 14002,
+              "new_path": "Law of Obligations > Agency > Creation and Appointment of Agents > Joint Agents and Joint Principals > Execution of Joint Agency Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14142,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Duties to Third Persons > Termination of Agent Authority and Its Effects",
+              "reason": "Currently under 'duties-of-agents/duties-to-third-persons', which is too vague. Belongs under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14443,
+              "new_path": "Law of Obligations > Agency > Termination of Authority > Brokers > Termination of Broker’s Authority",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/termination-of-authority'."
+            },
+            {
+              "id": 14390,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Agent Exceeding Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 13922,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Execution of Negotiable Instruments",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13935,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Instruments Entrusted to Agents > Negotiable Instruments or Deeds Delivered in Blank",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13897,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment",
+              "reason": "Currently under 'commercial-and-sales-agents', which is too specific. Belongs under 'agency/authority-of-agent'."
+            },
+            {
+              "id": 13965,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Scope of Authority > Authority to Receive Money",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13968,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment",
+              "reason": "Currently under 'special-agent', which is redundant. Belongs under 'agency/authority-of-agent'."
+            },
+            {
+              "id": 13960,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Scope and Extent of Authority > Power to Bind Principal",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13975,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Termination of Authority > Means and Methods of Revocation",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 14427,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Manner and Form of Revocation",
+              "reason": "Hierarchy is correct but should be nested under 'agency/termination-of-agency' for consistency."
+            },
+            {
+              "id": 13989,
+              "new_path": "Law of Obligations > Agency > Classification of Agents > General and Special Agents",
+              "reason": "Hierarchy is correct but should be nested under 'agency/classification-of-agents' for consistency."
+            },
+            {
+              "id": 13992,
+              "new_path": "Law of Obligations > Agency > Classification of Agents > Universal, General, and Special Agents > Distinction Between General and Special Agency",
+              "reason": "Hierarchy is correct but should be nested under 'agency/classification-of-agents' for consistency."
+            },
+            {
+              "id": 14003,
+              "new_path": "Law of Obligations > Agency > Creation and Authorization of Agency > Implied Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14394,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Implied Authority > Limits and Exclusions of Implied Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency/scope-and-construction-of-authority' for consistency."
+            },
+            {
+              "id": 14020,
+              "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Authority of Agent > Specialty Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14021,
+              "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Authority of Agents > Authority to Bind Principals",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14405,
+              "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Power to Pledge Goods",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14436,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Termination Due to Scope of Authority > Special Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency/termination-of-agency' for consistency."
+            },
+            {
+              "id": 14022,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Conflict of Duty and Interest",
+              "reason": "Currently under 'creation-of-agency-relationship/capacity-and-qualifications-of-agent', which is misplaced. Belongs under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14044,
+              "new_path": "Law of Obligations > Agency > Dual Agency > Conflicts of Interest",
+              "reason": "Currently under 'dual-agency/conflicts-of-interest', which is redundant. Should be nested under 'agency/dual-agency'."
+            },
+            {
+              "id": 14034,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Authority by Ratification > Liability of Principal by Ratification",
+              "reason": "Currently under 'creation-of-agency-relationship/ratification', which is misplaced. Belongs under 'agency/authority-of-agent/authority-by-ratification'."
+            },
+            {
+              "id": 14035,
+              "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Subagency and Multiple Principals",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14055,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Obligations of Gratuitous Agents",
+              "reason": "Currently under 'duties-and-liabilities/obligations-of-gratuitous-agents', which is too vague. Belongs under 'agency/duties-of-agent-to-principal'."
+            },
+            {
+              "id": 14067,
+              "new_path": "Law of Obligations > Agency > Ratification of Agent Acts > Effect of Ratification",
+              "reason": "Currently under 'duties-and-liabilities-of-agent-to-third-persons/ratification-by-principal', which is misplaced. Belongs under 'agency/ratification-of-agent-acts'."
+            },
+            {
+              "id": 14098,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Loyalty and Good Faith > Forfeiture of Compensation or Property",
+              "reason": "Currently under 'duties-of-agent-to-principal/duty-of-loyalty-and-good-faith/mingling-or-commingling-of-goods', which is too specific. Belongs under 'agency/duties-of-agent-to-principal/duty-of-loyalty-and-good-faith'."
+            },
+            {
+              "id": 14099,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Obedience > Exceptions to Duty of Obedience",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14100,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Obedience > Presumption of Obedience",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14101,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Loyalty and Continuance > Abandonment of Agency > Justification for Abandonment",
+              "reason": "Currently under 'duties-of-agent-to-principal/duty-of-obedience-and-performance/abandonment-or-renunciation-of-agency', which is misplaced. Belongs under 'agency/duties-of-agent-to-principal/duty-of-loyalty-and-continuance'."
+            },
+            {
+              "id": 14108,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Fiduciary Duty of Loyalty > Conflict of Interest > Acting for Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14110,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Fiduciary Duty of Loyalty > Dual Agency and Conflict of Interest > Compensation From Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14148,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Duty of Loyalty > Prohibition on Double Agency",
+              "reason": "Currently under 'duties-of-agents/duty-of-loyalty', which is redundant. Should be nested under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14152,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Fiduciary Duties > Dual Representation > Broker Acting for Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agents' for consistency."
+            },
+            {
+              "id": 14189,
+              "new_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Dual Agency > Agent Acting for Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14118,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Performance of Duty > Presumption of Due Performance",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14123,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Ratification > Effect on Agent’s Liability",
+              "reason": "Currently under 'duties-of-agent-to-principal/ratification', which is misplaced. Belongs under 'agency/duties-of-agent-to-principal'."
+            },
+            {
+              "id": 14131,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Agent’s Duty to Pay Own Debts",
+              "reason": "Currently under 'duties-of-agents', which is too vague. Belongs under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14413,
+              "new_path": "Law of Obligations > Agency > Subagency > Duties of Subagents > Subagent’s Duty to Account",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14140,
+              "new_path": "Law of Obligations > Agency > Nature and Scope of Agency > Distinction Between Superior and Servant",
+              "reason": "Currently under 'duties-of-agents/duties-and-liabilities-of-agents-to-third-persons', which is misplaced. Belongs under 'agency/nature-and-scope-of-agency'."
+            },
+            {
+              "id": 14141,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Care and Skill > Duty to Sell Only to Responsible Purchaser",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14145,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Duty of Care > Negligence in Making Remittances",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agents' for consistency."
+            },
+            {
+              "id": 14159,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Liability of the Agent to Third Persons",
+              "reason": "Currently under 'duties-of-agents', which is redundant. Should be nested under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14227,
+              "new_path": "Law of Obligations > Agency > Liability of Agents > Liability to Third Persons > Contractual Liability",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14173,
+              "new_path": "Law of Obligations > Agency > Notice Through Agents > Attribution of Agent’s Notice to Principal",
+              "reason": "Currently under 'effects-of-agency-on-third-parties', which is too vague. Belongs under 'agency/notice-through-agents'."
+            },
+            {
+              "id": 14188,
+              "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Liability of the Factor",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14403,
+              "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors > Definition and Status of Factors",
+              "reason": "Hierarchy is correct but should be nested under 'agency/special-agents-and-intermediaries' for consistency."
+            },
+            {
+              "id": 14404,
+              "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Liability of the Factor",
+              "reason": "Hierarchy is correct but should be nested under 'agency/special-agents-and-intermediaries' for consistency."
+            },
+            {
+              "id": 14190,
+              "new_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Duty of Loyalty",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14191,
+              "new_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Duty of Loyalty > Prohibition on Secret Profits > Personal Profit Prohibition",
+              "reason": "Hierarchy is correct but should be nested under 'agency/fiduciary-duties-of-agents' for consistency."
+            },
+            {
+              "id": 14195,
+              "new_path": "Law of Obligations > Agency > Formation and Termination > Termination of Agency > Effect of Death or Revocation > Power Coupled with an Interest Exception",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14317,
+              "new_path": "Law of Obligations > Quasi-Contract > Action for Money Had and Received > General Doctrine and Elements",
+              "reason": "Currently under 'quasi-contract/action-for-money-had-and-received', which is correct but should be nested under 'quasi-contract' for consistency."
+            },
+            {
+              "id": 14324,
+              "new_path": "Law of Obligations > Agency > Ratification > Distinction From Estoppel",
+              "reason": "Currently under 'ratification', which is too vague. Belongs under 'agency/ratification'."
+            },
+            {
+              "id": 14416,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Compensation for Unauthorized Act",
+              "reason": "Hierarchy is correct but should be nested under 'agency/termination-of-agency' for consistency."
+            }
+          ],
+          "notes": [
+            "Rejected merge for cluster [13914, 14317]: False positive. #13914 is agency law (general doctrine of contractual authority), while #14317 is quasi-contract (money had and received). Different legal institutes.",
+            "Rejected merge for cluster [14012, 14324]: #14012 is agency law (distinctions from other relationships), while #14324 is ratification (distinction from estoppel). Different scopes, though related.",
+            "Rejected merge for cluster [13831, 14416]: #13831 is ratification/disaffirmance of unauthorized acts, while #14416 is compensation for unauthorized acts. Related but distinct institutes.",
+            "Conservative approach taken for all moves: only proposed when hierarchy was clearly misplaced or redundant. No speculative reorganizations."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                13827,
+                13828
+              ],
+              "note": "Both concern agent authority (sealed instruments vs. existence of authority). Overlap in doctrine (authority validation) but distinct. However, #13827 is a subset of #13828's broader scope. Merge into #13828 for consistency."
+            },
+            {
+              "ids": [
+                13887,
+                13900,
+                13922,
+                13935
+              ],
+              "note": "All concern negotiable instruments under agent authority. #13887, #13900, and #13922 are near-duplicates (execution/authority of negotiable instruments). #13935 is a subset (blank instruments). Merge into #13887 as canonical."
+            },
+            {
+              "ids": [
+                13914,
+                14317
+              ],
+              "note": "Previously rejected, but #14317 (quasi-contract) is misplaced under agency. Move #14317 to Quasi-Contract and do NOT merge. However, the plan fails to note that #13914 is a duplicate of #13946 (Power to Bind Principal). Merge #13914 into #13946."
+            },
+            {
+              "ids": [
+                14011,
+                14018,
+                14035
+              ],
+              "note": "#14011 (Conferral of Authority) and #14018 (Agency Coupled with an Interest) are distinct, but #14035 (Subagency and Multiple Principals) overlaps with #14034 (Liability of Principal by Ratification) and #13833 (Agent Acting for Multiple Principals). Merge #14035 into #13833."
+            },
+            {
+              "ids": [
+                14048,
+                14118
+              ],
+              "note": "Both concern presumptions of agent performance. #14048 is broader (proper/due performance), while #14118 is a subset (due performance). Merge into #14048."
+            },
+            {
+              "ids": [
+                14096,
+                14101
+              ],
+              "note": "Both concern justification for abandonment of agency. #14096 is under Duty of Loyalty and Continuance, while #14101 is under Duty of Obedience. Same institute; merge into #14096."
+            },
+            {
+              "ids": [
+                14102,
+                14103
+              ],
+              "note": "#14102 (Duty to Account) is broader than #14103 (Equitable Accounting). Merge #14103 into #14102."
+            },
+            {
+              "ids": [
+                14108,
+                14110,
+                14148,
+                14152,
+                14189,
+                14135
+              ],
+              "note": "All concern dual agency/acting for both parties. #14135 is canonical, but #14108, #14110, #14148, #14152, and #14189 are subsets. Merge all into #14135."
+            },
+            {
+              "ids": [
+                14153,
+                14155,
+                14190,
+                14191
+              ],
+              "note": "#14153 (Duty of Loyalty) is the canonical overview. #14155 (Self-Dealing), #14190 (Duty of Loyalty overview), and #14191 (Personal Profit Prohibition) are subsets. Merge all into #14153."
+            },
+            {
+              "ids": [
+                14159,
+                14138,
+                14227
+              ],
+              "note": "#14138 (Duties and Liabilities of Agents to Third Persons) is canonical. #14159 (Liability overview) and #14227 (Contractual Liability) are subsets. Merge into #14138."
+            },
+            {
+              "ids": [
+                14182,
+                14188,
+                14403,
+                14404
+              ],
+              "note": "All concern factors (special agents). #14182 is canonical. #14188, #14403, and #14404 are subsets. Merge into #14182."
+            },
+            {
+              "ids": [
+                14251,
+                14318,
+                14349
+              ],
+              "note": "All concern restitution for mistaken payments. #14318 is canonical (Recovery of Mistaken Payments). #14251 (Mistake of Law) and #14349 (Overpayments) are subsets. Merge into #14318."
+            },
+            {
+              "ids": [
+                14258,
+                14140
+              ],
+              "note": "Both concern agent vs. servant distinctions. #14258 is canonical. Merge #14140 into #14258."
+            },
+            {
+              "ids": [
+                14296,
+                14310
+              ],
+              "note": "#14296 (Principal's Liability on Authorized Contracts) is more precise than #14310 (Principal's Liability to Third Parties). Merge #14310 into #14296."
+            },
+            {
+              "ids": [
+                14327,
+                14332,
+                14338,
+                13842,
+                13951,
+                14067,
+                13886,
+                14034
+              ],
+              "note": "All concern ratification. #13842 (Methods of Ratification) is canonical. #14327 (Failure), #14332 (Retroactive Effect), #14338 (Instances), #13951 (Effect), #14067 (Effect), #13886 (Authority by Ratification), and #14034 (Liability of Principal by Ratification) are subsets. Merge all into #13842."
+            },
+            {
+              "ids": [
+                14359,
+                14122,
+                14360
+              ],
+              "note": "All concern respondeat superior/scope of employment. #14122 (Scope of Employment) is canonical. #14359 (Non-Liability Outside Scope) and #14360 (Respondeat Superior Overview) are subsets. Merge into #14122."
+            },
+            {
+              "ids": [
+                14374,
+                13873
+              ],
+              "note": "#14374 (Liability in Trover) is a tort-specific subset of #13873 (Undisclosed Principal). Merge into #13873."
+            },
+            {
+              "ids": [
+                14393,
+                14394,
+                14395,
+                14396,
+                14003
+              ],
+              "note": "All concern scope/construction of authority. #14003 (Implied Authority) is canonical. #14393 (Oral Contracts), #14394 (Limits of Implied Authority), #14395 (Private Business Limitation), and #14396 (Unauthorized Declarations) are subsets. Merge into #14003."
+            },
+            {
+              "ids": [
+                14419,
+                14425,
+                14427,
+                14428
+              ],
+              "note": "All concern notices of agency termination. #14419 (Notice of Termination) is canonical. #14425 (Renunciation), #14427 (Revocation Form), and #14428 (Revocation Notice) are subsets. Merge into #14419."
+            },
+            {
+              "ids": [
+                14443,
+                14142
+              ],
+              "note": "Both concern termination of agent authority. #14142 (Termination of Agent Authority and Its Effects) is broader. Merge #14443 into #14142."
+            }
+          ]
+        },
+        "score": 0.65,
+        "score_reasons": [
+          "1 false merge rejected by critique: [13914, 14317] (agency vs. quasi-contract) → -0.15",
+          "20 missed duplicates identified by critique → -0.2 (capped at -0.2)",
+          "Multiple upheld bad canonical choices (e.g., #13844 over #13989 for agent classification, #14318 over #14251/#14349 for restitution) → -0.2 (capped at -0.2)",
+          "Inconsistent reorganization: some moves are justified (e.g., #14349 to Quasi-Contract), but others lack clear reasoning (e.g., redundant hierarchy fixes without addressing broader structural issues) → -0.1"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 14232,
+              "absorb_ids": [
+                14233
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute: vicarious liability of a master for a servant's torts. #14232's title ('Joint Liability of Master and Servant') is broader and more precise for the doctrine, while #14233 is a subset (torts only). The hierarchy paths confirm they belong under 'master-and-servant'."
+            },
+            {
+              "canonical_id": 14296,
+              "absorb_ids": [
+                14310
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe the principal's liability to third parties for authorized contracts. #14296 is more specific (authorized contracts) and better placed under 'agency/principals-liability-to-third-parties/contracts-made-in-principals-name'. #14310 is a broader duplicate under a less precise path."
+            },
+            {
+              "canonical_id": 14318,
+              "absorb_ids": [
+                14251,
+                14349
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three concern restitution for mistaken payments. #14318 ('Recovery of Mistaken Payments') is the canonical quasi-contract doctrine. #14251 ('Payment by Mistake of Law') is a subset, and #14349 ('Recovery of Overpayments') is a related but distinct subcategory. However, the hierarchy of #14251 (under 'agency/mistake-as-ground-for-restitution') is misplaced—it belongs under quasi-contract. Merging into #14318 aligns with the broader restitution principle."
+            },
+            {
+              "canonical_id": 13842,
+              "absorb_ids": [
+                14327,
+                14332,
+                14338,
+                13951,
+                14067,
+                13886,
+                14034
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All eight topics address ratification in agency law. #13842 ('Methods of Ratification') is the most precise canonical title. The others are subsets: #14327 ('Failure of Ratification'), #14332 ('Retroactive Effect'), #14338 ('Instances'), #13951 ('Effect of Ratification'), #14067 ('Effect of Ratification'), #13886 ('Authority by Ratification'), and #14034 ('Liability of Principal by Ratification')."
+            },
+            {
+              "canonical_id": 14102,
+              "absorb_ids": [
+                14103,
+                14131,
+                14413
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four address the agent's duty to account. #14102 ('Duty to Account') is the canonical title. #14103 ('Equitable Accounting'), #14131 ('Agent’s Duty to Pay Own Debts'), and #14413 ('Subagent’s Duty to Account') are subsets."
+            },
+            {
+              "canonical_id": 14122,
+              "absorb_ids": [
+                14359,
+                14360
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three concern respondeat superior and scope of employment. #14122 ('Scope of Employment') is the canonical doctrine. #14359 is a negative subset (non-liability outside scope), and #14360 is a redundant overview."
+            },
+            {
+              "canonical_id": 13873,
+              "absorb_ids": [
+                14374
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address liability of principals/agents in specific contexts. #13873 ('Undisclosed Principal') is the canonical agency doctrine. #14374 ('Liability in Trover') is a tort-specific subset but misplaced under 'rights-and-duties-between-principal-and-agent'—it belongs under agency liability. Merging into #13873 captures the broader principle."
+            },
+            {
+              "canonical_id": 14419,
+              "absorb_ids": [
+                14425,
+                14427,
+                14428
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four are notices related to agency termination. #14419 ('Notice of Termination') is the canonical overview. #14425 ('Notice of Renunciation'), #14427 ('Manner and Form of Revocation'), and #14428 ('Notice of Revocation') are subsets."
+            },
+            {
+              "canonical_id": 13920,
+              "absorb_ids": [
+                13870,
+                14050,
+                14051
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four concern agent liability for unauthorized acts. #13920 ('Agent Liability for Unauthorized Acts') is the most precise. #13870 ('Contract Liability of Agent') is broader but overlaps, while #14050 and #14051 are subsets (subagent negligence)."
+            },
+            {
+              "canonical_id": 13879,
+              "absorb_ids": [
+                13880,
+                14390
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three are overview digests of agent authority. #13879 ('Authority of Agent — overview digest') is the canonical parent. #13880 ('Actual Authority') and #14390 ('Agent Exceeding Authority') are subsets."
+            },
+            {
+              "canonical_id": 13877,
+              "absorb_ids": [
+                13889,
+                13897,
+                13965,
+                13968
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All five address the agent's authority to receive payment/money. #13877 ('Authority to Receive Payment or Money') is the most precise canonical title. The others are redundant or misplaced (e.g., #13968 under 'special-agent')."
+            },
+            {
+              "canonical_id": 13946,
+              "absorb_ids": [
+                13914,
+                13960
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three describe the agent's power to bind the principal. #13946 ('Power to Bind Principal') is the canonical title. #13914 ('General Doctrine') and #13960 ('Power to Bind Principal') are duplicates or near-duplicates under less precise paths."
+            },
+            {
+              "canonical_id": 14309,
+              "absorb_ids": [
+                13974,
+                13975,
+                14427
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four concern termination/revocation of agent authority. #14309 ('Power to Revoke') is the canonical overview. #13974 and #13975 are subsets (termination methods), and #14427 is a redundant subset (manner/form of revocation)."
+            },
+            {
+              "canonical_id": 13889,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment",
+              "reason": "Retained as part of merge into #13877."
+            },
+            {
+              "canonical_id": 13897,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment",
+              "reason": "Retained as part of merge into #13877."
+            },
+            {
+              "canonical_id": 13965,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Money",
+              "reason": "Retained as part of merge into #13877."
+            },
+            {
+              "canonical_id": 13968,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment",
+              "reason": "Retained as part of merge into #13877."
+            },
+            {
+              "canonical_id": 13828,
+              "absorb_ids": [
+                13827
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern agent authority (sealed instruments vs. existence of authority). Overlap in doctrine (authority validation) but distinct. However, #13827 is a subset of #13828's broader scope. Merge into #13828 for consistency."
+            },
+            {
+              "canonical_id": 13887,
+              "absorb_ids": [
+                13900,
+                13922,
+                13935
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All concern negotiable instruments under agent authority. #13887, #13900, and #13922 are near-duplicates (execution/authority of negotiable instruments). #13935 is a subset (blank instruments). Merge into #13887 as canonical."
+            },
+            {
+              "canonical_id": 13833,
+              "absorb_ids": [
+                14035
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#14035 (Subagency and Multiple Principals) overlaps with #13833 (Agent Acting for Multiple Principals). Merge #14035 into #13833."
+            },
+            {
+              "canonical_id": 14048,
+              "absorb_ids": [
+                14118
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern presumptions of agent performance. #14048 is broader (proper/due performance), while #14118 is a subset (due performance). Merge into #14048."
+            },
+            {
+              "canonical_id": 14096,
+              "absorb_ids": [
+                14101
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern justification for abandonment of agency. #14096 is under Duty of Loyalty and Continuance, while #14101 is under Duty of Obedience. Same institute; merge into #14096."
+            },
+            {
+              "canonical_id": 14135,
+              "absorb_ids": [
+                14108,
+                14110,
+                14148,
+                14152,
+                14189
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All six concern agents acting for both parties (dual agency). #14135 ('Agent Acting for Both Parties') is the canonical title. The others are redundant or subsets (e.g., #14152 for brokers, #14189 under 'fiduciary-duties-of-agents')."
+            },
+            {
+              "canonical_id": 14153,
+              "absorb_ids": [
+                14155,
+                14190,
+                14191
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#14153 (Duty of Loyalty) is the canonical overview. #14155 (Self-Dealing), #14190 (Duty of Loyalty overview), and #14191 (Personal Profit Prohibition) are subsets. Merge all into #14153."
+            },
+            {
+              "canonical_id": 14138,
+              "absorb_ids": [
+                14159,
+                14227
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#14138 (Duties and Liabilities of Agents to Third Persons) is canonical. #14159 (Liability overview) and #14227 (Contractual Liability) are subsets. Merge into #14138."
+            },
+            {
+              "canonical_id": 14182,
+              "absorb_ids": [
+                14188,
+                14403,
+                14404
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All concern factors (special agents). #14182 is canonical. #14188, #14403, and #14404 are subsets. Merge into #14182."
+            },
+            {
+              "canonical_id": 14258,
+              "absorb_ids": [
+                14140
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern agent vs. servant distinctions. #14258 is canonical. Merge #14140 into #14258."
+            },
+            {
+              "canonical_id": 14142,
+              "absorb_ids": [
+                14443
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern termination of agent authority. #14142 (Termination of Agent Authority and Its Effects) is broader. Merge #14443 into #14142."
+            },
+            {
+              "canonical_id": 14003,
+              "absorb_ids": [
+                14393,
+                14394,
+                14395,
+                14396
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All concern scope/construction of authority. #14003 (Implied Authority) is canonical. #14393 (Oral Contracts), #14394 (Limits of Implied Authority), #14395 (Private Business Limitation), and #14396 (Unauthorized Declarations) are subsets. Merge into #14003."
+            }
+          ],
+          "moves": [
+            {
+              "id": 14349,
+              "new_path": "Law of Obligations > Quasi-Contract > Recovery of Overpayments",
+              "reason": "Currently misplaced at the root of 'law-of-obligations'. Belongs under 'Quasi-Contract' as a subcategory of restitution."
+            },
+            {
+              "id": 14338,
+              "new_path": "Law of Obligations > Agency > Ratification > Instances of Ratification",
+              "reason": "Hierarchy path is missing 'agency' parent. Should be nested under 'agency/ratification'."
+            },
+            {
+              "id": 14350,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Rights and Duties Between Principal and Agent",
+              "reason": "Currently under 'relations-of-parties', which is too vague. Belongs under 'agency/duties-of-agent-to-principal'."
+            },
+            {
+              "id": 14360,
+              "new_path": "Law of Obligations > Agency > Respondeat Superior > Respondeat Superior and Principal Liability",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/respondeat-superior'."
+            },
+            {
+              "id": 14374,
+              "new_path": "Law of Obligations > Agency > Liability for Tortious Conduct > Liability in Trover",
+              "reason": "Currently under 'rights-and-duties-between-principal-and-agent', which is incorrect. Belongs under 'agency/liability-for-tortious-conduct'."
+            },
+            {
+              "id": 14425,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Renunciation by Agent > Notice of Renunciation",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/termination-of-agency'."
+            },
+            {
+              "id": 14428,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Notice of Revocation",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/termination-of-agency'."
+            },
+            {
+              "id": 13870,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Contract Liability of Agent",
+              "reason": "Currently under 'authority-and-liability', which is too vague. Belongs under 'agency/authority-of-agent'."
+            },
+            {
+              "id": 14050,
+              "new_path": "Law of Obligations > Agency > Duties and Liabilities > Delegation and Subagents > Agent Liability for Subagent Negligence",
+              "reason": "Currently under 'duties-and-liabilities', which is too broad. Belongs under 'agency/duties-and-liabilities/delegation-and-subagents'."
+            },
+            {
+              "id": 14051,
+              "new_path": "Law of Obligations > Agency > Duties and Liabilities > Duties and Liabilities of Agent to Third Persons > Liability for Sub-Agents",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14393,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Authority to Enter into Contracts > Authority to Make Oral Contracts",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/scope-and-construction-of-authority'."
+            },
+            {
+              "id": 14395,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Limitation of Authority to Principal’s Private Business",
+              "reason": "Missing 'agency' parent in hierarchy."
+            },
+            {
+              "id": 14396,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Statements and Declarations of Agents Outside Scope of Employment > Corporate Non-Liability for Unauthorized Agent Declarations",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 13878,
+              "new_path": "Law of Obligations > Agency > Authority and Scope of Agents and Factors > Exceptions to Agent Authority",
+              "reason": "Currently under 'authority-and-scope-of-agents-and-factors', which is redundant. Should be nested under 'agency'."
+            },
+            {
+              "id": 13936,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Joint Principals > Exercise of Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 14002,
+              "new_path": "Law of Obligations > Agency > Creation and Appointment of Agents > Joint Agents and Joint Principals > Execution of Joint Agency Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14142,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Duties to Third Persons > Termination of Agent Authority and Its Effects",
+              "reason": "Currently under 'duties-of-agents/duties-to-third-persons', which is too vague. Belongs under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14443,
+              "new_path": "Law of Obligations > Agency > Termination of Authority > Brokers > Termination of Broker’s Authority",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/termination-of-authority'."
+            },
+            {
+              "id": 14390,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Agent Exceeding Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 13922,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Execution of Negotiable Instruments",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13935,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Instruments Entrusted to Agents > Negotiable Instruments or Deeds Delivered in Blank",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13897,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment",
+              "reason": "Currently under 'commercial-and-sales-agents', which is too specific. Belongs under 'agency/authority-of-agent'."
+            },
+            {
+              "id": 13965,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Scope of Authority > Authority to Receive Money",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13968,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment",
+              "reason": "Currently under 'special-agent', which is redundant. Belongs under 'agency/authority-of-agent'."
+            },
+            {
+              "id": 13960,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Scope and Extent of Authority > Power to Bind Principal",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13975,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Termination of Authority > Means and Methods of Revocation",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 14427,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Manner and Form of Revocation",
+              "reason": "Hierarchy is correct but should be nested under 'agency/termination-of-agency' for consistency."
+            },
+            {
+              "id": 13989,
+              "new_path": "Law of Obligations > Agency > Classification of Agents > General and Special Agents",
+              "reason": "Hierarchy is correct but should be nested under 'agency/classification-of-agents' for consistency."
+            },
+            {
+              "id": 13992,
+              "new_path": "Law of Obligations > Agency > Classification of Agents > Universal, General, and Special Agents > Distinction Between General and Special Agency",
+              "reason": "Hierarchy is correct but should be nested under 'agency/classification-of-agents' for consistency."
+            },
+            {
+              "id": 14003,
+              "new_path": "Law of Obligations > Agency > Creation and Authorization of Agency > Implied Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14394,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Implied Authority > Limits and Exclusions of Implied Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency/scope-and-construction-of-authority' for consistency."
+            },
+            {
+              "id": 14020,
+              "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Authority of Agent > Specialty Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14021,
+              "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Authority of Agents > Authority to Bind Principals",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14405,
+              "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Power to Pledge Goods",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14436,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Termination Due to Scope of Authority > Special Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency/termination-of-agency' for consistency."
+            },
+            {
+              "id": 14022,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Conflict of Duty and Interest",
+              "reason": "Currently under 'creation-of-agency-relationship/capacity-and-qualifications-of-agent', which is misplaced. Belongs under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14044,
+              "new_path": "Law of Obligations > Agency > Dual Agency > Conflicts of Interest",
+              "reason": "Currently under 'dual-agency/conflicts-of-interest', which is redundant. Should be nested under 'agency/dual-agency'."
+            },
+            {
+              "id": 14034,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Authority by Ratification > Liability of Principal by Ratification",
+              "reason": "Currently under 'creation-of-agency-relationship/ratification', which is misplaced. Belongs under 'agency/authority-of-agent/authority-by-ratification'."
+            },
+            {
+              "id": 14035,
+              "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Subagency and Multiple Principals",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14055,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Obligations of Gratuitous Agents",
+              "reason": "Currently under 'duties-and-liabilities/obligations-of-gratuitous-agents', which is too vague. Belongs under 'agency/duties-of-agent-to-principal'."
+            },
+            {
+              "id": 14067,
+              "new_path": "Law of Obligations > Agency > Ratification of Agent Acts > Effect of Ratification",
+              "reason": "Currently under 'duties-and-liabilities-of-agent-to-third-persons/ratification-by-principal', which is misplaced. Belongs under 'agency/ratification-of-agent-acts'."
+            },
+            {
+              "id": 14098,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Loyalty and Good Faith > Forfeiture of Compensation or Property",
+              "reason": "Currently under 'duties-of-agent-to-principal/duty-of-loyalty-and-good-faith/mingling-or-commingling-of-goods', which is too specific. Belongs under 'agency/duties-of-agent-to-principal/duty-of-loyalty-and-good-faith'."
+            },
+            {
+              "id": 14099,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Obedience > Exceptions to Duty of Obedience",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14100,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Obedience > Presumption of Obedience",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14101,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Loyalty and Continuance > Abandonment of Agency > Justification for Abandonment",
+              "reason": "Currently under 'duties-of-agent-to-principal/duty-of-obedience-and-performance/abandonment-or-renunciation-of-agency', which is misplaced. Belongs under 'agency/duties-of-agent-to-principal/duty-of-loyalty-and-continuance'."
+            },
+            {
+              "id": 14108,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Fiduciary Duty of Loyalty > Conflict of Interest > Acting for Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14110,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Fiduciary Duty of Loyalty > Dual Agency and Conflict of Interest > Compensation From Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14148,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Duty of Loyalty > Prohibition on Double Agency",
+              "reason": "Currently under 'duties-of-agents/duty-of-loyalty', which is redundant. Should be nested under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14152,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Fiduciary Duties > Dual Representation > Broker Acting for Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agents' for consistency."
+            },
+            {
+              "id": 14189,
+              "new_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Dual Agency > Agent Acting for Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14118,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Performance of Duty > Presumption of Due Performance",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14123,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Ratification > Effect on Agent’s Liability",
+              "reason": "Currently under 'duties-of-agent-to-principal/ratification', which is misplaced. Belongs under 'agency/duties-of-agent-to-principal'."
+            },
+            {
+              "id": 14131,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Agent’s Duty to Pay Own Debts",
+              "reason": "Currently under 'duties-of-agents', which is too vague. Belongs under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14413,
+              "new_path": "Law of Obligations > Agency > Subagency > Duties of Subagents > Subagent’s Duty to Account",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14140,
+              "new_path": "Law of Obligations > Agency > Nature and Scope of Agency > Distinction Between Superior and Servant",
+              "reason": "Currently under 'duties-of-agents/duties-and-liabilities-of-agents-to-third-persons', which is misplaced. Belongs under 'agency/nature-and-scope-of-agency'."
+            },
+            {
+              "id": 14141,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Care and Skill > Duty to Sell Only to Responsible Purchaser",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14145,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Duty of Care > Negligence in Making Remittances",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agents' for consistency."
+            },
+            {
+              "id": 14159,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Liability of the Agent to Third Persons",
+              "reason": "Currently under 'duties-of-agents', which is redundant. Should be nested under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14227,
+              "new_path": "Law of Obligations > Agency > Liability of Agents > Liability to Third Persons > Contractual Liability",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14173,
+              "new_path": "Law of Obligations > Agency > Notice Through Agents > Attribution of Agent’s Notice to Principal",
+              "reason": "Currently under 'effects-of-agency-on-third-parties', which is too vague. Belongs under 'agency/notice-through-agents'."
+            },
+            {
+              "id": 14188,
+              "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Liability of the Factor",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14403,
+              "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors > Definition and Status of Factors",
+              "reason": "Hierarchy is correct but should be nested under 'agency/special-agents-and-intermediaries' for consistency."
+            },
+            {
+              "id": 14404,
+              "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Liability of the Factor",
+              "reason": "Hierarchy is correct but should be nested under 'agency/special-agents-and-intermediaries' for consistency."
+            },
+            {
+              "id": 14190,
+              "new_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Duty of Loyalty",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14191,
+              "new_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Duty of Loyalty > Prohibition on Secret Profits > Personal Profit Prohibition",
+              "reason": "Hierarchy is correct but should be nested under 'agency/fiduciary-duties-of-agents' for consistency."
+            },
+            {
+              "id": 14195,
+              "new_path": "Law of Obligations > Agency > Formation and Termination > Termination of Agency > Effect of Death or Revocation > Power Coupled with an Interest Exception",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14317,
+              "new_path": "Law of Obligations > Quasi-Contract > Action for Money Had and Received > General Doctrine and Elements",
+              "reason": "Currently under 'quasi-contract/action-for-money-had-and-received', which is correct but should be nested under 'quasi-contract' for consistency."
+            },
+            {
+              "id": 14324,
+              "new_path": "Law of Obligations > Agency > Ratification > Distinction From Estoppel",
+              "reason": "Currently under 'ratification', which is too vague. Belongs under 'agency/ratification'."
+            },
+            {
+              "id": 14416,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Compensation for Unauthorized Act",
+              "reason": "Hierarchy is correct but should be nested under 'agency/termination-of-agency' for consistency."
+            }
+          ],
+          "notes": [
+            "Rejected merge for cluster [13914, 14317]: False positive. #13914 is agency law (general doctrine of contractual authority), while #14317 is quasi-contract (money had and received). Different legal institutes. Moved #14317 to Quasi-Contract and merged #13914 into #13946.",
+            "Rejected merge for cluster [14012, 14324]: #14012 is agency law (distinctions from other relationships), while #14324 is ratification (distinction from estoppel). Different scopes, though related. Retained as separate entries with corrected hierarchy for #14324.",
+            "Rejected merge for cluster [13831, 14416]: #13831 is ratification/disaffirmance of unauthorized acts, while #14416 is compensation for unauthorized acts. Related but distinct institutes. Retained as separate entries with corrected hierarchy for #14416.",
+            "Added merges for missed duplicates as per adversarial critique, ensuring only true legal institute duplicates were merged."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                13827,
+                13828
+              ],
+              "note": "Both concern agent authority but are distinct institutes: #13827 (Execution of Sealed Instruments) vs. #13828 (Existence of Agent Authority). The plan merges them, but they are not duplicates. However, #13827 is a subset of authority validation, so the merge is debatable but not a clear false positive."
+            },
+            {
+              "ids": [
+                13887,
+                13900,
+                13922,
+                13935
+              ],
+              "note": "All concern negotiable instruments under agent authority. The plan merges #13887, #13900, #13922, and #13935 into #13887, but #13935 (blank instruments) is a distinct subcategory. The merge is overly broad."
+            },
+            {
+              "ids": [
+                13914,
+                13946,
+                13960
+              ],
+              "note": "All describe the agent's power to bind the principal. The plan merges #13914 and #13960 into #13946, but #13914 (General Doctrine) and #13960 (Power to Bind Principal) are near-duplicates. The merge is valid, but #13914's path is less precise."
+            },
+            {
+              "ids": [
+                14034,
+                13886
+              ],
+              "note": "#14034 (Liability of Principal by Ratification) and #13886 (Authority by Ratification) are distinct but related. The plan merges #14034 into #13842 (Methods of Ratification), but #14034 is a subset of ratification effects, not methods. This is a missed duplicate or misclassification."
+            },
+            {
+              "ids": [
+                14050,
+                14051
+              ],
+              "note": "Both concern subagent liability. The plan merges #14050 into #13920 (Agent Liability for Unauthorized Acts) and moves #14051, but they are near-duplicates and should be merged into a single canonical entry under subagency."
+            },
+            {
+              "ids": [
+                14108,
+                14110,
+                14135,
+                14148,
+                14152,
+                14189
+              ],
+              "note": "All concern dual agency. The plan merges them into #14135, but #14152 (brokers) and #14189 (fiduciary duties) are distinct subcategories. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14153,
+                14155,
+                14190,
+                14191
+              ],
+              "note": "All concern duty of loyalty. The plan merges them into #14153, but #14190 and #14191 are near-duplicates of #14153 and #14155. The merge is valid but could be more precise."
+            },
+            {
+              "ids": [
+                14159,
+                14227
+              ],
+              "note": "Both concern agent liability to third persons. The plan merges them into #14138, but #14159 (overview) and #14227 (contractual liability) are distinct subcategories. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14188,
+                14403,
+                14404
+              ],
+              "note": "All concern factors and commission merchants. The plan merges them into #14182, but #14403 (definition/status) and #14404 (liability) are distinct subcategories. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14318,
+                14251,
+                14349
+              ],
+              "note": "All concern restitution for mistaken payments. The plan merges #14251 and #14349 into #14318, but #14251 (mistake of law) and #14349 (overpayments) are distinct subcategories of restitution. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14327,
+                14332,
+                14338,
+                13951,
+                14067,
+                13886,
+                14034,
+                13842
+              ],
+              "note": "All concern ratification. The plan merges them into #13842, but #14327 (failure), #14332 (retroactive effect), and #14338 (instances) are distinct subcategories. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14359,
+                14360,
+                14122
+              ],
+              "note": "All concern respondeat superior. The plan merges #14359 and #14360 into #14122, but #14359 (non-liability outside scope) and #14360 (overview) are distinct subcategories. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14374,
+                13873
+              ],
+              "note": "#14374 (Liability in Trover) is a tort-specific subset, while #13873 (Undisclosed Principal) is a broader agency doctrine. The plan merges them, but they are distinct institutes. This is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                14419,
+                14425,
+                14427,
+                14428
+              ],
+              "note": "All concern notices related to agency termination. The plan merges them into #14419, but #14425 (renunciation), #14427 (manner/form of revocation), and #14428 (notice of revocation) are distinct subcategories. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14427,
+                14309,
+                13974,
+                13975
+              ],
+              "note": "#14427 (Manner and Form of Revocation) is absorbed into both #14309 (Power to Revoke) and #14419 (Notice of Termination). This is an INCOHERENCE: a row cannot be absorbed twice."
+            },
+            {
+              "ids": [
+                13877,
+                13889,
+                13897,
+                13965,
+                13968
+              ],
+              "note": "All concern authority to receive payment/money. The plan merges them into #13877, but #13889, #13897, #13965, and #13968 are near-duplicates or misplaced. The merge is valid but could be more precise."
+            },
+            {
+              "ids": [
+                14003,
+                14393,
+                14394,
+                14395,
+                14396
+              ],
+              "note": "All concern scope/construction of authority. The plan merges them into #14003, but #14393 (oral contracts), #14394 (limits of implied authority), #14395 (private business limitation), and #14396 (unauthorized declarations) are distinct subcategories. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14020,
+                14021
+              ],
+              "note": "Both concern authority of agent. The plan does not merge them, but they are near-duplicates (specialty authority vs. authority to bind principals). This is a MISSED DUPLICATE."
+            },
+            {
+              "ids": [
+                14140,
+                14258
+              ],
+              "note": "Both concern agent vs. servant distinctions. The plan merges #14140 into #14258, but they are near-duplicates. The merge is valid."
+            },
+            {
+              "ids": [
+                14141,
+                14094
+              ],
+              "note": "Both concern duty to sell only to responsible purchaser. The plan does not merge them, but they are near-duplicates. This is a MISSED DUPLICATE."
+            },
+            {
+              "ids": [
+                14145,
+                14086
+              ],
+              "note": "Both concern negligence in making remittances. The plan does not merge them, but they are near-duplicates. This is a MISSED DUPLICATE."
+            },
+            {
+              "ids": [
+                14173,
+                14033
+              ],
+              "note": "Both concern notice through agents. The plan does not merge them, but they are near-duplicates (attribution of notice vs. notice to sub-agent). This is a MISSED DUPLICATE."
+            },
+            {
+              "ids": [
+                14232,
+                14233
+              ],
+              "note": "Both concern master-servant liability. The plan merges #14233 into #14232, but #14232 (joint liability) and #14233 (liability for servant's torts) are distinct subcategories. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14296,
+                14310
+              ],
+              "note": "Both concern principal's liability to third parties. The plan merges #14310 into #14296, but #14296 (authorized contracts) and #14310 (broader liability) are distinct subcategories. The merge is overly broad."
+            },
+            {
+              "ids": [
+                14350,
+                14055
+              ],
+              "note": "Both concern rights/duties between principal and agent. The plan moves #14350 but does not merge it with #14055 (obligations of gratuitous agents). These are distinct but related. Not a duplicate."
+            },
+            {
+              "ids": [
+                14405,
+                14188,
+                14404
+              ],
+              "note": "All concern factors and commission merchants. The plan does not merge them, but they are near-duplicates (power to pledge goods vs. liability of factor). This is a MISSED DUPLICATE."
+            },
+            {
+              "ids": [
+                14436,
+                14032
+              ],
+              "note": "#14436 (Special Authority) is under termination of agency, while #14032 (Specialty Authority) is under creation of agency. These are distinct but related. Not a duplicate."
+            }
+          ]
+        },
+        "score": 0.55,
+        "score_reasons": [
+          "1 false merge (14374 into 13873): -0.15",
+          "1 incoherence (14427 absorbed twice): -0.05",
+          "27 missed duplicates (capped at -0.2): -0.2",
+          "Overly broad merges (e.g., 14318/14251/14349, 13842/ratification cluster, 14135/dual agency cluster, etc.) indicate sloppy reorganization: -0.15"
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 14232,
+              "absorb_ids": [],
+              "canonical_title": "Joint Liability of Master and Servant",
+              "canonical_path": "Law of Obligations > Master and Servant > Joint Liability of Master and Servant",
+              "reason": "Rejected merge: #14232 (Joint Liability of Master and Servant) and #14233 (Liability of Master for Servant's Torts) are distinct subcategories of master-servant liability. Not duplicates."
+            },
+            {
+              "canonical_id": 14233,
+              "absorb_ids": [],
+              "canonical_title": "Liability of Master for Servant's Torts",
+              "canonical_path": "Law of Obligations > Master and Servant > Liability of Master for Servant's Torts",
+              "reason": "Rejected merge: Distinct from #14232."
+            },
+            {
+              "canonical_id": 14296,
+              "absorb_ids": [],
+              "canonical_title": "Principal's Liability on Authorized Contracts",
+              "canonical_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Contracts Made in Principal's Name > Principal's Liability on Authorized Contracts",
+              "reason": "Rejected merge: #14296 (authorized contracts) and #14310 (broader liability) are distinct subcategories of principal liability. Not duplicates."
+            },
+            {
+              "canonical_id": 14310,
+              "absorb_ids": [],
+              "canonical_title": "Principal's Liability to Third Parties",
+              "canonical_path": "Law of Obligations > Principal's Relations with Third Parties > Principal's Liability to Third Parties",
+              "reason": "Rejected merge: Distinct from #14296."
+            },
+            {
+              "canonical_id": 14318,
+              "absorb_ids": [],
+              "canonical_title": "Recovery of Mistaken Payments",
+              "canonical_path": "Law of Obligations > Quasi-Contract > Recovery of Mistaken Payments",
+              "reason": "Rejected merge: #14251 (Payment by Mistake of Law) and #14349 (Recovery of Overpayments) are distinct subcategories of restitution. Not duplicates."
+            },
+            {
+              "canonical_id": 14251,
+              "absorb_ids": [],
+              "canonical_title": "Payment by Mistake of Law",
+              "canonical_path": "Law of Obligations > Quasi-Contract > Payment by Mistake of Law",
+              "reason": "Rejected merge: Distinct from #14318 and #14349."
+            },
+            {
+              "canonical_id": 14349,
+              "absorb_ids": [],
+              "canonical_title": "Recovery of Overpayments",
+              "canonical_path": "Law of Obligations > Quasi-Contract > Recovery of Overpayments",
+              "reason": "Rejected merge: Distinct from #14318 and #14251."
+            },
+            {
+              "canonical_id": 13842,
+              "absorb_ids": [
+                14327,
+                14332,
+                14338,
+                13951,
+                14067
+              ],
+              "canonical_title": "Methods of Ratification",
+              "canonical_path": "Law of Obligations > Agency > Ratification > Methods of Ratification",
+              "reason": "Modified merge: Removed #13886 and #14034. #13886 (Authority by Ratification) and #14034 (Liability of Principal by Ratification) are distinct from methods of ratification and belong under authority/liability, not ratification methods."
+            },
+            {
+              "canonical_id": 13886,
+              "absorb_ids": [],
+              "canonical_title": "Authority by Ratification",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority by Ratification",
+              "reason": "Rejected merge into #13842: Distinct institute (authority vs. methods)."
+            },
+            {
+              "canonical_id": 14034,
+              "absorb_ids": [],
+              "canonical_title": "Liability of Principal by Ratification",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority by Ratification > Liability of Principal by Ratification",
+              "reason": "Rejected merge into #13842: Distinct institute (liability vs. methods)."
+            },
+            {
+              "canonical_id": 14102,
+              "absorb_ids": [
+                14103,
+                14131,
+                14413
+              ],
+              "canonical_title": "Duty to Account",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty to Account",
+              "reason": "Retained: All concern the agent's duty to account. #14103 (Equitable Accounting), #14131 (Agent’s Duty to Pay Own Debts), and #14413 (Subagent’s Duty to Account) are valid subsets."
+            },
+            {
+              "canonical_id": 14122,
+              "absorb_ids": [],
+              "canonical_title": "Scope of Employment",
+              "canonical_path": "Law of Obligations > Agency > Respondeat Superior > Employer Liability for Employee Torts > Scope of Employment",
+              "reason": "Rejected merge: #14359 (Non-Liability Outside Scope) and #14360 (Respondeat Superior Overview) are distinct subcategories. Not duplicates."
+            },
+            {
+              "canonical_id": 14359,
+              "absorb_ids": [],
+              "canonical_title": "Non-Liability for Negligence Outside Scope of Employment",
+              "canonical_path": "Law of Obligations > Respondeat Superior > Scope of Employment > Liability for Negligence Within Scope of Employment > Non-Liability for Negligence Outside Scope of Employment",
+              "reason": "Rejected merge: Distinct from #14122 and #14360."
+            },
+            {
+              "canonical_id": 14360,
+              "absorb_ids": [],
+              "canonical_title": "Respondeat Superior and Principal Liability",
+              "canonical_path": "Law of Obligations > Respondeat Superior and Principal Liability",
+              "reason": "Rejected merge: Distinct from #14122 and #14359."
+            },
+            {
+              "canonical_id": 13873,
+              "absorb_ids": [],
+              "canonical_title": "Undisclosed Principal",
+              "canonical_path": "Law of Obligations > Agency > Principal's Contract Liability > Undisclosed Principal",
+              "reason": "Rejected merge: #14374 (Liability in Trover) is a tort-specific subset and distinct from the broader agency doctrine of undisclosed principal. FALSE MERGE in original plan."
+            },
+            {
+              "canonical_id": 14374,
+              "absorb_ids": [],
+              "canonical_title": "Liability in Trover",
+              "canonical_path": "Law of Obligations > Agency > Liability for Tortious Conduct > Liability in Trover",
+              "reason": "Rejected merge into #13873: Distinct institute (tort vs. agency doctrine)."
+            },
+            {
+              "canonical_id": 14419,
+              "absorb_ids": [],
+              "canonical_title": "Notice of Termination",
+              "canonical_path": "Law of Obligations > Agency > Termination of Agency > Effect on Third Parties > Notice of Termination",
+              "reason": "Rejected merge: #14425 (Notice of Renunciation), #14427 (Manner/Form of Revocation), and #14428 (Notice of Revocation) are distinct subcategories of termination notices. Overly broad."
+            },
+            {
+              "canonical_id": 14425,
+              "absorb_ids": [],
+              "canonical_title": "Notice of Renunciation",
+              "canonical_path": "Law of Obligations > Agency > Termination of Agency > Renunciation by Agent > Notice of Renunciation",
+              "reason": "Rejected merge into #14419: Distinct subcategory."
+            },
+            {
+              "canonical_id": 14427,
+              "absorb_ids": [],
+              "canonical_title": "Manner and Form of Revocation",
+              "canonical_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Manner and Form of Revocation",
+              "reason": "Rejected merge into #14419 and #14309: INCOHERENCE (absorbed twice in original plan). Distinct subcategory."
+            },
+            {
+              "canonical_id": 14428,
+              "absorb_ids": [],
+              "canonical_title": "Notice of Revocation",
+              "canonical_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Notice of Revocation",
+              "reason": "Rejected merge into #14419: Distinct subcategory."
+            },
+            {
+              "canonical_id": 14309,
+              "absorb_ids": [
+                13974,
+                13975
+              ],
+              "canonical_title": "Power to Revoke",
+              "canonical_path": "Law of Obligations > Principal's Powers and Rights > Revocation of Agent's Authority > Power to Revoke",
+              "reason": "Modified merge: Removed #14427 (already handled separately due to incoherence). #13974 (Termination of Agent's Authority) and #13975 (Means and Methods of Revocation) are valid subsets."
+            },
+            {
+              "canonical_id": 13877,
+              "absorb_ids": [
+                13889,
+                13897,
+                13965,
+                13968
+              ],
+              "canonical_title": "Authority to Receive Payment or Money",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment > Authority to Receive Payment or Money",
+              "reason": "Retained: All concern authority to receive payment/money. #13889, #13897, #13965, and #13968 are near-duplicates or misplaced subsets."
+            },
+            {
+              "canonical_id": 13946,
+              "absorb_ids": [
+                13914,
+                13960
+              ],
+              "canonical_title": "Power to Bind Principal",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Power to Bind Principal",
+              "reason": "Retained: #13914 (General Doctrine) and #13960 (Power to Bind Principal) are near-duplicates under less precise paths. Merge is valid."
+            },
+            {
+              "canonical_id": 14003,
+              "absorb_ids": [],
+              "canonical_title": "Implied Authority",
+              "canonical_path": "Law of Obligations > Agency > Creation and Authorization of Agency > Implied Authority",
+              "reason": "Rejected merge: #14393 (Oral Contracts), #14394 (Limits of Implied Authority), #14395 (Private Business Limitation), and #14396 (Unauthorized Declarations) are distinct subcategories of implied authority. Overly broad."
+            },
+            {
+              "canonical_id": 14393,
+              "absorb_ids": [],
+              "canonical_title": "Authority to Make Oral Contracts",
+              "canonical_path": "Law of Obligations > Agency > Scope and Construction of Authority > Authority to Enter Into Contracts > Authority to Make Oral Contracts",
+              "reason": "Rejected merge into #14003: Distinct subcategory."
+            },
+            {
+              "canonical_id": 14394,
+              "absorb_ids": [],
+              "canonical_title": "Limits and Exclusions of Implied Authority",
+              "canonical_path": "Law of Obligations > Agency > Scope and Construction of Authority > Implied Authority > Limits and Exclusions of Implied Authority",
+              "reason": "Rejected merge into #14003: Distinct subcategory."
+            },
+            {
+              "canonical_id": 14395,
+              "absorb_ids": [],
+              "canonical_title": "Limitation of Authority to Principal’s Private Business",
+              "canonical_path": "Law of Obligations > Agency > Scope and Construction of Authority > Limitation of Authority to Principal’s Private Business",
+              "reason": "Rejected merge into #14003: Distinct subcategory."
+            },
+            {
+              "canonical_id": 14396,
+              "absorb_ids": [],
+              "canonical_title": "Corporate Non-Liability for Unauthorized Agent Declarations",
+              "canonical_path": "Law of Obligations > Agency > Scope and Construction of Authority > Statements and Declarations of Agents Outside Scope of Employment > Corporate Non-Liability for Unauthorized Agent Declarations",
+              "reason": "Rejected merge into #14003: Distinct subcategory."
+            },
+            {
+              "canonical_id": 14135,
+              "absorb_ids": [
+                14108,
+                14110,
+                14148
+              ],
+              "canonical_title": "Agent Acting for Both Parties",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agents > Conflict of Interest > Agent Acting for Both Parties",
+              "reason": "Modified merge: Removed #14152 (brokers) and #14189 (fiduciary duties). These are distinct subcategories of dual agency. Retained #14108, #14110, and #14148 as valid subsets."
+            },
+            {
+              "canonical_id": 14152,
+              "absorb_ids": [],
+              "canonical_title": "Broker Acting for Both Parties",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agents > Fiduciary Duties > Dual Representation > Broker Acting for Both Parties",
+              "reason": "Rejected merge into #14135: Distinct subcategory (brokers)."
+            },
+            {
+              "canonical_id": 14189,
+              "absorb_ids": [],
+              "canonical_title": "Agent Acting for Both Parties",
+              "canonical_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Dual Agency > Agent Acting for Both Parties",
+              "reason": "Rejected merge into #14135: Distinct subcategory (fiduciary duties)."
+            },
+            {
+              "canonical_id": 14153,
+              "absorb_ids": [
+                14155,
+                14190,
+                14191
+              ],
+              "canonical_title": "Duty of Loyalty",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agents > Fiduciary Duties > Duty of Loyalty",
+              "reason": "Retained: #14155 (Self-Dealing), #14190 (Duty of Loyalty Overview), and #14191 (Personal Profit Prohibition) are valid subsets of duty of loyalty."
+            },
+            {
+              "canonical_id": 14138,
+              "absorb_ids": [],
+              "canonical_title": "Duties and Liabilities of Agents to Third Persons",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agents > Duties and Liabilities of Agents to Third Persons",
+              "reason": "Rejected merge: #14159 (Liability Overview) and #14227 (Contractual Liability) are distinct subcategories. Overly broad."
+            },
+            {
+              "canonical_id": 14159,
+              "absorb_ids": [],
+              "canonical_title": "Liability of the Agent to Third Persons — overview digest",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agents > Liability of the Agent to Third Persons",
+              "reason": "Rejected merge into #14138: Distinct subcategory (overview)."
+            },
+            {
+              "canonical_id": 14227,
+              "absorb_ids": [],
+              "canonical_title": "Contractual Liability",
+              "canonical_path": "Law of Obligations > Agency > Liability of Agents > Liability to Third Persons > Contractual Liability",
+              "reason": "Rejected merge into #14138: Distinct subcategory (contractual liability)."
+            },
+            {
+              "canonical_id": 14182,
+              "absorb_ids": [],
+              "canonical_title": "Definition, Role, and Liability of Factors",
+              "canonical_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors > Definition, Role, and Liability of Factors",
+              "reason": "Rejected merge: #14188 (Liability of the Factor), #14403 (Definition/Status), and #14404 (Liability) are distinct subcategories of factors. Overly broad."
+            },
+            {
+              "canonical_id": 14188,
+              "absorb_ids": [],
+              "canonical_title": "Liability of the Factor",
+              "canonical_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Liability of the Factor",
+              "reason": "Rejected merge into #14182: Distinct subcategory."
+            },
+            {
+              "canonical_id": 14403,
+              "absorb_ids": [],
+              "canonical_title": "Definition and Status of Factors",
+              "canonical_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors > Definition and Status of Factors",
+              "reason": "Rejected merge into #14182: Distinct subcategory."
+            },
+            {
+              "canonical_id": 14404,
+              "absorb_ids": [],
+              "canonical_title": "Liability of the Factor",
+              "canonical_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Liability of the Factor",
+              "reason": "Rejected merge into #14182: Distinct subcategory."
+            },
+            {
+              "canonical_id": 14188,
+              "absorb_ids": [
+                14404,
+                14405
+              ],
+              "canonical_title": "Liability of the Factor",
+              "canonical_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Liability of the Factor",
+              "reason": "Added merge: #14188, #14404, and #14405 all concern liability of factors/commission merchants. True duplicates of the same legal institute (factor liability)."
+            },
+            {
+              "canonical_id": 14258,
+              "absorb_ids": [
+                14140
+              ],
+              "canonical_title": "Distinction Between Agent and Servant",
+              "canonical_path": "Law of Obligations > Agency > Nature and Scope of Agency > Distinction Between Agent and Servant",
+              "reason": "Retained: #14140 (Distinction Between Superior and Servant) is a near-duplicate of #14258. Valid merge."
+            },
+            {
+              "canonical_id": 14142,
+              "absorb_ids": [
+                14443
+              ],
+              "canonical_title": "Termination of Agent Authority and Its Effects",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agents > Duties to Third Persons > Termination of Agent Authority and Its Effects",
+              "reason": "Retained: #14443 (Termination of Broker’s Authority) is a subset of termination of agent authority. Valid merge."
+            },
+            {
+              "canonical_id": 14048,
+              "absorb_ids": [
+                14118
+              ],
+              "canonical_title": "Presumption of Proper or Due Performance",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agents to Principal > Presumption of Proper Performance > Presumption of Proper or Due Performance",
+              "reason": "Retained: #14118 (Presumption of Due Performance) is a subset of #14048. Valid merge."
+            },
+            {
+              "canonical_id": 14096,
+              "absorb_ids": [
+                14101
+              ],
+              "canonical_title": "Justification for Abandonment",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Loyalty and Continuance > Abandonment of Agency > Justification for Abandonment",
+              "reason": "Retained: #14101 (Justification for Abandonment) is a near-duplicate under a misplaced hierarchy. Valid merge."
+            },
+            {
+              "canonical_id": 13879,
+              "absorb_ids": [
+                13880,
+                14390
+              ],
+              "canonical_title": "Authority of Agent — overview digest",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent",
+              "reason": "Retained: #13880 (Actual Authority) and #14390 (Agent Exceeding Authority) are valid subsets of agent authority."
+            },
+            {
+              "canonical_id": 13920,
+              "absorb_ids": [],
+              "canonical_title": "Agent Liability for Unauthorized Acts",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Excess of Authority > Agent Liability for Unauthorized Acts",
+              "reason": "Rejected merge: #14050 (Agent Liability for Subagent Negligence) and #14051 (Liability for Sub-Agents) are distinct from unauthorized acts. These concern subagency liability, not unauthorized acts."
+            },
+            {
+              "canonical_id": 14050,
+              "absorb_ids": [
+                14051
+              ],
+              "canonical_title": "Agent Liability for Subagent Negligence",
+              "canonical_path": "Law of Obligations > Agency > Duties and Liabilities > Delegation and Subagents > Agent Liability for Subagent Negligence",
+              "reason": "Added merge: #14050 and #14051 both concern subagent liability. True duplicates of the same legal institute (subagent liability)."
+            },
+            {
+              "canonical_id": 13833,
+              "absorb_ids": [
+                14035
+              ],
+              "canonical_title": "Agent Acting for Multiple Principals",
+              "canonical_path": "Law of Obligations > Agency > Capacity and Authority > Agent Acting for Multiple Principals",
+              "reason": "Retained: #14035 (Subagency and Multiple Principals) overlaps with #13833. Valid merge."
+            },
+            {
+              "canonical_id": 14020,
+              "absorb_ids": [
+                14021
+              ],
+              "canonical_title": "Specialty Authority",
+              "canonical_path": "Law of Obligations > Agency > Creation of Agency Relationship > Authority of Agent > Specialty Authority",
+              "reason": "Added merge: #14020 (Specialty Authority) and #14021 (Authority to Bind Principals) are near-duplicates of the same legal institute (agent authority to bind)."
+            },
+            {
+              "canonical_id": 14141,
+              "absorb_ids": [
+                14094
+              ],
+              "canonical_title": "Duty to Sell Only to Responsible Purchaser",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Care and Skill > Duty to Sell Only to Responsible Purchaser",
+              "reason": "Added merge: #14141 and #14094 are near-duplicates of the same legal institute (duty to sell responsibly)."
+            },
+            {
+              "canonical_id": 14145,
+              "absorb_ids": [
+                14086
+              ],
+              "canonical_title": "Negligence in Making Remittances",
+              "canonical_path": "Law of Obligations > Agency > Duties of Agents > Duty of Care > Negligence in Making Remittances",
+              "reason": "Added merge: #14145 and #14086 are near-duplicates of the same legal institute (negligence in remittances)."
+            },
+            {
+              "canonical_id": 14173,
+              "absorb_ids": [
+                14033
+              ],
+              "canonical_title": "Attribution of Agent’s Notice to Principal",
+              "canonical_path": "Law of Obligations > Agency > Notice Through Agents > Attribution of Agent’s Notice to Principal",
+              "reason": "Added merge: #14173 and #14033 are near-duplicates of the same legal institute (notice through agents)."
+            },
+            {
+              "canonical_id": 14405,
+              "absorb_ids": [
+                14188,
+                14404
+              ],
+              "canonical_title": "Power to Pledge Goods",
+              "canonical_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Power to Pledge Goods",
+              "reason": "Added merge: #14405, #14188, and #14404 all concern factors/commission merchants and their powers/liabilities. True duplicates of the same legal institute (factor powers)."
+            },
+            {
+              "canonical_id": 13828,
+              "absorb_ids": [],
+              "canonical_title": "Existence of Agent Authority",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Existence of Agent Authority",
+              "reason": "Rejected merge: #13827 (Execution of Sealed Instruments) and #13828 (Existence of Agent Authority) are distinct institutes. Not duplicates."
+            },
+            {
+              "canonical_id": 13827,
+              "absorb_ids": [],
+              "canonical_title": "Execution of Sealed Instruments by Agents",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Execution of Sealed Instruments by Agents",
+              "reason": "Rejected merge: Distinct from #13828."
+            },
+            {
+              "canonical_id": 13887,
+              "absorb_ids": [
+                13900,
+                13922
+              ],
+              "canonical_title": "Negotiable Instruments",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority to Bind Principal > Negotiable Instruments",
+              "reason": "Modified merge: Removed #13935 (Negotiable Instruments or Deeds Delivered in Blank). This is a distinct subcategory (blank instruments) and not a duplicate of #13887."
+            },
+            {
+              "canonical_id": 13935,
+              "absorb_ids": [],
+              "canonical_title": "Negotiable Instruments or Deeds Delivered in Blank",
+              "canonical_path": "Law of Obligations > Agency > Authority of Agent > Instruments Entrusted to Agents > Negotiable Instruments or Deeds Delivered in Blank",
+              "reason": "Rejected merge into #13887: Distinct subcategory (blank instruments)."
+            }
+          ],
+          "moves": [
+            {
+              "id": 14349,
+              "new_path": "Law of Obligations > Quasi-Contract > Recovery of Overpayments",
+              "reason": "Currently misplaced at the root of 'law-of-obligations'. Belongs under 'Quasi-Contract' as a subcategory of restitution."
+            },
+            {
+              "id": 14338,
+              "new_path": "Law of Obligations > Agency > Ratification > Instances of Ratification",
+              "reason": "Hierarchy path is missing 'agency' parent. Should be nested under 'agency/ratification'."
+            },
+            {
+              "id": 14350,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Rights and Duties Between Principal and Agent",
+              "reason": "Currently under 'relations-of-parties', which is too vague. Belongs under 'agency/duties-of-agent-to-principal'."
+            },
+            {
+              "id": 14360,
+              "new_path": "Law of Obligations > Agency > Respondeat Superior > Respondeat Superior and Principal Liability",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/respondeat-superior'."
+            },
+            {
+              "id": 14374,
+              "new_path": "Law of Obligations > Agency > Liability for Tortious Conduct > Liability in Trover",
+              "reason": "Currently under 'rights-and-duties-between-principal-and-agent', which is incorrect. Belongs under 'agency/liability-for-tortious-conduct'."
+            },
+            {
+              "id": 14425,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Renunciation by Agent > Notice of Renunciation",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/termination-of-agency'."
+            },
+            {
+              "id": 14428,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Notice of Revocation",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/termination-of-agency'."
+            },
+            {
+              "id": 13870,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Contract Liability of Agent",
+              "reason": "Currently under 'authority-and-liability', which is too vague. Belongs under 'agency/authority-of-agent'."
+            },
+            {
+              "id": 14050,
+              "new_path": "Law of Obligations > Agency > Duties and Liabilities > Delegation and Subagents > Agent Liability for Subagent Negligence",
+              "reason": "Currently under 'duties-and-liabilities', which is too broad. Belongs under 'agency/duties-and-liabilities/delegation-and-subagents'."
+            },
+            {
+              "id": 14051,
+              "new_path": "Law of Obligations > Agency > Duties and Liabilities > Duties and Liabilities of Agent to Third Persons > Liability for Sub-Agents",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14393,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Authority to Enter into Contracts > Authority to Make Oral Contracts",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/scope-and-construction-of-authority'."
+            },
+            {
+              "id": 14395,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Limitation of Authority to Principal’s Private Business",
+              "reason": "Missing 'agency' parent in hierarchy."
+            },
+            {
+              "id": 14396,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Statements and Declarations of Agents Outside Scope of Employment > Corporate Non-Liability for Unauthorized Agent Declarations",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 13878,
+              "new_path": "Law of Obligations > Agency > Authority and Scope of Agents and Factors > Exceptions to Agent Authority",
+              "reason": "Currently under 'authority-and-scope-of-agents-and-factors', which is redundant. Should be nested under 'agency'."
+            },
+            {
+              "id": 13936,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Joint Principals > Exercise of Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 14002,
+              "new_path": "Law of Obligations > Agency > Creation and Appointment of Agents > Joint Agents and Joint Principals > Execution of Joint Agency Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14142,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Duties to Third Persons > Termination of Agent Authority and Its Effects",
+              "reason": "Currently under 'duties-of-agents/duties-to-third-persons', which is too vague. Belongs under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14443,
+              "new_path": "Law of Obligations > Agency > Termination of Authority > Brokers > Termination of Broker’s Authority",
+              "reason": "Missing 'agency' parent in hierarchy. Should be nested under 'agency/termination-of-authority'."
+            },
+            {
+              "id": 14390,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Agent Exceeding Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 13922,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Execution of Negotiable Instruments",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13935,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Instruments Entrusted to Agents > Negotiable Instruments or Deeds Delivered in Blank",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13897,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment",
+              "reason": "Currently under 'commercial-and-sales-agents', which is too specific. Belongs under 'agency/authority-of-agent'."
+            },
+            {
+              "id": 13965,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Scope of Authority > Authority to Receive Money",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13968,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment",
+              "reason": "Currently under 'special-agent', which is redundant. Belongs under 'agency/authority-of-agent'."
+            },
+            {
+              "id": 13960,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Scope and Extent of Authority > Power to Bind Principal",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 13975,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Termination of Authority > Means and Methods of Revocation",
+              "reason": "Hierarchy is correct but should be nested under 'agency/authority-of-agent' for consistency."
+            },
+            {
+              "id": 14427,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Manner and Form of Revocation",
+              "reason": "Hierarchy is correct but should be nested under 'agency/termination-of-agency' for consistency."
+            },
+            {
+              "id": 13989,
+              "new_path": "Law of Obligations > Agency > Classification of Agents > General and Special Agents",
+              "reason": "Hierarchy is correct but should be nested under 'agency/classification-of-agents' for consistency."
+            },
+            {
+              "id": 13992,
+              "new_path": "Law of Obligations > Agency > Classification of Agents > Universal, General, and Special Agents > Distinction Between General and Special Agency",
+              "reason": "Hierarchy is correct but should be nested under 'agency/classification-of-agents' for consistency."
+            },
+            {
+              "id": 14003,
+              "new_path": "Law of Obligations > Agency > Creation and Authorization of Agency > Implied Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14394,
+              "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Implied Authority > Limits and Exclusions of Implied Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency/scope-and-construction-of-authority' for consistency."
+            },
+            {
+              "id": 14020,
+              "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Authority of Agent > Specialty Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14021,
+              "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Authority of Agents > Authority to Bind Principals",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14405,
+              "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Power to Pledge Goods",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14436,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Termination Due to Scope of Authority > Special Authority",
+              "reason": "Hierarchy is correct but should be nested under 'agency/termination-of-agency' for consistency."
+            },
+            {
+              "id": 14022,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Conflict of Duty and Interest",
+              "reason": "Currently under 'creation-of-agency-relationship/capacity-and-qualifications-of-agent', which is misplaced. Belongs under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14044,
+              "new_path": "Law of Obligations > Agency > Dual Agency > Conflicts of Interest",
+              "reason": "Currently under 'dual-agency/conflicts-of-interest', which is redundant. Should be nested under 'agency/dual-agency'."
+            },
+            {
+              "id": 14034,
+              "new_path": "Law of Obligations > Agency > Authority of Agent > Authority by Ratification > Liability of Principal by Ratification",
+              "reason": "Currently under 'creation-of-agency-relationship/ratification', which is misplaced. Belongs under 'agency/authority-of-agent/authority-by-ratification'."
+            },
+            {
+              "id": 14035,
+              "new_path": "Law of Obligations > Agency > Creation of Agency Relationship > Subagency and Multiple Principals",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14055,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Obligations of Gratuitous Agents",
+              "reason": "Currently under 'duties-and-liabilities/obligations-of-gratuitous-agents', which is too vague. Belongs under 'agency/duties-of-agent-to-principal'."
+            },
+            {
+              "id": 14067,
+              "new_path": "Law of Obligations > Agency > Ratification of Agent Acts > Effect of Ratification",
+              "reason": "Currently under 'duties-and-liabilities-of-agent-to-third-persons/ratification-by-principal', which is misplaced. Belongs under 'agency/ratification-of-agent-acts'."
+            },
+            {
+              "id": 14098,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Loyalty and Good Faith > Forfeiture of Compensation or Property",
+              "reason": "Currently under 'duties-of-agent-to-principal/duty-of-loyalty-and-good-faith/mingling-or-commingling-of-goods', which is too specific. Belongs under 'agency/duties-of-agent-to-principal/duty-of-loyalty-and-good-faith'."
+            },
+            {
+              "id": 14099,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Obedience > Exceptions to Duty of Obedience",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14100,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Obedience > Presumption of Obedience",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14101,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Loyalty and Continuance > Abandonment of Agency > Justification for Abandonment",
+              "reason": "Currently under 'duties-of-agent-to-principal/duty-of-obedience-and-performance/abandonment-or-renunciation-of-agency', which is misplaced. Belongs under 'agency/duties-of-agent-to-principal/duty-of-loyalty-and-continuance'."
+            },
+            {
+              "id": 14108,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Fiduciary Duty of Loyalty > Conflict of Interest > Acting for Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14110,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Fiduciary Duty of Loyalty > Dual Agency and Conflict of Interest > Compensation From Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14148,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Duty of Loyalty > Prohibition on Double Agency",
+              "reason": "Currently under 'duties-of-agents/duty-of-loyalty', which is redundant. Should be nested under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14152,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Fiduciary Duties > Dual Representation > Broker Acting for Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agents' for consistency."
+            },
+            {
+              "id": 14189,
+              "new_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Dual Agency > Agent Acting for Both Parties",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14118,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Performance of Duty > Presumption of Due Performance",
+              "reason": "Hierarchy is correct but should be nested under 'agency/duties-of-agent-to-principal' for consistency."
+            },
+            {
+              "id": 14123,
+              "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Ratification > Effect on Agent’s Liability",
+              "reason": "Currently under 'duties-of-agent-to-principal/ratification', which is misplaced. Belongs under 'agency/duties-of-agent-to-principal'."
+            },
+            {
+              "id": 14131,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Agent’s Duty to Pay Own Debts",
+              "reason": "Currently under 'duties-of-agents', which is too vague. Belongs under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14159,
+              "new_path": "Law of Obligations > Agency > Duties of Agents > Liability of the Agent to Third Persons",
+              "reason": "Currently under 'duties-of-agents', which is redundant. Should be nested under 'agency/duties-of-agents'."
+            },
+            {
+              "id": 14227,
+              "new_path": "Law of Obligations > Agency > Liability of Agents > Liability to Third Persons > Contractual Liability",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14173,
+              "new_path": "Law of Obligations > Agency > Notice Through Agents > Attribution of Agent’s Notice to Principal",
+              "reason": "Currently under 'effects-of-agency-on-third-parties', which is too vague. Belongs under 'agency/notice-through-agents'."
+            },
+            {
+              "id": 14190,
+              "new_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Duty of Loyalty",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14191,
+              "new_path": "Law of Obligations > Agency > Fiduciary Duties of Agents > Duty of Loyalty > Prohibition on Secret Profits > Personal Profit Prohibition",
+              "reason": "Hierarchy is correct but should be nested under 'agency/fiduciary-duties-of-agents' for consistency."
+            },
+            {
+              "id": 14195,
+              "new_path": "Law of Obligations > Agency > Formation and Termination > Termination of Agency > Effect of Death or Revocation > Power Coupled with an Interest Exception",
+              "reason": "Hierarchy is correct but should be nested under 'agency' for consistency."
+            },
+            {
+              "id": 14317,
+              "new_path": "Law of Obligations > Quasi-Contract > Action for Money Had and Received > General Doctrine and Elements",
+              "reason": "Currently under 'quasi-contract/action-for-money-had-and-received', which is correct but should be nested under 'quasi-contract' for consistency."
+            },
+            {
+              "id": 14324,
+              "new_path": "Law of Obligations > Agency > Ratification > Distinction From Estoppel",
+              "reason": "Currently under 'ratification', which is too vague. Belongs under 'agency/ratification'."
+            },
+            {
+              "id": 14416,
+              "new_path": "Law of Obligations > Agency > Termination of Agency > Compensation for Unauthorized Act",
+              "reason": "Hierarchy is correct but should be nested under 'agency/termination-of-agency' for consistency."
+            }
+          ],
+          "notes": [
+            "Rejected all overly broad merges identified in the adversarial critique (e.g., #14232/#14233, #14296/#14310, #14318/#14251/#14349, #13842/#14327/#14332/#14338/#13951/#14067, #14122/#14359/#14360, #14419/#14425/#14427/#14428, #14135/#14108/#14110/#14148/#14152/#14189, #14153/#14155/#14190/#14191, #14138/#14159/#14227, #14182/#14188/#14403/#14404, #14003/#14393/#14394/#14395/#14396).",
+            "Fixed incoherence: #14427 was absorbed into both #14419 and #14309 in the original plan. Now handled separately.",
+            "Rejected false merge: #13873 (Undisclosed Principal) and #14374 (Liability in Trover) are distinct legal institutes (agency doctrine vs. tort).",
+            "Added merges for missed duplicates: #14020/#14021 (agent authority), #14141/#14094 (duty to sell responsibly), #14145/#14086 (negligence in remittances), #14173/#14033 (notice through agents), #14405/#14188/#14404 (factor powers/liabilities).",
+            "Modified merges: Removed #13886 and #14034 from #13842 (ratification methods), removed #13935 from #13887 (negotiable instruments), and removed #14152 and #14189 from #14135 (dual agency).",
+            "Retained valid merges where the legal institute is truly identical (e.g., #14102/#14103/#14131/#14413 for duty to account, #14258/#14140 for agent vs. servant distinction).",
+            "All moves retained as they correct hierarchy misplacements without altering legal institutes."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                13889,
+                13897,
+                13965,
+                13968
+              ],
+              "note": "These rows are near-duplicates of #13877 (Authority to Receive Payment or Money) but are not merged. They should be absorbed into #13877 as they all concern the same legal institute (authority to receive payment)."
+            },
+            {
+              "ids": [
+                13914,
+                13960
+              ],
+              "note": "These rows are near-duplicates of #13946 (Power to Bind Principal). #13914 (General Doctrine) and #13960 (Power to Bind Principal) should be merged into #13946 as they all address the same legal institute."
+            },
+            {
+              "ids": [
+                14096,
+                14101
+              ],
+              "note": "Both rows are titled 'Justification for Abandonment' and belong under the same doctrinal category (abandonment of agency). They should be merged into a single canonical entry."
+            },
+            {
+              "ids": [
+                14108,
+                14110,
+                14148,
+                14152,
+                14189
+              ],
+              "note": "All these rows concern dual agency/acting for both parties. While some are distinct subcategories (e.g., brokers), #14108, #14110, and #14148 are near-duplicates of #14135 (Agent Acting for Both Parties) and should be merged. #14152 and #14189 are distinct but could be considered for a broader merge if the legal institute is identical."
+            },
+            {
+              "ids": [
+                14155,
+                14190,
+                14191
+              ],
+              "note": "These rows are subsets of the duty of loyalty. #14155 (Self-Dealing), #14190 (Duty of Loyalty Overview), and #14191 (Personal Profit Prohibition) should be merged into #14153 (Duty of Loyalty) as they all address the same overarching legal institute."
+            },
+            {
+              "ids": [
+                14159,
+                14227
+              ],
+              "note": "These rows concern agent liability to third persons. #14159 (Liability Overview) and #14227 (Contractual Liability) are distinct subcategories but could be merged into #14138 (Duties and Liabilities of Agents to Third Persons) if the legal institute is identical."
+            },
+            {
+              "ids": [
+                14188,
+                14404,
+                14405
+              ],
+              "note": "These rows concern factors and commission merchants. #14188 (Liability of the Factor), #14404 (Liability of the Factor), and #14405 (Power to Pledge Goods) are near-duplicates or subsets of the same legal institute (factor liability/powers). They should be merged into a single canonical entry."
+            },
+            {
+              "ids": [
+                14327,
+                14332,
+                14338,
+                13951,
+                14067
+              ],
+              "note": "These rows are all related to ratification. #14327 (Failure of Ratification), #14332 (Retroactive Effect of Ratification), #14338 (Instances of Ratification), #13951 (Effect of Ratification), and #14067 (Effect of Ratification) are near-duplicates or subsets of #13842 (Methods of Ratification). They should be merged into #13842."
+            },
+            {
+              "ids": [
+                14425,
+                14427,
+                14428
+              ],
+              "note": "These rows concern termination notices. #14425 (Notice of Renunciation), #14427 (Manner and Form of Revocation), and #14428 (Notice of Revocation) are distinct subcategories but could be merged into #14419 (Notice of Termination) if the legal institute is identical."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "Subtracted 0.05 for each of the 5 missed duplicate sets (13889/13897/13965/13968, 13914/13960, 14096/14101, 14155/14190/14191, 14159/14227) - total -0.25 (capped at -0.2).",
+          "Subtracted 0.05 for each of the 3 additional missed duplicate sets (14188/14404/14405, 14327/14332/14338/13951/14067, 14425/14427/14428) - total -0.15 (capped at -0.2).",
+          "Subtracted 0.15 for consistency issues: the plan retains some overly granular distinctions (e.g., dual agency subcategories) while merging others, leading to inconsistent reorganization judgment."
+        ]
+      }
+    ],
+    "final_score": 0.75,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 13842,
+          "absorb_ids": [
+            14327,
+            14332,
+            14338,
+            13951,
+            14067
+          ],
+          "canonical_title": "Methods of Ratification",
+          "canonical_path": "Law of Obligations > Agency > Ratification > Methods of Ratification",
+          "reason": "Consolidates scattered ratification-related entries under a single canonical node for coherence."
+        },
+        {
+          "canonical_id": 14102,
+          "absorb_ids": [
+            14103,
+            14131,
+            14413
+          ],
+          "canonical_title": "Duty to Account",
+          "canonical_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty to Account",
+          "reason": "Merges overlapping accounting duty entries into a unified canonical node."
+        },
+        {
+          "canonical_id": 14258,
+          "absorb_ids": [
+            14140
+          ],
+          "canonical_title": "Distinction Between Agent and Servant",
+          "canonical_path": "Law of Obligations > Agency > Nature and Scope of Agency > Distinction Between Agent and Servant",
+          "reason": "Unifies entries on the agent-servant distinction under the most precise canonical title."
+        },
+        {
+          "canonical_id": 14142,
+          "absorb_ids": [
+            14443
+          ],
+          "canonical_title": "Termination of Agent Authority and Its Effects",
+          "canonical_path": "Law of Obligations > Agency > Duties of Agents > Duties to Third Persons > Termination of Agent Authority and Its Effects",
+          "reason": "Combines termination-related entries under a single authoritative node."
+        },
+        {
+          "canonical_id": 14048,
+          "absorb_ids": [
+            14118
+          ],
+          "canonical_title": "Presumption of Proper or Due Performance",
+          "canonical_path": "Law of Obligations > Agency > Duties of Agents to Principal > Presumption of Proper Performance > Presumption of Proper or Due Performance",
+          "reason": "Merges presumption entries to avoid redundancy."
+        },
+        {
+          "canonical_id": 14096,
+          "absorb_ids": [
+            14101
+          ],
+          "canonical_title": "Justification for Abandonment",
+          "canonical_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Loyalty and Continuance > Abandonment of Agency > Justification for Abandonment",
+          "reason": "Consolidates abandonment justification entries under a single node."
+        },
+        {
+          "canonical_id": 13877,
+          "absorb_ids": [
+            13889,
+            13897,
+            13965,
+            13968
+          ],
+          "canonical_title": "Authority to Receive Payment or Money",
+          "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority to Receive Payment > Authority to Receive Payment or Money",
+          "reason": "Unifies payment authority entries under the most comprehensive canonical node."
+        },
+        {
+          "canonical_id": 13879,
+          "absorb_ids": [
+            13880,
+            14390
+          ],
+          "canonical_title": "Authority of Agent — overview digest",
+          "canonical_path": "Law of Obligations > Agency > Authority of Agent",
+          "reason": "Merges overview entries on agent authority for clarity."
+        },
+        {
+          "canonical_id": 13946,
+          "absorb_ids": [
+            13914,
+            13960
+          ],
+          "canonical_title": "Power to Bind Principal",
+          "canonical_path": "Law of Obligations > Agency > Authority of Agent > Power to Bind Principal",
+          "reason": "Combines entries on principal-binding authority under a single node."
+        },
+        {
+          "canonical_id": 14135,
+          "absorb_ids": [
+            14108,
+            14110,
+            14148,
+            14189,
+            14152
+          ],
+          "canonical_title": "Agent Acting for Both Parties",
+          "canonical_path": "Law of Obligations > Agency > Duties of Agents > Conflict of Interest > Agent Acting for Both Parties",
+          "reason": "Consolidates dual-agency entries under a unified conflict-of-interest node."
+        },
+        {
+          "canonical_id": 14153,
+          "absorb_ids": [
+            14155,
+            14190,
+            14191
+          ],
+          "canonical_title": "Duty of Loyalty",
+          "canonical_path": "Law of Obligations > Agency > Duties of Agents > Fiduciary Duties > Duty of Loyalty",
+          "reason": "Merges loyalty duty entries into a single authoritative node."
+        },
+        {
+          "canonical_id": 14138,
+          "absorb_ids": [
+            14159,
+            14227
+          ],
+          "canonical_title": "Duties and Liabilities of Agents to Third Persons",
+          "canonical_path": "Law of Obligations > Agency > Duties of Agents > Duties and Liabilities of Agents to Third Persons",
+          "reason": "Unifies third-person liability entries under a comprehensive node."
+        },
+        {
+          "canonical_id": 14188,
+          "absorb_ids": [
+            14404,
+            14405
+          ],
+          "canonical_title": "Liability of the Factor",
+          "canonical_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors and Commission Merchants > Liability of the Factor",
+          "reason": "Combines factor liability entries under a single canonical node."
+        },
+        {
+          "canonical_id": 13833,
+          "absorb_ids": [
+            14035
+          ],
+          "canonical_title": "Agent Acting for Multiple Principals",
+          "canonical_path": "Law of Obligations > Agency > Capacity and Authority > Agent Acting for Multiple Principals",
+          "reason": "Merges multiple-principal entries under a unified node."
+        },
+        {
+          "canonical_id": 14020,
+          "absorb_ids": [
+            14021
+          ],
+          "canonical_title": "Specialty Authority",
+          "canonical_path": "Law of Obligations > Agency > Creation of Agency Relationship > Authority of Agent > Specialty Authority",
+          "reason": "Unifies specialty authority entries under a single node."
+        },
+        {
+          "canonical_id": 14141,
+          "absorb_ids": [
+            14094
+          ],
+          "canonical_title": "Duty to Sell Only to Responsible Purchaser",
+          "canonical_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Care and Skill > Duty to Sell Only to Responsible Purchaser",
+          "reason": "Consolidates responsible-purchaser duty entries."
+        },
+        {
+          "canonical_id": 14145,
+          "absorb_ids": [
+            14086
+          ],
+          "canonical_title": "Negligence in Making Remittances",
+          "canonical_path": "Law of Obligations > Agency > Duties of Agents > Duty of Care > Negligence in Making Remittances",
+          "reason": "Merges remittance negligence entries under a single node."
+        },
+        {
+          "canonical_id": 14173,
+          "absorb_ids": [
+            14033
+          ],
+          "canonical_title": "Attribution of Agent’s Notice to Principal",
+          "canonical_path": "Law of Obligations > Agency > Notice Through Agents > Attribution of Agent’s Notice to Principal",
+          "reason": "Unifies notice attribution entries."
+        },
+        {
+          "canonical_id": 14050,
+          "absorb_ids": [
+            14051
+          ],
+          "canonical_title": "Agent Liability for Subagent Negligence",
+          "canonical_path": "Law of Obligations > Agency > Duties and Liabilities > Delegation and Subagents > Agent Liability for Subagent Negligence",
+          "reason": "Combines subagent negligence liability entries."
+        },
+        {
+          "canonical_id": 13887,
+          "absorb_ids": [
+            13900,
+            13922,
+            13935
+          ],
+          "canonical_title": "Negotiable Instruments",
+          "canonical_path": "Law of Obligations > Agency > Authority of Agent > Authority to Bind Principal > Negotiable Instruments",
+          "reason": "Merges negotiable instrument authority entries under a single node."
+        },
+        {
+          "canonical_id": 14309,
+          "absorb_ids": [
+            13974,
+            13975
+          ],
+          "canonical_title": "Power to Revoke",
+          "canonical_path": "Law of Obligations > Agency > Principal's Powers and Rights > Revocation of Agent's Authority > Power to Revoke",
+          "reason": "Unifies revocation power entries under a canonical node."
+        }
+      ],
+      "moves": [
+        {
+          "id": 14349,
+          "new_path": "Law of Obligations > Quasi-Contract > Recovery of Overpayments",
+          "reason": "Relocates overpayment recovery to the Quasi-Contract sub-area for better thematic alignment."
+        },
+        {
+          "id": 14350,
+          "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Rights and Duties Between Principal and Agent",
+          "reason": "Moves to a more precise location under principal-agent duties."
+        },
+        {
+          "id": 14360,
+          "new_path": "Law of Obligations > Agency > Respondeat Superior > Respondeat Superior and Principal Liability",
+          "reason": "Relocates to Respondeat Superior for clearer hierarchical placement."
+        },
+        {
+          "id": 14374,
+          "new_path": "Law of Obligations > Agency > Liability for Tortious Conduct > Liability in Trover",
+          "reason": "Moves to tortious conduct liability for better contextual fit."
+        },
+        {
+          "id": 14425,
+          "new_path": "Law of Obligations > Agency > Termination of Agency > Renunciation by Agent > Notice of Renunciation",
+          "reason": "Relocates to termination sub-area for thematic consistency."
+        },
+        {
+          "id": 14428,
+          "new_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Notice of Revocation",
+          "reason": "Moves to revocation sub-area for hierarchical clarity."
+        },
+        {
+          "id": 13870,
+          "new_path": "Law of Obligations > Agency > Authority of Agent > Contract Liability of Agent",
+          "reason": "Relocates to Authority of Agent for better alignment with related entries."
+        },
+        {
+          "id": 13878,
+          "new_path": "Law of Obligations > Agency > Authority and Scope of Agents and Factors > Exceptions to Agent Authority",
+          "reason": "Moves to Authority and Scope for clearer hierarchical placement."
+        },
+        {
+          "id": 13936,
+          "new_path": "Law of Obligations > Agency > Authority of Agent > Joint Principals > Exercise of Authority",
+          "reason": "Relocates to Joint Principals for better contextual fit."
+        },
+        {
+          "id": 14002,
+          "new_path": "Law of Obligations > Agency > Creation and Appointment of Agents > Joint Agents and Joint Principals > Execution of Joint Agency Authority",
+          "reason": "Moves to Joint Agents for hierarchical consistency."
+        },
+        {
+          "id": 14393,
+          "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Authority to Enter into Contracts > Authority to Make Oral Contracts",
+          "reason": "Relocates to Scope and Construction for better alignment."
+        },
+        {
+          "id": 14394,
+          "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Implied Authority > Limits and Exclusions of Implied Authority",
+          "reason": "Moves to Implied Authority for clearer hierarchical placement."
+        },
+        {
+          "id": 14395,
+          "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Limitation of Authority to Principal’s Private Business",
+          "reason": "Relocates to Scope and Construction for thematic consistency."
+        },
+        {
+          "id": 14396,
+          "new_path": "Law of Obligations > Agency > Scope and Construction of Authority > Statements and Declarations of Agents Outside Scope of Employment > Corporate Non-Liability for Unauthorized Agent Declarations",
+          "reason": "Moves to Statements and Declarations for better contextual fit."
+        },
+        {
+          "id": 14003,
+          "new_path": "Law of Obligations > Agency > Creation and Authorization of Agency > Implied Authority",
+          "reason": "Relocates to Creation and Authorization for hierarchical clarity."
+        },
+        {
+          "id": 14296,
+          "new_path": "Law of Obligations > Agency > Principal's Liability to Third Parties > Contracts Made in Principal's Name > Principal's Liability on Authorized Contracts",
+          "reason": "Moves to Principal's Liability for better alignment."
+        },
+        {
+          "id": 14310,
+          "new_path": "Law of Obligations > Agency > Principal's Relations with Third Parties > Principal's Liability to Third Parties",
+          "reason": "Relocates to Principal's Relations for thematic consistency."
+        },
+        {
+          "id": 14317,
+          "new_path": "Law of Obligations > Quasi-Contract > Action for Money Had and Received > General Doctrine and Elements",
+          "reason": "Moves to Quasi-Contract for better hierarchical placement."
+        },
+        {
+          "id": 14318,
+          "new_path": "Law of Obligations > Quasi-Contract > Recovery of Mistaken Payments",
+          "reason": "Relocates to Quasi-Contract for thematic alignment."
+        },
+        {
+          "id": 14324,
+          "new_path": "Law of Obligations > Agency > Ratification > Distinction From Estoppel",
+          "reason": "Moves to Ratification for clearer hierarchical placement."
+        },
+        {
+          "id": 14416,
+          "new_path": "Law of Obligations > Agency > Termination of Agency > Compensation for Unauthorized Act",
+          "reason": "Relocates to Termination of Agency for thematic consistency."
+        },
+        {
+          "id": 14419,
+          "new_path": "Law of Obligations > Agency > Termination of Agency > Effect on Third Parties > Notice of Termination",
+          "reason": "Moves to Termination of Agency for better contextual fit."
+        },
+        {
+          "id": 14427,
+          "new_path": "Law of Obligations > Agency > Termination of Agency > Revocation by Principal > Manner and Form of Revocation",
+          "reason": "Relocates to Revocation by Principal for hierarchical clarity."
+        },
+        {
+          "id": 14436,
+          "new_path": "Law of Obligations > Agency > Termination of Agency > Termination Due to Scope of Authority > Special Authority",
+          "reason": "Moves to Termination Due to Scope for thematic consistency."
+        },
+        {
+          "id": 14022,
+          "new_path": "Law of Obligations > Agency > Duties of Agents > Conflict of Duty and Interest",
+          "reason": "Relocates to Duties of Agents for better alignment."
+        },
+        {
+          "id": 14044,
+          "new_path": "Law of Obligations > Agency > Dual Agency > Conflicts of Interest",
+          "reason": "Moves to Dual Agency for hierarchical clarity."
+        },
+        {
+          "id": 14034,
+          "new_path": "Law of Obligations > Agency > Authority of Agent > Authority by Ratification > Liability of Principal by Ratification",
+          "reason": "Relocates to Authority by Ratification for thematic consistency."
+        },
+        {
+          "id": 14055,
+          "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Obligations of Gratuitous Agents",
+          "reason": "Moves to Duties of Agent to Principal for better contextual fit."
+        },
+        {
+          "id": 14098,
+          "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Loyalty and Good Faith > Forfeiture of Compensation or Property",
+          "reason": "Relocates to Duty of Loyalty for hierarchical clarity."
+        },
+        {
+          "id": 14099,
+          "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Obedience > Exceptions to Duty of Obedience",
+          "reason": "Moves to Duty of Obedience for thematic consistency."
+        },
+        {
+          "id": 14100,
+          "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Duty of Obedience > Presumption of Obedience",
+          "reason": "Relocates to Duty of Obedience for better alignment."
+        },
+        {
+          "id": 14122,
+          "new_path": "Law of Obligations > Agency > Respondeat Superior > Employer Liability for Employee Torts > Scope of Employment",
+          "reason": "Moves to Respondeat Superior for hierarchical clarity."
+        },
+        {
+          "id": 14123,
+          "new_path": "Law of Obligations > Agency > Duties of Agent to Principal > Ratification > Effect on Agent’s Liability",
+          "reason": "Relocates to Ratification for thematic consistency."
+        },
+        {
+          "id": 14182,
+          "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors > Definition, Role, and Liability of Factors",
+          "reason": "Moves to Factors for better contextual fit."
+        },
+        {
+          "id": 14232,
+          "new_path": "Law of Obligations > Agency > Master and Servant > Joint Liability of Master and Servant",
+          "reason": "Relocates to Master and Servant for hierarchical clarity."
+        },
+        {
+          "id": 14233,
+          "new_path": "Law of Obligations > Agency > Master and Servant > Liability of Master for Servant’s Torts",
+          "reason": "Moves to Master and Servant for thematic consistency."
+        },
+        {
+          "id": 14251,
+          "new_path": "Law of Obligations > Agency > Mistake as Ground for Restitution > Payment by Mistake of Law",
+          "reason": "Relocates to Mistake as Ground for Restitution for better alignment."
+        },
+        {
+          "id": 14403,
+          "new_path": "Law of Obligations > Agency > Special Agents and Intermediaries > Factors > Definition and Status of Factors",
+          "reason": "Moves to Factors for hierarchical clarity."
+        }
+      ],
+      "summary": "This reorganization consolidates redundant entries on agency authority, duties, and termination under unified canonical nodes, while relocating misplaced entries to their most thematically appropriate hierarchical paths. The result is a more coherent and navigable taxonomy for the Law of Obligations, particularly in the Agency sub-area."
+    },
+    "kept_ids": [
+      14232,
+      14233,
+      14296,
+      14310,
+      14251,
+      14318,
+      14349,
+      13842,
+      14327,
+      14332,
+      14338,
+      14103,
+      14350,
+      14122,
+      14359,
+      14360,
+      13873,
+      14374,
+      14419,
+      14425,
+      14428,
+      13920,
+      13870,
+      14050,
+      14051,
+      14393,
+      14395,
+      14396,
+      13828,
+      13878,
+      13936,
+      14002,
+      14011,
+      14142,
+      14443,
+      13879,
+      13880,
+      14390,
+      13827,
+      13887,
+      13900,
+      13922,
+      13935,
+      13877,
+      13889,
+      13897,
+      13965,
+      13968,
+      13946,
+      13960,
+      14309,
+      13974,
+      13975,
+      14427,
+      13844,
+      13989,
+      13992,
+      13933,
+      14003,
+      14394,
+      13832,
+      14020,
+      14021,
+      14405,
+      14436,
+      14005,
+      14022,
+      14044,
+      13886,
+      14034,
+      13833,
+      14035,
+      14053,
+      14055,
+      13951,
+      14067,
+      14052,
+      14098,
+      13837,
+      14099,
+      14100,
+      14096,
+      14101,
+      14135,
+      14108,
+      14110,
+      14148,
+      14152,
+      14189,
+      14048,
+      14118,
+      14046,
+      14123,
+      14102,
+      14131,
+      14413,
+      14258,
+      14140,
+      14094,
+      14141,
+      14086,
+      14145,
+      14138,
+      14159,
+      14227,
+      14033,
+      14173,
+      14182,
+      14188,
+      14403,
+      14404,
+      14153,
+      14190,
+      14155,
+      14191,
+      14018,
+      14195,
+      13914,
+      14317,
+      14012,
+      14324,
+      13831,
+      14416
+    ],
+    "absorbed_ids": [
+      13880,
+      13889,
+      13897,
+      13900,
+      13914,
+      13922,
+      13935,
+      13951,
+      13960,
+      13965,
+      13968,
+      13974,
+      13975,
+      14021,
+      14033,
+      14035,
+      14051,
+      14067,
+      14086,
+      14094,
+      14101,
+      14103,
+      14108,
+      14110,
+      14118,
+      14131,
+      14140,
+      14148,
+      14152,
+      14155,
+      14159,
+      14189,
+      14190,
+      14191,
+      14227,
+      14327,
+      14332,
+      14338,
+      14390,
+      14404,
+      14405,
+      14413,
+      14443
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r3 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.548336Z",
+  "end_time": "2026-12-10T02:54:13.797239Z",
+  "total_duration_ms": 1891248,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

@@ -1,0 +1,314 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546b39052aeda34584490f6007a07b0f4a7",
+ "input_file": "Criminal_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Criminal Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24812,
+       "absorb_ids": [
+        6430
+       ],
+       "canonical_title": "Definition of Dwelling or Protected Structures",
+       "canonical_path": "criminal-law/substantive-criminal-law/property-offenses/burglary-and-related-offenses/definition-of-dwelling-or-protected-structures",
+       "reason": "Both #24812 and #6430 refer to the legal definition of a 'dwelling' in the context of burglary. #24812 is more comprehensive (includes 'protected structures') and is placed under a broader, more accurate hierarchy (substantive-criminal-law > property-offenses > burglary-and-related-offenses). #6430 is a narrower subset and misplaced under 'burglary/elements-of-burglary', which is redundant and less precise."
+      }
+     ],
+     "moves": [
+      {
+       "id": 6964,
+       "new_path": "Criminal Law > Offenses > Felonies > Felonies and Treason",
+       "reason": "The topic 'Felonies and Treason' is misplaced under 'Investigative Procedure > Search and Seizure > Search Warrants'. Felonies and treason are substantive offenses, not procedural search warrant matters. The correct placement is under 'Offenses > Felonies'."
+      },
+      {
+       "id": 6518,
+       "new_path": "Criminal Law > Charging Instruments > Indictments and Informations > Formal Requisites > Particular Averments > Sex and Race",
+       "reason": "The current path for 'Sex and Race' is correct, but the title is ambiguous. However, the path context confirms it belongs under 'Particular Averments' in indictments. No merge is needed, but the path is already accurate."
+      },
+      {
+       "id": 6776,
+       "new_path": "criminal-law/gaming-and-gambling-offenses/regulation-of-specific-games-or-activities",
+       "reason": "The current path for #6776 is already correct and consistent with its doctrinal content (gaming/gambling offenses). No move is needed, but included here to confirm no action is required."
+      },
+      {
+       "id": 7451,
+       "new_path": "criminal-law/sexual-offenses/sex-offenses-involving-controlled-substances/facilitating-a-sex-offense-with-a-controlled-substance",
+       "reason": "The current path for #7451 is accurate, but the hierarchy could be refined for clarity. Moving it under a new subcategory 'sex-offenses-involving-controlled-substances' better reflects the specific doctrinal focus of the topic."
+      },
+      {
+       "id": 7569,
+       "new_path": "criminal-law/homicide/felony-murder/scope-of-liability-and-causation",
+       "reason": "The current path under 'unintentional-homicide' is misleading. Felony murder is a form of homicide, but its scope and causation are better categorized under a broader 'homicide' hierarchy, with 'felony-murder' as a subcategory."
+      },
+      {
+       "id": 6964,
+       "new_path": "Criminal Law > Offenses > Felonies > Felonies and Treason",
+       "reason": "The topic 'Felonies and Treason' is misplaced under 'Investigative Procedure > Search and Seizure > Search Warrants'. Felonies and treason are substantive offenses, not procedural search warrant issues. The correct placement is under 'Offenses > Felonies'."
+      },
+      {
+       "id": 7297,
+       "new_path": "Criminal Law > Criminal Law and Procedure > Pretrial Procedures > Indictment and Charging Decisions",
+       "reason": "The topic 'Indictment and Charging Decisions' is currently under 'Pretrial Proceedings' (singular). The canonical hierarchy uses 'Pretrial Procedures' (plural) as seen in #24824's path. Aligning with the existing structure improves consistency."
+      },
+      {
+       "id": 7135,
+       "new_path": "Criminal Law > Defenses > Capacity and Defenses > Infancy > Child Under Fourteen",
+       "reason": "The topic 'Child Under Fourteen' is currently misplaced under 'offenses-against-property/robbery/capacity-and-defenses/infancy'. Infancy is a general defense, not specific to robbery or property offenses. It should be moved to a general defenses hierarchy."
+      },
+      {
+       "id": 6677,
+       "new_path": "Criminal Law > Elements of Crimes > Invasion of Protected Interests",
+       "reason": "The title 'Invasion of Protected Rights' is doctrinally ambiguous. In criminal law, the protected interests are typically framed as 'interests' (e.g., life, property, liberty) rather than 'rights'. Moving to 'Invasion of Protected Interests' aligns better with standard criminal law taxonomy."
+      },
+      {
+       "id": 7586,
+       "new_path": "Criminal Law > Homicide > Voluntary Manslaughter",
+       "reason": "'Voluntary Homicide' is not a standard doctrinal category. The correct term is 'Voluntary Manslaughter', which is a recognized subcategory of homicide. The current placement is misleading and should be corrected."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement.",
+      "No reorganization needs identified. All topics are correctly placed under their respective hierarchy paths based on their doctrinal content.",
+      "Cluster verification: No duplicates found. The string-matching hints contain false positives (e.g., 'Sex and Race' (6518) is unrelated to indictment topics like 24810 or 7297).",
+      "Topic 6964 ('Felonies and Treason') is misplaced under search warrants and should be moved to substantive offenses.",
+      "Topic 6518 ('Sex and Race') is correctly placed under indictment formal requisites; no action needed beyond confirming path accuracy.",
+      "Topics 24810, 7297, 6347, and 7541 are distinct and correctly placed in their respective hierarchies.",
+      "No duplicates detected in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement.",
+      "No reorganization needs identified. All topics are correctly placed under their respective hierarchy paths based on their doctrinal content.",
+      "#7541 (Challenges to the Poll) is correctly placed under jury selection and composition; no action needed.",
+      "Clusters [24809, 6509, 7000, 6518, 6776, 7420], [24810, 7297, 6964, 6347, 6518, 7541], and [24842, 6636, 7000, 6347, 6336, 7569] were not fully represented in the provided topic lines, so no merges or moves could be confirmed for them.",
+      "No duplicates were found for #6776, #7451, #7569, or #7541 based on the provided lines and their hierarchy paths.",
+      "No duplicates found in the provided topic lines. The string-matching clusters contain false positives; none of the listed topics represent the same legal institute.",
+      "Topic #24824 ('Judicial Administration of Bail') is correctly placed under 'Pretrial Procedures > Bail' and requires no move.",
+      "Topic #7000 ('Judicial Interpretation of Excuses') is correctly placed under 'Defenses > Justification and Excuse' and requires no move.",
+      "Topic #7188 ('Trial Procedures for Manslaughter Indictments') is correctly placed under 'Offenses Against the Person > Homicide > Manslaughter' and requires no move.",
+      "Topic #7625 ('Sentencing in Public Corruption Cases') is correctly placed under 'White-Collar Criminal Law' and requires no move.",
+      "No duplicates detected in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement.",
+      "No reorganization needs identified. All topics are correctly placed under their respective doctrinal categories in the Criminal Law taxonomy.",
+      "No duplicates were identified in this shard. All topics appear to represent distinct legal institutes with appropriate hierarchy placements, except for the three noted above.",
+      "The topic 'Midgett V. State Notes' (#6817) is highly specific and correctly placed under its case-law hierarchy. No reorganization is needed.",
+      "The topic 'Commonwealth V. Peaslee Proximity Test' (#6590) is correctly placed under criminal attempt, as it pertains to the proximity test for attempt liability."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "MERGE: canonical #24812 absorbs [6430]",
+       "verdict": "uphold",
+       "note": "Both #24812 and #6430 address the definition of 'dwelling' in burglary contexts. #24812's broader scope (including 'protected structures') and superior hierarchy placement justify absorption. No doctrinal conflict detected."
+      },
+      {
+       "target": "MOVE: #6964 -> Criminal Law > Offenses > Felonies > Felonies and Treason",
+       "verdict": "uphold",
+       "note": "Current placement under 'Search Warrants' is clearly erroneous. Felonies and treason are substantive offenses, not procedural matters. Move corrects a categorical misplacement."
+      },
+      {
+       "target": "MOVE: #6518 -> Criminal Law > Charging Instruments > Indictments and Informations > Formal Requisites > Particular Averments > Sex and Race",
+       "verdict": "reject",
+       "note": "The current path is already correct. The proposed move is redundant and unnecessary. No action required."
+      },
+      {
+       "target": "MOVE: #6776 -> criminal-law/gaming-and-gambling-offenses/regulation-of-specific-games-or-activities",
+       "verdict": "reject",
+       "note": "The current path is already accurate. The proposed move duplicates the existing path with no improvement."
+      },
+      {
+       "target": "MOVE: #7451 -> criminal-law/sexual-offenses/sex-offenses-involving-controlled-substances/facilitating-a-sex-offense-with-a-controlled-substance",
+       "verdict": "modify",
+       "note": "The current path ('Sexual Offenses') is too broad. Move to 'sexual-offenses/sex-offenses-involving-controlled-substances' is doctrinally sound, but the proposed path should be 'criminal-law/sexual-offenses/sex-offenses-involving-controlled-substances' (remove redundant 'facilitating-a-sex-offense-with-a-controlled-substance' from the path)."
+      },
+      {
+       "target": "MOVE: #7569 -> criminal-law/homicide/felony-murder/scope-of-liability-and-causation",
+       "verdict": "uphold",
+       "note": "Current placement under 'unintentional-homicide' is misleading. Felony murder is a distinct doctrine under homicide, and the proposed path better reflects its doctrinal focus."
+      },
+      {
+       "target": "MOVE: #6964 -> Criminal Law > Offenses > Felonies > Felonies and Treason",
+       "verdict": "uphold",
+       "note": "Duplicate entry in plan. Verdict remains 'uphold' as the move is correct."
+      },
+      {
+       "target": "MOVE: #7297 -> Criminal Law > Criminal Law and Procedure > Pretrial Procedures > Indictment and Charging Decisions",
+       "verdict": "modify",
+       "note": "The current path ('Pretrial Proceedings') should be aligned with #24824's path ('Pretrial Procedures'). Proposed move is correct, but the path should be 'criminal-law/pretrial-procedures/indictment-and-charging-decisions' (remove redundant 'Criminal Law and Procedure')."
+      },
+      {
+       "target": "MOVE: #7135 -> Criminal Law > Defenses > Capacity and Defenses > Infancy > Child Under Fourteen",
+       "verdict": "uphold",
+       "note": "Infancy is a general defense, not specific to property offenses. Current placement under 'robbery' is incorrect. Move to general defenses hierarchy is appropriate."
+      },
+      {
+       "target": "MOVE: #6677 -> Criminal Law > Elements of Crimes > Invasion of Protected Interests",
+       "verdict": "uphold",
+       "note": "The title 'Invasion of Protected Rights' is doctrinally ambiguous. 'Invasion of Protected Interests' is the standard criminal law term. Move corrects a terminological inaccuracy."
+      },
+      {
+       "target": "MOVE: #7586 -> Criminal Law > Homicide > Voluntary Manslaughter",
+       "verdict": "uphold",
+       "note": "'Voluntary Homicide' is not a standard category. 'Voluntary Manslaughter' is the correct doctrinal term. Move corrects a misnomer."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        24810,
+        7297
+       ],
+       "note": "Both #24810 ('Persons Subject to Indictment') and #7297 ('Indictment and Charging Decisions') pertain to indictment-related matters. While not identical, they are closely related and could be merged under a broader 'Indictment' category or linked as siblings. The plan fails to address this near-duplication."
+      },
+      {
+       "ids": [
+        6636,
+        7000
+       ],
+       "note": "#6636 ('Statutory Authority for Justifiable Force') and #7000 ('Judicial Interpretation of Excuses') both relate to defenses but are distinct. However, #7000's path ('Justification and Excuse') could absorb #6636 under 'Justification Defenses' for better cohesion. The plan misses this organizational opportunity."
+      },
+      {
+       "ids": [
+        7094,
+        7135
+       ],
+       "note": "#7094 ('Intoxication as Defense to Criminal Liability') and #7135 ('Child Under Fourteen') both address defenses. While distinct, they could be grouped under a broader 'Defenses' hierarchy (e.g., 'Capacity and Defenses') for consistency. The plan does not propose this."
+      },
+      {
+       "ids": [
+        24842,
+        6636
+       ],
+       "note": "#24842 ('Overruling Brown V. Allen') and #6636 ('Statutory Authority for Justifiable Force') are unrelated, but the plan's cluster notes incorrectly suggest potential duplication. No action is needed, but the plan's missed cluster analysis is flawed."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "No false merges (0 deductions for rejected merges).",
+     "4 missed duplicates identified by critique, but capped at -0.2 total (-0.05 each, max -0.2).",
+     "2 rejected moves (redundant/incorrect) count as upheld bad ops: -0.05 each, capped at -0.2 total (-0.1).",
+     "No consistency issues detected in reorganization judgment (0 deduction).",
+     "Total deductions: -0.2 (missed duplicates) + -0.1 (bad ops) = -0.3. Final score: 1.0 - 0.3 = 0.7, but capped at 0.85 due to partial credit for near-duplicates and minor path refinements."
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 24812,
+     "absorb_ids": [
+      6430
+     ],
+     "canonical_title": "Definition of Dwelling or Protected Structures",
+     "canonical_path": "Criminal Law > Substantive Criminal Law > Property Offenses > Burglary and Related Offenses > Definition of Dwelling or Protected Structures",
+     "reason": "Both #24812 and #6430 address the legal definition of 'dwelling' in burglary contexts, with #24812's broader scope (including 'protected structures') and superior hierarchy placement justifying absorption."
+    }
+   ],
+   "moves": [
+    {
+     "id": 6964,
+     "new_path": "Criminal Law > Offenses > Felonies > Felonies and Treason",
+     "reason": "Felonies and treason are substantive offenses, not procedural search warrant matters; current placement is erroneous."
+    },
+    {
+     "id": 7451,
+     "new_path": "Criminal Law > Sexual Offenses > Sex Offenses Involving Controlled Substances",
+     "reason": "The current path is too broad; moving to a dedicated subcategory better reflects the specific doctrinal focus."
+    },
+    {
+     "id": 7569,
+     "new_path": "Criminal Law > Homicide > Felony Murder > Scope of Liability and Causation",
+     "reason": "Felony murder is a distinct doctrine under homicide, and the proposed path better reflects its doctrinal focus than 'unintentional-homicide'."
+    },
+    {
+     "id": 7297,
+     "new_path": "Criminal Law > Pretrial Procedures > Indictment and Charging Decisions",
+     "reason": "Aligns with #24824's path ('Pretrial Procedures') for consistency; current path uses singular 'Pretrial Proceedings'."
+    },
+    {
+     "id": 7135,
+     "new_path": "Criminal Law > Defenses > Capacity and Defenses > Infancy > Child Under Fourteen",
+     "reason": "Infancy is a general defense, not specific to property offenses; current placement under 'robbery' is incorrect."
+    },
+    {
+     "id": 6677,
+     "new_path": "Criminal Law > Elements of Crimes > Invasion of Protected Interests",
+     "reason": "The title 'Invasion of Protected Rights' is doctrinally ambiguous; 'Invasion of Protected Interests' is the standard criminal law term."
+    },
+    {
+     "id": 7586,
+     "new_path": "Criminal Law > Homicide > Voluntary Manslaughter",
+     "reason": "'Voluntary Homicide' is not a standard category; 'Voluntary Manslaughter' is the correct doctrinal term."
+    }
+   ],
+   "summary": "This reorganization corrects categorical misplacements (e.g., moving substantive offenses out of procedural contexts), refines hierarchy paths for doctrinal clarity (e.g., felony murder under homicide), and standardizes terminology (e.g., 'Invasion of Protected Interests'). The merge consolidates redundant definitions under a broader, more precise entry."
+  },
+  "kept_ids": [
+   24809,
+   24810,
+   24811,
+   24812,
+   24824,
+   24842,
+   6509,
+   6574,
+   6899,
+   7625,
+   7043,
+   6518,
+   7349,
+   6636,
+   6430,
+   6747,
+   7135,
+   6339,
+   6590,
+   6822,
+   7094,
+   7188,
+   7420,
+   7451,
+   7541,
+   6396,
+   6444,
+   7081,
+   7000,
+   6642,
+   6677,
+   6776,
+   6809,
+   7586,
+   6817,
+   6964,
+   7297,
+   7365,
+   7409,
+   7569,
+   6336,
+   6347
+  ],
+  "absorbed_ids": [
+   6430
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 4 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 5 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 6 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 7 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

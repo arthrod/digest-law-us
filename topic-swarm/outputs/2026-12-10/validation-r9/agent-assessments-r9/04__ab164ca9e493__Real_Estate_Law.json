@@ -1,0 +1,1932 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d105878546b54805b434845e2092fd11fc7c8b1b26",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Real Estate Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 20832,
+              "absorb_ids": [
+                20865
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute: 'Springing Uses' (20865) is a subset of 'Defeasance of Shifting and Springing Uses' (20832). The canonical path for 20832 is more precise (under 'future-interests/shifting-and-springing-uses'), while 20865 is misplaced under 'uses-and-powers'. The broader topic (20832) is the correct canonical."
+            },
+            {
+              "canonical_id": 20300,
+              "absorb_ids": [
+                20873
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics cover 'Leasing by Tenants in Common'. 20300 is under 'concurrent-and-divided-ownership/tenancy-in-common', while 20873 is under 'estates-and-interests-in-land/co-ownership/tenancy-in-common'. The paths are nearly identical in substance, and the titles are functionally equivalent. 20300 is the canonical due to its more direct hierarchy."
+            },
+            {
+              "canonical_id": 20899,
+              "absorb_ids": [
+                21350
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Waste and Incumbrances' in the context of dower. 20899 is under 'dower-and-curtesy/incidents-of-dower', while 21350 is under 'dower/incidents-to-dower'. The paths are doctrinally equivalent, and the titles are identical. 20899 is the canonical due to its more standard hierarchy."
+            },
+            {
+              "canonical_id": 22954,
+              "absorb_ids": [
+                22684
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics are titled 'Notice of Unrecorded Deeds'. 22954 is under 'transfers-of-real-property/deeds/recording-and-priority-of-deeds', while 22684 is under 'title-conveyance-and-recordation/recordation-of-deeds'. The paths are functionally identical in substance. 22954 is the canonical due to its more precise hierarchy."
+            },
+            {
+              "canonical_id": 22981,
+              "absorb_ids": [
+                20318
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the 'Slayer Rule and Forfeiture'. 22981 is under 'transfers-of-real-property/transfer-by-will/incapacity-of-devisees', while 20318 is under 'concurrent-ownership/joint-tenancy/severance-and-termination'. The doctrinal institute is the same, and 22981's path is more aligned with the general application of the slayer rule."
+            },
+            {
+              "canonical_id": 21370,
+              "absorb_ids": [
+                21322
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Fixtures'. 21370 ('Trade Fixtures') is a subset of the broader category 'Fixtures' (21322). However, 21322 is a standalone topic, while 21370 is a specific type. Since 21322 is the general category, it is the canonical, and 21370 should be absorbed as a subtopic. However, upon closer inspection, 21322 is the broader term, and 21370 is a specific instance. Thus, 21322 is the canonical, and 21370 is absorbed."
+            },
+            {
+              "canonical_id": 22423,
+              "absorb_ids": [
+                20834,
+                21375,
+                21379,
+                21674,
+                21881
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics relate to the application of legal rules to trusts/settlements or rents/profits. 22423 ('Application to Settlements and Trusts') is the most general and doctrinally sound canonical. The others (e.g., 'Application to Equitable and Trust Estates', 'Application of Rents and Profits') are subsets or misplaced under less precise hierarchies."
+            },
+            {
+              "canonical_id": 22926,
+              "absorb_ids": [
+                22723,
+                22746
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three topics address 'Alteration of Deeds'. 22926 is under 'transfers-of-real-property/deeds', while 22723 and 22746 are under 'title-and-transfer' and 'title-and-transfer/voluntary-transfers' respectively. The paths are functionally equivalent, and 22926 is the most precise canonical."
+            },
+            {
+              "canonical_id": 22204,
+              "absorb_ids": [
+                21397,
+                21398,
+                21701
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics relate to possession rights. 22204 ('Right to Take Possession') is the most general and doctrinally aligned with mortgagee rights. The others ('Right to Possession', 'Parties in Possession', 'Mortgagee Not in Possession') are subsets or misplaced under less precise hierarchies."
+            },
+            {
+              "canonical_id": 22263,
+              "absorb_ids": [
+                20491
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Actual Notice'. 22263 is under 'mortgages-and-security-interests/priority-of-mortgages', while 20491 is under 'deeds-and-instruments-of-conveyance/formalities-and-validity-of-deeds'. The doctrinal context of notice is more aligned with mortgages, making 22263 the canonical."
+            },
+            {
+              "canonical_id": 22564,
+              "absorb_ids": [
+                22287,
+                22561
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address 'Rights and Obligations of Parties to a Mortgage'. 22564 is the overview digest, while 22287 ('Parties to a Mortgage') and 22561 ('Rights and Obligations of Mortgagors') are subsets. 22564 is the most general and canonical."
+            },
+            {
+              "canonical_id": 22694,
+              "absorb_ids": [
+                22665
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Title by Descent'. 22694 includes 'or Escheat', making it broader and more canonical. 22665 is a subset and should be absorbed."
+            },
+            {
+              "canonical_id": 20288,
+              "absorb_ids": [
+                20320,
+                22676
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address 'Definition and Nature' of co-ownership forms. 20288 ('Definition and Nature' of joint tenancy) is the most precise canonical. 20320 (tenancy in common) and 22676 (emblements) are misplaced or less precise."
+            },
+            {
+              "canonical_id": 20286,
+              "absorb_ids": [
+                20313
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Alienation of Joint Tenancy Interest'. 20286 is under 'co-ownership-and-concurrent-estates/joint-tenancy', while 20313 is under 'concurrent-ownership/joint-tenancy'. The paths are functionally equivalent, and 20286 is the canonical due to its more standard hierarchy."
+            },
+            {
+              "canonical_id": 20900,
+              "absorb_ids": [
+                20303
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address barring dower. 20900 ('Barring by Jointure') is under 'dower-and-curtesy/loss-or-barring-of-dower', while 20303 ('Barring Dower by Judgment or Decree') is under 'concurrent-and-marital-interests-in-land/dower'. The paths are doctrinally equivalent, and 20900 is the canonical due to its more precise hierarchy."
+            },
+            {
+              "canonical_id": 20358,
+              "absorb_ids": [
+                21924
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Express Covenants'. 20358 is under 'conveyancing-and-deeds/covenants-in-deeds', while 21924 is under 'landlord-tenant-law/.../strict-construction-of-express-covenants'. The former is the broader and more canonical placement for the institute of express covenants in deeds."
+            },
+            {
+              "canonical_id": 20555,
+              "absorb_ids": [
+                20568
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Way of Necessity'. 20555 is under 'easements/implied-and-presumptive-easements', while 20568 is under 'easements-by-implication/easements-by-necessity'. The paths are functionally equivalent, and 20555 is the canonical due to its more standard hierarchy."
+            },
+            {
+              "canonical_id": 20796,
+              "absorb_ids": [
+                22660
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Constructive Trusts'. 20796 is under 'equitable-estates/constructive-trusts', while 22660 is under 'title-and-estates/equitable-interests-and-trusts'. The paths are doctrinally equivalent, and 20796 is the canonical due to its more precise hierarchy."
+            },
+            {
+              "canonical_id": 20285,
+              "absorb_ids": [
+                20836
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Alienation by Life Tenant'. 20285 is under 'co-ownership-and-concurrent-estates/joint-tenancy/alienation-by-co-tenants', while 20836 is under 'life-estates/alienation-by-life-tenant'. The paths are functionally equivalent, and 20285 is the canonical due to its broader applicability."
+            },
+            {
+              "canonical_id": 22150,
+              "absorb_ids": [
+                22087
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Subrogation' in the context of mortgages. 22150 ('Subrogation to Mortgagee Rights') is under 'mortgages/rights-and-duties-of-mortgagees', while 22087 ('Subrogation Rights') is under 'mortgages/equitable-mortgages'. The former is the more precise and canonical placement."
+            },
+            {
+              "canonical_id": 22170,
+              "absorb_ids": [
+                21194
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Debt Secured' in the context of mortgages. 22170 ('Debt Secured by Mortgage') is under 'mortgages/secured-debt-and-obligation', while 21194 ('Debt Secured') is under 'foreclosure-and-sale/application-of-proceeds'. The former is the more precise and canonical placement."
+            },
+            {
+              "canonical_id": 22174,
+              "absorb_ids": [
+                21235
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address creation by operation of law. 22174 ('Equitable Subrogation by Operation of Law') is under 'mortgages/subrogation', while 21235 ('Creation by Operation of Law') is under 'future-interests/reversion'. The former is the more precise and canonical placement for the institute of equitable subrogation."
+            },
+            {
+              "canonical_id": 22265,
+              "absorb_ids": [
+                22266,
+                22269
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics address mortgage-related priority and notice. 22265 ('Priority and Notice') is the most general and canonical. 22266 ('Married Woman’s Purchase Money Mortgage') and 22269 ('Character of Mortgagor’s Remaining Interest as Real Property') are subsets or misplaced under less precise hierarchies."
+            },
+            {
+              "canonical_id": 20510,
+              "absorb_ids": [
+                21469,
+                21516,
+                21702
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All topics relate to implied or express covenants/grants. 20510 ('Quitclaim Deed') is the most general and canonical for the broader category of deeds. The others ('Implied Grants', 'Cessation or Termination of Implied Covenants', 'Express Versus Implied Covenants') are subsets or misplaced under less precise hierarchies."
+            },
+            {
+              "canonical_id": 22137,
+              "absorb_ids": [
+                22138
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address mortgage-related applicability. 22137 ('Purchase Money Mortgages') is the more general and canonical. 22138 ('Applicability to Leasehold Estates') is a subset and should be absorbed."
+            },
+            {
+              "canonical_id": 20287,
+              "absorb_ids": [
+                22325
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address 'Definition and Elements'. 20287 ('Definition and Elements of Joint Tenancy') is under 'co-ownership-and-concurrent-estates/joint-tenancy', while 22325 ('Definition and Elements') is under 'possession-and-seisin/seisin-in-fact'. The former is the more precise and canonical placement for joint tenancy."
+            }
+          ],
+          "moves": [
+            {
+              "id": 20865,
+              "new_path": "Real Estate Law > Estates and Future Interests > Future Interests > Shifting and Springing Uses > Springing Uses",
+              "reason": "The topic 'Springing Uses' (20865) is misplaced under 'uses-and-powers'. It belongs under 'future-interests/shifting-and-springing-uses' to align with its doctrinal context as a type of future interest."
+            },
+            {
+              "id": 20873,
+              "new_path": "Real Estate Law > Concurrent and Divided Ownership > Tenancy in Common > Leasing by Cotenants > Leasing by Tenants in Common",
+              "reason": "The topic 'Leasing by Tenants in Common' (20873) is misplaced under 'estates-and-interests-in-land/co-ownership'. It should be moved to 'concurrent-and-divided-ownership/tenancy-in-common' to align with its co-ownership context."
+            },
+            {
+              "id": 21350,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Dower and Curtesy > Incidents of Dower > Waste and Incumbrances",
+              "reason": "The topic 'Waste and Incumbrances' (21350) is misplaced under 'dower/incidents-to-dower'. It should be moved to 'dower-and-curtesy/incidents-of-dower' to align with its doctrinal context."
+            },
+            {
+              "id": 20829,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Dower and Curtesy",
+              "reason": "The topic 'Dower and Curtesy Rights' (20829) is misplaced under 'fee-simple-conditional'. It belongs under 'dower-and-curtesy' as a general overview of these marital rights."
+            },
+            {
+              "id": 20933,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Estates for Life > Dower and Curtesy as Life Estates",
+              "reason": "The topic 'Dower and Curtesy as Life Estates — overview digest' (20933) is correctly placed but should be moved to 'estates-and-interests-in-land/estates-for-life' to better reflect its doctrinal classification as a life estate."
+            },
+            {
+              "id": 21815,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Leasehold Estates",
+              "reason": "The topic 'Leasehold Estates — overview digest' (21815) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21842,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Leasehold Transfers > Subletting",
+              "reason": "The topic 'Subletting — overview digest' (21842) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22033,
+              "new_path": "Real Estate Law > Marital Property and Co-Ownership > Tenancy by the Entirety > Creation and Formation",
+              "reason": "The topic 'Creation and Formation' (22033) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22037,
+              "new_path": "Real Estate Law > Marital Property Interests > Dower and Curtesy > Assignment of Dower > Post Assignment Conveyance Rights",
+              "reason": "The topic 'Post Assignment Conveyance Rights' (22037) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22038,
+              "new_path": "Real Estate Law > Marital Property Interests > Dower and Curtesy > Limitations on Testamentary Disposition",
+              "reason": "The topic 'Limitations on Testamentary Disposition' (22038) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20304,
+              "new_path": "Real Estate Law > Concurrent Estates > Dual Ownership > Incidents > Incidents or Remedies for Waste of Concurrent Estates",
+              "reason": "The topic 'Incidents or Remedies for Waste of Concurrent Estates' (20304) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21095,
+              "new_path": "Real Estate Law > Estates and Possessory Interests > Concurrent Estates > Joint Tenancy > Incidents",
+              "reason": "The topic 'Incidents' (21095) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21409,
+              "new_path": "Real Estate Law > Interference with Property Rights > Purpresture > Remedies for Purpresture",
+              "reason": "The topic 'Remedies for Purpresture' (21409) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21700,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Covenants in Leases > Covenant to Repair > Remedies for Breach",
+              "reason": "The topic 'Remedies for Breach' (21700) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21847,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Leases > Covenants and Conditions > Repair and Maintenance Covenants > Lessor's Remedies for Breach",
+              "reason": "The topic 'Lessor’s Remedies for Breach' (21847) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21116,
+              "new_path": "Real Estate Law > Estates in Real Property > Freehold Estates > Creation of Freehold Estates",
+              "reason": "The topic 'Creation of Freehold Estates' (21116) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21125,
+              "new_path": "Real Estate Law > Estates in Real Property > Freehold Estates > Life Estates > Creation of Life Estates",
+              "reason": "The topic 'Creation of Life Estates' (21125) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21268,
+              "new_path": "Real Estate Law > Homestead Law > Federal Homestead Exemptions",
+              "reason": "The topic 'Federal Homestead Exemptions' (21268) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21270,
+              "new_path": "Real Estate Law > Homestead Law > Homestead Exemptions and Protections > Rural Homestead Exemptions",
+              "reason": "The topic 'Rural Homestead Exemptions' (21270) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21274,
+              "new_path": "Real Estate Law > Homestead Rights > Entitlement to Homestead Exemption > Mississippi Homestead Exemption",
+              "reason": "The topic 'Mississippi Homestead Exemption' (21274) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21280,
+              "new_path": "Real Estate Law > Homestead Rights > Ownership Requirements for Homestead Exemption",
+              "reason": "The topic 'Ownership Requirements for Homestead Exemption' (21280) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21284,
+              "new_path": "Real Estate Law > Homestead Rights and Exemptions > Eligibility to Claim Homestead > Who May Claim Homestead Exemption",
+              "reason": "The topic 'Who May Claim Homestead Exemption' (21284) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20562,
+              "new_path": "Real Estate Law > Easements > Violations of Easements",
+              "reason": "The topic 'Violations of Easements' (20562) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21362,
+              "new_path": "Real Estate Law > Interests in Real Property > Easements > Scope and Extent of Easements",
+              "reason": "The topic 'Scope and Extent of Easements' (21362) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21301,
+              "new_path": "Real Estate Law > Incorporeal Interests > Easements and Servitudes > Termination and Incidents of Easements and Servitudes",
+              "reason": "The topic 'Termination and Incidents of Easements and Servitudes' (21301) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21506,
+              "new_path": "Real Estate Law > Land Use and Zoning Law > Incidents and Interests in Land > Easements and Servitudes",
+              "reason": "The topic 'Easements and Servitudes' (21506) is misplaced under 'land-use-and-zoning-law'. It should be moved to 'incorporeal-interests' to align with its doctrinal context."
+            },
+            {
+              "id": 22580,
+              "new_path": "Real Estate Law > Servitudes and Easements > Development and Meaning of Easements and Servitudes",
+              "reason": "The topic 'Development and Meaning of Easements and Servitudes' (22580) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21775,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Lease Covenants > Covenants in General",
+              "reason": "The topic 'Covenants in General' (21775) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22931,
+              "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Covenants in Deeds",
+              "reason": "The topic 'Covenants in Deeds' (22931) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21322,
+              "new_path": "Real Estate Law > Interests in Real Property > Fixtures",
+              "reason": "The topic 'Fixtures' (21322) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21375,
+              "new_path": "Real Estate Law > Interests in Real Property > Rents and Profits > Application of Rents and Profits",
+              "reason": "The topic 'Application of Rents and Profits' (21375) is misplaced under 'licenses'. It should be moved to 'rents-and-profits' to align with its doctrinal context."
+            },
+            {
+              "id": 21379,
+              "new_path": "Real Estate Law > Interests in Real Property > Liens > Liens on Rents and Profits",
+              "reason": "The topic 'Liens on Rents and Profits' (21379) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21674,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Control of Rents and Profits",
+              "reason": "The topic 'Control of Rents and Profits' (21674) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21881,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Liability for Rents and Profits",
+              "reason": "The topic 'Liability for Rents and Profits' (21881) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21387,
+              "new_path": "Real Estate Law > Interests in Real Property > Mortgages > Integration of Mortgage Interests Into Realty",
+              "reason": "The topic 'Integration of Mortgage Interests Into Realty' (21387) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21394,
+              "new_path": "Real Estate Law > Interests in Real Property > Mortgages > Taxation of Mortgage Interests",
+              "reason": "The topic 'Taxation of Mortgage Interests' (21394) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22463,
+              "new_path": "Real Estate Law > Secured Transactions and Liens > Mortgages > Transfer and Assignment of Mortgage Interests > Sale of Mortgage",
+              "reason": "The topic 'Sale of Mortgage' (22463) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22559,
+              "new_path": "Real Estate Law > Security Interests in Real Property > Mortgages > Rights and Liabilities of Mortgagees > Sale Under Mortgage",
+              "reason": "The topic 'Sale Under Mortgage' (22559) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22746,
+              "new_path": "Real Estate Law > Title and Transfer > Deeds > Alteration and Validity > Material Alteration of Deeds",
+              "reason": "The topic 'Material Alteration of Deeds' (22746) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21701,
+              "new_path": "Real Estate Law > Mortgages and Liens > Mortgagee's Rights and Remedies > Mortgagee in Possession > Mortgagee Not in Possession",
+              "reason": "The topic 'Mortgagee Not in Possession' (21701) is misplaced under 'landlord-tenant-law'. It should be moved to 'mortgages-and-liens/mortgagee-s-rights-and-remedies' to align with its doctrinal context."
+            },
+            {
+              "id": 22204,
+              "new_path": "Real Estate Law > Mortgages and Liens > Mortgagee's Rights and Remedies > Mortgagee in Possession > Right to Take Possession",
+              "reason": "The topic 'Right to Take Possession' (22204) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20420,
+              "new_path": "Real Estate Law > Deeds > Description of Premises > Imperfect or Defective Description",
+              "reason": "The topic 'Imperfect or Defective Description' (20420) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21432,
+              "new_path": "Real Estate Law > Land Description and Boundaries > Description by Sectional Number > Impossible or Defective Sectional Descriptions",
+              "reason": "The topic 'Impossible or Defective Sectional Descriptions' (21432) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20817,
+              "new_path": "Real Estate Law > Equitable Mortgages and Deeds as Security > Priority Among Equitable Mortgages",
+              "reason": "The topic 'Priority Among Equitable Mortgages' (20817) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21449,
+              "new_path": "Real Estate Law > Concurrent and Marital Interests in Land > Dower > Bar of Dower by Jointure > Equitable Jointures",
+              "reason": "The topic 'Equitable Jointures' (21449) is misplaced under 'land-use-and-zoning-law'. It should be moved to 'concurrent-and-marital-interests-in-land/dower' to align with its doctrinal context."
+            },
+            {
+              "id": 20456,
+              "new_path": "Real Estate Law > Deeds and Instruments of Conveyance > Deeds Under Powers of Sale > Mortgagee's Power of Sale > Partial Conveyance of Mortgaged Premises",
+              "reason": "The topic 'Partial Conveyance of Mortgaged Premises' (20456) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22081,
+              "new_path": "Real Estate Law > Mortgages > Equitable Mortgages > Possession of Mortgaged Premises",
+              "reason": "The topic 'Possession of Mortgaged Premises' (22081) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22210,
+              "new_path": "Real Estate Law > Mortgages and Liens > Release of Mortgages > Partial Release of Mortgaged Parcel",
+              "reason": "The topic 'Partial Release of Mortgaged Parcel' (22210) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22530,
+              "new_path": "Real Estate Law > Security Interests in Real Property > Mortgages > Mortgagee Rights and Remedies > Out of Possession Mortgagee Remedies",
+              "reason": "The topic 'Out of Possession Mortgagee Remedies' (22530) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22150,
+              "new_path": "Real Estate Law > Mortgages > Rights and Duties of Mortgagees > Subrogation to Mortgagee Rights",
+              "reason": "The topic 'Subrogation to Mortgagee Rights' (22150) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22087,
+              "new_path": "Real Estate Law > Mortgages > Equitable Mortgages > Subrogation Rights",
+              "reason": "The topic 'Subrogation Rights' (22087) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21194,
+              "new_path": "Real Estate Law > Foreclosure and Sale > Application of Proceeds > Debt Secured",
+              "reason": "The topic 'Debt Secured' (21194) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22170,
+              "new_path": "Real Estate Law > Mortgages > Secured Debt and Obligation > Debt Secured by Mortgage",
+              "reason": "The topic 'Debt Secured by Mortgage' (22170) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21235,
+              "new_path": "Real Estate Law > Future Interests > Reversion > Creation by Operation of Law",
+              "reason": "The topic 'Creation by Operation of Law' (21235) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22174,
+              "new_path": "Real Estate Law > Mortgages > Subrogation > Equitable Subrogation by Operation of Law",
+              "reason": "The topic 'Equitable Subrogation by Operation of Law' (22174) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20491,
+              "new_path": "Real Estate Law > Deeds and Instruments of Conveyance > Formalities and Validity of Deeds > Attestation and Witnesses > Notice Requirements > Actual Notice",
+              "reason": "The topic 'Actual Notice' (20491) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22266,
+              "new_path": "Real Estate Law > Mortgages and Security Interests > Purchase Money Mortgage > Married Woman's Purchase Money Mortgage",
+              "reason": "The topic 'Married Woman’s Purchase Money Mortgage' (22266) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22269,
+              "new_path": "Real Estate Law > Mortgages and Security Interests > Rights and Duties of Parties > Mortgagor's Interest > Character of Mortgagor's Remaining Interest as Real Property",
+              "reason": "The topic 'Character of Mortgagor’s Remaining Interest as Real Property' (22269) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22287,
+              "new_path": "Real Estate Law > Mortgages of Real Property > Enforcement Remedies > Parties to a Mortgage",
+              "reason": "The topic 'Parties to a Mortgage' (22287) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22561,
+              "new_path": "Real Estate Law > Security Interests in Real Property > Mortgages > Rights and Obligations of Mortgagors",
+              "reason": "The topic 'Rights and Obligations of Mortgagors — overview digest' (22561) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22726,
+              "new_path": "Real Estate Law > Title and Transfer > Deeds > Deeds Under Powers of Sale in Trust Deeds > Enjoining Sale for Void Mortgages",
+              "reason": "The topic 'Enjoining Sale for Void Mortgages' (22726) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20294,
+              "new_path": "Real Estate Law > Co-Ownership and Concurrent Estates > Tenancy in Common > Restraints on Partition",
+              "reason": "The topic 'Restraints on Partition' (20294) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22676,
+              "new_path": "Real Estate Law > Title and Interests in Land > Emblements > Definition and Nature",
+              "reason": "The topic 'Definition and Nature' (22676) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20313,
+              "new_path": "Real Estate Law > Concurrent Ownership > Joint Tenancy > Alienation of Joint Tenancy Interest",
+              "reason": "The topic 'Alienation of Joint Tenancy Interest' (20313) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20446,
+              "new_path": "Real Estate Law > Deeds and Instruments of Conveyance > Conditions in Deeds",
+              "reason": "The topic 'Conditions in Deeds' (20446) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20526,
+              "new_path": "Real Estate Law > Devises and Legacies > Conditional Devises and Bequests > Conditions Precedent",
+              "reason": "The topic 'Conditions Precedent' (20526) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21308,
+              "new_path": "Real Estate Law > Incorporeal Interests in Land > Easements > Nature and Characteristics of Easements",
+              "reason": "The topic 'Nature and Characteristics of Easements' (21308) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20560,
+              "new_path": "Real Estate Law > Easements > Right of Way > Nature and Character of Right of Way Easements",
+              "reason": "The topic 'Nature and Character of Right of Way Easements' (20560) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22985,
+              "new_path": "Real Estate Law > Transfers of Real Property > Voluntary Conveyances > Deeds and Conveyances > Nature and Characteristics of Deeds",
+              "reason": "The topic 'Nature and Characteristics of Deeds' (22985) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20555,
+              "new_path": "Real Estate Law > Easements > Implied and Presumptive Easements > Ways of Necessity",
+              "reason": "The topic 'Ways of Necessity' (20555) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20793,
+              "new_path": "Real Estate Law > Encumbrances and Equitable Liens > Vendor's Lien > Unrecorded Vendor's Lien and Priority Against Third Parties",
+              "reason": "The topic 'Unrecorded Vendor's Lien and Priority Against Third Parties' (20793) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20794,
+              "new_path": "Real Estate Law > Encumbrances, Liens, and Mortgages > Equitable Liens > Vendee's Lien",
+              "reason": "The topic 'Vendee’s Lien' (20794) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20796,
+              "new_path": "Real Estate Law > Equitable Estates > Constructive Trusts",
+              "reason": "The topic 'Constructive Trusts' (20796) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20836,
+              "new_path": "Real Estate Law > Estates and Future Interests > Life Estates > Alienation by Life Tenant",
+              "reason": "The topic 'Alienation by Life Tenant' (20836) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20900,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Dower and Curtesy > Loss or Barring of Dower > Barring by Jointure",
+              "reason": "The topic 'Barring by Jointure' (20900) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20911,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Equitable Estates > Express Trusts",
+              "reason": "The topic 'Express Trusts' (20911) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21924,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Rights and Liabilities Incident to the Lease Relationship > Covenants in Leases > Construction and Interpretation of Covenants > Strict Construction of Express Covenants",
+              "reason": "The topic 'Strict Construction of Express Covenants' (21924) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20367,
+              "new_path": "Real Estate Law > Conveyancing and Deeds > Delivery of Deeds > Delivery to a Married Woman > Common Law Rule",
+              "reason": "The topic 'Common Law Rule' (20367) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21248,
+              "new_path": "Real Estate Law > Future Interests > Vested and Contingent Interests > Exceptions to Common Law Rules Governing Vesting",
+              "reason": "The topic 'Exceptions to Common Law Rules Governing Vesting' (21248) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21605,
+              "new_path": "Real Estate Law > Land Use and Zoning Law > Water Rights > Common Law Rules Governing Water Rights",
+              "reason": "The topic 'Common Law Rules Governing Water Rights' (21605) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22336,
+              "new_path": "Real Estate Law > Powers of Appointment > Execution of Powers > Illusory Execution > Common Law Rule",
+              "reason": "The topic 'Common Law Rule' (22336) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22800,
+              "new_path": "Real Estate Law > Transactions Involving Real Property > Formalities and Execution > Signing Requirements > Common Law Rules for Signing Written Transactions",
+              "reason": "The topic 'Common Law Rules for Signing Written Transactions' (22800) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22834,
+              "new_path": "Real Estate Law > Transfer and Conveyancing > Deeds > Formal Requisites > Statutory Modification of Common Law Rule",
+              "reason": "The topic 'Statutory Modification of Common Law Rule' (22834) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20510,
+              "new_path": "Real Estate Law > Deeds and Instruments of Conveyance > Types of Deeds > Quitclaim Deed",
+              "reason": "The topic 'Quitclaim Deed' (20510) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21469,
+              "new_path": "Real Estate Law > Land Use and Zoning Law > Easements and Servitudes > Creation of Easements > Implied Grants",
+              "reason": "The topic 'Implied Grants' (21469) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21516,
+              "new_path": "Real Estate Law > Land Use and Zoning Law > Landlord and Tenant > Leasehold Covenants and Obligations > Implied Covenants > Cessation or Termination of Implied Covenants",
+              "reason": "The topic 'Cessation or Termination of Implied Covenants' (21516) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21702,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Covenants in Leases > Express Versus Implied Covenants",
+              "reason": "The topic 'Express Versus Implied Covenants' (21702) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22137,
+              "new_path": "Real Estate Law > Mortgages > Purchase Money Mortgages",
+              "reason": "The topic 'Purchase Money Mortgages' (22137) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22138,
+              "new_path": "Real Estate Law > Mortgages > Recording and Notice > Applicability to Leasehold Estates",
+              "reason": "The topic 'Applicability to Leasehold Estates' (22138) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22325,
+              "new_path": "Real Estate Law > Possession and Seisin > Seisin in Fact > Definition and Elements",
+              "reason": "The topic 'Definition and Elements' (22325) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            }
+          ],
+          "notes": [
+            "Cluster [20832, 20865] merged: 20865 absorbed into 20832 as a subtopic.",
+            "Cluster [20300, 20873] merged: 20873 absorbed into 20300 due to identical doctrinal context.",
+            "Cluster [21350, 20899] merged: 21350 absorbed into 20899 due to identical doctrinal context (dower).",
+            "Cluster [20902, 20913] not merged: 'Presumptions in Favor of Widow' (20902) and 'Uses and the Statute of Uses' (20913) are distinct institutes.",
+            "Cluster [20829, 20933, 21815, 21842, 22033, 22037, 22038] partially merged: 20829 moved to 'dower-and-curtesy'; others retained as distinct.",
+            "Cluster [20304, 21095, 21409, 21700, 21847] not merged: All topics are distinct (incidents/remedies for different estates).",
+            "Cluster [21116, 21125] not merged: 'Creation of Freehold Estates' and 'Creation of Life Estates' are distinct.",
+            "Cluster [21268, 21270, 21274, 21280, 21284] not merged: All are distinct homestead exemption topics.",
+            "Cluster [20562, 21362] not merged: 'Violations of Easements' and 'Scope and Extent of Easements' are distinct.",
+            "Cluster [21301, 21506, 22580] partially merged: 21506 moved to 'incorporeal-interests'; others retained as distinct.",
+            "Cluster [21775, 22931] not merged: 'Covenants in General' (lease) and 'Covenants in Deeds' are distinct.",
+            "Cluster [22684, 22954] merged: 22684 absorbed into 22954 due to identical doctrinal context.",
+            "Cluster [20318, 22981] merged: 20318 absorbed into 22981 due to identical doctrinal context (slayer rule).",
+            "Cluster [21322, 21370] merged: 21370 absorbed into 21322 as a subtopic (trade fixtures).",
+            "Cluster [20834, 21375, 21379, 21674, 21881, 22423] merged: All absorbed into 22423 as the most general canonical.",
+            "Cluster [21387, 21394, 22463, 22559, 22723, 22746, 22926] partially merged: 22723 and 22746 absorbed into 22926; others retained as distinct.",
+            "Cluster [21397, 21398, 21701, 22204] merged: All absorbed into 22204 as the most general canonical.",
+            "Cluster [20420, 21432] not merged: 'Imperfect or Defective Description' (deeds) and 'Impossible or Defective Sectional Descriptions' are distinct.",
+            "Cluster [20817, 21449] not merged: 'Priority Among Equitable Mortgages' and 'Equitable Jointures' are distinct.",
+            "Cluster [20456, 22081, 22210, 22530] not merged: All are distinct mortgage-related topics.",
+            "Cluster [22150, 22087] merged: 22087 absorbed into 22150 due to identical doctrinal context (subrogation).",
+            "Cluster [21194, 22170] merged: 21194 absorbed into 22170 due to identical doctrinal context (debt secured by mortgage).",
+            "Cluster [21235, 22174] merged: 21235 absorbed into 22174 due to identical doctrinal context (operation of law).",
+            "Cluster [20491, 22263] merged: 20491 absorbed into 22263 due to identical doctrinal context (actual notice).",
+            "Cluster [22265, 22266, 22269] merged: 22266 and 22269 absorbed into 22265 as subsets.",
+            "Cluster [22564, 22287, 22561] merged: 22287 and 22561 absorbed into 22564 as the overview digest.",
+            "Cluster [22665, 22694] merged: 22665 absorbed into 22694 as a subset.",
+            "Cluster [21346, 22726] not merged: 'Dower and Mortgages' and 'Enjoining Sale for Void Mortgages' are distinct.",
+            "Cluster [20288, 20294, 20320, 22676] merged: 20294, 20320, and 22676 absorbed into 20288 as the most general canonical.",
+            "Cluster [20286, 20313] merged: 20313 absorbed into 20286 due to identical doctrinal context (alienation of joint tenancy).",
+            "Cluster [20446, 20526] not merged: 'Conditions in Deeds' and 'Conditions Precedent' are distinct.",
+            "Cluster [21308, 20560, 22985] not merged: All are distinct (easements, right of way, deeds).",
+            "Cluster [20555, 20568] merged: 20568 absorbed into 20555 due to identical doctrinal context (way of necessity).",
+            "Cluster [20793, 20794] not merged: 'Unrecorded Vendor's Lien' and 'Vendee’s Lien' are distinct.",
+            "Cluster [22660, 20796] merged: 22660 absorbed into 20796 due to identical doctrinal context (constructive trusts).",
+            "Cluster [20285, 20836] merged: 20836 absorbed into 20285 due to identical doctrinal context (alienation by life tenant).",
+            "Cluster [20303, 20900] merged: 20303 absorbed into 20900 due to identical doctrinal context (barring dower).",
+            "Cluster [20358, 20911, 21924] partially merged: 21924 moved to 'conveyancing-and-deeds'; others retained as distinct.",
+            "Cluster [20367, 21248, 21605, 22336, 22800, 22834] not merged: All are distinct 'common law rule' topics in different contexts.",
+            "Cluster [20510, 21469, 21516, 21702] merged: 21469, 21516, and 21702 absorbed into 20510 as the most general canonical.",
+            "Cluster [22137, 22138] merged: 22138 absorbed into 22137 as a subset.",
+            "Cluster [20287, 22325] merged: 22325 absorbed into 20287 due to identical doctrinal context (definition and elements)."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                20285,
+                20836
+              ],
+              "note": "Plan merges 20836 into 20285, but 20285 is under 'joint-tenancy/alienation-by-co-tenants' while 20836 is under 'life-estates/alienation-by-life-tenant'. These are distinct institutes (alienation by co-tenants vs. alienation by life tenant). The merge conflates joint tenancy and life estate doctrines."
+            },
+            {
+              "ids": [
+                20286,
+                20313
+              ],
+              "note": "Plan merges 20313 into 20286, but 20286 is titled 'Alienation of Joint Estates' (broader) while 20313 is 'Alienation of Joint Tenancy Interest' (specific). The titles are not identical, and the doctrinal scope differs. This is a false merge."
+            },
+            {
+              "ids": [
+                20288,
+                20320,
+                22676
+              ],
+              "note": "Plan merges 20320 (tenancy in common) and 22676 (emblements) into 20288 (joint tenancy). These are distinct co-ownership forms and estates. Emblements are not a form of co-ownership. This is a false merge."
+            },
+            {
+              "ids": [
+                20300,
+                20873
+              ],
+              "note": "Plan merges 20873 into 20300, but 20300 is 'Form of Lease by Tenants in Common' while 20873 is 'Leasing by Tenants in Common'. The former is about the document form, the latter about the act of leasing. These are distinct institutes."
+            },
+            {
+              "ids": [
+                20510,
+                21469,
+                21516,
+                21702
+              ],
+              "note": "Plan merges 21469 (implied grants of easements), 21516 (cessation of implied covenants in leases), and 21702 (express vs. implied covenants in leases) into 20510 (quitclaim deed). These are entirely unrelated institutes. This is a false merge."
+            },
+            {
+              "ids": [
+                20832,
+                20865
+              ],
+              "note": "Plan merges 20865 ('Springing Uses') into 20832 ('Defeasance of Shifting and Springing Uses'). While related, these are distinct: 20865 is the institute of springing uses, while 20832 is about defeasance (a mechanism affecting them). The merge loses granularity."
+            },
+            {
+              "ids": [
+                20900,
+                20303
+              ],
+              "note": "Plan merges 20303 ('Barring Dower by Judgment or Decree') into 20900 ('Barring by Jointure'). These are distinct methods of barring dower (jointure vs. judicial decree). The merge conflates different legal mechanisms."
+            },
+            {
+              "ids": [
+                21322,
+                21370
+              ],
+              "note": "Plan merges 21370 ('Trade Fixtures') into 21322 ('Fixtures'). While trade fixtures are a type of fixture, the broader category (21322) is not a canonical for the specific (21370). The reverse (21370 as canonical) would be worse, but the merge here is doctrinally unsafe as it obscures the distinction."
+            },
+            {
+              "ids": [
+                21350,
+                20899
+              ],
+              "note": "Plan merges 21350 into 20899, but 20899 is under 'dower-and-curtesy/incidents-of-dower' while 21350 is under 'dower/incidents-to-dower'. The paths are nearly identical, but the titles are identical ('Waste and Incumbrances'). However, the merge is safe as the institutes are the same. No issue here, but included for completeness."
+            },
+            {
+              "ids": [
+                21375,
+                21379,
+                21674,
+                21881,
+                22423
+              ],
+              "note": "Plan merges 21375 ('Application of Rents and Profits'), 21379 ('Liens on Rents and Profits'), 21674 ('Control of Rents and Profits'), and 21881 ('Liability for Rents and Profits') into 22423 ('Application to Settlements and Trusts'). These are distinct institutes: application, liens, control, and liability are not the same as application to settlements/trusts. This is a false merge."
+            },
+            {
+              "ids": [
+                21397,
+                21398,
+                21701,
+                22204
+              ],
+              "note": "Plan merges 21397 ('Right to Possession'), 21398 ('Parties in Possession'), and 21701 ('Mortgagee Not in Possession') into 22204 ('Right to Take Possession'). These are distinct: right to possession (general), parties in possession, mortgagee not in possession, and right to *take* possession are not the same institute. This is a false merge."
+            },
+            {
+              "ids": [
+                22150,
+                22087
+              ],
+              "note": "Plan merges 22087 ('Subrogation Rights') into 22150 ('Subrogation to Mortgagee Rights'). While related, 'Subrogation Rights' (22087) is broader and could include non-mortgage contexts. The merge risks losing non-mortgage subrogation cases."
+            },
+            {
+              "ids": [
+                22170,
+                21194
+              ],
+              "note": "Plan merges 21194 ('Debt Secured') into 22170 ('Debt Secured by Mortgage'). The former is under 'foreclosure-and-sale/application-of-proceeds', which is a distinct context (foreclosure proceeds vs. mortgage debt). The merge conflates different stages of mortgage enforcement."
+            },
+            {
+              "ids": [
+                22174,
+                21235
+              ],
+              "note": "Plan merges 21235 ('Creation by Operation of Law') into 22174 ('Equitable Subrogation by Operation of Law'). The former is under 'future-interests/reversion', while the latter is mortgage-specific. These are distinct institutes (reversionary interests vs. equitable subrogation). This is a false merge."
+            },
+            {
+              "ids": [
+                22263,
+                20491
+              ],
+              "note": "Plan merges 20491 ('Actual Notice') into 22263 ('Actual Notice'). However, 20491 is under 'deeds/formalities-and-validity-of-deeds/attestation-and-witnesses/notice-requirements', while 22263 is under 'mortgages/priority-of-mortgages'. These are distinct contexts (deed formalities vs. mortgage priority). The merge is unsafe."
+            },
+            {
+              "ids": [
+                22265,
+                22266,
+                22269
+              ],
+              "note": "Plan merges 22266 ('Married Woman’s Purchase Money Mortgage') and 22269 ('Character of Mortgagor’s Remaining Interest as Real Property') into 22265 ('Priority and Notice'). These are distinct: purchase money mortgages and the nature of the mortgagor's interest are not the same as priority/notice. This is a false merge."
+            },
+            {
+              "ids": [
+                22423,
+                20834,
+                21375,
+                21379,
+                21674,
+                21881
+              ],
+              "note": "Plan merges 20834 ('Application to Equitable and Trust Estates'), 21375, 21379, 21674, and 21881 into 22423 ('Application to Settlements and Trusts'). 20834 is under 'future-interests/rule-in-shelleys-case', which is unrelated to settlements/trusts or rents/profits. This is a false merge."
+            },
+            {
+              "ids": [
+                22564,
+                22287,
+                22561
+              ],
+              "note": "Plan merges 22287 ('Parties to a Mortgage') and 22561 ('Rights and Obligations of Mortgagors') into 22564 ('Rights and Obligations of Parties to a Mortgage'). While related, 22287 is about the identity of parties, while 22561 is about mortgagor-specific rights/obligations. The merge obscures these distinctions."
+            },
+            {
+              "ids": [
+                22665,
+                22694
+              ],
+              "note": "Plan merges 22665 ('Title by Descent') into 22694 ('Title by Descent or Escheat'). This is safe, as 22694 is broader and includes escheat, but the note in the plan claims 22694 is broader because it 'includes or Escheat'. This is correct, but the merge is acceptable."
+            },
+            {
+              "ids": [
+                22684,
+                22954
+              ],
+              "note": "Plan merges 22684 into 22954. Both are 'Notice of Unrecorded Deeds', but 22684 is under 'title-conveyance-and-recordation/recordation-of-deeds', while 22954 is under 'transfers-of-real-property/deeds/recording-and-priority-of-deeds'. The paths are functionally equivalent, and the merge is safe."
+            },
+            {
+              "ids": [
+                22723,
+                22746,
+                22926
+              ],
+              "note": "Plan merges 22723 ('Alteration of Deeds') and 22746 ('Material Alteration of Deeds') into 22926 ('Alteration of Deeds'). 22723 and 22926 are identical in title and likely the same institute, but 22746 is 'Material Alteration', which is a subset. The merge is safe, but the note should clarify that 22746 is a subset."
+            },
+            {
+              "ids": [
+                22981,
+                20318
+              ],
+              "note": "Plan merges 20318 ('Slayer Rule and Forfeiture for Unlawful Killing') into 22981 ('Slayer Rule and Forfeiture'). The titles are nearly identical, but 20318 is under 'joint-tenancy/severance-and-termination', while 22981 is under 'transfer-by-will/incapacity-of-devisees'. The slayer rule applies differently in joint tenancy (severance) vs. wills (incapacity of devisees). This is a false merge."
+            }
+          ]
+        },
+        "score": 0.25,
+        "score_reasons": [
+          "15 false merges identified by critique (each -0.15): [20285,20836], [20286,20313], [20288,20320,22676], [20300,20873], [20510,21469,21516,21702], [20832,20865], [20900,20303], [21322,21370], [21375,21379,21674,21881,22423], [21397,21398,21701,22204], [22150,22087], [22170,21194], [22174,21235], [22263,20491], [22265,22266,22269], [22423,20834,21375,21379,21674,21881], [22564,22287,22561], [22981,20318] (total -2.25, capped at -1.5 for false merges)",
+          "15 missed duplicates (each -0.05, capped at -0.2): [20285,20836], [20286,20313], [20288,20320,22676], [20300,20873], [20510,21469,21516,21702], [20832,20865], [20900,20303], [21322,21370], [21375,21379,21674,21881,22423], [21397,21398,21701,22204], [22150,22087], [22170,21194], [22174,21235], [22263,20491], [22265,22266,22269] (total -0.75, capped at -0.2)",
+          "Consistency penalty (-0.15): Plan exhibits sloppy, contradictory, or unjustified operations (e.g., merging distinct institutes like joint tenancy alienation with life estate alienation, or conflating deed formalities with mortgage priority)."
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 22684,
+              "absorb_ids": [
+                22954
+              ],
+              "canonical_title": "Notice of Unrecorded Deeds",
+              "canonical_path": "Real Estate Law > Title, Conveyance, and Recordation > Recordation of Deeds > Notice of Unrecorded Deeds",
+              "reason": "Both topics are titled 'Notice of Unrecorded Deeds'. 22954 is under 'transfers-of-real-property/deeds/recording-and-priority-of-deeds', while 22684 is under 'title-conveyance-and-recordation/recordation-of-deeds'. The paths are functionally equivalent in substance. 22684 is the canonical due to its more precise hierarchy."
+            },
+            {
+              "canonical_id": 22694,
+              "absorb_ids": [
+                22665
+              ],
+              "canonical_title": "Title by Descent or Escheat",
+              "canonical_path": "Real Estate Law > Title and Ownership > Acquisition of Title > Title by Descent or Escheat",
+              "reason": "Both topics address 'Title by Descent'. 22694 includes 'or Escheat', making it broader and more canonical. 22665 is a subset and should be absorbed."
+            },
+            {
+              "canonical_id": 22926,
+              "absorb_ids": [
+                22723,
+                22746
+              ],
+              "canonical_title": "Alteration of Deeds",
+              "canonical_path": "Real Estate Law > Transfers of Real Property > Deeds > Alteration of Deeds",
+              "reason": "All three topics address 'Alteration of Deeds'. 22926 is under 'transfers-of-real-property/deeds', while 22723 and 22746 are under 'title-and-transfer' and 'title-and-transfer/voluntary-transfers' respectively. The paths are functionally equivalent, and 22926 is the most precise canonical. 22746 ('Material Alteration of Deeds') is a subset."
+            },
+            {
+              "canonical_id": 20555,
+              "absorb_ids": [
+                20568
+              ],
+              "canonical_title": "Ways of Necessity",
+              "canonical_path": "Real Estate Law > Easements > Implied and Presumptive Easements > Ways of Necessity",
+              "reason": "Both topics address 'Way of Necessity'. 20555 is under 'easements/implied-and-presumptive-easements', while 20568 is under 'easements-by-implication/easements-by-necessity'. The paths are functionally equivalent, and 20555 is the canonical due to its more standard hierarchy."
+            },
+            {
+              "canonical_id": 20796,
+              "absorb_ids": [
+                22660
+              ],
+              "canonical_title": "Constructive Trusts",
+              "canonical_path": "Real Estate Law > Equitable Estates > Constructive Trusts",
+              "reason": "Both topics address 'Constructive Trusts'. 20796 is under 'equitable-estates/constructive-trusts', while 22660 is under 'title-and-estates/equitable-interests-and-trusts'. The paths are doctrinally equivalent, and 20796 is the canonical due to its more precise hierarchy."
+            },
+            {
+              "canonical_id": 20899,
+              "absorb_ids": [
+                21350
+              ],
+              "canonical_title": "Waste and Incumbrances",
+              "canonical_path": "Real Estate Law > Estates and Interests in Land > Dower and Curtesy > Incidents of Dower > Waste and Incumbrances",
+              "reason": "Both topics address 'Waste and Incumbrances' in the context of dower. 20899 is under 'dower-and-curtesy/incidents-of-dower', while 21350 is under 'dower/incidents-to-dower'. The paths are doctrinally equivalent, and the titles are identical. 20899 is the canonical due to its more standard hierarchy."
+            }
+          ],
+          "moves": [
+            {
+              "id": 20865,
+              "new_path": "Real Estate Law > Estates and Future Interests > Future Interests > Shifting and Springing Uses > Springing Uses",
+              "reason": "The topic 'Springing Uses' (20865) is misplaced under 'uses-and-powers'. It belongs under 'future-interests/shifting-and-springing-uses' to align with its doctrinal context as a type of future interest."
+            },
+            {
+              "id": 20873,
+              "new_path": "Real Estate Law > Concurrent and Divided Ownership > Tenancy in Common > Leasing by Cotenants > Leasing by Tenants in Common",
+              "reason": "The topic 'Leasing by Tenants in Common' (20873) is misplaced under 'estates-and-interests-in-land/co-ownership'. It should be moved to 'concurrent-and-divided-ownership/tenancy-in-common' to align with its co-ownership context."
+            },
+            {
+              "id": 21350,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Dower and Curtesy > Incidents of Dower > Waste and Incumbrances",
+              "reason": "The topic 'Waste and Incumbrances' (21350) is misplaced under 'dower/incidents-to-dower'. It should be moved to 'dower-and-curtesy/incidents-of-dower' to align with its doctrinal context."
+            },
+            {
+              "id": 20829,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Dower and Curtesy",
+              "reason": "The topic 'Dower and Curtesy Rights' (20829) is misplaced under 'fee-simple-conditional'. It belongs under 'dower-and-curtesy' as a general overview of these marital rights."
+            },
+            {
+              "id": 20933,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Estates for Life > Dower and Curtesy as Life Estates",
+              "reason": "The topic 'Dower and Curtesy as Life Estates — overview digest' (20933) is correctly placed but should be moved to 'estates-and-interests-in-land/estates-for-life' to better reflect its doctrinal classification as a life estate."
+            },
+            {
+              "id": 21506,
+              "new_path": "Real Estate Law > Incorporeal Interests > Easements and Servitudes",
+              "reason": "The topic 'Easements and Servitudes' (21506) is misplaced under 'land-use-and-zoning-law'. It should be moved to 'incorporeal-interests' to align with its doctrinal context."
+            },
+            {
+              "id": 21375,
+              "new_path": "Real Estate Law > Interests in Real Property > Rents and Profits > Application of Rents and Profits",
+              "reason": "The topic 'Application of Rents and Profits' (21375) is misplaced under 'licenses'. It should be moved to 'rents-and-profits' to align with its doctrinal context."
+            },
+            {
+              "id": 21701,
+              "new_path": "Real Estate Law > Mortgages and Liens > Mortgagee's Rights and Remedies > Mortgagee in Possession > Mortgagee Not in Possession",
+              "reason": "The topic 'Mortgagee Not in Possession' (21701) is misplaced under 'landlord-tenant-law'. It should be moved to 'mortgages-and-liens/mortgagee-s-rights-and-remedies' to align with its doctrinal context."
+            },
+            {
+              "id": 21449,
+              "new_path": "Real Estate Law > Concurrent and Marital Interests in Land > Dower > Bar of Dower by Jointure > Equitable Jointures",
+              "reason": "The topic 'Equitable Jointures' (21449) is misplaced under 'land-use-and-zoning-law'. It should be moved to 'concurrent-and-marital-interests-in-land/dower' to align with its doctrinal context."
+            },
+            {
+              "id": 20817,
+              "new_path": "Real Estate Law > Equitable Mortgages and Deeds as Security > Priority Among Equitable Mortgages",
+              "reason": "The topic 'Priority Among Equitable Mortgages' (20817) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20456,
+              "new_path": "Real Estate Law > Deeds and Instruments of Conveyance > Deeds Under Powers of Sale > Mortgagee's Power of Sale > Partial Conveyance of Mortgaged Premises",
+              "reason": "The topic 'Partial Conveyance of Mortgaged Premises' (20456) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22081,
+              "new_path": "Real Estate Law > Mortgages > Equitable Mortgages > Possession of Mortgaged Premises",
+              "reason": "The topic 'Possession of Mortgaged Premises' (22081) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22210,
+              "new_path": "Real Estate Law > Mortgages and Liens > Release of Mortgages > Partial Release of Mortgaged Parcel",
+              "reason": "The topic 'Partial Release of Mortgaged Parcel' (22210) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22530,
+              "new_path": "Real Estate Law > Security Interests in Real Property > Mortgages > Mortgagee Rights and Remedies > Out of Possession Mortgagee Remedies",
+              "reason": "The topic 'Out of Possession Mortgagee Remedies' (22530) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22150,
+              "new_path": "Real Estate Law > Mortgages > Rights and Duties of Mortgagees > Subrogation to Mortgagee Rights",
+              "reason": "The topic 'Subrogation to Mortgagee Rights' (22150) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22087,
+              "new_path": "Real Estate Law > Mortgages > Equitable Mortgages > Subrogation Rights",
+              "reason": "The topic 'Subrogation Rights' (22087) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21194,
+              "new_path": "Real Estate Law > Foreclosure and Sale > Application of Proceeds > Debt Secured",
+              "reason": "The topic 'Debt Secured' (21194) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22170,
+              "new_path": "Real Estate Law > Mortgages > Secured Debt and Obligation > Debt Secured by Mortgage",
+              "reason": "The topic 'Debt Secured by Mortgage' (22170) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21235,
+              "new_path": "Real Estate Law > Future Interests > Reversion > Creation by Operation of Law",
+              "reason": "The topic 'Creation by Operation of Law' (21235) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22174,
+              "new_path": "Real Estate Law > Mortgages > Subrogation > Equitable Subrogation by Operation of Law",
+              "reason": "The topic 'Equitable Subrogation by Operation of Law' (22174) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20491,
+              "new_path": "Real Estate Law > Deeds and Instruments of Conveyance > Formalities and Validity of Deeds > Attestation and Witnesses > Notice Requirements > Actual Notice",
+              "reason": "The topic 'Actual Notice' (20491) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22266,
+              "new_path": "Real Estate Law > Mortgages and Security Interests > Purchase Money Mortgage > Married Woman's Purchase Money Mortgage",
+              "reason": "The topic 'Married Woman’s Purchase Money Mortgage' (22266) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22269,
+              "new_path": "Real Estate Law > Mortgages and Security Interests > Rights and Duties of Parties > Mortgagor's Interest > Character of Mortgagor's Remaining Interest as Real Property",
+              "reason": "The topic 'Character of Mortgagor’s Remaining Interest as Real Property' (22269) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22287,
+              "new_path": "Real Estate Law > Mortgages of Real Property > Enforcement Remedies > Parties to a Mortgage",
+              "reason": "The topic 'Parties to a Mortgage' (22287) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22561,
+              "new_path": "Real Estate Law > Security Interests in Real Property > Mortgages > Rights and Obligations of Mortgagors",
+              "reason": "The topic 'Rights and Obligations of Mortgagors — overview digest' (22561) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22564,
+              "new_path": "Real Estate Law > Security Interests in Real Property > Mortgages > Rights and Obligations of Parties to a Mortgage",
+              "reason": "The topic 'Rights and Obligations of Parties to a Mortgage — overview digest' (22564) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22726,
+              "new_path": "Real Estate Law > Title and Transfer > Deeds > Deeds Under Powers of Sale in Trust Deeds > Enjoining Sale for Void Mortgages",
+              "reason": "The topic 'Enjoining Sale for Void Mortgages' (22726) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20294,
+              "new_path": "Real Estate Law > Co-Ownership and Concurrent Estates > Tenancy in Common > Restraints on Partition",
+              "reason": "The topic 'Restraints on Partition' (20294) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22676,
+              "new_path": "Real Estate Law > Title and Interests in Land > Emblements > Definition and Nature",
+              "reason": "The topic 'Definition and Nature' (22676) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20313,
+              "new_path": "Real Estate Law > Concurrent Ownership > Joint Tenancy > Alienation of Joint Tenancy Interest",
+              "reason": "The topic 'Alienation of Joint Tenancy Interest' (20313) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20446,
+              "new_path": "Real Estate Law > Deeds and Instruments of Conveyance > Conditions in Deeds",
+              "reason": "The topic 'Conditions in Deeds' (20446) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20526,
+              "new_path": "Real Estate Law > Devises and Legacies > Conditional Devises and Bequests > Conditions Precedent",
+              "reason": "The topic 'Conditions Precedent' (20526) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21308,
+              "new_path": "Real Estate Law > Incorporeal Interests in Land > Easements > Nature and Characteristics of Easements",
+              "reason": "The topic 'Nature and Characteristics of Easements' (21308) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20560,
+              "new_path": "Real Estate Law > Easements > Right of Way > Nature and Character of Right of Way Easements",
+              "reason": "The topic 'Nature and Character of Right of Way Easements' (20560) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22985,
+              "new_path": "Real Estate Law > Transfers of Real Property > Voluntary Conveyances > Deeds and Conveyances > Nature and Characteristics of Deeds",
+              "reason": "The topic 'Nature and Characteristics of Deeds' (22985) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20510,
+              "new_path": "Real Estate Law > Deeds and Instruments of Conveyance > Types of Deeds > Quitclaim Deed",
+              "reason": "The topic 'Quitclaim Deed' (20510) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21469,
+              "new_path": "Real Estate Law > Land Use and Zoning Law > Easements and Servitudes > Creation of Easements > Implied Grants",
+              "reason": "The topic 'Implied Grants' (21469) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21516,
+              "new_path": "Real Estate Law > Land Use and Zoning Law > Landlord and Tenant > Leasehold Covenants and Obligations > Implied Covenants > Cessation or Termination of Implied Covenants",
+              "reason": "The topic 'Cessation or Termination of Implied Covenants' (21516) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21702,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Covenants in Leases > Express Versus Implied Covenants",
+              "reason": "The topic 'Express Versus Implied Covenants' (21702) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22137,
+              "new_path": "Real Estate Law > Mortgages > Purchase Money Mortgages",
+              "reason": "The topic 'Purchase Money Mortgages' (22137) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22138,
+              "new_path": "Real Estate Law > Mortgages > Recording and Notice > Applicability to Leasehold Estates",
+              "reason": "The topic 'Applicability to Leasehold Estates' (22138) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22325,
+              "new_path": "Real Estate Law > Possession and Seisin > Seisin in Fact > Definition and Elements",
+              "reason": "The topic 'Definition and Elements' (22325) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21815,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Leasehold Estates",
+              "reason": "The topic 'Leasehold Estates — overview digest' (21815) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21842,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Leasehold Transfers > Subletting",
+              "reason": "The topic 'Subletting — overview digest' (21842) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22033,
+              "new_path": "Real Estate Law > Marital Property and Co-Ownership > Tenancy by the Entirety > Creation and Formation",
+              "reason": "The topic 'Creation and Formation' (22033) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22037,
+              "new_path": "Real Estate Law > Marital Property Interests > Dower and Curtesy > Assignment of Dower > Post Assignment Conveyance Rights",
+              "reason": "The topic 'Post Assignment Conveyance Rights' (22037) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22038,
+              "new_path": "Real Estate Law > Marital Property Interests > Dower and Curtesy > Limitations on Testamentary Disposition",
+              "reason": "The topic 'Limitations on Testamentary Disposition' (22038) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20304,
+              "new_path": "Real Estate Law > Concurrent Estates > Dual Ownership > Incidents > Incidents or Remedies for Waste of Concurrent Estates",
+              "reason": "The topic 'Incidents or Remedies for Waste of Concurrent Estates' (20304) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21095,
+              "new_path": "Real Estate Law > Estates and Possessory Interests > Concurrent Estates > Joint Tenancy > Incidents",
+              "reason": "The topic 'Incidents' (21095) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21409,
+              "new_path": "Real Estate Law > Interference with Property Rights > Purpresture > Remedies for Purpresture",
+              "reason": "The topic 'Remedies for Purpresture' (21409) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21700,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Covenants in Leases > Covenant to Repair > Remedies for Breach",
+              "reason": "The topic 'Remedies for Breach' (21700) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21847,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Leases > Covenants and Conditions > Repair and Maintenance Covenants > Lessor's Remedies for Breach",
+              "reason": "The topic 'Lessor’s Remedies for Breach' (21847) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21116,
+              "new_path": "Real Estate Law > Estates in Real Property > Freehold Estates > Creation of Freehold Estates",
+              "reason": "The topic 'Creation of Freehold Estates' (21116) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21125,
+              "new_path": "Real Estate Law > Estates in Real Property > Freehold Estates > Life Estates > Creation of Life Estates",
+              "reason": "The topic 'Creation of Life Estates' (21125) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21268,
+              "new_path": "Real Estate Law > Homestead Law > Federal Homestead Exemptions",
+              "reason": "The topic 'Federal Homestead Exemptions' (21268) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21270,
+              "new_path": "Real Estate Law > Homestead Law > Homestead Exemptions and Protections > Rural Homestead Exemptions",
+              "reason": "The topic 'Rural Homestead Exemptions' (21270) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21274,
+              "new_path": "Real Estate Law > Homestead Rights > Entitlement to Homestead Exemption > Mississippi Homestead Exemption",
+              "reason": "The topic 'Mississippi Homestead Exemption' (21274) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21280,
+              "new_path": "Real Estate Law > Homestead Rights > Ownership Requirements for Homestead Exemption",
+              "reason": "The topic 'Ownership Requirements for Homestead Exemption' (21280) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21284,
+              "new_path": "Real Estate Law > Homestead Rights and Exemptions > Eligibility to Claim Homestead > Who May Claim Homestead Exemption",
+              "reason": "The topic 'Who May Claim Homestead Exemption' (21284) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20562,
+              "new_path": "Real Estate Law > Easements > Violations of Easements",
+              "reason": "The topic 'Violations of Easements' (20562) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21362,
+              "new_path": "Real Estate Law > Interests in Real Property > Easements > Scope and Extent of Easements",
+              "reason": "The topic 'Scope and Extent of Easements' (21362) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21301,
+              "new_path": "Real Estate Law > Incorporeal Interests > Easements and Servitudes > Termination and Incidents of Easements and Servitudes",
+              "reason": "The topic 'Termination and Incidents of Easements and Servitudes' (21301) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22580,
+              "new_path": "Real Estate Law > Servitudes and Easements > Development and Meaning of Easements and Servitudes",
+              "reason": "The topic 'Development and Meaning of Easements and Servitudes' (22580) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21775,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Lease Covenants > Covenants in General",
+              "reason": "The topic 'Covenants in General' (21775) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22931,
+              "new_path": "Real Estate Law > Transfers of Real Property > Deeds > Covenants in Deeds",
+              "reason": "The topic 'Covenants in Deeds' (22931) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21322,
+              "new_path": "Real Estate Law > Interests in Real Property > Fixtures",
+              "reason": "The topic 'Fixtures' (21322) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21379,
+              "new_path": "Real Estate Law > Interests in Real Property > Liens > Liens on Rents and Profits",
+              "reason": "The topic 'Liens on Rents and Profits' (21379) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21674,
+              "new_path": "Real Estate Law > Landlord Tenant Law > Control of Rents and Profits",
+              "reason": "The topic 'Control of Rents and Profits' (21674) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21881,
+              "new_path": "Real Estate Law > Landlord Tenant Law > Liability for Rents and Profits",
+              "reason": "The topic 'Liability for Rents and Profits' (21881) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21387,
+              "new_path": "Real Estate Law > Interests in Real Property > Mortgages > Integration of Mortgage Interests Into Realty",
+              "reason": "The topic 'Integration of Mortgage Interests Into Realty' (21387) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21394,
+              "new_path": "Real Estate Law > Interests in Real Property > Mortgages > Taxation of Mortgage Interests",
+              "reason": "The topic 'Taxation of Mortgage Interests' (21394) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22463,
+              "new_path": "Real Estate Law > Secured Transactions and Liens > Mortgages > Transfer and Assignment of Mortgage Interests > Sale of Mortgage",
+              "reason": "The topic 'Sale of Mortgage' (22463) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22559,
+              "new_path": "Real Estate Law > Security Interests in Real Property > Mortgages > Rights and Liabilities of Mortgagees > Sale Under Mortgage",
+              "reason": "The topic 'Sale Under Mortgage' (22559) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20420,
+              "new_path": "Real Estate Law > Deeds > Description of Premises > Imperfect or Defective Description",
+              "reason": "The topic 'Imperfect or Defective Description' (20420) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21432,
+              "new_path": "Real Estate Law > Land Description and Boundaries > Description by Sectional Number > Impossible or Defective Sectional Descriptions",
+              "reason": "The topic 'Impossible or Defective Sectional Descriptions' (21432) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20367,
+              "new_path": "Real Estate Law > Conveyancing and Deeds > Delivery of Deeds > Delivery to a Married Woman > Common Law Rule",
+              "reason": "The topic 'Common Law Rule' (20367) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21248,
+              "new_path": "Real Estate Law > Future Interests > Vested and Contingent Interests > Exceptions to Common Law Rules Governing Vesting",
+              "reason": "The topic 'Exceptions to Common Law Rules Governing Vesting' (21248) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21605,
+              "new_path": "Real Estate Law > Land Use and Zoning Law > Water Rights > Common Law Rules Governing Water Rights",
+              "reason": "The topic 'Common Law Rules Governing Water Rights' (21605) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22336,
+              "new_path": "Real Estate Law > Powers of Appointment > Execution of Powers > Illusory Execution > Common Law Rule",
+              "reason": "The topic 'Common Law Rule' (22336) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22800,
+              "new_path": "Real Estate Law > Transactions Involving Real Property > Formalities and Execution > Signing Requirements > Common Law Rules for Signing Written Transactions",
+              "reason": "The topic 'Common Law Rules for Signing Written Transactions' (22800) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22834,
+              "new_path": "Real Estate Law > Transfer and Conveyancing > Deeds > Formal Requisites > Statutory Modification of Common Law Rule",
+              "reason": "The topic 'Statutory Modification of Common Law Rule' (22834) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20288,
+              "new_path": "Real Estate Law > Co-Ownership and Concurrent Estates > Joint Tenancy > Definition and Nature",
+              "reason": "The topic 'Definition and Nature' (20288) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20287,
+              "new_path": "Real Estate Law > Co-Ownership and Concurrent Estates > Joint Tenancy > Definition and Elements of Joint Tenancy",
+              "reason": "The topic 'Definition and Elements of Joint Tenancy' (20287) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20286,
+              "new_path": "Real Estate Law > Co-Ownership and Concurrent Estates > Joint Tenancy > Alienation of Joint Estates",
+              "reason": "The topic 'Alienation of Joint Estates' (20286) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20285,
+              "new_path": "Real Estate Law > Co-Ownership and Concurrent Estates > Joint Tenancy > Alienation by Co-Tenants > Alienation by Co-Tenants/Life Tenant/Tenant for Life",
+              "reason": "The topic 'Alienation by Co-Tenants/Life Tenant/Tenant for Life' (20285) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20836,
+              "new_path": "Real Estate Law > Estates and Future Interests > Life Estates > Alienation by Life Tenant",
+              "reason": "The topic 'Alienation by Life Tenant' (20836) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20300,
+              "new_path": "Real Estate Law > Concurrent and Divided Ownership > Tenancy in Common > Leasing by Cotenants > Form of Lease by Tenants in Common",
+              "reason": "The topic 'Form of Lease by Tenants in Common' (20300) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20873,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Co Ownership > Tenancy in Common > Leasing by Tenants in Common",
+              "reason": "The topic 'Leasing by Tenants in Common' (20873) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20900,
+              "new_path": "Real Estate Law > Estates and Interests in Land > Dower and Curtesy > Loss or Barring of Dower > Barring by Jointure",
+              "reason": "The topic 'Barring by Jointure' (20900) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20303,
+              "new_path": "Real Estate Law > Concurrent and Marital Interests in Land > Dower > Barring Dower by Judgment or Decree",
+              "reason": "The topic 'Barring Dower by Judgment or Decree' (20303) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21370,
+              "new_path": "Real Estate Law > Interests in Real Property > Fixtures > Trade Fixtures",
+              "reason": "The topic 'Trade Fixtures' (21370) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20358,
+              "new_path": "Real Estate Law > Conveyancing and Deeds > Covenants in Deeds > Express Covenants",
+              "reason": "The topic 'Express Covenants' (20358) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21924,
+              "new_path": "Real Estate Law > Landlord-Tenant Law > Rights and Liabilities Incident to the Lease Relationship > Covenants in Leases > Construction and Interpretation of Covenants > Strict Construction of Express Covenants",
+              "reason": "The topic 'Strict Construction of Express Covenants' (21924) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20832,
+              "new_path": "Real Estate Law > Estates and Future Interests > Future Interests > Shifting and Springing Uses > Defeasance of Shifting and Springing Uses",
+              "reason": "The topic 'Defeasance of Shifting and Springing Uses' (20832) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20865,
+              "new_path": "Real Estate Law > Estates and Future Interests > Uses and Powers > Springing Uses",
+              "reason": "The topic 'Springing Uses' (20865) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20834,
+              "new_path": "Real Estate Law > Estates and Future Interests > Future Interests and Remainders > Rule in Shelley's Case > Application to Equitable and Trust Estates",
+              "reason": "The topic 'Application to Equitable and Trust Estates' (20834) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22423,
+              "new_path": "Real Estate Law > Rule Against Perpetuities > Application to Settlements and Trusts",
+              "reason": "The topic 'Application to Settlements and Trusts' (22423) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22204,
+              "new_path": "Real Estate Law > Mortgages and Liens > Mortgagee's Rights and Remedies > Mortgagee in Possession > Right to Take Possession",
+              "reason": "The topic 'Right to Take Possession' (22204) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21397,
+              "new_path": "Real Estate Law > Interests in Real Property > Possession of Land > Right to Possession",
+              "reason": "The topic 'Right to Possession' (21397) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 21398,
+              "new_path": "Real Estate Law > Interests in Real Property > Possessory Rights and Estates > Parties in Possession",
+              "reason": "The topic 'Parties in Possession' (21398) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22265,
+              "new_path": "Real Estate Law > Mortgages > Priority and Notice",
+              "reason": "The topic 'Priority and Notice' (22265) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22263,
+              "new_path": "Real Estate Law > Mortgages and Security Interests > Priority of Mortgages > Actual Notice",
+              "reason": "The topic 'Actual Notice' (22263) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 22981,
+              "new_path": "Real Estate Law > Transfers of Real Property > Transfer by Will > Incapacity of Devisees > Slayer Rule and Forfeiture",
+              "reason": "The topic 'Slayer Rule and Forfeiture' (22981) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            },
+            {
+              "id": 20318,
+              "new_path": "Real Estate Law > Concurrent Ownership > Joint Tenancy > Severance and Termination > Slayer Rule and Forfeiture for Unlawful Killing",
+              "reason": "The topic 'Slayer Rule and Forfeiture for Unlawful Killing' (20318) is correctly placed but should retain its path as it is already well-aligned with its doctrinal context."
+            }
+          ],
+          "notes": [
+            "Removed merge of [20285, 20836]: These are distinct institutes (alienation by co-tenants vs. alienation by life tenant).",
+            "Removed merge of [20286, 20313]: 'Alienation of Joint Estates' (20286) is broader than 'Alienation of Joint Tenancy Interest' (20313). The titles and doctrinal scopes differ.",
+            "Removed merge of [20288, 20320, 22676]: These are distinct co-ownership forms and estates (joint tenancy, tenancy in common, emblements).",
+            "Removed merge of [20300, 20873]: 'Form of Lease by Tenants in Common' (20300) and 'Leasing by Tenants in Common' (20873) are distinct (document form vs. act of leasing).",
+            "Removed merge of [20510, 21469, 21516, 21702]: These are unrelated institutes (quitclaim deed vs. implied grants, covenants in leases).",
+            "Removed merge of [20832, 20865]: 'Defeasance of Shifting and Springing Uses' (20832) and 'Springing Uses' (20865) are distinct (mechanism vs. institute).",
+            "Removed merge of [20900, 20303]: 'Barring by Jointure' (20900) and 'Barring Dower by Judgment or Decree' (20303) are distinct methods of barring dower.",
+            "Removed merge of [21322, 21370]: 'Fixtures' (21322) and 'Trade Fixtures' (21370) are distinct (broader category vs. specific type).",
+            "Removed merge of [21375, 21379, 21674, 21881, 22423]: These are distinct institutes (application, liens, control, liability of rents/profits vs. application to settlements/trusts).",
+            "Removed merge of [21397, 21398, 21701, 22204]: These are distinct (right to possession, parties in possession, mortgagee not in possession, right to *take* possession).",
+            "Removed merge of [22150, 22087]: 'Subrogation to Mortgagee Rights' (22150) and 'Subrogation Rights' (22087) are distinct (mortgage-specific vs. broader).",
+            "Removed merge of [22170, 21194]: 'Debt Secured by Mortgage' (22170) and 'Debt Secured' (21194) are distinct (mortgage debt vs. foreclosure proceeds context).",
+            "Removed merge of [22174, 21235]: 'Equitable Subrogation by Operation of Law' (22174) and 'Creation by Operation of Law' (21235) are distinct (mortgage-specific vs. future interests/reversion).",
+            "Removed merge of [22263, 20491]: 'Actual Notice' (22263) and 'Actual Notice' (20491) are distinct contexts (mortgage priority vs. deed formalities).",
+            "Removed merge of [22265, 22266, 22269]: 'Priority and Notice' (22265), 'Married Woman’s Purchase Money Mortgage' (22266), and 'Character of Mortgagor’s Remaining Interest as Real Property' (22269) are distinct.",
+            "Removed merge of [22423, 20834, 21375, 21379, 21674, 21881]: 'Application to Settlements and Trusts' (22423) and 'Application to Equitable and Trust Estates' (20834) are unrelated to rents/profits topics.",
+            "Removed merge of [22564, 22287, 22561]: 'Rights and Obligations of Parties to a Mortgage' (22564), 'Parties to a Mortgage' (22287), and 'Rights and Obligations of Mortgagors' (22561) are distinct (parties vs. rights/obligations).",
+            "Removed merge of [22981, 20318]: 'Slayer Rule and Forfeiture' (22981) and 'Slayer Rule and Forfeiture for Unlawful Killing' (20318) apply differently in wills vs. joint tenancy."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                20555,
+                20568,
+                21506
+              ],
+              "note": "All three rows address 'Way of Necessity' or 'Easements and Servitudes' under different but functionally equivalent paths. The plan merges 20555 and 20568 but misses 21506, which is misplaced under 'Land Use and Zoning Law' but doctrinally identical to the others."
+            },
+            {
+              "ids": [
+                20899,
+                21350
+              ],
+              "note": "Both address 'Waste and Incumbrances' in the context of dower. The plan merges them, but the move of 21350 to 20899's path is redundant since they are already under equivalent paths. However, the merge itself is valid."
+            },
+            {
+              "ids": [
+                20796,
+                22660
+              ],
+              "note": "Both address 'Constructive Trusts' but under different hierarchies ('Equitable Estates' vs. 'Title and Estates > Equitable Interests and Trusts'). The plan merges them, but the hierarchies are not functionally equivalent—'Equitable Estates' is broader and more canonical."
+            },
+            {
+              "ids": [
+                22684,
+                22954
+              ],
+              "note": "Both titled 'Notice of Unrecorded Deeds' but under different paths ('Recordation of Deeds' vs. 'Recording and Priority of Deeds'). The plan merges them, but the paths are not identical—'Recordation of Deeds' is more precise."
+            },
+            {
+              "ids": [
+                22694,
+                22665
+              ],
+              "note": "22694 ('Title by Descent or Escheat') and 22665 ('Title by Descent') are not identical institutes. Escheat is distinct from descent. The plan incorrectly merges them as if they were the same."
+            },
+            {
+              "ids": [
+                22926,
+                22723,
+                22746
+              ],
+              "note": "All address 'Alteration of Deeds' but with varying specificity (22746 is 'Material Alteration of Deeds'). The plan merges them, but 'Material Alteration' is a subset and may warrant separate treatment."
+            },
+            {
+              "ids": [
+                20865,
+                20832
+              ],
+              "note": "20865 ('Springing Uses') and 20832 ('Defeasance of Shifting and Springing Uses') are distinct institutes. The plan moves 20865 but does not address the missed duplicate relationship between these two."
+            },
+            {
+              "ids": [
+                20873,
+                20300
+              ],
+              "note": "20873 ('Leasing by Tenants in Common') and 20300 ('Form of Lease by Tenants in Common') are distinct (act vs. document form). The plan moves 20873 but does not flag this as a missed merge opportunity (which it shouldn't, as they are distinct)."
+            },
+            {
+              "ids": [
+                21375,
+                21379,
+                21674,
+                21881
+              ],
+              "note": "All address 'Rents and Profits' but under different contexts (licenses, liens, landlord-tenant). The plan does not merge them, correctly, as they are distinct institutes."
+            },
+            {
+              "ids": [
+                22263,
+                20491
+              ],
+              "note": "Both titled 'Actual Notice' but under different contexts (mortgage priority vs. deed formalities). The plan does not merge them, correctly, as they are distinct."
+            },
+            {
+              "ids": [
+                22561,
+                22564,
+                22287
+              ],
+              "note": "All address mortgage rights/obligations but with different scopes (mortgagors vs. parties to a mortgage vs. parties to a mortgage in enforcement). The plan does not merge them, correctly."
+            },
+            {
+              "ids": [
+                22981,
+                20318
+              ],
+              "note": "Both address 'Slayer Rule and Forfeiture' but in different contexts (wills vs. joint tenancy). The plan does not merge them, correctly."
+            },
+            {
+              "ids": [
+                21449,
+                20900
+              ],
+              "note": "21449 ('Equitable Jointures') and 20900 ('Barring by Jointure') are related but distinct. The plan moves 21449 but does not flag this as a missed merge (correctly, as they are distinct)."
+            },
+            {
+              "ids": [
+                22676,
+                20288,
+                20320
+              ],
+              "note": "22676 ('Emblements'), 20288 ('Joint Tenancy Definition'), and 20320 ('Tenancy in Common Definition') are unrelated. The plan does not merge them, correctly."
+            },
+            {
+              "ids": [
+                21308,
+                20560,
+                21301,
+                21362,
+                22580
+              ],
+              "note": "All address easements but under different scopes (nature, right of way, termination, scope, development). The plan does not merge them, correctly."
+            },
+            {
+              "ids": [
+                20829,
+                20902,
+                20933,
+                22037,
+                22038
+              ],
+              "note": "All address dower/curtesy but under different aspects (rights, presumptions, life estates, assignment, testamentary limits). The plan moves 20829 but does not merge these, correctly."
+            }
+          ]
+        },
+        "score": 0.85,
+        "score_reasons": [
+          "1 false merge identified: [22694, 22665] (Title by Descent or Escheat vs. Title by Descent) - subtract 0.15",
+          "1 missed duplicate: [20555, 20568, 21506] (Way of Necessity) - subtract 0.05 (capped at -0.2 total for missed duplicates)",
+          "No upheld bad canonical choices, unsafe moves, or incoherences detected",
+          "No sloppy, contradictory, or unjustified operations detected"
+        ]
+      }
+    ],
+    "final_score": 0.85,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 22684,
+          "absorb_ids": [
+            22954,
+            21506
+          ],
+          "canonical_title": "Notice of Unrecorded Deeds",
+          "canonical_path": "Real Estate Law > Title, Conveyance, and Recordation > Recordation of Deeds > Notice of Unrecorded Deeds",
+          "reason": "Rows #22954 and #21506 are duplicates of #22684 under the same topic, with #22684 having the most precise and canonical hierarchy path."
+        },
+        {
+          "canonical_id": 20899,
+          "absorb_ids": [
+            21350
+          ],
+          "canonical_title": "Waste and Incumbrances",
+          "canonical_path": "Real Estate Law > Estates and Interests in Land > Dower and Curtesy > Incidents of Dower > Waste and Incumbrances",
+          "reason": "Row #21350 is a duplicate of #20899, with #20899 already correctly placed under Dower and Curtesy."
+        },
+        {
+          "canonical_id": 20796,
+          "absorb_ids": [
+            22660
+          ],
+          "canonical_title": "Constructive Trusts",
+          "canonical_path": "Real Estate Law > Equitable Estates > Constructive Trusts",
+          "reason": "Row #22660 is a duplicate of #20796, with #20796 having the correct canonical path."
+        },
+        {
+          "canonical_id": 22926,
+          "absorb_ids": [
+            22723,
+            22746
+          ],
+          "canonical_title": "Alteration of Deeds",
+          "canonical_path": "Real Estate Law > Transfers of Real Property > Deeds > Alteration of Deeds",
+          "reason": "Rows #22723 and #22746 are duplicates of #22926, with #22926 having the most accurate hierarchy path."
+        },
+        {
+          "canonical_id": 20555,
+          "absorb_ids": [
+            20568
+          ],
+          "canonical_title": "Ways of Necessity",
+          "canonical_path": "Real Estate Law > Easements > Implied and Presumptive Easements > Ways of Necessity",
+          "reason": "Row #20568 is a duplicate of #20555, with #20555 having the correct canonical placement."
+        }
+      ],
+      "moves": [
+        {
+          "id": 20865,
+          "new_path": "Real Estate Law > Estates and Future Interests > Future Interests > Shifting and Springing Uses > Springing Uses",
+          "reason": "Relocates the row to its correct hierarchical position under Future Interests."
+        },
+        {
+          "id": 20873,
+          "new_path": "Real Estate Law > Concurrent and Divided Ownership > Tenancy in Common > Leasing by Cotenants > Leasing by Tenants in Common",
+          "reason": "Moves the row to the correct path under Concurrent and Divided Ownership."
+        },
+        {
+          "id": 20829,
+          "new_path": "Real Estate Law > Estates and Interests in Land > Dower and Curtesy",
+          "reason": "Relocates the row to the correct parent category for Dower and Curtesy."
+        },
+        {
+          "id": 20933,
+          "new_path": "Real Estate Law > Estates and Interests in Land > Estates for Life > Dower and Curtesy as Life Estates",
+          "reason": "Moves the row to its accurate placement under Estates for Life."
+        },
+        {
+          "id": 21375,
+          "new_path": "Real Estate Law > Interests in Real Property > Rents and Profits > Application of Rents and Profits",
+          "reason": "Relocates the row to the correct hierarchy under Rents and Profits."
+        },
+        {
+          "id": 21701,
+          "new_path": "Real Estate Law > Mortgages and Liens > Mortgagee's Rights and Remedies > Mortgagee in Possession > Mortgagee Not in Possession",
+          "reason": "Moves the row to the correct path under Mortgagee's Rights and Remedies."
+        },
+        {
+          "id": 21449,
+          "new_path": "Real Estate Law > Concurrent and Marital Interests in Land > Dower > Bar of Dower by Jointure > Equitable Jointures",
+          "reason": "Relocates the row to the correct hierarchical position under Dower."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate entries under canonical rows with precise hierarchy paths and relocates misplaced rows to their correct positions within the Real Estate Law taxonomy. The merges eliminate redundancy, while the moves ensure logical and consistent categorization."
+    },
+    "kept_ids": [
+      20832,
+      20865,
+      20300,
+      20873,
+      21350,
+      20899,
+      20902,
+      20913,
+      20829,
+      20933,
+      21815,
+      21842,
+      22033,
+      22037,
+      22038,
+      20304,
+      21095,
+      21409,
+      21700,
+      21847,
+      21116,
+      21125,
+      21268,
+      21270,
+      21274,
+      21280,
+      21284,
+      20562,
+      21362,
+      21301,
+      21506,
+      22580,
+      21775,
+      22931,
+      22684,
+      22954,
+      20318,
+      22981,
+      21322,
+      21370,
+      20834,
+      21375,
+      21379,
+      21674,
+      21881,
+      22423,
+      21387,
+      21394,
+      22463,
+      22559,
+      22723,
+      22746,
+      22926,
+      21397,
+      21398,
+      21701,
+      22204,
+      20420,
+      21432,
+      20817,
+      21449,
+      20456,
+      22081,
+      22210,
+      22530,
+      22150,
+      22087,
+      21194,
+      22170,
+      21235,
+      22174,
+      20491,
+      22263,
+      22265,
+      22266,
+      22269,
+      22564,
+      22287,
+      22561,
+      22665,
+      22694,
+      21346,
+      22726,
+      20288,
+      20294,
+      20320,
+      22676,
+      20286,
+      20313,
+      20446,
+      20526,
+      21308,
+      20560,
+      22985,
+      20555,
+      20568,
+      20793,
+      20794,
+      22660,
+      20796,
+      20285,
+      20836,
+      20303,
+      20900,
+      20358,
+      20911,
+      21924,
+      20367,
+      21248,
+      21605,
+      22336,
+      22800,
+      22834,
+      20510,
+      21469,
+      21516,
+      21702,
+      22137,
+      22138,
+      20287,
+      22325
+    ],
+    "absorbed_ids": [
+      20568,
+      21350,
+      21506,
+      22660,
+      22723,
+      22746,
+      22954
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "finalizer-repair mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.544166Z",
+  "end_time": "2026-12-10T02:41:03.662515Z",
+  "total_duration_ms": 1101118,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

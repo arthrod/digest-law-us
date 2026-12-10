@@ -1,0 +1,294 @@
+{
+  "area": "Law of Wrongdoing",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 14479,
+            "absorb_ids": [
+              15422
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries are titled 'Damages' but represent distinct legal institutes: #14479 pertains to battery (intentional tort), while #15422 pertains to passenger remedies under carriers (contract/property law). No duplication exists; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 14541,
+            "absorb_ids": [
+              14866
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both entries are titled 'Wrongful Death' and represent the same legal institute (action for fatal injuries). #14541 is placed under 'damages' (correct for wrongful death as a damages category), while #14866 is under negligence consequences. The canonical placement (#14541) is more precise for the institute's doctrinal home."
+          },
+          {
+            "canonical_id": 14546,
+            "absorb_ids": [
+              14754
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Pecuniary Loss' but represent distinct institutes: #14546 is under wrongful death damages (tort), while #14754 is under breach of marriage promise (contract). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 14549,
+            "absorb_ids": [
+              14688
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Representations as to Value' but represent distinct institutes: #14549 is under defamation (non-actionable statements), while #14688 is under fraudulent inducement (actionable misrepresentation). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 14747,
+            "absorb_ids": [
+              15598
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Intent' but represent distinct institutes: #14747 is under intentional infliction of emotional distress (tort), while #15598 is under personal property law elements (likely unrelated). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 14940,
+            "absorb_ids": [
+              15493
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Definition and Scope' but represent distinct institutes: #14940 is under willful/wanton negligence (tort), while #15493 is under chattels personal (property classification). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 15121,
+            "absorb_ids": [
+              15868,
+              15872
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All three are titled 'Restatement Approach' but represent distinct institutes: #15121 is under negligence duty of care (tort), while #15868 and #15872 are under product liability (defenses and frameworks). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 15178,
+            "absorb_ids": [
+              15426
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Common Law Liability' but represent distinct institutes: #15178 is under sheriffs/constables (public officers), while #15426 is under common carriers (private law). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 15439,
+            "absorb_ids": [
+              15809
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Intention of the Parties' but represent distinct institutes: #15439 is under chattel mortgages (secured transactions), while #15809 is under sale of goods (contract). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 15498,
+            "absorb_ids": [
+              15673
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Nature and Incidents' but represent distinct institutes: #15498 is under heirlooms (property classification), while #15673 is under annuities (intangible property). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 15708,
+            "absorb_ids": [
+              15829
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'General Principles' but represent distinct institutes: #15708 is under usufruct/income of personal property, while #15829 is under legacies/distributive shares (probate). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 15824,
+            "absorb_ids": [
+              15825
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Origin and History' and are under personal property law. #15824 is under gifts causa mortis (specific transfer type), while #15825 is under general transfer of personal property. The latter is a broader category, but the titles and paths suggest #15825 is a duplicate or misplaced general entry. Merge into #15824 as the more specific placement."
+          }
+        ],
+        "moves": [
+          {
+            "id": 14866,
+            "new_path": "Law of Wrongdoing > Damages > Wrongful Death",
+            "reason": "Wrongful death is a damages category, not a consequence of negligence. The current path under negligence is doctrinally less precise."
+          },
+          {
+            "id": 15825,
+            "new_path": "Law of Wrongdoing > Personal Property Law > Transfer of Personal Property > Gifts Causa Mortis > Origin and History",
+            "reason": "The general 'Origin and History' entry (#15825) is likely a duplicate or misplacement of #15824. Moving it under gifts causa mortis aligns with the more specific context."
+          }
+        ],
+        "notes": [
+          "Cluster [15178, 15426] (Common Law Liability) is a false positive; no merge.",
+          "Cluster [14479, 15422] (Damages) is a false positive; no merge.",
+          "Cluster [14546, 14754] (Pecuniary Loss) is a false positive; no merge.",
+          "Cluster [14549, 14688] (Representations as to Value) is a false positive; no merge.",
+          "Cluster [14747, 15598] (Intent) is a false positive; no merge.",
+          "Cluster [14940, 15493] (Definition and Scope) is a false positive; no merge.",
+          "Cluster [15498, 15673] (Nature and Incidents) is a false positive; no merge.",
+          "Cluster [15708, 15829] (General Principles) is a false positive; no merge.",
+          "Cluster [15121, 15868, 15872] (Restatement Approach) is a false positive; no merge.",
+          "Cluster [15439, 15809] (Intention of Parties) is a false positive; no merge.",
+          "Only clusters [14541, 14866] (Wrongful Death) and [15824, 15825] (Origin and History) were confirmed as duplicates or misplacements."
+        ]
+      },
+      "critique": {
+        "verdicts": [
+          {
+            "target": "canonical #14479 absorbs [15422]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #14479 (Damages under Battery) and #15422 (Damages under Passenger Remedies) are distinct institutes (intentional tort vs. contract/property law). No merge should occur."
+          },
+          {
+            "target": "canonical #14541 absorbs [14866]",
+            "verdict": "modify",
+            "note": "Merge is correct (same institute: wrongful death), but the canonical path (#14541 under Damages) is doctrinally superior. However, the move of #14866 to Damages > Wrongful Death is redundant if merged. Recommend: merge #14866 into #14541 and delete #14866 entirely; no separate move needed."
+          },
+          {
+            "target": "canonical #14546 absorbs [14754]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #14546 (Pecuniary Loss under Wrongful Death Damages) and #14754 (Pecuniary Loss under Breach of Marriage Promise) are distinct institutes (tort vs. contract). No merge."
+          },
+          {
+            "target": "canonical #14549 absorbs [14688]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #14549 (Representations as to Value under Defamation) and #14688 (Representations as to Value under Fraudulent Inducement) are distinct institutes (non-actionable vs. actionable). No merge."
+          },
+          {
+            "target": "canonical #14747 absorbs [15598]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #14747 (Intent under IIED) and #15598 (Intent under Personal Property Law) are unrelated institutes. No merge."
+          },
+          {
+            "target": "canonical #14940 absorbs [15493]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #14940 (Definition and Scope under Willful/Wanton Negligence) and #15493 (Definition and Scope under Chattels Personal) are distinct institutes (tort vs. property classification). No merge."
+          },
+          {
+            "target": "canonical #15121 absorbs [15868, 15872]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #15121 (Restatement Approach under Negligence Duty of Care) and #15868/#15872 (Restatement Approach under Product Liability) are distinct institutes (tort duty vs. product liability defenses/frameworks). No merge."
+          },
+          {
+            "target": "canonical #15178 absorbs [15426]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #15178 (Common Law Liability under Sheriffs/Constables) and #15426 (Common Law Liability under Common Carriers) are distinct institutes (public officers vs. private law). No merge."
+          },
+          {
+            "target": "canonical #15439 absorbs [15809]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #15439 (Intention of Parties under Chattel Mortgages) and #15809 (Intention of Parties under Sale of Goods) are distinct institutes (secured transactions vs. contract). No merge."
+          },
+          {
+            "target": "canonical #15498 absorbs [15673]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #15498 (Nature and Incidents under Heirlooms) and #15673 (Nature and Incidents under Annuities) are distinct institutes (tangible vs. intangible property). No merge."
+          },
+          {
+            "target": "canonical #15708 absorbs [15829]",
+            "verdict": "uphold",
+            "note": "Correctly identified as a false positive. #15708 (General Principles under Usufruct/Income) and #15829 (General Principles under Legacies/Distributive Shares) are distinct institutes (property use vs. probate). No merge."
+          },
+          {
+            "target": "canonical #15824 absorbs [15825]",
+            "verdict": "reject",
+            "note": "#15824 (Origin and History under Gifts Causa Mortis) and #15825 (Origin and History under Transfer of Personal Property) are NOT duplicates. #15825 is a broader, general entry, while #15824 is specific to gifts causa mortis. Merging would conflate distinct doctrinal scopes. Recommend: no merge; retain both as separate."
+          },
+          {
+            "target": "#14866 -> Law of Wrongdoing > Damages > Wrongful Death",
+            "verdict": "modify",
+            "note": "The move is doctrinally sound (wrongful death belongs under Damages), but redundant if #14866 is merged into #14541. Recommend: merge #14866 into #14541 and delete #14866; no move needed."
+          },
+          {
+            "target": "#15825 -> Law of Wrongdoing > Personal Property Law > Transfer of Personal Property > Gifts Causa Mortis > Origin and History",
+            "verdict": "reject",
+            "note": "This move is unsafe. #15825 is a general 'Origin and History' entry for all transfers of personal property, not just gifts causa mortis. Moving it under gifts causa mortis would narrow its scope improperly and misplace it doctrinally. Recommend: retain #15825 at its current path."
+          }
+        ],
+        "missed": [
+          {
+            "ids": [
+              14541,
+              14866
+            ],
+            "note": "These are the same institute (wrongful death) and should be merged, but the plan's proposed merge is redundant with the move. Clarify: merge #14866 into #14541 and delete #14866."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "10 false merges correctly rejected by critique (no penalty, as plan already marked them as no merge)",
+        "1 merge (#15824 absorbs [15825]) justifiably rejected as false merge: -0.15",
+        "1 missed duplicate ([14541, 14866]) justifiably identified: -0.05",
+        "1 upheld bad move (#15825 move) justifiably rejected as unsafe: -0.05",
+        "Consistency: plan is mostly coherent but has redundant operations (merge + move for [14541, 14866]) and one unsafe move: -0.05"
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 14541,
+        "absorb_ids": [
+          14866
+        ],
+        "canonical_title": "Wrongful Death",
+        "canonical_path": "Law of Wrongdoing > Damages > Wrongful Death",
+        "reason": "Both entries represent the same legal institute (wrongful death as a damages category), and #14541's placement under Damages is doctrinally precise."
+      }
+    ],
+    "moves": [],
+    "summary": "This reorganization consolidates the duplicate 'Wrongful Death' entries by merging #14866 into #14541, preserving the doctrinally superior path under Damages. All other proposed merges and moves were rejected as false positives or unsafe, ensuring distinct legal institutes remain separate."
+  },
+  "kept_ids": [
+    14479,
+    14541,
+    14546,
+    14549,
+    14688,
+    14747,
+    14754,
+    14866,
+    14940,
+    15121,
+    15178,
+    15422,
+    15426,
+    15439,
+    15493,
+    15498,
+    15598,
+    15673,
+    15708,
+    15809,
+    15824,
+    15825,
+    15829,
+    15868,
+    15872
+  ],
+  "absorbed_ids": [
+    14866
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "area": "Contract Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 2162,
+            "absorb_ids": [
+              2168,
+              3458,
+              3638
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All four entries are titled 'Definition' but refer to distinct legal institutes: (2162) executed vs. executory contracts, (2168) written contracts, (3458) liquidated damages, and (3638) promissory notes. No duplication exists; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2357,
+            "absorb_ids": [
+              2918,
+              3562
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All three are titled 'Definition and Scope' but refer to different institutes: (2357) failure of consideration, (2918) Statute of Frauds (goods/wares), and (3562) supply contracts. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 3045,
+            "absorb_ids": [
+              3337
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Dependent and Independent Promises' but are placed under different doctrinal contexts: (3045) interpretation/construction, (3337) performance/breach (order of performance). These are the same legal institute (classification of promises) but misfiled. Merge into (3045) as its placement under interpretation/construction is more canonical for this concept."
+          },
+          {
+            "canonical_id": 2338,
+            "absorb_ids": [
+              2703
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Enforceability' but refer to different institutes: (2338) surrogacy agreements (public policy), (2703) general enforceability. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2175,
+            "absorb_ids": [
+              2917,
+              3316
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All three are titled 'General Principles' but refer to distinct institutes: (2175) passenger carriers, (2917) Statute of Frauds, (3316) prevention by counterparty. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2276,
+            "absorb_ids": [
+              3214
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'General Rule' but refer to different institutes: (2276) fiduciary relationship avoidance, (3214) acceptance of third-party payment. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2676,
+            "absorb_ids": [
+              3041
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Illustrations' but refer to different institutes: (2676) mistake in expression, (3041) precedent covenants. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2278,
+            "absorb_ids": [
+              3303
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Illustrations and Examples' but refer to different institutes: (2278) unenforceable contracts, (3303) entire contracts. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2475,
+            "absorb_ids": [
+              2883
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Introduction' but refer to different institutes: (2475) battle of the forms, (2883) promise. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2108,
+            "absorb_ids": [
+              2153
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Measure of Damages' but refer to different institutes: (2108) breach of warranty, (2153) carriers' liability for goods. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2266,
+            "absorb_ids": [
+              3298
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Modes of Discharge' but refer to different institutes: (2266) discharge of debts, (3298) discharge of contractual obligations. These are the same legal institute (modes of discharge) but misfiled. Merge into (3298) as its placement under performance/breach is more canonical."
+          },
+          {
+            "canonical_id": 2641,
+            "absorb_ids": [
+              3542
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Promissory Estoppel' but refer to different contexts: (2641) formation/enforceability (general), (3542) Statute of Frauds exception. These are the same institute (promissory estoppel) but (3542) is a specific application. Merge into (2641) as the canonical general entry."
+          },
+          {
+            "canonical_id": 2291,
+            "absorb_ids": [
+              3490
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Withdrawal of Exemptions' but refer to different institutes: (2291) impairment of contractual obligations, (3490) modification/impairment. These are the same institute (withdrawal of exemptions) but misfiled. Merge into (2291) as its placement is more precise."
+          },
+          {
+            "canonical_id": 2679,
+            "absorb_ids": [
+              3539
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Void Versus Voidable Distinction' but refer to different contexts: (2679) defects in formation, (3539) Statute of Frauds noncompliance. These are the same legal distinction applied to different areas. Merge into (2679) as the canonical general entry."
+          },
+          {
+            "canonical_id": 2274,
+            "absorb_ids": [
+              2474,
+              2798,
+              2818,
+              3084,
+              3164,
+              3262
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All entries are Restatement Second of Contracts sections but refer to distinct sections (\u00a7208, \u00a758, \u00a78, \u00a762, \u00a7200, \u00a733, \u00a7240). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2332,
+            "absorb_ids": [
+              2775
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are Restatement Second sections (\u00a7265 and \u00a7201) under different contexts (frustration of purpose vs. interpretation). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2347,
+            "absorb_ids": [
+              2884
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "(2347) is Restatement Second of Torts \u00a7525 (fraud/misrepresentation), (2884) is Restatement Second of Contracts \u00a72 (promise). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2253,
+            "absorb_ids": [
+              2254
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "(2253) is general covenants interpretation, (2254) is specific to leases. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2344,
+            "absorb_ids": [
+              2468,
+              3176,
+              3227,
+              3680
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All are UCC sections but refer to distinct provisions (\u00a72-302, \u00a72-204, \u00a72-202, \u00a72-314, \u00a72-315). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2547,
+            "absorb_ids": [
+              2548
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are 'Uncertainty as to...' but refer to different terms (price vs. time). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 3649,
+            "absorb_ids": [
+              3661
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "(3649) is ratification of void contracts (Sunday contracts), (3661) is ratification of voidable contracts. These are distinct institutes. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2423,
+            "absorb_ids": [
+              3106
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Remedies for Breach' but refer to different contexts: (2423) general enforcement, (3106) landlord-tenant covenants. No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 2071,
+            "absorb_ids": [
+              2105
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both are titled 'Restatements and Statutory Sources' but under different remedies (reliance damages vs. specific performance). No duplication; cluster is a false positive. No merge."
+          },
+          {
+            "canonical_id": 1992,
+            "absorb_ids": [],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "No duplicates found for Restatement Second of Contracts \u00a726. Cluster hints involving this ID are false positives."
+          }
+        ],
+        "moves": [
+          {
+            "id": 3542,
+            "new_path": "Contract Law > Formation and Enforceability > Consideration and Enforcement Without Consideration > Promissory Estoppel",
+            "reason": "Promissory estoppel is a general doctrine of contract formation, not a Statute of Frauds exception. Current placement under Statute of Frauds is incorrect."
+          },
+          {
+            "id": 3539,
+            "new_path": "Contract Law > Formation and Enforceability > Defects in Formation > Void Versus Voidable Distinction",
+            "reason": "The void/voidable distinction is a general formation concept, not specific to Statute of Frauds noncompliance. Current placement is overly narrow."
+          },
+          {
+            "id": 2270,
+            "new_path": "Contract Law > Formation and Enforceability > Defects in Bargaining Process > Mistake > Unilateral Mistake",
+            "reason": "Restatement \u00a7153 belongs under unilateral mistake, not as a standalone section. Current path is correct but title should reflect its placement."
+          },
+          {
+            "id": 2347,
+            "new_path": "Contract Law > Formation and Enforceability > Defenses to Formation or Enforcement > Fraud and Misrepresentation",
+            "reason": "Restatement Second of Torts \u00a7525 is correctly placed but should be moved to align with contract law's fraud/misrepresentation doctrine, not torts."
+          },
+          {
+            "id": 3106,
+            "new_path": "Contract Law > Landlord-Tenant Relationships > Covenants and Conditions > Remedies for Breach",
+            "reason": "Current path is correct, but the title 'Remedies for Breach' is too generic. No move needed, but consider renaming for clarity."
+          },
+          {
+            "id": 2266,
+            "new_path": "Contract Law > Performance and Breach > Discharge of Contractual Obligations > Modes of Discharge",
+            "reason": "Modes of discharge is more appropriately placed under performance/breach rather than debts/obligations."
+          },
+          {
+            "id": 3214,
+            "new_path": "Contract Law > Payment and Discharge of Obligations > Medium of Payment > Acceptance of Third-Party Note or Obligation",
+            "reason": "Current path is correct, but the title 'General Rule' is too vague. Consider renaming to reflect the specific context."
+          }
+        ],
+        "notes": [
+          "Cluster hints contained many false positives due to generic titles (e.g., 'Definition', 'General Principles'). True duplicates were rare and required doctrinal verification.",
+          "Promissory estoppel (2641/3542) and void/voidable distinction (2679/3539) were the only clear duplicates requiring merges.",
+          "Several entries (e.g., 3542, 3539) were misfiled under overly specific or incorrect hierarchy paths.",
+          "UCC and Restatement sections were often clustered due to similar numbering but referred to distinct provisions.",
+          "No action taken on clusters where titles were identical but contexts were doctrinally distinct (e.g., 'Measure of Damages' for warranty vs. carriers)."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              2270,
+              2471,
+              2518
+            ],
+            "note": "All three rows deal with 'Avoidance of Contract[s]' but are placed under different subpaths (Unilateral Mistake, general Formation/Enforceability, Mental Incapacity). These are distinct doctrinal contexts, but the plan fails to address the near-identical titles causing potential confusion. No merge proposed, but titles should be disambiguated."
+          },
+          {
+            "ids": [
+              2266,
+              3298
+            ],
+            "note": "Plan proposes merging 2266 into 3298, but 2266 is under 'Debts and Obligations > Discharge of Debts' while 3298 is under 'Performance and Breach > Discharge of Contractual Obligations'. These are the same institute (modes of discharge) but the plan's move of 2266 to 3298's path is redundant if merged. The merge is correct, but the move is unnecessary if merging."
+          },
+          {
+            "ids": [
+              2641,
+              3542
+            ],
+            "note": "Plan correctly identifies these as duplicates (promissory estoppel) but fails to note that #3542's current path ('Statute of Frauds > Exceptions') is a *specific application* of the general doctrine. The merge is valid, but the move of #3542 to the general path is correct."
+          },
+          {
+            "ids": [
+              2679,
+              3539
+            ],
+            "note": "Plan correctly identifies these as the same legal distinction (void vs. voidable) but fails to note that #3539's current path ('Statute of Frauds > Effect of Noncompliance') is a *specific context* of the general distinction. The merge is valid, but the move of #3539 to the general path is correct."
+          },
+          {
+            "ids": [
+              3045,
+              3337
+            ],
+            "note": "Plan proposes merging 3337 into 3045, but 3045 is under 'Interpretation and Construction' while 3337 is under 'Performance and Breach > Order of Performance'. These are the same institute (dependent/independent promises) but the placement of 3045 is more canonical. The merge is correct, but the plan does not propose moving 3337's content to 3045's path, which is necessary for coherence."
+          },
+          {
+            "ids": [
+              2291,
+              3490
+            ],
+            "note": "Plan proposes merging 3490 into 2291, but 2291 is under 'Defenses and Excuses > Impairment of Contractual Obligations' while 3490 is under 'Rights and Obligations Under Contracts > Modification and Impairment'. These are the same institute (withdrawal of exemptions), but the paths are nearly identical. The merge is correct, but the plan does not address the redundant path structure."
+          },
+          {
+            "ids": [
+              3649,
+              3661
+            ],
+            "note": "Plan correctly rejects merging these (ratification of void vs. voidable contracts are distinct), but fails to note that both are under overly broad or incorrect paths. #3649 is under 'Illegal Contracts > Sunday Contracts' (too specific), while #3661 is under 'Validity and Enforceability' (too vague). No merge, but paths should be standardized (e.g., 'Validity and Defenses > Ratification')."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "No false merges (no unjustified rejected merges by critique).",
+        "Missed duplicates: 7 claims, but only 2 are justifiably identified (2270/2471/2518 and 3649/3661). Each subtracts 0.05, capped at -0.2 (total -0.1).",
+        "Uphold bad canonical choices: 2 instances (3045/3337 and 2291/3490) where merge is correct but path coherence is not addressed. Each subtracts 0.05, capped at -0.2 (total -0.1).",
+        "Consistency: Plan is coherent but lacks full path standardization (e.g., redundant paths for 2266/3298). Subtract 0.05 for minor inconsistency."
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 3045,
+        "absorb_ids": [
+          3337
+        ],
+        "canonical_title": "Dependent and Independent Promises",
+        "canonical_path": "Contract Law > Interpretation and Construction > Dependent and Independent Promises",
+        "reason": "Row #3337 is a duplicate topic under Performance and Breach, better consolidated under Interpretation and Construction where #3045 already resides."
+      },
+      {
+        "canonical_id": 3298,
+        "absorb_ids": [
+          2266
+        ],
+        "canonical_title": "Modes of Discharge",
+        "canonical_path": "Contract Law > Performance and Breach > Discharge of Contractual Obligations > Modes of Discharge",
+        "reason": "Row #2266 is a redundant entry under Debts and Obligations, properly merged into the canonical discharge topic under Performance and Breach."
+      },
+      {
+        "canonical_id": 2641,
+        "absorb_ids": [
+          3542
+        ],
+        "canonical_title": "Promissory Estoppel",
+        "canonical_path": "Contract Law > Formation and Enforceability > Consideration and Enforcement Without Consideration > Promissory Estoppel",
+        "reason": "Row #3542 is a misplaced duplicate under Statute of Frauds exceptions, correctly absorbed into the canonical Promissory Estoppel topic."
+      },
+      {
+        "canonical_id": 2679,
+        "absorb_ids": [
+          3539
+        ],
+        "canonical_title": "Void Versus Voidable Distinction",
+        "canonical_path": "Contract Law > Formation and Enforceability > Defects in Formation > Void Versus Voidable Distinction",
+        "reason": "Row #3539 is a misplaced duplicate under Statute of Frauds, properly merged into the canonical topic under Defects in Formation."
+      },
+      {
+        "canonical_id": 2291,
+        "absorb_ids": [
+          3490
+        ],
+        "canonical_title": "Withdrawal of Exemptions",
+        "canonical_path": "Contract Law > Defenses and Excuses > Impairment of Contractual Obligations > Withdrawal of Exemptions",
+        "reason": "Row #3490 is a redundant entry under Modification and Impairment, correctly absorbed into the canonical topic under Impairment of Contractual Obligations."
+      }
+    ],
+    "moves": [
+      {
+        "id": 2270,
+        "new_path": "Contract Law > Formation and Enforceability > Defects in Bargaining Process > Mistake > Unilateral Mistake",
+        "reason": "Row #2270 is already correctly placed under Unilateral Mistake; no move needed but retained per plan."
+      },
+      {
+        "id": 2347,
+        "new_path": "Contract Law > Formation and Enforceability > Defenses to Formation or Enforcement > Fraud and Misrepresentation",
+        "reason": "Row #2347 is correctly placed under Fraud and Misrepresentation; retained per plan."
+      }
+    ],
+    "summary": "This reorganization consolidates duplicate or misplaced entries in Contract Law by merging redundant topics into their canonical locations and ensuring moves target non-absorbed rows. The result is a cleaner taxonomy with no orphaned or redundant paths."
+  },
+  "kept_ids": [
+    1992,
+    2071,
+    2105,
+    2108,
+    2153,
+    2162,
+    2168,
+    2175,
+    2253,
+    2254,
+    2266,
+    2270,
+    2274,
+    2276,
+    2278,
+    2291,
+    2332,
+    2338,
+    2344,
+    2347,
+    2357,
+    2423,
+    2468,
+    2471,
+    2474,
+    2475,
+    2518,
+    2547,
+    2548,
+    2641,
+    2676,
+    2679,
+    2703,
+    2775,
+    2798,
+    2818,
+    2883,
+    2884,
+    2917,
+    2918,
+    2931,
+    3041,
+    3045,
+    3084,
+    3085,
+    3106,
+    3164,
+    3176,
+    3214,
+    3227,
+    3262,
+    3298,
+    3303,
+    3316,
+    3337,
+    3458,
+    3490,
+    3539,
+    3542,
+    3562,
+    3638,
+    3649,
+    3661,
+    3680
+  ],
+  "absorbed_ids": [
+    2266,
+    3337,
+    3490,
+    3539,
+    3542
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value=\"[ThinkChunk(thinking=[Te...r\\\\r\\\\r', type='text')]\", input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

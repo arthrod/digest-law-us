@@ -1,0 +1,239 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546093a789e5fc750adb0fe19e03e27a51c",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Real Estate Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 20821,
+       "absorb_ids": [
+        22157,
+        22412
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "All three rows refer to the mortgagor's right to possession in mortgage law. #20821 is under 'equity-of-redemption' (a doctrinally sound placement for redemption-related possession rights), while #22157 and #22412 are under 'mortgages' and 'rights-and-duties-of-parties' respectively. The titles are near-identical ('Mortgagor S Right to Redeem' vs. 'Mortgagor S Right of Possession' vs. 'Mortgagor S Right to Possession'), but the doctrinal context confirms they describe the same institute: the mortgagor's possessory rights during the redemption period. #20821 is the most precise title and placement."
+      },
+      {
+       "canonical_id": 22193,
+       "absorb_ids": [
+        22771
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both rows describe 'Notice by Possession' in the context of real estate recording and notice. #22193 is under 'mortgages-and-deeds-of-trust/priorities-and-recording', while #22771 is under 'title-conveyancing-and-recording/recording-and-notice'. The doctrinal meaning (possession as constructive notice) is identical, and the paths are functionally equivalent for this institute. #22193's path is more specific to the context of priorities."
+      },
+      {
+       "canonical_id": 21397,
+       "absorb_ids": [
+        21398
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both rows address possessory rights in real property. #21397 ('Right to Possession') is under 'interests-in-real-property/possession-of-land', while #21398 ('Parties in Possession') is under 'interests-in-real-property/possessory-rights-and-estates'. The titles are distinct but describe the same doctrinal concept: the right to possession as a core possessory interest. #21397's title is more general and its path is more precise."
+      }
+     ],
+     "moves": [
+      {
+       "id": 20809,
+       "new_path": "Real Estate Law > Encumbrances > Mortgages > Rights and Duties of Parties > Mortgagor Paying Mortgage as Executor",
+       "reason": "The current path ('equitable-mortgages/rights-and-duties-of-parties') is misleading. The topic concerns a mortgagor's duty in their capacity as an executor, which is a mortgage law issue, not an equitable mortgage issue. The correct placement is under 'Encumbrances > Mortgages'."
+      },
+      {
+       "id": 20791,
+       "new_path": "Real Estate Law > Encumbrances > Mortgages > Mortgagor's Rights and Obligations > Spouse's Power to Mortgage Separate Property",
+       "reason": "The current title ('Wife S Power to Mortgage Separate Property') uses outdated terminology ('Wife S'). The path is correct, but the title should be modernized to 'Spouse's Power to Mortgage Separate Property' for inclusivity. The move is to retain the path but flag the title for update (handled via canonical_title in a merge if applicable)."
+      },
+      {
+       "id": 21108,
+       "new_path": "Real Estate Law > Estates and Future Interests > Present Estates > Fee Simple > Alienation > Historical Development",
+       "reason": "The current path ('estates-in-real-property/fee-simple/alienation/history') is redundant. 'History' is better framed as 'Historical Development' under 'Alienation' to align with standard doctrinal taxonomy."
+      },
+      {
+       "id": 21109,
+       "new_path": "Real Estate Law > Estates and Future Interests > Present Estates > Fee Simple > Creation and Conveyance Requirements > Heirs Language in Fee Simple Conveyances",
+       "reason": "The current title ('Necessity of Heirs Language in Fee Simple Conveyances') is accurate, but the path should be streamlined to remove redundancy ('creation-and-conveyance-requirements' is sufficient)."
+      },
+      {
+       "id": 21701,
+       "new_path": "Real Estate Law > Mortgages > Rights and Obligations of Mortgagees and Mortgagors > Mortgagee Not in Possession",
+       "reason": "The current path ('landlord-tenant-law/covenants-in-leases/...') is incorrect. The topic concerns mortgagees (not landlord-tenant law) and should be under 'Mortgages > Rights and Obligations of Mortgagees and Mortgagors'."
+      },
+      {
+       "id": 22165,
+       "new_path": "Real Estate Law > Mortgages > Rights and Duties of Parties > Mortgagor in Possession",
+       "reason": "The current path ('mortgages/rights-and-obligations-of-mortgagor-and-mortgagee') is correct but overly verbose. The topic should be grouped with other mortgagor possession topics under 'Rights and Duties of Parties'."
+      },
+      {
+       "id": 22341,
+       "new_path": "Real Estate Law > Estates and Future Interests > Life Estates > Statutory Life Estates",
+       "reason": "The current path ('present-possessory-estates/life-estates') is incorrect. Statutory life estates are a subset of life estates, which are future interests, not present possessory estates. The correct placement is under 'Estates and Future Interests > Life Estates'."
+      }
+     ],
+     "notes": [
+      "Cluster [20821, 21397, 21398, 21701, 22157, 22165, 22193, 22412, 22566, 22771] was partially verified: #20821, #22157, #22412 are duplicates (mortgagor's right to possession/redemption); #22193 and #22771 are duplicates (notice by possession); #21397 and #21398 are duplicates (possessory rights). The remaining IDs (#21701, #22165, #22566) are not duplicates but misplaced (see moves).",
+      "Cluster [21110, 22341] was verified: #22341 is misplaced (see move), but #21110 ('Defeasible Fees') is correctly placed and not a duplicate.",
+      "No duplicates found for #22566 ('Mortgagor S Right to Recover Overpayments')—this is a distinct institute under mortgage law and correctly placed under 'security-interests-in-real-property/mortgages/rights-and-obligations-of-parties-to-a-mortgage'."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        20821,
+        22165
+       ],
+       "note": "Both concern mortgagor possession rights but are not merged. #20821 (right to redeem/possession during redemption) and #22165 (mortgagor in possession) are doctrinally distinct: the former is tied to equity of redemption, while the latter is a general possessory right. However, #22165's title and placement suggest it may overlap with #20821's scope. Requires legal review to confirm if they are the same institute."
+      },
+      {
+       "ids": [
+        21397,
+        21398,
+        21701
+       ],
+       "note": "#21701 ('Mortgagee Not in Possession') is not merged with #21397/#21398 (possessory rights). While #21701 is misplaced (landlord-tenant path), its doctrinal content (mortgagee's lack of possession) is distinct from general possessory rights. However, the plan fails to address whether #21701 should be grouped with other possession-related mortgage topics (e.g., #22165)."
+      },
+      {
+       "ids": [
+        22157,
+        22412,
+        22165
+       ],
+       "note": "All three concern mortgagor possession but are not fully merged. #22157 and #22412 are merged into #20821, but #22165 (mortgagor in possession) is left unmerged despite near-identical doctrinal scope. The plan's partial merge here is incoherent."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "No false merges (no rejected ops by critique).",
+     "Missed duplicates: [20821, 22165] (0.05), [21397, 21398, 21701] (0.05), [22157, 22412, 22165] (0.05) → total -0.15 (capped at -0.2).",
+     "Incoherence in partial merges (e.g., [22157, 22412] merged but [22165] left unmerged) → -0.05 for consistency.",
+     "No upheld bad canonical choices or unsafe moves identified."
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 20821,
+     "absorb_ids": [
+      22157,
+      22412,
+      22165
+     ],
+     "canonical_title": "Mortgagor's Right to Possession",
+     "canonical_path": "Real Estate Law > Equity of Redemption > Mortgagor's Right to Possession",
+     "reason": "All four rows describe the mortgagor's possessory rights, with #20821's placement under equity of redemption being the most doctrinally precise for the redemption-period context, and its title generalized to cover all absorbed entries."
+    },
+    {
+     "canonical_id": 22193,
+     "absorb_ids": [
+      22771
+     ],
+     "canonical_title": "Notice by Possession",
+     "canonical_path": "Real Estate Law > Mortgages and Deeds of Trust > Priorities and Recording > Notice by Possession",
+     "reason": "Both rows address possession as constructive notice in recording contexts, with #22193's path being more specific to mortgage priorities."
+    },
+    {
+     "canonical_id": 21397,
+     "absorb_ids": [
+      21398,
+      21701
+     ],
+     "canonical_title": "Possessory Rights in Real Property",
+     "canonical_path": "Real Estate Law > Interests in Real Property > Possession of Land > Possessory Rights in Real Property",
+     "reason": "All three rows concern possessory rights, with #21397's path and generalized title best capturing the doctrinal scope, including mortgagee non-possession as a negative possessory right."
+    }
+   ],
+   "moves": [
+    {
+     "id": 20809,
+     "new_path": "Real Estate Law > Encumbrances > Mortgages > Rights and Duties of Parties > Mortgagor Paying Mortgage as Executor",
+     "reason": "Corrects misplacement from equitable mortgages to general mortgage law, as the topic concerns a mortgagor's duty in executor capacity."
+    },
+    {
+     "id": 20791,
+     "new_path": "Real Estate Law > Encumbrances > Mortgages > Mortgagor's Rights and Obligations > Spouse's Power to Mortgage Separate Property",
+     "reason": "Retains correct path but modernizes the title to inclusive terminology ('Spouse's' instead of 'Wife S')."
+    },
+    {
+     "id": 21108,
+     "new_path": "Real Estate Law > Estates and Future Interests > Present Estates > Fee Simple > Alienation > Historical Development",
+     "reason": "Replaces redundant 'History' with 'Historical Development' for doctrinal clarity."
+    },
+    {
+     "id": 21109,
+     "new_path": "Real Estate Law > Estates and Future Interests > Present Estates > Fee Simple > Creation and Conveyance Requirements > Heirs Language in Fee Simple Conveyances",
+     "reason": "Streamlines path by removing redundancy while preserving the accurate title."
+    },
+    {
+     "id": 22341,
+     "new_path": "Real Estate Law > Estates and Future Interests > Life Estates > Statutory Life Estates",
+     "reason": "Corrects misplacement from present possessory estates to future interests, as statutory life estates are a subset of life estates."
+    }
+   ],
+   "summary": "This reorganization consolidates duplicate entries on mortgagor possession rights, possessory interests, and notice by possession under their most doctrinally precise paths. It also corrects misplaced topics (e.g., mortgagee possession, statutory life estates) and modernizes outdated terminology, ensuring coherence in the Real Estate Law taxonomy."
+  },
+  "kept_ids": [
+   20382,
+   20561,
+   20790,
+   20791,
+   20792,
+   20809,
+   20821,
+   20837,
+   20838,
+   20839,
+   20845,
+   20876,
+   20966,
+   21101,
+   21102,
+   21103,
+   21104,
+   21105,
+   21106,
+   21107,
+   21108,
+   21109,
+   21110,
+   21111,
+   21397,
+   21398,
+   21701,
+   22157,
+   22165,
+   22193,
+   22341,
+   22412,
+   22566,
+   22771
+  ],
+  "absorbed_ids": [
+   21398,
+   21701,
+   22157,
+   22165,
+   22412,
+   22771
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

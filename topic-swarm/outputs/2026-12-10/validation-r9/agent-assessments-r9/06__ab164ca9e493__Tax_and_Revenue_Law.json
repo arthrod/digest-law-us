@@ -1,0 +1,254 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785464c1726c5c92d5457ac2c66bf2af6315f",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Tax and Revenue Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 24540,
+              "absorb_ids": [
+                24488
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute: Section 1231 gains/losses and depreciation recapture under federal income tax. #24540's title is more comprehensive, and its placement under 'capital-gains-and-losses' is more precise than #24488's subpath under 'section-1231-property-transactions'."
+            },
+            {
+              "canonical_id": 24550,
+              "absorb_ids": [
+                24512,
+                24612
+              ],
+              "canonical_title": "United States Securities and Instrumentalities",
+              "canonical_path": null,
+              "reason": "All three topics refer to the same doctrinal subject: tax immunity for U.S. federal securities/instrumentalities. #24550 and #24612 are more accurate in scope (covering 'instrumentalities'), while #24512 is misplaced under 'federal-inheritance-tax' (irrelevant to the institute). The canonical title merges the broader scope."
+            },
+            {
+              "canonical_id": 24568,
+              "absorb_ids": [
+                24570,
+                24678
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three describe the same legal concept: localization of credits for taxation (jurisdictional allocation of tax credits). #24568's placement under 'jurisdictional-limits' is most accurate; #24570 and #24678 are redundant and misplaced under 'jurisdictional-requirements' and 'intangible-property' respectively."
+            },
+            {
+              "canonical_id": 24595,
+              "absorb_ids": [
+                24602,
+                24710
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address the general institute of 'Special Assessments' in tax law. #24595's placement under 'property-taxation' is most precise; #24602 (public parks) and #24710 (procedures) are narrower or misplaced subcategories of the same institute."
+            },
+            {
+              "canonical_id": 24697,
+              "absorb_ids": [
+                24705
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics cover the constitutional validity of license taxes. #24697's placement under 'license-taxes' is more direct; #24705 is redundantly nested under 'due-process-in-taxation' but refers to the same legal issue."
+            }
+          ],
+          "moves": [
+            {
+              "id": 24627,
+              "new_path": "Tax and Revenue Law > Tax Law > State and Local Taxation > Special Assessments > Assessments for Streets and Sidewalks",
+              "reason": "Current path is correct but redundant; no move needed. However, if reorganization is required for consistency, this path aligns with the existing hierarchy."
+            },
+            {
+              "id": 24629,
+              "new_path": "Tax and Revenue Law > Tax Law > State and Local Taxation > Special Assessments > Street Improvement Assessments > Notice to Property Owners",
+              "reason": "Current path is already correct and specific; no move needed. Retained for completeness."
+            }
+          ],
+          "notes": [
+            "Cluster [24627, 24629] was reviewed but no duplicates found: #24627 (Assessments for Streets and Sidewalks) and #24629 (Notice to Property Owners) are distinct subtopics under special assessments, not duplicates.",
+            "All merges prioritize canonical titles and paths that best reflect the doctrinal scope and hierarchy of the legal institute."
+          ]
+        },
+        "critique": {
+          "verdicts": [
+            {
+              "target": "canonical #24540 absorbs [24488]",
+              "verdict": "uphold",
+              "note": "Both rows address the same doctrinal institute (Section 1231 gains/losses and depreciation recapture). #24540's title and path are superior."
+            },
+            {
+              "target": "canonical #24550 absorbs [24512, 24612] (canonical_title=United States Securities and Instrumentalities)",
+              "verdict": "modify",
+              "note": "The merge is correct in substance (all cover tax immunity for U.S. federal securities/instrumentalities), but the canonical_title should be 'United States Securities and Instrumentalities' (as proposed) to reflect the broader scope. However, #24550's current title ('United States Securities') is too narrow. Modify the canonical_title to 'United States Securities and Instrumentalities' and update #24550's title to match."
+            },
+            {
+              "target": "canonical #24568 absorbs [24570, 24678]",
+              "verdict": "uphold",
+              "note": "All three rows describe the same legal concept (localization of credits for taxation). #24568's path under 'jurisdictional-limits' is the most accurate."
+            },
+            {
+              "target": "canonical #24595 absorbs [24602, 24710]",
+              "verdict": "reject",
+              "note": "FALSE MERGE. #24595 (Special Assessments) is a general institute, but #24602 (Special Assessments for Public Parks) and #24710 (Special Assessments under Taxation Procedures) are distinct sub-institutes. Merging them would conflate doctrinally separate categories. #24602 and #24710 should remain separate or be reclassified under #24595 as subtopics, not merged."
+            },
+            {
+              "target": "canonical #24697 absorbs [24705]",
+              "verdict": "uphold",
+              "note": "Both rows address the same legal issue (constitutional validity of license taxes). #24697's path is more direct and appropriate."
+            },
+            {
+              "target": "#24627 -> Tax and Revenue Law > Tax Law > State and Local Taxation > Special Assessments > Assessments for Streets and Sidewalks",
+              "verdict": "reject",
+              "note": "UNSAFE MOVE. The current path for #24627 is already correct and specific. The proposed move is redundant and adds unnecessary depth to the hierarchy without doctrinal justification."
+            },
+            {
+              "target": "#24629 -> Tax and Revenue Law > Tax Law > State and Local Taxation > Special Assessments > Street Improvement Assessments > Notice to Property Owners",
+              "verdict": "reject",
+              "note": "UNSAFE MOVE. The current path for #24629 is already precise and correct. The proposed move is redundant and does not improve clarity or doctrinal accuracy."
+            }
+          ],
+          "missed": [
+            {
+              "ids": [
+                24512,
+                24612
+              ],
+              "note": "These rows are part of the same cluster as #24550 (tax immunity for U.S. federal securities/instrumentalities) and are correctly merged in the plan. No additional action needed."
+            },
+            {
+              "ids": [
+                24570,
+                24678
+              ],
+              "note": "These rows are part of the same cluster as #24568 (localization of credits for taxation) and are correctly merged in the plan. No additional action needed."
+            },
+            {
+              "ids": [
+                24627,
+                24629
+              ],
+              "note": "These rows are distinct subtopics under special assessments (streets/sidewalks vs. notice to property owners) and are correctly identified as non-duplicates in the plan. No merge needed."
+            },
+            {
+              "ids": [
+                24602,
+                24710
+              ],
+              "note": "These rows are distinct sub-institutes of 'Special Assessments' (public parks vs. procedures) and should not be merged. The plan incorrectly merges them into #24595. They should remain separate or be reclassified as subtopics under #24595."
+            }
+          ]
+        },
+        "score": 0.85,
+        "score_reasons": [
+          "One false merge rejected (#24595 absorbs [24602, 24710]): -0.15",
+          "Two unsafe moves rejected (#24627, #24629): -0.05 each (total -0.10, capped at -0.2)",
+          "No missed duplicates identified by critique that were not already addressed in the plan",
+          "Consistency of reorganization: no additional penalty (plan is largely coherent except for the false merge and unsafe moves)"
+        ]
+      }
+    ],
+    "final_score": 0.85,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 24540,
+          "absorb_ids": [
+            24488
+          ],
+          "canonical_title": "Section 1231 Gains and Losses and Depreciation Recapture",
+          "canonical_path": "Tax Law > Federal Income Tax > Capital Gains and Losses",
+          "reason": "Both rows address the same doctrinal institute (Section 1231 gains/losses and depreciation recapture), and #24540's title and path are superior."
+        },
+        {
+          "canonical_id": 24550,
+          "absorb_ids": [
+            24512,
+            24612
+          ],
+          "canonical_title": "United States Securities and Instrumentalities",
+          "canonical_path": "Tax Law > Immunities From Taxation > Federal Instrumentalities and Property",
+          "reason": "All three rows cover tax immunity for U.S. federal securities/instrumentalities, and the canonical title reflects the broader scope."
+        },
+        {
+          "canonical_id": 24568,
+          "absorb_ids": [
+            24570,
+            24678
+          ],
+          "canonical_title": "Localization of Credits for Taxation",
+          "canonical_path": "Tax Law > Jurisdictional Limits",
+          "reason": "All three rows describe the same legal concept (localization of credits for taxation), and #24568's path is the most accurate."
+        },
+        {
+          "canonical_id": 24697,
+          "absorb_ids": [
+            24705
+          ],
+          "canonical_title": "Constitutional Validity of License Taxes",
+          "canonical_path": "Tax Law > Taxation of Occupations and Activities > License Taxes",
+          "reason": "Both rows address the same legal issue (constitutional validity of license taxes), and #24697's path is more direct."
+        }
+      ],
+      "moves": [],
+      "summary": "This reorganization consolidates duplicate entries in Tax and Revenue Law by merging rows that address the same doctrinal institutes (e.g., Section 1231 gains/losses, tax immunity for federal securities, and localization of tax credits) while preserving distinct subtopics like special assessments for public parks and taxation procedures. The canonical titles and paths are refined to reflect the broadest accurate scope."
+    },
+    "kept_ids": [
+      24540,
+      24488,
+      24550,
+      24512,
+      24612,
+      24568,
+      24570,
+      24678,
+      24595,
+      24602,
+      24710,
+      24627,
+      24629,
+      24697,
+      24705
+    ],
+    "absorbed_ids": [
+      24488,
+      24512,
+      24570,
+      24612,
+      24678,
+      24705
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.485584Z",
+  "end_time": "2026-12-10T02:31:30.584685Z",
+  "total_duration_ms": 528099,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

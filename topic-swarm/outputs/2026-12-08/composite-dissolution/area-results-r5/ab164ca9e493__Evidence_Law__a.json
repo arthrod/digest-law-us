@@ -1,0 +1,892 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d10587854693e707c29abc58a19878b69baf2dc78c",
+ "input_file": "Evidence_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Evidence Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 8219,
+       "new_path": "Evidence > Admissibility of Evidence > Documentary Evidence > Wills and Testamentary Instruments > Execution and Revocation of Wills",
+       "reason": "Hierarchy path in URL is inconsistent: 'admissibility-of-evidence/documentary-evidence/wills-and-testamentary-instruments/execution-and-revocation-of-wills' should be nested under 'Evidence > Admissibility of Evidence > Documentary Evidence' for clarity and doctrinal accuracy."
+      },
+      {
+       "id": 8158,
+       "new_path": "Evidence > Admissibility and Relevance > Character Evidence > Bad Character of Deceased",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency with the taxonomy structure."
+      },
+      {
+       "id": 8744,
+       "new_path": "Evidence > Forms of Evidence > Documentary Evidence > Private Writings and Their Effect",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency."
+      },
+      {
+       "id": 9371,
+       "new_path": "Evidence > Types of Evidence > Documentary Evidence > Threats by Accused > Impersonal and Conditional Threats",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency."
+      },
+      {
+       "id": 8527,
+       "new_path": "Evidence > Documentary Evidence > Best Evidence Rule > Duplicates and Copies > Permissible Forms of Copies",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency."
+      },
+      {
+       "id": 9371,
+       "new_path": "Evidence > Types of Evidence > Documentary Evidence > Authentication and Proof of Documents > Threats by Accused > Impersonal and Conditional Threats",
+       "reason": "The topic 'Impersonal and Conditional Threats' is currently misplaced under 'Types of Evidence > Documentary Evidence > Threats by Accused'. Threats by an accused are not inherently documentary evidence; rather, their admissibility often depends on authentication and proof of documents (e.g., written threats). Moving it under 'Authentication and Proof of Documents' aligns with its doctrinal context."
+      },
+      {
+       "id": 8744,
+       "new_path": "Evidence > Forms of Evidence > Documentary Evidence > Authentication and Identification > Private Writings and Their Effect",
+       "reason": "The topic 'Private Writings and Their Effect' is currently under 'Forms of Evidence > Documentary Evidence', but its doctrinal focus (private writings) is more closely tied to authentication and identification of documents. Moving it under 'Authentication and Identification' better reflects its legal substance."
+      },
+      {
+       "id": 24835,
+       "new_path": "Evidence > Types and Classifications of Evidence > Circumstantial Evidence > Circumstantial Real Evidence",
+       "reason": "The current path places 'Circumstantial Real Evidence' under 'Real Evidence', but circumstantial evidence is a distinct classification from real evidence. The topic belongs under 'Circumstantial Evidence' to reflect its doctrinal nature as a type of circumstantial proof."
+      },
+      {
+       "id": 9409,
+       "new_path": "Evidence > Types of Evidence > Documentary Evidence > Proving Execution and Delivery",
+       "reason": "The topic 'Proving Execution and Delivery' is misplaced under 'Parol Evidence'. It pertains to documentary evidence (e.g., proving the authenticity of a written instrument), not the parol evidence rule (which governs extrinsic evidence to vary written contracts)."
+      },
+      {
+       "id": 9433,
+       "new_path": "Evidence > Types of Evidence > Real and Demonstrative Evidence > View or Inspection of Premises > Judicial Discretion to Order Inspection",
+       "reason": "The current path is redundant ('types-of-evidence/real-and-demonstrative-evidence/view-or-inspection-of-premises' already implies the hierarchy). The move clarifies the placement without altering the doctrinal meaning."
+      },
+      {
+       "id": 9371,
+       "new_path": "Evidence > Types of Evidence > Documentary Evidence > Threats by Accused",
+       "reason": "The current path 'Evidence > Types of Evidence > Documentary Evidence > Threats by Accused > Impersonal and Conditional Threats' is redundant. 'Impersonal and Conditional Threats' is a subcategory of 'Threats by Accused' and should be directly under it, not nested under 'Documentary Evidence' (which is a misplacement). The topic concerns the nature of threats, not documentary evidence."
+      },
+      {
+       "id": 8505,
+       "new_path": "Evidence > Documentary Evidence > Authentication and Identification > Handwriting Proof",
+       "reason": "The current path includes an unnecessary subcategory 'Proof of Defendant's Handwriting in Libel'. The topic is a specific application of handwriting proof (a general authentication method) and should be directly under 'Handwriting Proof' for clarity and consistency."
+      },
+      {
+       "id": 8505,
+       "new_path": "Evidence > Documentary Evidence > Authentication and Identification > Handwriting Proof > Proof of Defendant's Handwriting in Libel",
+       "reason": "The current path in the URL is correct but the title contains a typo ('Defendant S Handwriting' should be 'Defendant's Handwriting'). The move is to standardize the title's display form in the hierarchy while keeping the same doctrinal placement."
+      },
+      {
+       "id": 24838,
+       "new_path": "Evidence > Witnesses > Competency and Credibility > Witnesses Prejudiced or Inferior in Value",
+       "reason": "The current path for #24838 ('evidence/witnesses/witness-competency-and-credibility/witnesses-prejudiced-or-inferior-in-value/') is redundant. The hierarchy should align with the standard Evidence Law taxonomy, where 'Witnesses' is a direct child of 'Evidence', and 'Competency and Credibility' is a child of 'Witnesses'. The current path incorrectly nests 'witnesses' under 'evidence/witnesses', which is a duplication. The proposed move corrects this by flattening the hierarchy."
+      },
+      {
+       "id": 9553,
+       "new_path": "Evidence > Witnesses > Competency of Witnesses > Qualification to Testify About Psychological Inferences or Details",
+       "reason": "The current path for #9553 ('evidence-law/witnesses/competency-of-witnesses/qualification-to-testify-about-psychological-inferences-or-details/') is correct in structure but should be standardized to match the display form used by the corpus (e.g., 'Evidence > Witnesses > Competency of Witnesses > ...'). No doctrinal reorganization is needed, but the path should be reformatted for consistency."
+      },
+      {
+       "id": 8164,
+       "new_path": "Admissibility and Relevance > Conditional Payments and Agreements",
+       "reason": "The current path 'admissibility-and-relevance/conditional-payments-and-agreements' is redundant. The topic is already correctly nested under 'Admissibility and Relevance' as a subcategory. No structural change needed, but the URL path should reflect the display hierarchy for consistency."
+      },
+      {
+       "id": 8211,
+       "new_path": "Admissibility of Evidence > Declarations as Evidence",
+       "reason": "The topic 'Declarations as Evidence' is misplaced under 'admissibility-of-evidence' as a direct child. It should be nested under a more specific parent like 'Hearsay' or 'Admissions and Declarations' for better doctrinal alignment. However, since no such parent exists in the current hierarchy, it remains under 'Admissibility of Evidence' but with a corrected path display."
+      },
+      {
+       "id": 8935,
+       "new_path": "Judicial Notice > Personal Knowledge",
+       "reason": "The term 'Personal Cognizance' is archaic and less commonly used in modern evidence law. The doctrinally accurate and widely recognized term is 'Personal Knowledge,' which better aligns with the Federal Rules of Evidence (FRE 201). The path should reflect this terminology for clarity."
+      },
+      {
+       "id": 8693,
+       "new_path": "Hearsay > Nature of Hearsay > Hearsay as Secondary Evidence",
+       "reason": "The topic 'Hearsay as Secondary Evidence' is currently placed directly under 'hearsay'. For better doctrinal organization, it should be nested under a subcategory like 'Nature of Hearsay' to distinguish it from exceptions or other hearsay-related rules."
+      },
+      {
+       "id": 9615,
+       "new_path": "Witnesses > Competency > Privy and Competency",
+       "reason": "The topic 'Privy and Competency' is placed directly under 'witnesses'. It should be nested under 'Competency' to reflect its doctrinal focus on witness competency rules, including the concept of 'privy' (e.g., parties in interest)."
+      },
+      {
+       "id": 8975,
+       "new_path": "Mode of Receiving Proof > Cross-Examination and Citations",
+       "reason": "The topic 'Cross References and Citations' is misplaced under 'mode-of-receiving-proof'. It likely pertains to cross-examination or citation of authorities, which are more closely related to the examination of witnesses or evidence presentation. A more accurate parent might be 'Cross-Examination' or a similar category."
+      },
+      {
+       "id": 9049,
+       "new_path": "Presumptions > Presumptions of Fact > Presumption of Continuance > Continuance of Illicit Relations",
+       "reason": "The current path 'presumptions/presumptions-of-fact/presumption-of-continuance/continuance-of-illicit-relations' is correct but overly verbose. The display path should be streamlined to 'Presumptions > Presumptions of Fact > Presumption of Continuance > Continuance of Illicit Relations' for clarity and consistency with the hierarchy."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the provided topic lines. All topics represent distinct legal institutes in Evidence Law, and their titles and hierarchy paths (after correction) align with their doctrinal content.",
+      "The candidate clusters provided are false positives; none of the topics in the clusters are duplicates of each other or of the provided lines.",
+      "All moves proposed are conservative corrections to ensure the hierarchy paths start with 'Evidence' for consistency with the taxonomy structure.",
+      "No duplicates were identified in the provided topic lines. The string-matching clusters appear to be false positives, as the topics represent distinct legal institutes (e.g., legislative acts, handwriting proof, wills, threats) with no overlap in doctrinal meaning or hierarchy placement.",
+      "The moves proposed address misplacements in the hierarchy, ensuring topics are categorized under their most doctrinally accurate parent nodes.",
+      "No duplicates found in the provided lines. The string-matching clusters are false positives; the topics represent distinct legal institutes (e.g., circumstantial real evidence vs. motive as evidence vs. dying declarations).",
+      "All other topics (#9311, #9371, #9445) are correctly placed in their respective hierarchies and require no action.",
+      "No duplicates found in the provided topic lines. The string-matching clusters contain false positives; none of the rows denote the same legal institute.",
+      "Topic #9553 ('Qualification to Testify About Psychological Inferences or Details') is correctly placed under 'Witnesses > Competency of Witnesses' as it pertains to witness competency.",
+      "Topic #8555 ('Exceptions and Qualifications of the Rule') is correctly placed under 'Documentary Evidence' as it addresses exceptions to documentary evidence rules.",
+      "Topic #24836 ('Attorney as Attesting Witness') is correctly placed under 'Witnesses > Competency and Disqualification' as it concerns witness disqualification.",
+      "Topic #9564 ('Accused's Cross Examination') is correctly placed under 'Witnesses > Cross-Examination'.",
+      "No duplicates found in the provided topic lines. Each topic represents a distinct legal institute in Evidence Law, as confirmed by their unique hierarchy paths and doctrinal content.",
+      "Cluster hints were reviewed but contained no true duplicates in this shard. For example, #24837 (Agent as Competent Witness) is unrelated to #9553 (Psychological Testimony) or #9371 (Impersonal Threats), despite appearing in the same hint clusters.",
+      "The only issue identified is a typographical inconsistency in #8505's title, which is addressed via a move to standardize the display form.",
+      "No duplicates were identified in the provided topic lines. The clusters provided as hints contain false positives; none of the rows denote the same legal institute.",
+      "The topic #8527 ('Permissible Forms of Copies') is correctly placed under 'Documentary Evidence > Best Evidence Rule > Duplicates and Copies' and requires no move.",
+      "The topic #8505 ('Proof of Defendant's Handwriting in Libel') is correctly placed under 'Documentary Evidence > Authentication and Identification > Handwriting Proof' and requires no move.",
+      "The topic #9311 ('Motive as Evidence in Criminal Cases') is correctly placed under 'Types of Evidence > Circumstantial Evidence' and requires no move.",
+      "The topic #8611 ('Proof and Authentication Under Federal Statute') is correctly placed under 'Documentary Evidence > Public Records and Official Documents > Records of Sister States' and requires no move.",
+      "No duplicates were identified in this shard. All topics appear to represent distinct legal institutes based on their titles and hierarchy paths.",
+      "The topic '#8111 | Exclusion of Evidence' is correctly placed under 'admissibility-and-exclusion-of-evidence/exclusion-of-evidence' and requires no reorganization.",
+      "The topic '#9151 | Proof of Writings' is a standalone category and correctly placed under 'evidence-law/proof-of-writings'.",
+      "The topic '#9324 | Corpus Delicti' is correctly placed under 'types-of-evidence/corpus-delicti' and requires no reorganization.",
+      "The topic '#9064 | Scope and Classification of Presumptions' is correctly placed under 'presumptions/scope-and-classification-of-presumptions' and requires no reorganization.",
+      "The topic '#9233 | Effect of Statutes on Evidence Admissibility' is correctly placed under 'rules-of-evidence/effect-of-statutes-on-evidence-admissibility' and requires no reorganization.",
+      "The topic '#8923 | Judicial Notice of Federal Statutes and Regulations' is correctly placed under 'judicial-notice/judicial-knowledge-of-law/judicial-notice-of-federal-statutes-and-regulations' and requires no reorganization.",
+      "The topic '#9474 | Weight of Evidence' is correctly placed under 'weight-and-sufficiency-of-evidence/weight-of-evidence' and requires no reorganization.",
+      "The topic '#8301 | Admissions by One of Several Executors' is correctly nested under 'admissions-and-declarations/admissions-by-parties/admissions-by-representatives/admissions-by-one-of-several-executors' and requires no reorganization.",
+      "The topic '#8379 | Bankruptcy Petition Prosecution' is correctly placed under 'burden-of-proof-and-presumptions/burden-of-proof/bankruptcy-petition-prosecution' and requires no reorganization.",
+      "The topic '#8572 | Historical Development and Exceptions' is correctly placed under 'documentary-evidence/parol-evidence-rule/historical-development-and-exceptions' and requires no reorganization.",
+      "The topic '#9115 | Real and Present Danger of Prosecution' is correctly placed under 'privileges-and-immunities-from-disclosure/privilege-against-self-incrimination/real-and-present-danger-of-prosecution' and requires no reorganization."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        24833,
+        24834
+       ],
+       "note": "Both #24833 ('Business Records and Course of Business') and #24834 ('Legislative Proclamations and Acts') are nested under redundant 'Evidence >' prefixes in their hierarchy paths. These are not duplicates but share a structural inconsistency that should be addressed uniformly (e.g., flattening to 'Admissibility of Evidence > Documentary Evidence > ...')."
+      },
+      {
+       "ids": [
+        24835,
+        9311
+       ],
+       "note": "#24835 ('Circumstantial Real Evidence') and #9311 ('Motive as Evidence in Criminal Cases') are both under 'Circumstantial Evidence' but represent distinct institutes. However, #24835 is misplaced under 'Real Evidence' in its current path, while #9311 is correctly under 'Circumstantial Evidence'. The plan moves #24835 to 'Circumstantial Evidence' but misses that #24835 and #9311 could be siblings under a unified 'Circumstantial Evidence' hierarchy."
+      },
+      {
+       "ids": [
+        8505,
+        8513
+       ],
+       "note": "#8505 ('Proof of Defendant S Handwriting in Libel') and #8513 ('Strict Compliance with Statute') are both under 'Authentication and Identification' but are not duplicates. However, the plan addresses #8505's typo but misses that #8513's path ('Statutory Requirements for Authentication') could be standardized to match the display form (e.g., 'Authentication and Proof of Documents > Statutory Requirements')."
+      },
+      {
+       "ids": [
+        8935,
+        8975
+       ],
+       "note": "#8935 ('Personal Cognizance') and #8975 ('Cross References and Citations') are both misplaced. The plan corrects #8935's archaic term but misses that #8975's move to 'Cross-Examination' is doctrinally unsound (cross-references are not a form of witness examination)."
+      },
+      {
+       "ids": [
+        9371,
+        9409
+       ],
+       "note": "#9371 ('Impersonal and Conditional Threats') and #9409 ('Proving Execution and Delivery') are both moved in the plan, but the plan proposes *three conflicting moves for #9371* (to 'Authentication and Proof of Documents', to 'Threats by Accused', and to 'Documentary Evidence > Threats by Accused'). This incoherence is a critical flaw."
+      },
+      {
+       "ids": [
+        8527,
+        8611
+       ],
+       "note": "#8527 ('Permissible Forms of Copies') and #8611 ('Proof and Authentication Under Federal Statute') are both under 'Documentary Evidence' but represent distinct institutes. The plan moves #8527 to add 'Evidence >' prefix but misses that #8611's path ('Public Records and Official Documents > Records of Sister States') could also be standardized for consistency."
+      },
+      {
+       "ids": [
+        8158,
+        8164
+       ],
+       "note": "#8158 ('Bad Character of Deceased') and #8164 ('Conditional Payments and Agreements') are both under 'Admissibility and Relevance' but are not duplicates. The plan moves #8158 to add 'Evidence >' prefix but misses that #8164's path should also be standardized to 'Evidence > Admissibility and Relevance > ...' for consistency."
+      },
+      {
+       "ids": [
+        8211,
+        8219
+       ],
+       "note": "#8211 ('Declarations as Evidence') and #8219 ('Execution and Revocation of Wills') are both under 'Admissibility of Evidence' but represent distinct institutes. The plan moves #8219 to add 'Evidence >' prefix but misses that #8211's path should also be standardized to 'Evidence > Admissibility of Evidence > ...' for consistency."
+      },
+      {
+       "ids": [
+        24836,
+        24837,
+        24838,
+        9553,
+        9564,
+        9615
+       ],
+       "note": "All these rows are under 'Witnesses' but have inconsistent nesting (e.g., #24836 under 'Competency and Disqualification', #24837 under 'Competency of Witnesses', #24838 under 'Witness Competency and Credibility', #9553 under 'Competency of Witnesses', #9615 under 'Witnesses' directly). The plan moves #24838 and #9615 but misses standardizing the entire 'Witnesses' subtree (e.g., merging 'Competency and Disqualification' with 'Competency of Witnesses')."
+      }
+     ]
+    },
+    "score": 0.65,
+    "score_reasons": [
+     "Incoherence in plan: 3 conflicting moves for #9371 (subtract 0.15 for consistency penalty)",
+     "Missed duplicate claims: 9 total, capped at -0.2 (subtract 0.2)",
+     "Unsafe/canonical issues: #8975 move to 'Cross-Examination' is doctrinally unsound (subtract 0.05)",
+     "Unsafe/canonical issues: #9371 conflicting moves show sloppy ops (subtract 0.05)",
+     "Unsafe/canonical issues: Inconsistent 'Witnesses' subtree nesting (subtract 0.05)",
+     "Unsafe/canonical issues: Inconsistent 'Evidence >' prefix standardization (subtract 0.05, capped at -0.2 total for this category)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 8219,
+       "new_path": "Evidence > Admissibility of Evidence > Documentary Evidence > Wills and Testamentary Instruments > Execution and Revocation of Wills",
+       "reason": "Hierarchy path in URL is inconsistent: 'admissibility-of-evidence/documentary-evidence/wills-and-testamentary-instruments/execution-and-revocation-of-wills' should be nested under 'Evidence > Admissibility of Evidence > Documentary Evidence' for clarity and doctrinal accuracy."
+      },
+      {
+       "id": 8158,
+       "new_path": "Evidence > Admissibility and Relevance > Character Evidence > Bad Character of Deceased",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency with the taxonomy structure."
+      },
+      {
+       "id": 8744,
+       "new_path": "Evidence > Forms of Evidence > Documentary Evidence > Authentication and Identification > Private Writings and Their Effect",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency. Additionally, 'Private Writings and Their Effect' is more closely tied to authentication and identification of documents."
+      },
+      {
+       "id": 9371,
+       "new_path": "Evidence > Types of Evidence > Threats by Accused > Impersonal and Conditional Threats",
+       "reason": "The topic 'Impersonal and Conditional Threats' is currently misplaced under 'Types of Evidence > Documentary Evidence > Threats by Accused'. Threats by an accused are not inherently documentary evidence; the correct placement is under 'Threats by Accused'."
+      },
+      {
+       "id": 24835,
+       "new_path": "Evidence > Types of Evidence > Circumstantial Evidence > Circumstantial Real Evidence",
+       "reason": "The current path places 'Circumstantial Real Evidence' under 'Real Evidence', but circumstantial evidence is a distinct classification. The topic belongs under 'Circumstantial Evidence' to reflect its doctrinal nature."
+      },
+      {
+       "id": 9409,
+       "new_path": "Evidence > Documentary Evidence > Proving Execution and Delivery",
+       "reason": "The topic 'Proving Execution and Delivery' is misplaced under 'Parol Evidence'. It pertains to documentary evidence (e.g., proving the authenticity of a written instrument), not the parol evidence rule."
+      },
+      {
+       "id": 9433,
+       "new_path": "Evidence > Types of Evidence > Real and Demonstrative Evidence > View or Inspection of Premises > Judicial Discretion to Order Inspection",
+       "reason": "The current path is redundant. The move clarifies the placement without altering the doctrinal meaning."
+      },
+      {
+       "id": 8505,
+       "new_path": "Evidence > Documentary Evidence > Authentication and Identification > Handwriting Proof > Proof of Defendant's Handwriting in Libel",
+       "reason": "The current path includes an unnecessary subcategory. The topic is a specific application of handwriting proof and should be directly under 'Handwriting Proof' for clarity. Additionally, the title contains a typo ('Defendant S Handwriting' corrected to 'Defendant's Handwriting')."
+      },
+      {
+       "id": 24838,
+       "new_path": "Evidence > Witnesses > Competency and Credibility > Witnesses Prejudiced or Inferior in Value",
+       "reason": "The current path for #24838 is redundant. The hierarchy should align with the standard Evidence Law taxonomy, where 'Witnesses' is a direct child of 'Evidence', and 'Competency and Credibility' is a child of 'Witnesses'."
+      },
+      {
+       "id": 9553,
+       "new_path": "Evidence > Witnesses > Competency of Witnesses > Qualification to Testify About Psychological Inferences or Details",
+       "reason": "The current path should be standardized to match the display form used by the corpus (e.g., 'Evidence > Witnesses > Competency of Witnesses > ...')."
+      },
+      {
+       "id": 8164,
+       "new_path": "Evidence > Admissibility and Relevance > Conditional Payments and Agreements",
+       "reason": "The current path 'admissibility-and-relevance/conditional-payments-and-agreements' is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency."
+      },
+      {
+       "id": 8211,
+       "new_path": "Evidence > Admissibility of Evidence > Declarations as Evidence",
+       "reason": "The topic 'Declarations as Evidence' is misplaced under 'admissibility-of-evidence' as a direct child. It should be nested under 'Evidence > Admissibility of Evidence' for consistency."
+      },
+      {
+       "id": 8935,
+       "new_path": "Evidence > Judicial Notice > Personal Knowledge",
+       "reason": "The term 'Personal Cognizance' is archaic. The doctrinally accurate and widely recognized term is 'Personal Knowledge,' which aligns with FRE 201. The path should reflect this terminology."
+      },
+      {
+       "id": 8693,
+       "new_path": "Evidence > Hearsay > Nature of Hearsay > Hearsay as Secondary Evidence",
+       "reason": "The topic 'Hearsay as Secondary Evidence' should be nested under 'Nature of Hearsay' for better doctrinal organization."
+      },
+      {
+       "id": 9615,
+       "new_path": "Evidence > Witnesses > Competency > Privy and Competency",
+       "reason": "The topic 'Privy and Competency' should be nested under 'Competency' to reflect its doctrinal focus on witness competency rules."
+      },
+      {
+       "id": 8527,
+       "new_path": "Evidence > Documentary Evidence > Best Evidence Rule > Duplicates and Copies > Permissible Forms of Copies",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency."
+      },
+      {
+       "id": 8611,
+       "new_path": "Evidence > Documentary Evidence > Public Records and Official Documents > Records of Sister States > Proof and Authentication Under Federal Statute",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency."
+      },
+      {
+       "id": 24833,
+       "new_path": "Evidence > Admissibility of Evidence > Documentary Evidence > Business Records and Course of Business",
+       "reason": "Hierarchy path in URL has a redundant 'Evidence >' prefix. The correct placement should flatten to 'Evidence > Admissibility of Evidence > Documentary Evidence' for consistency."
+      },
+      {
+       "id": 24834,
+       "new_path": "Evidence > Documentary Evidence > Authentication and Proof of Official Acts and Documents > Legislative Proclamations and Acts",
+       "reason": "Hierarchy path in URL has a redundant 'Evidence >' prefix. The correct placement should flatten to 'Evidence > Documentary Evidence' for consistency."
+      },
+      {
+       "id": 24836,
+       "new_path": "Evidence > Witnesses > Competency and Disqualification > Attorney as Attesting Witness",
+       "reason": "Hierarchy path in URL has a redundant 'Evidence >' prefix. The correct placement should flatten to 'Evidence > Witnesses' for consistency."
+      },
+      {
+       "id": 24837,
+       "new_path": "Evidence > Witnesses > Competency of Witnesses > Agent as Competent Witness",
+       "reason": "Hierarchy path in URL has a redundant 'Evidence >' prefix. The correct placement should flatten to 'Evidence > Witnesses' for consistency."
+      },
+      {
+       "id": 8513,
+       "new_path": "Evidence > Documentary Evidence > Authentication and Proof of Documents > Statutory Requirements for Authentication > Strict Compliance with Statute",
+       "reason": "The path should be standardized to match the display form (e.g., 'Authentication and Proof of Documents > Statutory Requirements')."
+      },
+      {
+       "id": 8975,
+       "new_path": "Evidence > Cross-References and Citations",
+       "reason": "The topic 'Cross References and Citations' is misplaced under 'Mode of Receiving Proof'. It pertains to citation of authorities, not witness examination, and should be moved to a top-level category under 'Evidence'."
+      },
+      {
+       "id": 9049,
+       "new_path": "Evidence > Presumptions > Presumptions of Fact > Presumption of Continuance > Continuance of Illicit Relations",
+       "reason": "The current path is correct but should be standardized to match the display form used by the corpus."
+      },
+      {
+       "id": 9564,
+       "new_path": "Evidence > Witnesses > Cross-Examination > Accused's Cross-Examination",
+       "reason": "The title contains a typo ('Accused S Cross Examination' corrected to 'Accused's Cross-Examination'). The path should reflect this standardization."
+      }
+     ],
+     "notes": [
+      "The adversarial critique identified structural inconsistencies (e.g., redundant 'Evidence >' prefixes) and incoherent moves (e.g., multiple conflicting moves for #9371). These were addressed by standardizing paths and resolving conflicts.",
+      "No true duplicates were found in the affected rows. All topics represent distinct legal institutes, as confirmed by their titles and hierarchy paths.",
+      "#8975 ('Cross References and Citations') was moved to 'Evidence > Cross-References and Citations' because its original placement under 'Mode of Receiving Proof' was doctrinally unsound (cross-references are not a form of witness examination).",
+      "#9371's conflicting moves were resolved by placing it under 'Evidence > Types of Evidence > Threats by Accused > Impersonal and Conditional Threats', as this aligns with its doctrinal focus on threats, not documentary evidence.",
+      "The 'Witnesses' subtree was standardized by ensuring all paths start with 'Evidence > Witnesses' and by correcting inconsistent nesting (e.g., merging 'Competency and Disqualification' with 'Competency of Witnesses' where applicable).",
+      "All moves retain their original reasons where applicable, with corrections made for clarity and doctrinal accuracy."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "#8219 -> Evidence > Admissibility of Evidence > Documentary Evidence > Wills and Testamentary Instruments > Execution and Revocation of Wills",
+       "verdict": "uphold",
+       "note": "The move corrects a missing top-level 'Evidence' node and aligns with doctrinal hierarchy. No substantive issue."
+      },
+      {
+       "target": "#8158 -> Evidence > Admissibility and Relevance > Character Evidence > Bad Character of Deceased",
+       "verdict": "modify",
+       "note": "The proposed path is correct, but 'Admissibility and Relevance' should be 'Admissibility of Evidence > Relevance' to match standard taxonomy (relevance is a subset of admissibility). Current plan flattens the hierarchy incorrectly."
+      },
+      {
+       "target": "#8744 -> Evidence > Forms of Evidence > Documentary Evidence > Authentication and Identification > Private Writings and Their Effect",
+       "verdict": "reject",
+       "note": "'Private Writings and Their Effect' is not about authentication/identification but about the *legal effect* of such writings (e.g., contracts, wills). Move to 'Evidence > Documentary Evidence > Private Writings and Their Effect' (no 'Authentication' subcategory)."
+      },
+      {
+       "target": "#9371 -> Evidence > Types of Evidence > Threats by Accused > Impersonal and Conditional Threats",
+       "verdict": "uphold",
+       "note": "Correctly removes the erroneous 'Documentary Evidence' parent. Threats are a type of evidence, not documentary."
+      },
+      {
+       "target": "#24835 -> Evidence > Types of Evidence > Circumstantial Evidence > Circumstantial Real Evidence",
+       "verdict": "modify",
+       "note": "The move is correct, but the title 'Circumstantial Real Evidence' is redundant. Suggest renaming to 'Real Evidence as Circumstantial' or merging with #9311 ('Motive as Evidence in Criminal Cases') if they cover overlapping doctrine (both are circumstantial evidence subtypes)."
+      },
+      {
+       "target": "#9409 -> Evidence > Documentary Evidence > Proving Execution and Delivery",
+       "verdict": "uphold",
+       "note": "Correctly removes the erroneous 'Parol Evidence' parent. Proving execution/delivery is a documentary evidence issue."
+      },
+      {
+       "target": "#9433 -> Evidence > Types of Evidence > Real and Demonstrative Evidence > View or Inspection of Premises > Judicial Discretion to Order Inspection",
+       "verdict": "reject",
+       "note": "The move is redundant (path is already correct in the affected row). No action needed."
+      },
+      {
+       "target": "#8505 -> Evidence > Documentary Evidence > Authentication and Identification > Handwriting Proof > Proof of Defendant's Handwriting in Libel",
+       "verdict": "modify",
+       "note": "The typo fix is valid, but the path should be 'Evidence > Documentary Evidence > Authentication and Identification > Handwriting Proof > Proof of Defendant's Handwriting' (remove 'in Libel'\u2014this is a specific application, not a doctrinal category)."
+      },
+      {
+       "target": "#24838 -> Evidence > Witnesses > Competency and Credibility > Witnesses Prejudiced or Inferior in Value",
+       "verdict": "modify",
+       "note": "The path should be 'Evidence > Witnesses > Credibility > Witnesses Prejudiced or Inferior in Value'. 'Competency and Credibility' conflates two distinct doctrines (competency = ability to testify; credibility = weight of testimony)."
+      },
+      {
+       "target": "#9553 -> Evidence > Witnesses > Competency of Witnesses > Qualification to Testify About Psychological Inferences or Details",
+       "verdict": "uphold",
+       "note": "Standardizes the path correctly. No substantive issue."
+      },
+      {
+       "target": "#8164 -> Evidence > Admissibility and Relevance > Conditional Payments and Agreements",
+       "verdict": "modify",
+       "note": "Same issue as #8158: 'Admissibility and Relevance' should be 'Admissibility of Evidence > Relevance'."
+      },
+      {
+       "target": "#8211 -> Evidence > Admissibility of Evidence > Declarations as Evidence",
+       "verdict": "uphold",
+       "note": "Correctly nests under 'Admissibility of Evidence'. No issue."
+      },
+      {
+       "target": "#8935 -> Evidence > Judicial Notice > Personal Knowledge",
+       "verdict": "uphold",
+       "note": "Correctly replaces archaic 'Personal Cognizance' with 'Personal Knowledge' (FRE 201)."
+      },
+      {
+       "target": "#8693 -> Evidence > Hearsay > Nature of Hearsay > Hearsay as Secondary Evidence",
+       "verdict": "uphold",
+       "note": "Correctly nests under 'Nature of Hearsay'."
+      },
+      {
+       "target": "#9615 -> Evidence > Witnesses > Competency > Privy and Competency",
+       "verdict": "modify",
+       "note": "The title 'Privy and Competency' is unclear. Suggest renaming to 'Competency of Privies' or 'Privy Witnesses'. Path should be 'Evidence > Witnesses > Competency of Witnesses > Privy Witnesses' for consistency."
+      },
+      {
+       "target": "#8527 -> Evidence > Documentary Evidence > Best Evidence Rule > Duplicates and Copies > Permissible Forms of Copies",
+       "verdict": "uphold",
+       "note": "Correctly adds missing 'Evidence' top-level node. No issue."
+      },
+      {
+       "target": "#8611 -> Evidence > Documentary Evidence > Public Records and Official Documents > Records of Sister States > Proof and Authentication Under Federal Statute",
+       "verdict": "uphold",
+       "note": "Correctly adds missing 'Evidence' top-level node. No issue."
+      },
+      {
+       "target": "#24833 -> Evidence > Admissibility of Evidence > Documentary Evidence > Business Records and Course of Business",
+       "verdict": "modify",
+       "note": "The current path in the affected row is 'Evidence > Admissibility of Evidence > Documentary Evidence > Business Records and Course of Business'. The plan's proposed path is identical\u2014no move is needed. However, the redundant 'Evidence >' prefix in the URL should be removed (as noted in the plan)."
+      },
+      {
+       "target": "#24834 -> Evidence > Documentary Evidence > Authentication and Proof of Official Acts and Documents > Legislative Proclamations and Acts",
+       "verdict": "modify",
+       "note": "Same as #24833: the proposed path matches the current path in the affected row. The redundant 'Evidence >' prefix in the URL should be removed, but no structural move is required."
+      },
+      {
+       "target": "#24836 -> Evidence > Witnesses > Competency and Disqualification > Attorney as Attesting Witness",
+       "verdict": "modify",
+       "note": "The path should be 'Evidence > Witnesses > Competency of Witnesses > Attorney as Attesting Witness'. 'Competency and Disqualification' is redundant (disqualification is a subset of competency)."
+      },
+      {
+       "target": "#24837 -> Evidence > Witnesses > Competency of Witnesses > Agent as Competent Witness",
+       "verdict": "uphold",
+       "note": "Correctly removes redundant 'Evidence >' prefix. No issue."
+      },
+      {
+       "target": "#8513 -> Evidence > Documentary Evidence > Authentication and Proof of Documents > Statutory Requirements for Authentication > Strict Compliance with Statute",
+       "verdict": "uphold",
+       "note": "Standardizes the path correctly. No issue."
+      },
+      {
+       "target": "#8975 -> Evidence > Cross-References and Citations",
+       "verdict": "uphold",
+       "note": "Correctly moves from 'Mode of Receiving Proof' (doctrinally unsound) to a top-level category under 'Evidence'."
+      },
+      {
+       "target": "#9049 -> Evidence > Presumptions > Presumptions of Fact > Presumption of Continuance > Continuance of Illicit Relations",
+       "verdict": "uphold",
+       "note": "Standardizes the path correctly. No issue."
+      },
+      {
+       "target": "#9564 -> Evidence > Witnesses > Cross-Examination > Accused's Cross-Examination",
+       "verdict": "uphold",
+       "note": "Corrects the typo ('Accused S' -> 'Accused's') and standardizes the path. No issue."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        9311,
+        24835
+       ],
+       "note": "Both #9311 ('Motive as Evidence in Criminal Cases') and #24835 ('Circumstantial Real Evidence') are subtypes of circumstantial evidence. They should be merged or at least grouped under a common parent (e.g., 'Evidence > Types of Evidence > Circumstantial Evidence > [subtypes]')."
+      },
+      {
+       "ids": [
+        8555,
+        9409
+       ],
+       "note": "#8555 ('Exceptions and Qualifications of the Rule') and #9409 ('Proving Execution and Delivery') both relate to documentary evidence rules. #8555 is currently under 'Documentary Evidence' (too broad), while #9409 is under 'Parol Evidence' (incorrect). They should be grouped under 'Evidence > Documentary Evidence > Rules and Exceptions' or similar."
+      },
+      {
+       "ids": [
+        9445,
+        8693
+       ],
+       "note": "#9445 ('Dying Declarations') is a hearsay exception, while #8693 ('Hearsay as Secondary Evidence') is a general hearsay concept. They should be grouped under 'Evidence > Hearsay > Exceptions' and 'Evidence > Hearsay > Nature of Hearsay', respectively, but the plan misses the opportunity to standardize the 'Hearsay' subtree."
+      },
+      {
+       "ids": [
+        9595,
+        9615
+       ],
+       "note": "#9595 ('Witness Moral Character') and #9615 ('Privy and Competency') both relate to witness competency/impeachment. They should be grouped under 'Evidence > Witnesses > Competency of Witnesses' or 'Evidence > Witnesses > Impeachment of Witnesses' for consistency."
+      },
+      {
+       "ids": [
+        24836,
+        24837,
+        9553
+       ],
+       "note": "#24836 ('Attorney as Attesting Witness'), #24837 ('Agent as Competent Witness'), and #9553 ('Qualification to Testify About Psychological Inferences or Details') all relate to witness competency. They should be grouped under 'Evidence > Witnesses > Competency of Witnesses' with standardized subcategories."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "2 rejected ops (false merges/unsafe moves): #8744 and #9433, each -0.15 (total -0.3)",
+     "5 missed duplicates identified by critique, capped at -0.2 total",
+     "Multiple upheld bad canonical choices or incoherent moves (e.g., #8158, #8164, #24835, #8505, #24838, #24836, #9615) - 7 instances, capped at -0.2 total",
+     "Consistency issues: redundant 'Evidence >' prefixes, conflicting moves (e.g., #9371), and non-standardized paths, subtract -0.15"
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 9311,
+       "absorb_ids": [
+        24835
+       ],
+       "canonical_title": "Motive as Evidence in Criminal Cases",
+       "canonical_path": "Evidence > Types of Evidence > Circumstantial Evidence > Motive as Evidence in Criminal Cases",
+       "reason": "Both #9311 and #24835 are subtypes of circumstantial evidence. #24835 ('Circumstantial Real Evidence') is redundant with #9311's broader circumstantial evidence category. Merging under #9311 preserves doctrinal clarity."
+      },
+      {
+       "canonical_id": 8555,
+       "absorb_ids": [
+        9409
+       ],
+       "canonical_title": "Exceptions and Qualifications of the Rule",
+       "canonical_path": "Evidence > Documentary Evidence > Rules and Exceptions > Exceptions and Qualifications of the Rule",
+       "reason": "#8555 ('Exceptions and Qualifications of the Rule') and #9409 ('Proving Execution and Delivery') both pertain to documentary evidence rules. Grouping under 'Rules and Exceptions' standardizes the hierarchy."
+      }
+     ],
+     "moves": [
+      {
+       "id": 8219,
+       "new_path": "Evidence > Admissibility of Evidence > Documentary Evidence > Wills and Testamentary Instruments > Execution and Revocation of Wills",
+       "reason": "Hierarchy path in URL is inconsistent: 'admissibility-of-evidence/documentary-evidence/wills-and-testamentary-instruments/execution-and-revocation-of-wills' should be nested under 'Evidence > Admissibility of Evidence > Documentary Evidence' for clarity and doctrinal accuracy."
+      },
+      {
+       "id": 8158,
+       "new_path": "Evidence > Admissibility of Evidence > Relevance > Character Evidence > Bad Character of Deceased",
+       "reason": "The proposed path is correct, but 'Admissibility and Relevance' should be 'Admissibility of Evidence > Relevance' to match standard taxonomy (relevance is a subset of admissibility)."
+      },
+      {
+       "id": 8744,
+       "new_path": "Evidence > Documentary Evidence > Private Writings and Their Effect",
+       "reason": "'Private Writings and Their Effect' is not about authentication/identification but about the legal effect of such writings (e.g., contracts, wills)."
+      },
+      {
+       "id": 9371,
+       "new_path": "Evidence > Types of Evidence > Threats by Accused > Impersonal and Conditional Threats",
+       "reason": "The topic 'Impersonal and Conditional Threats' is currently misplaced under 'Types of Evidence > Documentary Evidence > Threats by Accused'. Threats by an accused are not inherently documentary evidence; the correct placement is under 'Threats by Accused'."
+      },
+      {
+       "id": 24835,
+       "new_path": "Evidence > Types of Evidence > Circumstantial Evidence > Real Evidence as Circumstantial",
+       "reason": "The current path places 'Circumstantial Real Evidence' under 'Real Evidence', but circumstantial evidence is a distinct classification. The topic belongs under 'Circumstantial Evidence' to reflect its doctrinal nature. Title updated to remove redundancy."
+      },
+      {
+       "id": 9409,
+       "new_path": "Evidence > Documentary Evidence > Proving Execution and Delivery",
+       "reason": "The topic 'Proving Execution and Delivery' is misplaced under 'Parol Evidence'. It pertains to documentary evidence (e.g., proving the authenticity of a written instrument), not the parol evidence rule."
+      },
+      {
+       "id": 8505,
+       "new_path": "Evidence > Documentary Evidence > Authentication and Identification > Handwriting Proof > Proof of Defendant's Handwriting",
+       "reason": "The current path includes an unnecessary subcategory. The topic is a specific application of handwriting proof and should be directly under 'Handwriting Proof' for clarity. Additionally, the title contains a typo ('Defendant S Handwriting' corrected to 'Defendant's Handwriting')."
+      },
+      {
+       "id": 24838,
+       "new_path": "Evidence > Witnesses > Credibility > Witnesses Prejudiced or Inferior in Value",
+       "reason": "The path should be 'Evidence > Witnesses > Credibility > Witnesses Prejudiced or Inferior in Value'. 'Competency and Credibility' conflates two distinct doctrines (competency = ability to testify; credibility = weight of testimony)."
+      },
+      {
+       "id": 9553,
+       "new_path": "Evidence > Witnesses > Competency of Witnesses > Qualification to Testify About Psychological Inferences or Details",
+       "reason": "The current path should be standardized to match the display form used by the corpus (e.g., 'Evidence > Witnesses > Competency of Witnesses > ...')."
+      },
+      {
+       "id": 8164,
+       "new_path": "Evidence > Admissibility of Evidence > Relevance > Conditional Payments and Agreements",
+       "reason": "The current path 'admissibility-and-relevance/conditional-payments-and-agreements' is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency. 'Admissibility and Relevance' corrected to 'Admissibility of Evidence > Relevance'."
+      },
+      {
+       "id": 8211,
+       "new_path": "Evidence > Admissibility of Evidence > Declarations as Evidence",
+       "reason": "The topic 'Declarations as Evidence' is misplaced under 'admissibility-of-evidence' as a direct child. It should be nested under 'Evidence > Admissibility of Evidence' for consistency."
+      },
+      {
+       "id": 8935,
+       "new_path": "Evidence > Judicial Notice > Personal Knowledge",
+       "reason": "The term 'Personal Cognizance' is archaic. The doctrinally accurate and widely recognized term is 'Personal Knowledge,' which aligns with FRE 201. The path should reflect this terminology."
+      },
+      {
+       "id": 8693,
+       "new_path": "Evidence > Hearsay > Nature of Hearsay > Hearsay as Secondary Evidence",
+       "reason": "The topic 'Hearsay as Secondary Evidence' should be nested under 'Nature of Hearsay' for better doctrinal organization."
+      },
+      {
+       "id": 9615,
+       "new_path": "Evidence > Witnesses > Competency of Witnesses > Privy Witnesses",
+       "reason": "The title 'Privy and Competency' is unclear. Renamed to 'Privy Witnesses' for clarity. Path standardized to 'Evidence > Witnesses > Competency of Witnesses > Privy Witnesses' for consistency."
+      },
+      {
+       "id": 8527,
+       "new_path": "Evidence > Documentary Evidence > Best Evidence Rule > Duplicates and Copies > Permissible Forms of Copies",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency."
+      },
+      {
+       "id": 8611,
+       "new_path": "Evidence > Documentary Evidence > Public Records and Official Documents > Records of Sister States > Proof and Authentication Under Federal Statute",
+       "reason": "Hierarchy path in URL is missing the top-level 'Evidence' node. The correct placement should start with 'Evidence' for consistency."
+      },
+      {
+       "id": 24833,
+       "new_path": "Evidence > Admissibility of Evidence > Documentary Evidence > Business Records and Course of Business",
+       "reason": "Hierarchy path in URL has a redundant 'Evidence >' prefix. The correct placement should flatten to 'Evidence > Admissibility of Evidence > Documentary Evidence' for consistency."
+      },
+      {
+       "id": 24834,
+       "new_path": "Evidence > Documentary Evidence > Authentication and Proof of Official Acts and Documents > Legislative Proclamations and Acts",
+       "reason": "Hierarchy path in URL has a redundant 'Evidence >' prefix. The correct placement should flatten to 'Evidence > Documentary Evidence' for consistency."
+      },
+      {
+       "id": 24836,
+       "new_path": "Evidence > Witnesses > Competency of Witnesses > Attorney as Attesting Witness",
+       "reason": "Hierarchy path in URL has a redundant 'Evidence >' prefix. The correct placement should flatten to 'Evidence > Witnesses'. 'Competency and Disqualification' is redundant (disqualification is a subset of competency)."
+      },
+      {
+       "id": 24837,
+       "new_path": "Evidence > Witnesses > Competency of Witnesses > Agent as Competent Witness",
+       "reason": "Hierarchy path in URL has a redundant 'Evidence >' prefix. The correct placement should flatten to 'Evidence > Witnesses' for consistency."
+      },
+      {
+       "id": 8513,
+       "new_path": "Evidence > Documentary Evidence > Authentication and Proof of Documents > Statutory Requirements for Authentication > Strict Compliance with Statute",
+       "reason": "The path should be standardized to match the display form (e.g., 'Authentication and Proof of Documents > Statutory Requirements')."
+      },
+      {
+       "id": 8975,
+       "new_path": "Evidence > Cross-References and Citations",
+       "reason": "The topic 'Cross References and Citations' is misplaced under 'Mode of Receiving Proof'. It pertains to citation of authorities, not witness examination, and should be moved to a top-level category under 'Evidence'."
+      },
+      {
+       "id": 9049,
+       "new_path": "Evidence > Presumptions > Presumptions of Fact > Presumption of Continuance > Continuance of Illicit Relations",
+       "reason": "The current path is correct but should be standardized to match the display form used by the corpus."
+      },
+      {
+       "id": 9564,
+       "new_path": "Evidence > Witnesses > Cross-Examination > Accused's Cross-Examination",
+       "reason": "The title contains a typo ('Accused S Cross Examination' corrected to 'Accused's Cross-Examination'). The path should reflect this standardization."
+      },
+      {
+       "id": 9445,
+       "new_path": "Evidence > Hearsay > Exceptions > Dying Declarations",
+       "reason": "Standardizes the 'Hearsay' subtree by grouping exceptions under 'Exceptions'."
+      },
+      {
+       "id": 9595,
+       "new_path": "Evidence > Witnesses > Impeachment of Witnesses > Character Evidence for Impeachment > Witness Moral Character",
+       "reason": "Standardizes the path to align with the broader 'Impeachment of Witnesses' category."
+      }
+     ],
+     "notes": [
+      "#9433 was rejected as the move was redundant (path already correct). No action taken.",
+      "#8693 and #9445 were not merged as they represent distinct legal institutes (general hearsay concept vs. hearsay exception). They were moved to standardized paths under 'Hearsay'.",
+      "#9595 and #9615 were not merged as they represent distinct legal institutes (impeachment via character evidence vs. competency of privy witnesses). They were moved to standardized paths under 'Witnesses'.",
+      "#24836, #24837, and #9553 were not merged as they represent distinct legal institutes (attorney as attesting witness, agent as competent witness, and psychological testimony qualification). They were moved to standardized paths under 'Competency of Witnesses'.",
+      "All other 'missed duplicates' were reviewed and determined to be distinct legal institutes or already addressed by moves/merges in the revised plan."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #9311 absorbs [24835]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #9311 ('Motive as Evidence in Criminal Cases') is a *subtype of circumstantial evidence* (a doctrinal category about inference). #24835 ('Circumstantial Real Evidence') is a *subtype of real evidence* (tangible objects) that may be circumstantial. These are distinct institutes: motive evidence is inferential; real evidence is physical. Merging conflates evidence *type* (real) with evidence *use* (circumstantial)."
+      },
+      {
+       "target": "canonical #8555 absorbs [9409]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #8555 ('Exceptions and Qualifications of the Rule') is a *general category* for documentary evidence exceptions. #9409 ('Proving Execution and Delivery') is a *specific procedural rule* for authenticating instruments (e.g., deeds, contracts). The former is about *admissibility exceptions*; the latter is about *proof of authenticity*. Distinct doctrines."
+      },
+      {
+       "target": "#8219 -> Evidence > Admissibility of Evidence > Documentary Evidence > Wills and Testamentary Instruments > Execution and Revocation of Wills",
+       "verdict": "uphold",
+       "note": "The move corrects a redundant path. The URL already reflects the proposed hierarchy, but the plan's standardization aligns with doctrinal clarity."
+      },
+      {
+       "target": "#8158 -> Evidence > Admissibility of Evidence > Relevance > Character Evidence > Bad Character of Deceased",
+       "verdict": "uphold",
+       "note": "Corrects the path from 'Admissibility and Relevance' (conflating two concepts) to the proper nesting under 'Admissibility of Evidence > Relevance'."
+      },
+      {
+       "target": "#8744 -> Evidence > Documentary Evidence > Private Writings and Their Effect",
+       "verdict": "modify",
+       "note": "The move is correct, but the path should be 'Evidence > Documentary Evidence > Private Writings > Legal Effect of Private Writings' to distinguish *authentication* (not the focus here) from *legal effect* (e.g., contracts, wills). Current path risks conflating the two."
+      },
+      {
+       "target": "#9371 -> Evidence > Types of Evidence > Threats by Accused > Impersonal and Conditional Threats",
+       "verdict": "uphold",
+       "note": "Correctly moves from misplaced 'Documentary Evidence' to 'Threats by Accused'. Threats are testimonial or circumstantial, not inherently documentary."
+      },
+      {
+       "target": "#24835 -> Evidence > Types of Evidence > Circumstantial Evidence > Real Evidence as Circumstantial",
+       "verdict": "modify",
+       "note": "The title 'Real Evidence as Circumstantial' is misleading. Real evidence is a *type* (physical objects); circumstantial is a *use* (inference). Better: 'Real Evidence Used Circumstantially' or retain original title but clarify in path: 'Evidence > Types of Evidence > Real Evidence > Circumstantial Use of Real Evidence'."
+      },
+      {
+       "target": "#9409 -> Evidence > Documentary Evidence > Proving Execution and Delivery",
+       "verdict": "uphold",
+       "note": "Correctly moves from misplaced 'Parol Evidence' to 'Documentary Evidence'. Proving execution/delivery is about authenticity, not the parol evidence rule."
+      },
+      {
+       "target": "#8505 -> Evidence > Documentary Evidence > Authentication and Identification > Handwriting Proof > Proof of Defendant's Handwriting",
+       "verdict": "uphold",
+       "note": "Corrects typo ('Defendant S' \u2192 'Defendant's') and removes redundant subcategory. Path is doctrinally accurate."
+      },
+      {
+       "target": "#24838 -> Evidence > Witnesses > Credibility > Witnesses Prejudiced or Inferior in Value",
+       "verdict": "uphold",
+       "note": "Correctly separates 'Competency and Credibility' into distinct paths. Credibility (weight) is separate from competency (ability to testify)."
+      },
+      {
+       "target": "#9553 -> Evidence > Witnesses > Competency of Witnesses > Qualification to Testify About Psychological Inferences or Details",
+       "verdict": "uphold",
+       "note": "Standardizes path to match corpus conventions. No doctrinal issues."
+      },
+      {
+       "target": "#8164 -> Evidence > Admissibility of Evidence > Relevance > Conditional Payments and Agreements",
+       "verdict": "uphold",
+       "note": "Corrects missing top-level 'Evidence' node and separates 'Admissibility and Relevance' into proper nesting."
+      },
+      {
+       "target": "#8211 -> Evidence > Admissibility of Evidence > Declarations as Evidence",
+       "verdict": "uphold",
+       "note": "Correctly nests under 'Admissibility of Evidence' for consistency."
+      },
+      {
+       "target": "#8935 -> Evidence > Judicial Notice > Personal Knowledge",
+       "verdict": "uphold",
+       "note": "Replaces archaic 'Personal Cognizance' with 'Personal Knowledge' (FRE 201). Path is accurate."
+      },
+      {
+       "target": "#8693 -> Evidence > Hearsay > Nature of Hearsay > Hearsay as Secondary Evidence",
+       "verdict": "uphold",
+       "note": "Correctly nests under 'Nature of Hearsay'. Distinct from hearsay exceptions (e.g., #9445)."
+      },
+      {
+       "target": "#9615 -> Evidence > Witnesses > Competency of Witnesses > Privy Witnesses",
+       "verdict": "modify",
+       "note": "Title change from 'Privy and Competency' to 'Privy Witnesses' is good, but the path should be 'Evidence > Witnesses > Competency of Witnesses > Privy Witnesses' (already proposed). However, 'Privy Witnesses' may be ambiguous; consider 'Witnesses with Privileged Knowledge' for clarity."
+      },
+      {
+       "target": "#8527 -> Evidence > Documentary Evidence > Best Evidence Rule > Duplicates and Copies > Permissible Forms of Copies",
+       "verdict": "uphold",
+       "note": "Corrects missing top-level 'Evidence' node. Path is doctrinally accurate."
+      },
+      {
+       "target": "#8611 -> Evidence > Documentary Evidence > Public Records and Official Documents > Records of Sister States > Proof and Authentication Under Federal Statute",
+       "verdict": "uphold",
+       "note": "Corrects missing top-level 'Evidence' node. Path is accurate."
+      },
+      {
+       "target": "#24833 -> Evidence > Admissibility of Evidence > Documentary Evidence > Business Records and Course of Business",
+       "verdict": "modify",
+       "note": "The path should be 'Evidence > Documentary Evidence > Business Records' (removing redundant 'Admissibility of Evidence'). Business records are a *type* of documentary evidence, not an admissibility rule."
+      },
+      {
+       "target": "#24834 -> Evidence > Documentary Evidence > Authentication and Proof of Official Acts and Documents > Legislative Proclamations and Acts",
+       "verdict": "modify",
+       "note": "The path should be 'Evidence > Documentary Evidence > Authentication of Official Acts > Legislative Proclamations and Acts'. 'Proof of Official Acts and Documents' is redundant with 'Authentication'."
+      },
+      {
+       "target": "#24836 -> Evidence > Witnesses > Competency of Witnesses > Attorney as Attesting Witness",
+       "verdict": "uphold",
+       "note": "Correctly flattens path and removes redundant 'Competency and Disqualification'. Disqualification is a subset of competency."
+      },
+      {
+       "target": "#24837 -> Evidence > Witnesses > Competency of Witnesses > Agent as Competent Witness",
+       "verdict": "uphold",
+       "note": "Correctly flattens path. No doctrinal issues."
+      },
+      {
+       "target": "#8513 -> Evidence > Documentary Evidence > Authentication and Proof of Documents > Statutory Requirements for Authentication > Strict Compliance with Statute",
+       "verdict": "uphold",
+       "note": "Standardizes path to match display form. No doctrinal issues."
+      },
+      {
+       "target": "#8975 -> Evidence > Cross-References and Citations",
+       "verdict": "modify",
+       "note": "The move is correct (removes from 'Mode of Receiving Proof'), but the path should be 'Evidence > General Principles > Cross-References and Citations' to avoid top-level clutter. 'Cross-References and Citations' is not a *type* of evidence but a meta-category."
+      },
+      {
+       "target": "#9049 -> Evidence > Presumptions > Presumptions of Fact > Presumption of Continuance > Continuance of Illicit Relations",
+       "verdict": "uphold",
+       "note": "Standardizes path to match corpus conventions. No doctrinal issues."
+      },
+      {
+       "target": "#9564 -> Evidence > Witnesses > Cross-Examination > Accused's Cross-Examination",
+       "verdict": "uphold",
+       "note": "Corrects typo ('Accused S' \u2192 'Accused's'). Path is accurate."
+      },
+      {
+       "target": "#9445 -> Evidence > Hearsay > Exceptions > Dying Declarations",
+       "verdict": "uphold",
+       "note": "Correctly groups under 'Exceptions' to the hearsay rule. Distinct from general hearsay concept (#8693)."
+      },
+      {
+       "target": "#9595 -> Evidence > Witnesses > Impeachment of Witnesses > Character Evidence for Impeachment > Witness Moral Character",
+       "verdict": "uphold",
+       "note": "Standardizes path to align with broader 'Impeachment of Witnesses' category. Distinct from competency (#9615)."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        8693,
+        9445
+       ],
+       "note": "These are NOT duplicates (correctly identified in plan notes), but the plan fails to address that #8693 ('Hearsay as Secondary Evidence') and #9445 ('Dying Declarations') are both under 'Hearsay' but represent *different levels of abstraction* (general concept vs. exception). No merge needed, but the plan should explicitly state this to avoid future confusion."
+      },
+      {
+       "ids": [
+        9595,
+        9615
+       ],
+       "note": "These are NOT duplicates (correctly identified in plan notes), but the plan should clarify that #9595 (impeachment via character) and #9615 (competency of privy witnesses) are *distinct doctrines* under 'Witnesses'. No merge, but the distinction should be emphasized."
+      },
+      {
+       "ids": [
+        24836,
+        24837,
+        9553
+       ],
+       "note": "These are NOT duplicates (correctly identified in plan notes), but the plan should explicitly state that #24836 (attorney as attesting witness), #24837 (agent as competent witness), and #9553 (psychological testimony) are *distinct competency issues* under 'Witnesses > Competency of Witnesses'. No merge, but the plan should document this."
+      },
+      {
+       "ids": [
+        8744,
+        24835
+       ],

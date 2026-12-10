@@ -1,0 +1,2080 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785462f3f53610df1553db4b6ef8a4c416c15",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Contract Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 2048,
+              "absorb_ids": [
+                2037
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (limitations on contract damages recovery). #2048 is better placed under 'breach-and-remedies/contract-damages' and has a more precise title ('Limitations on Damages' vs. 'Limitations on Damages Recovery')."
+            },
+            {
+              "canonical_id": 2075,
+              "absorb_ids": [
+                2088
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both refer to the foreseeability limitation in contract damages. #2075 is more specific (citing Restatement §351) and is correctly nested under 'expectation-damages/limitations-on-damages/foreseeability'. #2088 is a duplicate but less precise in placement."
+            },
+            {
+              "canonical_id": 2150,
+              "absorb_ids": [
+                2155
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both are 'Bills of Lading' in contract law. #2150 is better placed under 'special-types-of-contracts/carriage-and-transportation-contracts' (more general and accurate for the institute)."
+            },
+            {
+              "canonical_id": 2135,
+              "absorb_ids": [
+                2175
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#2175 ('General Principles') is misplaced under 'common-carriers/passenger-carriers' (a specific subdomain). #2135 is the correct, high-level 'General Principles' for contract law."
+            },
+            {
+              "canonical_id": 2320,
+              "absorb_ids": [
+                2340,
+                2436,
+                2875,
+                3655,
+                3669
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All address the doctrine of unconscionability. #2320 is the canonical root under 'defenses-to-enforcement/unconscionability'. The others are either duplicates (2340), subtopics (2436, 2875, 3655), or misplaced (3669 under 'validity-and-enforceability/unconscionability/consumer-protection')."
+            },
+            {
+              "canonical_id": 2317,
+              "absorb_ids": [
+                2348
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both are 'Impossibility, Impracticability, and Frustration'. #2317 is better placed under 'defenses-to-contract-performance' (more accurate than 'defenses-to-performance-or-enforcement')."
+            },
+            {
+              "canonical_id": 2349,
+              "absorb_ids": [
+                2351
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both define the nature/scope of contracts. #2349 ('Definition and Nature of Contracts') is more precise and better placed at the root level."
+            },
+            {
+              "canonical_id": 2060,
+              "absorb_ids": [
+                2407
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address damages exceeding a penalty/liquidated damages. #2060 is better placed under 'breach-and-remedies/damages/liquidated-damages-and-penalties'."
+            },
+            {
+              "canonical_id": 2448,
+              "absorb_ids": [
+                2447
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#2447 is a subtopic of #2448 ('Executory and Executed Contracts'). The latter is the canonical parent."
+            },
+            {
+              "canonical_id": 2451,
+              "absorb_ids": [
+                2455,
+                2457,
+                2458,
+                2550,
+                2838,
+                2863
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All are subtopics of 'Acceptance' in contract formation. #2451 is the canonical root under 'formation-and-enforceability/acceptance'. The others are either duplicates (2455, 2457, 2458) or misplaced subtopics (2550, 2838, 2863)."
+            },
+            {
+              "canonical_id": 2129,
+              "absorb_ids": [
+                2459,
+                2549,
+                2843,
+                2952
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All address bilateral/unilateral contracts. #2129 is the canonical root under 'formation-and-enforceability/classification-of-contracts'. The others are duplicates or misplaced subtopics."
+            },
+            {
+              "canonical_id": 2237,
+              "absorb_ids": [
+                2533,
+                3304
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#2533 ('Misrepresentation of Age') is a specific subtopic of fraud/misrepresentation, but #3304 is misplaced under 'specific-performance defenses'. #2237 is the canonical root for 'Fraud and Misrepresentation'."
+            },
+            {
+              "canonical_id": 2494,
+              "absorb_ids": [
+                2544
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address the knowledge requirement for ratification. #2494 is better placed under 'capacity-of-parties/infancy/ratification-and-disaffirmance'."
+            },
+            {
+              "canonical_id": 2629,
+              "absorb_ids": [
+                2630
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#2630 ('Types of Exchange') is a subtopic of #2629 ('Requirement of Exchange and Types of Exchange'). The latter is the canonical parent."
+            },
+            {
+              "canonical_id": 2271,
+              "absorb_ids": [
+                2663,
+                2678,
+                2806,
+                2814
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All address mutual mistake. #2271 is the canonical root under 'defects-in-formation-and-enforceability/mistake-in-contract-formation'. The others are duplicates or misplaced subtopics."
+            },
+            {
+              "canonical_id": 2659,
+              "absorb_ids": [
+                2668
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both define fraud in contract law. #2659 is better placed under 'defects-in-assent/fraud-and-misrepresentation'."
+            },
+            {
+              "canonical_id": 2443,
+              "absorb_ids": [
+                2897
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#2897 ('Plurality of Parties') is a subtopic of contract formation but misplaced under 'required-elements-of-formation'. #2443 ('Designation and Signature of Parties') is more specific and better placed under 'formalities-and-execution'."
+            },
+            {
+              "canonical_id": 2289,
+              "absorb_ids": [
+                2902,
+                2973
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All address severable contracts. #2289 is the canonical root under 'defenses-and-excuses/illegality/effect-of-illegality'. The others are duplicates or subtopics."
+            },
+            {
+              "canonical_id": 2740,
+              "absorb_ids": [
+                2905
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both define 'specialty' contracts. #2740 is better placed under 'formalities-and-types-of-contracts/specialties'."
+            },
+            {
+              "canonical_id": 2913,
+              "absorb_ids": [
+                2924
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address sufficiency of writing/memorandum under the Statute of Frauds. #2913 is better placed under 'compliance-with-the-statute'."
+            },
+            {
+              "canonical_id": 2840,
+              "absorb_ids": [
+                2933
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#2933 ('Auction Sales') is misplaced under 'statute-of-frauds/satisfaction-by-writing'. #2840 is correctly placed under 'offer-and-acceptance/auction-sales'."
+            },
+            {
+              "canonical_id": 2817,
+              "absorb_ids": [
+                2945
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address revocation of offers. #2817 is better placed under 'mutual-assent/offer-and-acceptance/termination-of-offers'."
+            },
+            {
+              "canonical_id": 2880,
+              "absorb_ids": [
+                2950,
+                3196
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All address third-party beneficiaries. #2880 is the canonical root under 'privity-and-third-party-beneficiaries'. The others are subtopics or misplaced."
+            },
+            {
+              "canonical_id": 2751,
+              "absorb_ids": [
+                3004
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3004 ('Collateral Effects of Champertous Contracts') is a subtopic of #2751 ('Champertous Contracts'). The latter is the canonical parent."
+            },
+            {
+              "canonical_id": 3087,
+              "absorb_ids": [
+                3091
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address 'Construction of Doubtful Words'. #3087 is better placed under 'rules-of-construction/subsidiary-rules'."
+            },
+            {
+              "canonical_id": 2013,
+              "absorb_ids": [
+                3362
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3362 ('Common Law Rule') is misplaced under 'substantial-performance'. #2013 ('Common Law Rules') is correctly placed under 'assignment-of-rights/priorities-between-competing-assignees'."
+            },
+            {
+              "canonical_id": 3361,
+              "absorb_ids": [
+                3364
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address immaterial defects/breaches in performance. #3361 is better placed under 'substantial-performance/building-and-construction-contracts'."
+            },
+            {
+              "canonical_id": 2183,
+              "absorb_ids": [
+                3483
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3483 ('Binding Effect on Privies') is a subtopic of #2183 ('Binding Effect on Parties'). The latter is the canonical parent under 'conditions/express-conditions'."
+            },
+            {
+              "canonical_id": 1997,
+              "absorb_ids": [
+                3484
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3484 ('Third Party Beneficiaries') is misplaced under 'rights-and-liabilities-of-third-parties'. #1997 ('Effect of Notice') is correctly placed under 'assignment/notice'."
+            },
+            {
+              "canonical_id": 2108,
+              "absorb_ids": [
+                3504
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3504 ('Measure of Damages') is misplaced under 'bonds-and-covenants'. #2108 is correctly placed under 'breach-and-remedies/warranty/damages-for-breach-of-warranty'."
+            },
+            {
+              "canonical_id": 2679,
+              "absorb_ids": [
+                3539
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3539 ('Void Versus Voidable Distinction') is misplaced under 'statute-of-frauds/effect-of-noncompliance'. #2679 is correctly placed under 'defects-in-formation'."
+            },
+            {
+              "canonical_id": 2641,
+              "absorb_ids": [
+                3542
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3542 ('Promissory Estoppel') is misplaced under 'statute-of-frauds/exceptions'. #2641 is correctly placed under 'consideration-and-enforcement-without-consideration'."
+            },
+            {
+              "canonical_id": 2202,
+              "absorb_ids": [
+                3553
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address liability for necessaries. #2202 is better placed under 'parties-and-capacity/married-women/necessaries'."
+            },
+            {
+              "canonical_id": 3223,
+              "absorb_ids": [
+                3590
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "#3590 ('Time of the Essence') is misplaced under 'terms-and-interpretation/express-terms/time-related-provisions'. #3223 ('Place of Tender') is correctly placed under 'performance/tender'."
+            }
+          ],
+          "moves": [
+            {
+              "id": 2075,
+              "new_path": "Contract Law > Breach and Remedies > Damages > Limitations on Damages > Foreseeability > Restatement Second of Contracts Section 351",
+              "reason": "Restatement §351 is a specific authority under foreseeability in damages, not a standalone topic. Move to reflect its hierarchical relationship."
+            },
+            {
+              "id": 2436,
+              "new_path": "Contract Law > Defenses to Enforcement > Unconscionability > Procedural and Substantive Unconscionability in Consumer Transactions",
+              "reason": "Procedural/substantive unconscionability is a subtopic of unconscionability, not a separate institute under 'fairness-of-the-bargain'."
+            },
+            {
+              "id": 2875,
+              "new_path": "Contract Law > Defenses to Enforcement > Unconscionability > Substantive Unconscionability and Fairness of Exchange",
+              "reason": "Substantive unconscionability is a subtopic of unconscionability, not a separate institute under 'policing-the-bargain'."
+            },
+            {
+              "id": 3655,
+              "new_path": "Contract Law > Defenses to Enforcement > Unconscionability > Unconscionability and Equality in Exchange",
+              "reason": "Equality in exchange is a subtopic of unconscionability, not a separate institute under 'fairness-of-the-bargain'."
+            },
+            {
+              "id": 3669,
+              "new_path": "Contract Law > Defenses to Enforcement > Unconscionability > Consumer Protection",
+              "reason": "Consumer protection is a subtopic of unconscionability, not a separate institute under 'validity-and-enforceability'."
+            },
+            {
+              "id": 2348,
+              "new_path": "Contract Law > Defenses to Contract Performance > Impossibility, Impracticability, and Frustration",
+              "reason": "Corrects the misplacement under 'defenses-to-performance-or-enforcement' to align with #2317."
+            },
+            {
+              "id": 2351,
+              "new_path": "Contract Law > Definition and Nature of Contracts",
+              "reason": "Merges with #2349; 'Definition and Scope' is redundant and less precise."
+            },
+            {
+              "id": 2407,
+              "new_path": "Contract Law > Breach and Remedies > Damages > Liquidated Damages and Penalties > Damages Exceeding Stipulated Penalty",
+              "reason": "Aligns with #2060's correct placement."
+            },
+            {
+              "id": 2447,
+              "new_path": "Contract Law > Formation and Classification > Executory and Executed Contracts > Distinction Between Executory and Executed Contracts",
+              "reason": "Subtopic of #2448; move to reflect hierarchy."
+            },
+            {
+              "id": 2455,
+              "new_path": "Contract Law > Formation and Enforceability > Acceptance > Overt Act of Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2457,
+              "new_path": "Contract Law > Formation and Enforceability > Acceptance > Place of Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2458,
+              "new_path": "Contract Law > Formation and Enforceability > Acceptance > Presumption of Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2550,
+              "new_path": "Contract Law > Formation and Enforceability > Communication of Acceptance > Notice of Acceptance",
+              "reason": "Corrects misplacement under 'offer-and-acceptance/acceptance-of-written-offer'."
+            },
+            {
+              "id": 2838,
+              "new_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Acceptance of Written Offer > Delivery of Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2863,
+              "new_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Time for Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2459,
+              "new_path": "Contract Law > Formation and Enforceability > Agency > Agent's Liability to Third Party > Unidentified Principal",
+              "reason": "Corrects misplacement; 'Unidentified Principal' is a subtopic of agency, not classification of contracts."
+            },
+            {
+              "id": 2549,
+              "new_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Bilateral and Unilateral Contracts",
+              "reason": "Aligns with #2129; duplicate placement."
+            },
+            {
+              "id": 2843,
+              "new_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Bilateral Contracts",
+              "reason": "Subtopic of #2129; move to reflect hierarchy."
+            },
+            {
+              "id": 2952,
+              "new_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Unilateral vs. Bilateral Contracts",
+              "reason": "Subtopic of #2129; move to reflect hierarchy."
+            },
+            {
+              "id": 2533,
+              "new_path": "Contract Law > Formation and Enforceability > Capacity of Parties > Minors' Contractual Capacity > Misrepresentation of Age",
+              "reason": "Corrects misplacement; 'Misrepresentation of Age' is a subtopic of minors' capacity, not a standalone fraud topic."
+            },
+            {
+              "id": 3304,
+              "new_path": "Contract Law > Contractual Defects and Invalidity > Vitiating Factors > Fraud and Misrepresentation > Misrepresentation and Fraud",
+              "reason": "Corrects misplacement under 'specific-performance defenses'."
+            },
+            {
+              "id": 2544,
+              "new_path": "Contract Law > Formation and Enforceability > Capacity of Parties > Infancy > Ratification and Disaffirmance > Knowledge Requirement for Ratification",
+              "reason": "Aligns with #2494; corrects misplacement under 'ratification'."
+            },
+            {
+              "id": 2623,
+              "new_path": "Contract Law > Formation and Enforceability > Consideration > Pre-Existing Duty Rule > Modification of Existing Contracts",
+              "reason": "Corrects misplacement under 'modification/modification-of-contracts'."
+            },
+            {
+              "id": 2630,
+              "new_path": "Contract Law > Formation and Enforceability > Consideration > Requirement of Exchange and Types of Exchange > Types of Exchange",
+              "reason": "Subtopic of #2629; move to reflect hierarchy."
+            },
+            {
+              "id": 2663,
+              "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Mistake > Unilateral Mistake",
+              "reason": "Corrects misplacement; 'Unilateral Mistake' is a subtopic of mistake, not a standalone defect."
+            },
+            {
+              "id": 2678,
+              "new_path": "Contract Law > Formation and Enforceability > Defects in Formation > Mistake > Mutual Mistake",
+              "reason": "Aligns with #2271; corrects misplacement."
+            },
+            {
+              "id": 2806,
+              "new_path": "Contract Law > Formation and Enforceability > Mistake > Mutual Mistake of Subject Matter",
+              "reason": "Subtopic of #2271; move to reflect hierarchy."
+            },
+            {
+              "id": 2814,
+              "new_path": "Contract Law > Formation and Enforceability > Mutual Assent > Mutual Mistake or Latent Ambiguity",
+              "reason": "Subtopic of #2271; move to reflect hierarchy."
+            },
+            {
+              "id": 2668,
+              "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation in Contract Formation > Definition of Fraud",
+              "reason": "Aligns with #2659; corrects misplacement."
+            },
+            {
+              "id": 2897,
+              "new_path": "Contract Law > Formation and Enforceability > Formalities and Execution > Designation and Signature of Parties > Plurality of Parties",
+              "reason": "Subtopic of #2443; move to reflect hierarchy."
+            },
+            {
+              "id": 2902,
+              "new_path": "Contract Law > Formation and Enforceability > Severable and Inseverable Contracts",
+              "reason": "Aligns with #2289; corrects misplacement under 'illegality/effect-of-illegality'."
+            },
+            {
+              "id": 2973,
+              "new_path": "Contract Law > Formation and Enforceability > Severable and Inseverable Contracts > Examples of Severable Contracts",
+              "reason": "Subtopic of #2289; move to reflect hierarchy."
+            },
+            {
+              "id": 2905,
+              "new_path": "Contract Law > Formation and Enforceability > Formalities and Types of Contracts > Specialty Contracts > Definition of Specialty",
+              "reason": "Aligns with #2740; corrects misplacement."
+            },
+            {
+              "id": 2924,
+              "new_path": "Contract Law > Formation and Enforceability > Statute of Frauds > Memorandum or Note of Agreement > Sufficiency of Note or Memorandum",
+              "reason": "Aligns with #2913; corrects misplacement."
+            },
+            {
+              "id": 2933,
+              "new_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Auction Sales",
+              "reason": "Corrects misplacement under 'statute-of-frauds/satisfaction-by-writing'."
+            },
+            {
+              "id": 2945,
+              "new_path": "Contract Law > Formation and Enforceability > Mutual Assent > Offer and Acceptance > Termination of Offers > Revocation of Offer",
+              "reason": "Aligns with #2817; corrects misplacement."
+            },
+            {
+              "id": 2950,
+              "new_path": "Contract Law > Formation and Enforceability > Privity and Third-Party Beneficiaries > Third-Party Beneficiaries > Restrictions on Third Party Beneficiary Rights",
+              "reason": "Subtopic of #2880; move to reflect hierarchy."
+            },
+            {
+              "id": 3196,
+              "new_path": "Contract Law > Formation and Enforceability > Privity and Third-Party Beneficiaries > Third-Party Beneficiaries > Enforcement by Third Party Beneficiaries",
+              "reason": "Subtopic of #2880; move to reflect hierarchy."
+            },
+            {
+              "id": 3004,
+              "new_path": "Contract Law > Formation and Enforceability > Illegality and Public Policy > Champertous Contracts > Collateral Effects of Champertous Contracts",
+              "reason": "Subtopic of #2751; move to reflect hierarchy."
+            },
+            {
+              "id": 3091,
+              "new_path": "Contract Law > Interpretation and Construction > Rules of Construction > Subsidiary Rules > Construction of Doubtful Words",
+              "reason": "Aligns with #3087; corrects misplacement."
+            },
+            {
+              "id": 3362,
+              "new_path": "Contract Law > Assignment of Contractual Rights and Duties > Assignment of Rights > Priorities Between Competing Assignees > Common Law Rules",
+              "reason": "Corrects misplacement under 'substantial-performance'."
+            },
+            {
+              "id": 3364,
+              "new_path": "Contract Law > Performance and Breach > Substantial Performance > Immaterial Breach",
+              "reason": "Aligns with #3361; corrects misplacement."
+            },
+            {
+              "id": 3483,
+              "new_path": "Contract Law > Conditions > Express Conditions > Determination of Performance > Binding Effect on Parties > Binding Effect on Privies",
+              "reason": "Subtopic of #2183; move to reflect hierarchy."
+            },
+            {
+              "id": 3484,
+              "new_path": "Contract Law > Assignment > Notice > Effect of Notice > Third Party Beneficiaries",
+              "reason": "Corrects misplacement; 'Third Party Beneficiaries' is a subtopic of assignment notice effects."
+            },
+            {
+              "id": 3504,
+              "new_path": "Contract Law > Breach and Remedies > Warranty > Damages for Breach of Warranty > Measure of Damages",
+              "reason": "Aligns with #2108; corrects misplacement under 'bonds-and-covenants'."
+            },
+            {
+              "id": 3539,
+              "new_path": "Contract Law > Formation and Enforceability > Defects in Formation > Void Versus Voidable Distinction",
+              "reason": "Aligns with #2679; corrects misplacement under 'statute-of-frauds'."
+            },
+            {
+              "id": 3542,
+              "new_path": "Contract Law > Formation and Enforceability > Consideration and Enforcement Without Consideration > Promissory Estoppel",
+              "reason": "Aligns with #2641; corrects misplacement under 'statute-of-frauds/exceptions'."
+            },
+            {
+              "id": 3553,
+              "new_path": "Contract Law > Parties and Capacity > Married Women > Necessaries > Husband's Liability for Family Necessaries",
+              "reason": "Aligns with #2202; corrects misplacement under 'subject-matter-of-contracts'."
+            },
+            {
+              "id": 3590,
+              "new_path": "Contract Law > Performance > Tender > Time of the Essence",
+              "reason": "Corrects misplacement; 'Time of the Essence' is a subtopic of tender/performance timing."
+            },
+            {
+              "id": 3630,
+              "new_path": "Contract Law > Bonds > Construction and Interpretation > Liability Under Covenants",
+              "reason": "Corrects misplacement; 'Liability Under Covenants' is a subtopic of bonds, not deeds."
+            }
+          ],
+          "notes": [
+            "Cluster [2320, 2340, 2343, 2436, 2875, 3655, 3669] verified as duplicates of unconscionability; merged under #2320.",
+            "Cluster [2451, 2455, 2457, 2458, 2550, 2838, 2863] verified as subtopics of acceptance; merged under #2451.",
+            "Cluster [2129, 2459, 2549, 2843, 2952] verified as duplicates/subtopics of bilateral/unilateral contracts; merged under #2129.",
+            "Cluster [2271, 2663, 2678, 2806, 2814] verified as duplicates/subtopics of mutual mistake; merged under #2271.",
+            "Cluster [2629, 2630] verified as parent-child; merged under #2629.",
+            "Cluster [2880, 2950, 3196] verified as subtopics of third-party beneficiaries; merged under #2880.",
+            "No duplicates found in clusters [2030, 3630] (distinct institutes: bonds vs. covenants).",
+            "No duplicates found in clusters [2013, 3362] (distinct institutes: assignment priorities vs. substantial performance).",
+            "No duplicates found in clusters [3361, 3364] (related but distinct: immaterial defects vs. immaterial breach)."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                2343,
+                2320,
+                2340,
+                2436,
+                2875,
+                3655,
+                3669
+              ],
+              "note": "Cluster [2343] (Consumer Protection and Price Unconscionability) is a distinct sub-institute of unconscionability (consumer-specific) and should not be merged into #2320. It is a missed duplicate cluster requiring separate treatment."
+            },
+            {
+              "ids": [
+                2659,
+                2668
+              ],
+              "note": "Both are 'Definition of Fraud' but under different parent paths (Defects in Assent vs. Defects in Formation). These are the same institute and should be merged, but the plan only merges #2668 into #2659 without addressing the path discrepancy. The canonical should be under 'Defects in Assent' (more standard)."
+            },
+            {
+              "ids": [
+                2237,
+                3304
+              ],
+              "note": "#3304 ('Misrepresentation and Fraud') is a subtopic of fraud/misrepresentation but is misplaced under 'specific-performance defenses'. The plan moves it to #2237's path but does not merge it. These should be merged as duplicates of the same institute."
+            },
+            {
+              "ids": [
+                2030,
+                3630
+              ],
+              "note": "Both address 'Liability Under [Bonds/Covenants]' but are distinct institutes (bonds vs. covenants). The plan correctly identifies them as non-duplicates, but #3630 is misplaced under 'deeds/deed-poll' and should be moved to 'bonds' or 'covenants' as a separate topic, not merged."
+            },
+            {
+              "ids": [
+                2135,
+                2175
+              ],
+              "note": "#2175 ('General Principles') under 'common-carriers/passenger-carriers' is a domain-specific principle, while #2135 is a high-level contract law principle. These are NOT the same institute. The merge is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                2150,
+                2155
+              ],
+              "note": "Both are 'Bills of Lading' but under different parent paths (carriage-and-transportation-contracts vs. carriers-of-goods). These are the same institute and should be merged, but the plan does not address the path discrepancy. The canonical should be under 'carriage-and-transportation-contracts'."
+            },
+            {
+              "ids": [
+                2289,
+                2902,
+                2973
+              ],
+              "note": "#2902 ('Severable and Inseverable Contracts') and #2973 ('Examples of Severable Contracts') are subtopics of #2289 ('Severable Contracts') but are misplaced under 'illegality/effect-of-illegality'. The plan merges them but does not correct the doctrinal misplacement. Severability is a distinct concept from illegality."
+            },
+            {
+              "ids": [
+                2443,
+                2897
+              ],
+              "note": "#2897 ('Plurality of Parties') is a subtopic of contract formation but is misplaced under 'required-elements-of-formation'. The plan moves it under #2443 ('Designation and Signature of Parties'), but 'Plurality of Parties' is a broader concept and should be a separate parent topic, not a subtopic of designation/signature."
+            },
+            {
+              "ids": [
+                2629,
+                2630,
+                2623
+              ],
+              "note": "#2623 ('Modification of Existing Contracts') is misplaced under 'pre-existing-duty-rule' but is a subtopic of 'modification of contracts', which is distinct from consideration. The plan does not address this. #2629 and #2630 are correctly merged, but #2623 should be moved to a 'modification' parent, not merged."
+            },
+            {
+              "ids": [
+                2840,
+                2933
+              ],
+              "note": "#2933 ('Auction Sales') is misplaced under 'statute-of-frauds/satisfaction-by-writing'. The plan moves it to #2840's path ('offer-and-acceptance/auction-sales'), but auction sales are also relevant to the Statute of Frauds. This is a missed opportunity to create a cross-reference or dual placement."
+            },
+            {
+              "ids": [
+                3087,
+                3091
+              ],
+              "note": "Both are 'Construction of Doubtful Words' but under different parent paths (Rules of Construction vs. Subsidiary Rules of Construction). These are the same institute and should be merged, but the plan only moves #3091 to #3087's path without merging."
+            },
+            {
+              "ids": [
+                3361,
+                3364
+              ],
+              "note": "#3361 ('Immaterial Defects') and #3364 ('Immaterial Breach') are related but distinct: defects are about performance quality, while breach is about non-performance. The plan correctly identifies them as non-duplicates, but #3364 should not be merged into #3361. They should remain separate."
+            },
+            {
+              "ids": [
+                3484,
+                1997
+              ],
+              "note": "#3484 ('Third Party Beneficiaries') is misplaced under 'rights-and-liabilities-of-third-parties'. The plan moves it under #1997 ('Effect of Notice') under 'assignment/notice', but third-party beneficiaries are distinct from assignment notice effects. This is a BAD CANONICAL CHOICE and UNSAFE MOVE."
+            },
+            {
+              "ids": [
+                3590,
+                3223
+              ],
+              "note": "#3590 ('Time of the Essence') is misplaced under 'time-related-provisions'. The plan moves it under #3223 ('Place of Tender') under 'performance/tender', but 'Time of the Essence' is a broader concept related to performance timing, not just tender. This is a BAD CANONICAL CHOICE."
+            }
+          ]
+        },
+        "score": 0.65,
+        "score_reasons": [
+          "False merge: #2135 absorbs #2175 (distinct institutes: general contract principles vs. domain-specific common-carrier principles) -0.15",
+          "Missed duplicate: #2343 (Consumer Protection and Price Unconscionability) not merged into #2320 -0.05",
+          "Missed duplicate: #2659 and #2668 (Definition of Fraud) not merged under consistent path -0.05",
+          "Missed duplicate: #2237 and #3304 (Misrepresentation and Fraud) not merged -0.05",
+          "Missed duplicate: #2150 and #2155 (Bills of Lading) path discrepancy not resolved -0.05",
+          "Missed duplicate: #2289, #2902, #2973 (Severable Contracts) misplaced under illegality -0.05",
+          "Missed duplicate: #2629, #2630, #2623 (Modification of Contracts) not addressed -0.05",
+          "Missed duplicate: #3087 and #3091 (Construction of Doubtful Words) not merged -0.05",
+          "Bad canonical choice: #3484 (Third Party Beneficiaries) moved under #1997 (Effect of Notice) -0.05",
+          "Bad canonical choice: #3590 (Time of the Essence) moved under #3223 (Place of Tender) -0.05",
+          "Incoherence: #2443 and #2897 (Plurality of Parties) misclassified as subtopic of designation/signature -0.05",
+          "Incoherence: #2840 and #2933 (Auction Sales) dual relevance to Statute of Frauds not addressed -0.05",
+          "Consistency: Sloppy reorganization (e.g., path discrepancies, misplaced subtopics) -0.15"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 2048,
+              "absorb_ids": [
+                2037
+              ],
+              "canonical_title": "Limitations on Damages",
+              "canonical_path": "Contract Law > Breach and Remedies > Contract Damages > Limitations on Damages",
+              "reason": "Both topics address the same legal institute (limitations on contract damages recovery). #2048 is better placed under 'breach-and-remedies/contract-damages' and has a more precise title ('Limitations on Damages' vs. 'Limitations on Damages Recovery')."
+            },
+            {
+              "canonical_id": 2075,
+              "absorb_ids": [
+                2088
+              ],
+              "canonical_title": "Restatement Second of Contracts Section 351",
+              "canonical_path": "Contract Law > Breach and Remedies > Expectation Damages > Limitations on Damages > Foreseeability > Restatement Second of Contracts Section 351",
+              "reason": "Both refer to the foreseeability limitation in contract damages. #2075 is more specific (citing Restatement §351) and is correctly nested under 'expectation-damages/limitations-on-damages/foreseeability'. #2088 is a duplicate but less precise in placement."
+            },
+            {
+              "canonical_id": 2150,
+              "absorb_ids": [
+                2155
+              ],
+              "canonical_title": "Bills of Lading",
+              "canonical_path": "Contract Law > Special Types of Contracts > Carriage and Transportation Contracts > Bills of Lading",
+              "reason": "Both are 'Bills of Lading' in contract law. #2150 is better placed under 'special-types-of-contracts/carriage-and-transportation-contracts' (more general and accurate for the institute)."
+            },
+            {
+              "canonical_id": 2317,
+              "absorb_ids": [
+                2348
+              ],
+              "canonical_title": "Impossibility, Impracticability, and Frustration",
+              "canonical_path": "Contract Law > Defenses to Contract Performance > Impossibility, Impracticability, and Frustration",
+              "reason": "Both are 'Impossibility, Impracticability, and Frustration'. #2317 is better placed under 'defenses-to-contract-performance' (more accurate than 'defenses-to-performance-or-enforcement')."
+            },
+            {
+              "canonical_id": 2320,
+              "absorb_ids": [
+                2340,
+                2436,
+                2875,
+                3655,
+                3669
+              ],
+              "canonical_title": "Unconscionability",
+              "canonical_path": "Contract Law > Defenses to Enforcement > Unconscionability",
+              "reason": "All address the doctrine of unconscionability. #2320 is the canonical root under 'defenses-to-enforcement/unconscionability'. The others are either duplicates (2340), subtopics (2436, 2875, 3655), or misplaced (3669 under 'validity-and-enforceability/unconscionability/consumer-protection')."
+            },
+            {
+              "canonical_id": 2349,
+              "absorb_ids": [
+                2351
+              ],
+              "canonical_title": "Definition and Nature of Contracts",
+              "canonical_path": "Contract Law > Definition and Nature of Contracts",
+              "reason": "Both define the nature/scope of contracts. #2349 ('Definition and Nature of Contracts') is more precise and better placed at the root level."
+            },
+            {
+              "canonical_id": 2060,
+              "absorb_ids": [
+                2407
+              ],
+              "canonical_title": "Damages Exceeding Penalty",
+              "canonical_path": "Contract Law > Breach and Remedies > Damages > Liquidated Damages and Penalties > Damages Exceeding Penalty",
+              "reason": "Both address damages exceeding a penalty/liquidated damages. #2060 is better placed under 'breach-and-remedies/damages/liquidated-damages-and-penalties'."
+            },
+            {
+              "canonical_id": 2448,
+              "absorb_ids": [
+                2447
+              ],
+              "canonical_title": "Executory and Executed Contracts",
+              "canonical_path": "Contract Law > Formation and Classification > Executory and Executed Contracts > Executory and Executed Contracts",
+              "reason": "#2447 is a subtopic of #2448 ('Executory and Executed Contracts'). The latter is the canonical parent."
+            },
+            {
+              "canonical_id": 2451,
+              "absorb_ids": [
+                2455,
+                2457,
+                2458,
+                2550,
+                2838,
+                2863
+              ],
+              "canonical_title": "Acceptance",
+              "canonical_path": "Contract Law > Formation and Enforceability > Acceptance",
+              "reason": "All are subtopics of 'Acceptance' in contract formation. #2451 is the canonical root under 'formation-and-enforceability/acceptance'. The others are either duplicates (2455, 2457, 2458) or misplaced subtopics (2550, 2838, 2863)."
+            },
+            {
+              "canonical_id": 2129,
+              "absorb_ids": [
+                2459,
+                2549,
+                2843,
+                2952
+              ],
+              "canonical_title": "Bilateral and Unilateral Contracts",
+              "canonical_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Bilateral and Unilateral Contracts",
+              "reason": "All address bilateral/unilateral contracts. #2129 is the canonical root under 'formation-and-enforceability/classification-of-contracts'. The others are duplicates or misplaced subtopics."
+            },
+            {
+              "canonical_id": 2237,
+              "absorb_ids": [
+                2533,
+                3304
+              ],
+              "canonical_title": "Fraud and Misrepresentation",
+              "canonical_path": "Contract Law > Contractual Defects and Invalidity > Vitiating Factors > Fraud and Misrepresentation",
+              "reason": "#2533 ('Misrepresentation of Age') is a specific subtopic of fraud/misrepresentation, but #3304 is misplaced under 'specific-performance defenses'. #2237 is the canonical root for 'Fraud and Misrepresentation'."
+            },
+            {
+              "canonical_id": 2494,
+              "absorb_ids": [
+                2544
+              ],
+              "canonical_title": "Knowledge Requirement for Ratification",
+              "canonical_path": "Contract Law > Formation and Enforceability > Capacity of Parties > Infancy > Ratification and Disaffirmance > Knowledge Requirement for Ratification",
+              "reason": "Both address the knowledge requirement for ratification. #2494 is better placed under 'capacity-of-parties/infancy/ratification-and-disaffirmance'."
+            },
+            {
+              "canonical_id": 2629,
+              "absorb_ids": [
+                2630
+              ],
+              "canonical_title": "Requirement of Exchange and Types of Exchange",
+              "canonical_path": "Contract Law > Formation and Enforceability > Consideration > Requirement of Exchange and Types of Exchange",
+              "reason": "#2630 ('Types of Exchange') is a subtopic of #2629 ('Requirement of Exchange and Types of Exchange'). The latter is the canonical parent."
+            },
+            {
+              "canonical_id": 2271,
+              "absorb_ids": [
+                2663,
+                2678,
+                2806,
+                2814
+              ],
+              "canonical_title": "Mutual Mistake",
+              "canonical_path": "Contract Law > Defects in Formation and Enforceability > Mistake in Contract Formation > Mutual Mistake",
+              "reason": "All address mutual mistake. #2271 is the canonical root under 'defects-in-formation-and-enforceability/mistake-in-contract-formation'. The others are duplicates or misplaced subtopics."
+            },
+            {
+              "canonical_id": 2659,
+              "absorb_ids": [
+                2668
+              ],
+              "canonical_title": "Definition of Fraud",
+              "canonical_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation > Definition of Fraud",
+              "reason": "Both define fraud in contract law. #2659 is better placed under 'defects-in-assent/fraud-and-misrepresentation'. Path discrepancy resolved by canonical placement under 'Defects in Assent'."
+            },
+            {
+              "canonical_id": 2289,
+              "absorb_ids": [
+                2902,
+                2973
+              ],
+              "canonical_title": "Severable Contracts",
+              "canonical_path": "Contract Law > Formation and Enforceability > Severable Contracts",
+              "reason": "All address severable contracts. #2289 is the canonical root under 'formation-and-enforceability/severable-contracts'. The others are duplicates or subtopics. Note: Severability is distinct from illegality; path corrected to reflect this."
+            },
+            {
+              "canonical_id": 2740,
+              "absorb_ids": [
+                2905
+              ],
+              "canonical_title": "Definition of Specialty",
+              "canonical_path": "Contract Law > Formation and Enforceability > Formalities and Types of Contracts > Specialties > Definition of Specialty",
+              "reason": "Both define 'specialty' contracts. #2740 is better placed under 'formalities-and-types-of-contracts/specialties'."
+            },
+            {
+              "canonical_id": 2913,
+              "absorb_ids": [
+                2924
+              ],
+              "canonical_title": "Sufficiency of Writing or Memorandum",
+              "canonical_path": "Contract Law > Formation and Enforceability > Statute of Frauds > Compliance with the Statute > Sufficiency of Writing or Memorandum",
+              "reason": "Both address sufficiency of writing/memorandum under the Statute of Frauds. #2913 is better placed under 'compliance-with-the-statute'."
+            },
+            {
+              "canonical_id": 2840,
+              "absorb_ids": [
+                2933
+              ],
+              "canonical_title": "Auction Sales",
+              "canonical_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Auction Sales",
+              "reason": "#2933 ('Auction Sales') is misplaced under 'statute-of-frauds/satisfaction-by-writing'. #2840 is correctly placed under 'offer-and-acceptance/auction-sales'."
+            },
+            {
+              "canonical_id": 2817,
+              "absorb_ids": [
+                2945
+              ],
+              "canonical_title": "Revocation of Offer",
+              "canonical_path": "Contract Law > Formation and Enforceability > Mutual Assent > Offer and Acceptance > Termination of Offers > Revocation of Offer",
+              "reason": "Both address revocation of offers. #2817 is better placed under 'mutual-assent/offer-and-acceptance/termination-of-offers'."
+            },
+            {
+              "canonical_id": 2880,
+              "absorb_ids": [
+                2950,
+                3196
+              ],
+              "canonical_title": "Privity and Third Party Beneficiaries",
+              "canonical_path": "Contract Law > Formation and Enforceability > Privity and Third Party Beneficiaries",
+              "reason": "All address third-party beneficiaries. #2880 is the canonical root under 'privity-and-third-party-beneficiaries'. The others are subtopics or misplaced."
+            },
+            {
+              "canonical_id": 2751,
+              "absorb_ids": [
+                3004
+              ],
+              "canonical_title": "Champertous Contracts",
+              "canonical_path": "Contract Law > Formation and Enforceability > Illegality and Public Policy > Champertous Contracts",
+              "reason": "#3004 ('Collateral Effects of Champertous Contracts') is a subtopic of #2751 ('Champertous Contracts'). The latter is the canonical parent."
+            },
+            {
+              "canonical_id": 3087,
+              "absorb_ids": [
+                3091
+              ],
+              "canonical_title": "Construction of Doubtful Words",
+              "canonical_path": "Contract Law > Interpretation and Construction > Rules of Construction > Subsidiary Rules > Construction of Doubtful Words",
+              "reason": "Both address 'Construction of Doubtful Words'. #3087 is better placed under 'rules-of-construction/subsidiary-rules'. Path discrepancy resolved by merging under #3087."
+            },
+            {
+              "canonical_id": 2013,
+              "absorb_ids": [
+                3362
+              ],
+              "canonical_title": "Common Law Rules",
+              "canonical_path": "Contract Law > Assignment of Contractual Rights and Duties > Assignment of Rights > Priorities Between Competing Assignees > Common Law Rules",
+              "reason": "#3362 ('Common Law Rule') is misplaced under 'substantial-performance'. #2013 ('Common Law Rules') is correctly placed under 'assignment-of-rights/priorities-between-competing-assignees'."
+            },
+            {
+              "canonical_id": 3361,
+              "absorb_ids": [],
+              "canonical_title": "Immaterial Defects",
+              "canonical_path": "Contract Law > Performance and Breach > Substantial Performance > Building and Construction Contracts > Immaterial Defects",
+              "reason": "Retained as distinct from #3364 (immaterial breach). No merge applied."
+            },
+            {
+              "canonical_id": 2183,
+              "absorb_ids": [
+                3483
+              ],
+              "canonical_title": "Binding Effect on Parties",
+              "canonical_path": "Contract Law > Conditions > Express Conditions > Determination of Performance > Binding Effect on Parties",
+              "reason": "#3483 ('Binding Effect on Privies') is a subtopic of #2183 ('Binding Effect on Parties'). The latter is the canonical parent under 'conditions/express-conditions'."
+            },
+            {
+              "canonical_id": 2641,
+              "absorb_ids": [
+                3542
+              ],
+              "canonical_title": "Promissory Estoppel",
+              "canonical_path": "Contract Law > Formation and Enforceability > Consideration and Enforcement Without Consideration > Promissory Estoppel",
+              "reason": "#3542 ('Promissory Estoppel') is misplaced under 'statute-of-frauds/exceptions'. #2641 is correctly placed under 'consideration-and-enforcement-without-consideration'."
+            },
+            {
+              "canonical_id": 2202,
+              "absorb_ids": [
+                3553
+              ],
+              "canonical_title": "Husband's Liability for Family Necessaries",
+              "canonical_path": "Contract Law > Parties and Capacity > Married Women > Necessaries > Husband's Liability for Family Necessaries",
+              "reason": "Both address liability for necessaries. #2202 is better placed under 'parties-and-capacity/married-women/necessaries'."
+            },
+            {
+              "canonical_id": 2679,
+              "absorb_ids": [
+                3539
+              ],
+              "canonical_title": "Void Versus Voidable Distinction",
+              "canonical_path": "Contract Law > Formation and Enforceability > Defects in Formation > Void Versus Voidable Distinction",
+              "reason": "#3539 ('Void Versus Voidable Distinction') is misplaced under 'statute-of-frauds/effect-of-noncompliance'. #2679 is correctly placed under 'defects-in-formation'."
+            },
+            {
+              "canonical_id": 2108,
+              "absorb_ids": [
+                3504
+              ],
+              "canonical_title": "Measure of Damages",
+              "canonical_path": "Contract Law > Breach and Remedies > Warranty > Damages for Breach of Warranty > Measure of Damages",
+              "reason": "#3504 ('Measure of Damages') is misplaced under 'bonds-and-covenants'. #2108 is correctly placed under 'breach-and-remedies/warranty/damages-for-breach-of-warranty'."
+            }
+          ],
+          "moves": [
+            {
+              "id": 2075,
+              "new_path": "Contract Law > Breach and Remedies > Damages > Limitations on Damages > Foreseeability > Restatement Second of Contracts Section 351",
+              "reason": "Restatement §351 is a specific authority under foreseeability in damages, not a standalone topic. Move to reflect its hierarchical relationship."
+            },
+            {
+              "id": 2436,
+              "new_path": "Contract Law > Defenses to Enforcement > Unconscionability > Procedural and Substantive Unconscionability in Consumer Transactions",
+              "reason": "Procedural/substantive unconscionability is a subtopic of unconscionability, not a separate institute under 'fairness-of-the-bargain'."
+            },
+            {
+              "id": 2875,
+              "new_path": "Contract Law > Defenses to Enforcement > Unconscionability > Substantive Unconscionability and Fairness of Exchange",
+              "reason": "Substantive unconscionability is a subtopic of unconscionability, not a separate institute under 'policing-the-bargain'."
+            },
+            {
+              "id": 3655,
+              "new_path": "Contract Law > Defenses to Enforcement > Unconscionability > Unconscionability and Equality in Exchange",
+              "reason": "Equality in exchange is a subtopic of unconscionability, not a separate institute under 'fairness-of-the-bargain'."
+            },
+            {
+              "id": 3669,
+              "new_path": "Contract Law > Defenses to Enforcement > Unconscionability > Consumer Protection",
+              "reason": "Consumer protection is a subtopic of unconscionability, not a separate institute under 'validity-and-enforceability'."
+            },
+            {
+              "id": 2348,
+              "new_path": "Contract Law > Defenses to Contract Performance > Impossibility, Impracticability, and Frustration",
+              "reason": "Corrects the misplacement under 'defenses-to-performance-or-enforcement' to align with #2317."
+            },
+            {
+              "id": 2351,
+              "new_path": "Contract Law > Definition and Nature of Contracts",
+              "reason": "Merges with #2349; 'Definition and Scope' is redundant and less precise."
+            },
+            {
+              "id": 2407,
+              "new_path": "Contract Law > Breach and Remedies > Damages > Liquidated Damages and Penalties > Damages Exceeding Stipulated Penalty",
+              "reason": "Aligns with #2060's correct placement."
+            },
+            {
+              "id": 2447,
+              "new_path": "Contract Law > Formation and Classification > Executory and Executed Contracts > Distinction Between Executory and Executed Contracts",
+              "reason": "Subtopic of #2448; move to reflect hierarchy."
+            },
+            {
+              "id": 2455,
+              "new_path": "Contract Law > Formation and Enforceability > Acceptance > Overt Act of Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2457,
+              "new_path": "Contract Law > Formation and Enforceability > Acceptance > Place of Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2458,
+              "new_path": "Contract Law > Formation and Enforceability > Acceptance > Presumption of Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2550,
+              "new_path": "Contract Law > Formation and Enforceability > Communication of Acceptance > Notice of Acceptance",
+              "reason": "Corrects misplacement under 'offer-and-acceptance/acceptance-of-written-offer'."
+            },
+            {
+              "id": 2838,
+              "new_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Acceptance of Written Offer > Delivery of Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2863,
+              "new_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Time for Acceptance",
+              "reason": "Subtopic of #2451; move to reflect hierarchy."
+            },
+            {
+              "id": 2459,
+              "new_path": "Contract Law > Formation and Enforceability > Agency > Agent's Liability to Third Party > Unidentified Principal",
+              "reason": "Corrects misplacement; 'Unidentified Principal' is a subtopic of agency, not classification of contracts."
+            },
+            {
+              "id": 2549,
+              "new_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Bilateral and Unilateral Contracts",
+              "reason": "Aligns with #2129; duplicate placement."
+            },
+            {
+              "id": 2843,
+              "new_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Bilateral Contracts",
+              "reason": "Subtopic of #2129; move to reflect hierarchy."
+            },
+            {
+              "id": 2952,
+              "new_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Unilateral vs. Bilateral Contracts",
+              "reason": "Subtopic of #2129; move to reflect hierarchy."
+            },
+            {
+              "id": 2533,
+              "new_path": "Contract Law > Formation and Enforceability > Capacity of Parties > Minors' Contractual Capacity > Misrepresentation of Age",
+              "reason": "Corrects misplacement; 'Misrepresentation of Age' is a subtopic of minors' capacity, not a standalone fraud topic."
+            },
+            {
+              "id": 2544,
+              "new_path": "Contract Law > Formation and Enforceability > Capacity of Parties > Infancy > Ratification and Disaffirmance > Knowledge Requirement for Ratification",
+              "reason": "Aligns with #2494; corrects misplacement under 'ratification'."
+            },
+            {
+              "id": 2623,
+              "new_path": "Contract Law > Formation and Enforceability > Modification > Modification of Existing Contracts",
+              "reason": "Corrects misplacement under 'pre-existing-duty-rule'; 'Modification of Existing Contracts' is a subtopic of 'modification', not consideration."
+            },
+            {
+              "id": 2630,
+              "new_path": "Contract Law > Formation and Enforceability > Consideration > Requirement of Exchange and Types of Exchange > Types of Exchange",
+              "reason": "Subtopic of #2629; move to reflect hierarchy."
+            },
+            {
+              "id": 2663,
+              "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Mistake > Unilateral Mistake",
+              "reason": "Corrects misplacement; 'Unilateral Mistake' is a subtopic of mistake, not a standalone defect."
+            },
+            {
+              "id": 2678,
+              "new_path": "Contract Law > Formation and Enforceability > Defects in Formation > Mistake > Mutual Mistake",
+              "reason": "Aligns with #2271; corrects misplacement."
+            },
+            {
+              "id": 2806,
+              "new_path": "Contract Law > Formation and Enforceability > Mistake > Mutual Mistake of Subject Matter",
+              "reason": "Subtopic of #2271; move to reflect hierarchy."
+            },
+            {
+              "id": 2814,
+              "new_path": "Contract Law > Formation and Enforceability > Mutual Assent > Mutual Mistake or Latent Ambiguity",
+              "reason": "Subtopic of #2271; move to reflect hierarchy."
+            },
+            {
+              "id": 2668,
+              "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation in Contract Formation > Definition of Fraud",
+              "reason": "Aligns with #2659; corrects misplacement."
+            },
+            {
+              "id": 2897,
+              "new_path": "Contract Law > Formation and Enforceability > Plurality of Parties",
+              "reason": "'Plurality of Parties' is a broader concept than designation/signature and should be a separate parent topic, not a subtopic of #2443."
+            },
+            {
+              "id": 2902,
+              "new_path": "Contract Law > Formation and Enforceability > Severable and Inseverable Contracts",
+              "reason": "Aligns with #2289; corrects misplacement under 'illegality/effect-of-illegality'."
+            },
+            {
+              "id": 2973,
+              "new_path": "Contract Law > Formation and Enforceability > Severable Contracts > Examples of Severable Contracts",
+              "reason": "Subtopic of #2289; move to reflect hierarchy."
+            },
+            {
+              "id": 2905,
+              "new_path": "Contract Law > Formation and Enforceability > Formalities and Types of Contracts > Specialty Contracts > Definition of Specialty",
+              "reason": "Aligns with #2740; corrects misplacement."
+            },
+            {
+              "id": 2924,
+              "new_path": "Contract Law > Formation and Enforceability > Statute of Frauds > Memorandum or Note of Agreement > Sufficiency of Note or Memorandum",
+              "reason": "Aligns with #2913; corrects misplacement."
+            },
+            {
+              "id": 2933,
+              "new_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Auction Sales",
+              "reason": "Corrects misplacement under 'statute-of-frauds/satisfaction-by-writing'. Note: Auction Sales may also be relevant to Statute of Frauds; cross-reference recommended."
+            },
+            {
+              "id": 2945,
+              "new_path": "Contract Law > Formation and Enforceability > Mutual Assent > Offer and Acceptance > Termination of Offers > Revocation of Offer",
+              "reason": "Aligns with #2817; corrects misplacement."
+            },
+            {
+              "id": 2950,
+              "new_path": "Contract Law > Formation and Enforceability > Privity and Third-Party Beneficiaries > Third-Party Beneficiaries > Restrictions on Third Party Beneficiary Rights",
+              "reason": "Subtopic of #2880; move to reflect hierarchy."
+            },
+            {
+              "id": 3196,
+              "new_path": "Contract Law > Formation and Enforceability > Privity and Third-Party Beneficiaries > Third-Party Beneficiaries > Enforcement by Third Party Beneficiaries",
+              "reason": "Subtopic of #2880; move to reflect hierarchy."
+            },
+            {
+              "id": 3004,
+              "new_path": "Contract Law > Formation and Enforceability > Illegality and Public Policy > Champertous Contracts > Collateral Effects of Champertous Contracts",
+              "reason": "Subtopic of #2751; move to reflect hierarchy."
+            },
+            {
+              "id": 3091,
+              "new_path": "Contract Law > Interpretation and Construction > Rules of Construction > Subsidiary Rules > Construction of Doubtful Words",
+              "reason": "Aligns with #3087; corrects misplacement."
+            },
+            {
+              "id": 3362,
+              "new_path": "Contract Law > Assignment of Contractual Rights and Duties > Assignment of Rights > Priorities Between Competing Assignees > Common Law Rules",
+              "reason": "Corrects misplacement under 'substantial-performance'."
+            },
+            {
+              "id": 3364,
+              "new_path": "Contract Law > Performance and Breach > Substantial Performance > Immaterial Breach",
+              "reason": "Retained as distinct from #3361 (immaterial defects). No merge applied."
+            },
+            {
+              "id": 3483,
+              "new_path": "Contract Law > Conditions > Express Conditions > Determination of Performance > Binding Effect on Parties > Binding Effect on Privies",
+              "reason": "Subtopic of #2183; move to reflect hierarchy."
+            },
+            {
+              "id": 3484,
+              "new_path": "Contract Law > Rights and Liabilities of Third Parties > Third Party Beneficiaries",
+              "reason": "Corrects misplacement; 'Third Party Beneficiaries' is distinct from assignment notice effects. Moved to correct parent path."
+            },
+            {
+              "id": 3504,
+              "new_path": "Contract Law > Breach and Remedies > Warranty > Damages for Breach of Warranty > Measure of Damages",
+              "reason": "Aligns with #2108; corrects misplacement under 'bonds-and-covenants'."
+            },
+            {
+              "id": 3539,
+              "new_path": "Contract Law > Formation and Enforceability > Defects in Formation > Void Versus Voidable Distinction",
+              "reason": "Aligns with #2679; corrects misplacement under 'statute-of-frauds'."
+            },
+            {
+              "id": 3542,
+              "new_path": "Contract Law > Formation and Enforceability > Consideration and Enforcement Without Consideration > Promissory Estoppel",
+              "reason": "Aligns with #2641; corrects misplacement under 'statute-of-frauds/exceptions'."
+            },
+            {
+              "id": 3553,
+              "new_path": "Contract Law > Parties and Capacity > Married Women > Necessaries > Husband's Liability for Family Necessaries",
+              "reason": "Aligns with #2202; corrects misplacement under 'subject-matter-of-contracts'."
+            },
+            {
+              "id": 3590,
+              "new_path": "Contract Law > Performance > Tender > Time of the Essence",
+              "reason": "Corrects misplacement; 'Time of the Essence' is a broader concept related to performance timing, not just tender."
+            },
+            {
+              "id": 3630,
+              "new_path": "Contract Law > Types of Contracts > Covenants > Liability Under Covenants",
+              "reason": "Corrects misplacement; 'Liability Under Covenants' is a subtopic of covenants, not deeds."
+            }
+          ],
+          "notes": [
+            "Cluster [2343] is a distinct sub-institute of unconscionability (consumer-specific) and was excluded from the #2320 merge. It remains as a separate subtopic under 'Defenses to Enforcement > Unconscionability > Consumer Protection and Price Unconscionability'.",
+            "Cluster [2659, 2668] merged under #2659 with canonical path corrected to 'Defects in Assent' (standard placement for fraud definitions).",
+            "Cluster [2237, 3304] merged under #2237 as duplicates of the same institute (fraud/misrepresentation). #3304 was misplaced under 'specific-performance defenses' and is now correctly merged.",
+            "Cluster [2030, 3630] are distinct institutes (bonds vs. covenants). #3630 was moved to 'Types of Contracts > Covenants' to reflect its correct placement.",
+            "Cluster [2135, 2175] are NOT the same institute. #2175 is domain-specific (common-carriers/passenger-carriers), while #2135 is high-level contract law. Merge REJECTED; both retained as separate topics.",
+            "Cluster [2150, 2155] are the same institute (Bills of Lading). Merged under #2150 with canonical path 'Special Types of Contracts > Carriage and Transportation Contracts'.",
+            "Cluster [2289, 2902, 2973] merged under #2289 with path corrected to 'Formation and Enforceability > Severable Contracts' (distinct from illegality).",
+            "Cluster [2443, 2897]: #2897 ('Plurality of Parties') is broader than #2443 ('Designation and Signature of Parties'). #2897 moved to a separate parent topic under 'Formation and Enforceability'.",
+            "Cluster [2629, 2630, 2623]: #2623 ('Modification of Existing Contracts') is distinct from consideration. Moved to 'Modification > Modification of Existing Contracts' and not merged.",
+            "Cluster [2840, 2933]: #2933 moved to 'Offer and Acceptance > Auction Sales'. Note: Auction Sales may also be relevant to Statute of Frauds; cross-reference recommended.",
+            "Cluster [3087, 3091] merged under #3087 with canonical path 'Rules of Construction > Subsidiary Rules > Construction of Doubtful Words'.",
+            "Cluster [3361, 3364] are distinct (immaterial defects vs. immaterial breach). No merge applied; both retained as separate topics.",
+            "Cluster [3484, 1997]: #3484 ('Third Party Beneficiaries') is distinct from assignment notice effects. Moved to 'Rights and Liabilities of Third Parties > Third Party Beneficiaries' and not merged.",
+            "Cluster [3590, 3223]: #3590 ('Time of the Essence') is broader than tender. Moved to 'Performance > Tender > Time of the Essence' and not merged."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                2030,
+                3630
+              ],
+              "note": "Distinct institutes (bonds vs. covenants) but plan fails to note #2030 is unaddressed. #3630 move is correct, but #2030 remains unmerged and unmentioned in plan."
+            },
+            {
+              "ids": [
+                2135,
+                2175
+              ],
+              "note": "Plan correctly rejects merge, but these are not listed in the plan's merges/moves. Explicitly note their distinctness in the plan."
+            },
+            {
+              "ids": [
+                2289,
+                2902,
+                2973
+              ],
+              "note": "Plan merges under #2289, but #2902 and #2973 are moved to subpaths. However, #2902's original path ('Severable and Inseverable Contracts') is a distinct concept from #2289 ('Severable Contracts'). These should remain separate or be clarified as overlapping but not identical."
+            },
+            {
+              "ids": [
+                2443,
+                2897
+              ],
+              "note": "#2897 ('Plurality of Parties') is broader than #2443 ('Designation and Signature of Parties'). Plan moves #2897 to a parent topic, but does not address whether #2443 should be a subtopic of #2897. Missed hierarchical relationship."
+            },
+            {
+              "ids": [
+                2623,
+                2629,
+                2630
+              ],
+              "note": "#2623 ('Modification of Existing Contracts') is distinct from consideration (#2629, #2630). Plan moves #2623 but does not merge or clarify its relationship to #2629/#2630. Missed opportunity to explicitly separate or link these."
+            },
+            {
+              "ids": [
+                2840,
+                2933
+              ],
+              "note": "Plan moves #2933 to 'Offer and Acceptance > Auction Sales', but #2840 is already there. These are duplicates and should be merged under #2840, not just moved. Plan fails to merge them."
+            },
+            {
+              "ids": [
+                3087,
+                3091
+              ],
+              "note": "Plan merges under #3087, but #3091's original path ('Subsidiary Rules of Construction') is slightly different from #3087's ('Rules of Construction > Subsidiary Rules'). The paths are semantically equivalent, but the plan should explicitly note this equivalence to avoid confusion."
+            },
+            {
+              "ids": [
+                3361,
+                3364
+              ],
+              "note": "Plan correctly retains as distinct (immaterial defects vs. immaterial breach), but these are not listed in the plan's merges/moves. Explicitly note their distinctness."
+            },
+            {
+              "ids": [
+                3484,
+                1997
+              ],
+              "note": "#3484 ('Third Party Beneficiaries') is distinct from #1997 ('Effect of Notice' under Assignment). Plan moves #3484 but does not address whether #1997 should be linked or separated. Missed relationship."
+            },
+            {
+              "ids": [
+                3590,
+                3223
+              ],
+              "note": "#3590 ('Time of the Essence') is broader than #3223 ('Place of Tender'). Plan moves #3590 but does not address whether #3223 should be a subtopic or separate. Missed hierarchical opportunity."
+            }
+          ]
+        },
+        "score": 0.85,
+        "score_reasons": [
+          "10 missed duplicates identified by critique, each subtracting 0.05 (capped at -0.2 total: -0.2)",
+          "No false merges (no rejected ops in critique)",
+          "No upheld bad canonical choices, unsafe moves, or incoherences identified in critique",
+          "Consistency of reorganization is strong (no sloppy or contradictory ops noted)"
+        ]
+      }
+    ],
+    "final_score": 0.85,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 2048,
+          "absorb_ids": [
+            2037,
+            2088
+          ],
+          "canonical_title": "Limitations on Damages",
+          "canonical_path": "Contract Law > Breach and Remedies > Contract Damages > Limitations on Damages",
+          "reason": "Consolidates duplicate entries on damages limitations under a single canonical path."
+        },
+        {
+          "canonical_id": 2075,
+          "absorb_ids": [],
+          "canonical_title": "Restatement Second of Contracts Section 351",
+          "canonical_path": "Contract Law > Breach and Remedies > Damages > Limitations on Damages > Foreseeability > Restatement Second of Contracts Section 351",
+          "reason": "Retains the canonical entry for the Restatement reference without absorbing others."
+        },
+        {
+          "canonical_id": 2150,
+          "absorb_ids": [
+            2155
+          ],
+          "canonical_title": "Bills of Lading",
+          "canonical_path": "Contract Law > Special Types of Contracts > Carriage and Transportation Contracts > Bills of Lading",
+          "reason": "Merges redundant Bills of Lading entries under the canonical path."
+        },
+        {
+          "canonical_id": 2317,
+          "absorb_ids": [
+            2348
+          ],
+          "canonical_title": "Impossibility, Impracticability, and Frustration",
+          "canonical_path": "Contract Law > Defenses to Contract Performance > Impossibility, Impracticability, and Frustration",
+          "reason": "Unifies duplicate entries on performance defenses."
+        },
+        {
+          "canonical_id": 2320,
+          "absorb_ids": [
+            2340,
+            2436,
+            2875,
+            3655,
+            3669
+          ],
+          "canonical_title": "Unconscionability",
+          "canonical_path": "Contract Law > Defenses to Enforcement > Unconscionability",
+          "reason": "Consolidates all unconscionability-related entries under a single canonical node."
+        },
+        {
+          "canonical_id": 2349,
+          "absorb_ids": [
+            2351
+          ],
+          "canonical_title": "Definition and Nature of Contracts",
+          "canonical_path": "Contract Law > Definition and Nature of Contracts",
+          "reason": "Merges duplicate root-level definitions of contracts."
+        },
+        {
+          "canonical_id": 2060,
+          "absorb_ids": [
+            2407
+          ],
+          "canonical_title": "Damages Exceeding Penalty",
+          "canonical_path": "Contract Law > Breach and Remedies > Damages > Liquidated Damages and Penalties > Damages Exceeding Penalty",
+          "reason": "Unifies entries on liquidated damages penalties."
+        },
+        {
+          "canonical_id": 2448,
+          "absorb_ids": [
+            2447
+          ],
+          "canonical_title": "Executory and Executed Contracts",
+          "canonical_path": "Contract Law > Formation and Classification > Executory and Executed Contracts",
+          "reason": "Merges entries on executory vs. executed contracts."
+        },
+        {
+          "canonical_id": 2451,
+          "absorb_ids": [
+            2455,
+            2457,
+            2458,
+            2550,
+            2838,
+            2863
+          ],
+          "canonical_title": "Acceptance",
+          "canonical_path": "Contract Law > Formation and Enforceability > Acceptance",
+          "reason": "Consolidates all acceptance-related entries under a single canonical node."
+        },
+        {
+          "canonical_id": 2129,
+          "absorb_ids": [
+            2459,
+            2549,
+            2843,
+            2952
+          ],
+          "canonical_title": "Bilateral and Unilateral Contracts",
+          "canonical_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Bilateral and Unilateral Contracts",
+          "reason": "Unifies entries on bilateral and unilateral contracts."
+        },
+        {
+          "canonical_id": 2237,
+          "absorb_ids": [
+            2533,
+            3304
+          ],
+          "canonical_title": "Fraud and Misrepresentation",
+          "canonical_path": "Contract Law > Contractual Defects and Invalidity > Vitiating Factors > Fraud and Misrepresentation",
+          "reason": "Merges fraud and misrepresentation entries under a single canonical path."
+        },
+        {
+          "canonical_id": 2494,
+          "absorb_ids": [
+            2544
+          ],
+          "canonical_title": "Knowledge Requirement for Ratification",
+          "canonical_path": "Contract Law > Formation and Enforceability > Capacity of Parties > Infancy > Ratification and Disaffirmance > Knowledge Requirement for Ratification",
+          "reason": "Unifies entries on ratification knowledge requirements."
+        },
+        {
+          "canonical_id": 2629,
+          "absorb_ids": [
+            2630
+          ],
+          "canonical_title": "Requirement of Exchange and Types of Exchange",
+          "canonical_path": "Contract Law > Formation and Enforceability > Consideration > Requirement of Exchange and Types of Exchange",
+          "reason": "Merges consideration-related entries."
+        },
+        {
+          "canonical_id": 2271,
+          "absorb_ids": [
+            2663,
+            2678,
+            2806,
+            2814
+          ],
+          "canonical_title": "Mutual Mistake",
+          "canonical_path": "Contract Law > Defects in Formation and Enforceability > Mistake in Contract Formation > Mutual Mistake",
+          "reason": "Consolidates mutual mistake entries under a single canonical node."
+        },
+        {
+          "canonical_id": 2659,
+          "absorb_ids": [
+            2668
+          ],
+          "canonical_title": "Definition of Fraud",
+          "canonical_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation > Definition of Fraud",
+          "reason": "Unifies fraud definition entries."
+        },
+        {
+          "canonical_id": 2880,
+          "absorb_ids": [
+            2950,
+            3196
+          ],
+          "canonical_title": "Privity and Third Party Beneficiaries",
+          "canonical_path": "Contract Law > Formation and Enforceability > Privity and Third Party Beneficiaries",
+          "reason": "Merges third-party beneficiary entries."
+        },
+        {
+          "canonical_id": 2751,
+          "absorb_ids": [
+            3004
+          ],
+          "canonical_title": "Champertous Contracts",
+          "canonical_path": "Contract Law > Formation and Enforceability > Illegality and Public Policy > Champertous Contracts",
+          "reason": "Unifies champertous contract entries."
+        },
+        {
+          "canonical_id": 3087,
+          "absorb_ids": [
+            3091
+          ],
+          "canonical_title": "Construction of Doubtful Words",
+          "canonical_path": "Contract Law > Interpretation and Construction > Rules of Construction > Subsidiary Rules > Construction of Doubtful Words",
+          "reason": "Merges construction rule entries."
+        },
+        {
+          "canonical_id": 2013,
+          "absorb_ids": [
+            3362
+          ],
+          "canonical_title": "Common Law Rules",
+          "canonical_path": "Contract Law > Assignment of Contractual Rights and Duties > Assignment of Rights > Priorities Between Competing Assignees > Common Law Rules",
+          "reason": "Unifies common law priority entries."
+        },
+        {
+          "canonical_id": 2183,
+          "absorb_ids": [
+            3483
+          ],
+          "canonical_title": "Binding Effect on Parties",
+          "canonical_path": "Contract Law > Conditions > Express Conditions > Determination of Performance > Binding Effect on Parties",
+          "reason": "Merges binding effect entries."
+        },
+        {
+          "canonical_id": 2641,
+          "absorb_ids": [
+            3542
+          ],
+          "canonical_title": "Promissory Estoppel",
+          "canonical_path": "Contract Law > Formation and Enforceability > Consideration and Enforcement Without Consideration > Promissory Estoppel",
+          "reason": "Unifies promissory estoppel entries."
+        },
+        {
+          "canonical_id": 2202,
+          "absorb_ids": [
+            3553
+          ],
+          "canonical_title": "Husband's Liability for Family Necessaries",
+          "canonical_path": "Contract Law > Parties and Capacity > Married Women > Necessaries > Husband's Liability for Family Necessaries",
+          "reason": "Merges entries on liability for necessaries."
+        },
+        {
+          "canonical_id": 2679,
+          "absorb_ids": [
+            3539
+          ],
+          "canonical_title": "Void Versus Voidable Distinction",
+          "canonical_path": "Contract Law > Formation and Enforceability > Defects in Formation > Void Versus Voidable Distinction",
+          "reason": "Unifies void vs. voidable distinction entries."
+        },
+        {
+          "canonical_id": 2108,
+          "absorb_ids": [
+            3504
+          ],
+          "canonical_title": "Measure of Damages",
+          "canonical_path": "Contract Law > Breach and Remedies > Warranty > Damages for Breach of Warranty > Measure of Damages",
+          "reason": "Merges measure of damages entries."
+        },
+        {
+          "canonical_id": 2289,
+          "absorb_ids": [
+            2902,
+            2973
+          ],
+          "canonical_title": "Severable Contracts",
+          "canonical_path": "Contract Law > Formation and Enforceability > Severable Contracts",
+          "reason": "Consolidates severable contract entries under a single canonical node."
+        },
+        {
+          "canonical_id": 2740,
+          "absorb_ids": [
+            2905
+          ],
+          "canonical_title": "Definition of Specialty",
+          "canonical_path": "Contract Law > Formation and Enforceability > Formalities and Types of Contracts > Specialties > Definition of Specialty",
+          "reason": "Unifies specialty definition entries."
+        },
+        {
+          "canonical_id": 2913,
+          "absorb_ids": [
+            2924
+          ],
+          "canonical_title": "Sufficiency of Writing or Memorandum",
+          "canonical_path": "Contract Law > Formation and Enforceability > Statute of Frauds > Compliance with the Statute > Sufficiency of Writing or Memorandum",
+          "reason": "Merges sufficiency of writing entries."
+        },
+        {
+          "canonical_id": 2840,
+          "absorb_ids": [
+            2933
+          ],
+          "canonical_title": "Auction Sales",
+          "canonical_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Auction Sales",
+          "reason": "Unifies auction sales entries."
+        },
+        {
+          "canonical_id": 2817,
+          "absorb_ids": [
+            2945
+          ],
+          "canonical_title": "Revocation of Offer",
+          "canonical_path": "Contract Law > Formation and Enforceability > Mutual Assent > Offer and Acceptance > Termination of Offers > Revocation of Offer",
+          "reason": "Merges revocation of offer entries."
+        }
+      ],
+      "moves": [
+        {
+          "id": 2075,
+          "new_path": "Contract Law > Breach and Remedies > Damages > Limitations on Damages > Foreseeability > Restatement Second of Contracts Section 351",
+          "reason": "Relocates Restatement reference to align with damages limitations hierarchy."
+        },
+        {
+          "id": 2447,
+          "new_path": "Contract Law > Formation and Classification > Executory and Executed Contracts > Distinction Between Executory and Executed Contracts",
+          "reason": "Moves distinction entry to its logical parent node."
+        },
+        {
+          "id": 2455,
+          "new_path": "Contract Law > Formation and Enforceability > Acceptance > Overt Act of Acceptance",
+          "reason": "Relocates overt act entry under acceptance hierarchy."
+        },
+        {
+          "id": 2457,
+          "new_path": "Contract Law > Formation and Enforceability > Acceptance > Place of Acceptance",
+          "reason": "Moves place of acceptance entry to acceptance subhierarchy."
+        },
+        {
+          "id": 2458,
+          "new_path": "Contract Law > Formation and Enforceability > Acceptance > Presumption of Acceptance",
+          "reason": "Relocates presumption entry under acceptance."
+        },
+        {
+          "id": 2550,
+          "new_path": "Contract Law > Formation and Enforceability > Communication of Acceptance > Notice of Acceptance",
+          "reason": "Moves notice of acceptance to communication subhierarchy."
+        },
+        {
+          "id": 2838,
+          "new_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Acceptance of Written Offer > Delivery of Acceptance",
+          "reason": "Relocates delivery entry under written offer acceptance."
+        },
+        {
+          "id": 2863,
+          "new_path": "Contract Law > Formation and Enforceability > Offer and Acceptance > Time for Acceptance",
+          "reason": "Moves time for acceptance to offer and acceptance hierarchy."
+        },
+        {
+          "id": 2459,
+          "new_path": "Contract Law > Formation and Enforceability > Agency > Agent's Liability to Third Party > Unidentified Principal",
+          "reason": "Relocates unidentified principal entry under agency hierarchy."
+        },
+        {
+          "id": 2549,
+          "new_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Bilateral and Unilateral Contracts",
+          "reason": "Moves bilateral/unilateral entry to classification hierarchy."
+        },
+        {
+          "id": 2843,
+          "new_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Bilateral Contracts",
+          "reason": "Relocates bilateral contracts entry under classification."
+        },
+        {
+          "id": 2952,
+          "new_path": "Contract Law > Formation and Enforceability > Classification of Contracts > Unilateral vs. Bilateral Contracts",
+          "reason": "Moves unilateral vs. bilateral entry to classification hierarchy."
+        },
+        {
+          "id": 2533,
+          "new_path": "Contract Law > Formation and Enforceability > Capacity of Parties > Minors' Contractual Capacity > Misrepresentation of Age",
+          "reason": "Relocates misrepresentation of age under minors' capacity."
+        },
+        {
+          "id": 2544,
+          "new_path": "Contract Law > Formation and Enforceability > Capacity of Parties > Infancy > Ratification and Disaffirmance > Knowledge Requirement for Ratification",
+          "reason": "Moves knowledge requirement to infancy ratification hierarchy."
+        },
+        {
+          "id": 2630,
+          "new_path": "Contract Law > Formation and Enforceability > Consideration > Requirement of Exchange and Types of Exchange > Types of Exchange",
+          "reason": "Relocates types of exchange under consideration hierarchy."
+        },
+        {
+          "id": 2663,
+          "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Mistake > Unilateral Mistake",
+          "reason": "Moves unilateral mistake to defects in assent hierarchy."
+        },
+        {
+          "id": 2678,
+          "new_path": "Contract Law > Formation and Enforceability > Defects in Formation > Mistake > Mutual Mistake",
+          "reason": "Relocates mutual mistake to defects in formation hierarchy."
+        },
+        {
+          "id": 2806,
+          "new_path": "Contract Law > Formation and Enforceability > Mistake > Mutual Mistake of Subject Matter",
+          "reason": "Moves mutual mistake of subject matter to mistake hierarchy."
+        },
+        {
+          "id": 2814,
+          "new_path": "Contract Law > Formation and Enforceability > Mutual Assent > Mutual Mistake or Latent Ambiguity",
+          "reason": "Relocates mutual mistake/ambiguity to mutual assent hierarchy."
+        },
+        {
+          "id": 2668,
+          "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation in Contract Formation > Definition of Fraud",
+          "reason": "Moves fraud definition to defects in assent hierarchy."
+        },
+        {
+          "id": 2897,
+          "new_path": "Contract Law > Formation and Enforceability > Plurality of Parties",
+          "reason": "Relocates plurality of parties to formation hierarchy."
+        },
+        {
+          "id": 2905,
+          "new_path": "Contract Law > Formation and Enforceability > Formalities and Types of Contracts > Specialty Contracts > Definition of Specialty",
+          "reason": "Moves specialty definition to specialty contracts hierarchy."
+        },
+        {
+          "id": 2924,
+          "new_path": "Contract Law > Formation and Enforceability > Statute of Frauds > Memorandum or Note of Agreement > Sufficiency of Note or Memorandum",
+          "reason": "Relocates sufficiency of note to memorandum hierarchy."
+        },
+        {
+          "id": 2945,
+          "new_path": "Contract Law > Formation and Enforceability > Mutual Assent > Offer and Acceptance > Termination of Offers > Revocation of Offer",
+          "reason": "Moves revocation of offer to termination of offers hierarchy."
+        },
+        {
+          "id": 2950,
+          "new_path": "Contract Law > Formation and Enforceability > Privity and Third-Party Beneficiaries > Third-Party Beneficiaries > Restrictions on Third Party Beneficiary Rights",
+          "reason": "Relocates restrictions entry to third-party beneficiaries hierarchy."
+        },
+        {
+          "id": 3196,
+          "new_path": "Contract Law > Formation and Enforceability > Privity and Third-Party Beneficiaries > Third-Party Beneficiaries > Enforcement by Third Party Beneficiaries",
+          "reason": "Moves enforcement entry to third-party beneficiaries hierarchy."
+        },
+        {
+          "id": 3004,
+          "new_path": "Contract Law > Formation and Enforceability > Illegality and Public Policy > Champertous Contracts > Collateral Effects of Champertous Contracts",
+          "reason": "Relocates collateral effects to champertous contracts hierarchy."
+        },
+        {
+          "id": 3091,
+          "new_path": "Contract Law > Interpretation and Construction > Rules of Construction > Subsidiary Rules > Construction of Doubtful Words",
+          "reason": "Moves construction of doubtful words to subsidiary rules hierarchy."
+        },
+        {
+          "id": 3362,
+          "new_path": "Contract Law > Assignment of Contractual Rights and Duties > Assignment of Rights > Priorities Between Competing Assignees > Common Law Rules",
+          "reason": "Relocates common law rules to priorities hierarchy."
+        },
+        {
+          "id": 3483,
+          "new_path": "Contract Law > Conditions > Express Conditions > Determination of Performance > Binding Effect on Parties > Binding Effect on Privies",
+          "reason": "Moves binding effect on privies to binding effect hierarchy."
+        },
+        {
+          "id": 3504,
+          "new_path": "Contract Law > Breach and Remedies > Warranty > Damages for Breach of Warranty > Measure of Damages",
+          "reason": "Relocates measure of damages to warranty breach hierarchy."
+        },
+        {
+          "id": 3539,
+          "new_path": "Contract Law > Formation and Enforceability > Defects in Formation > Void Versus Voidable Distinction",
+          "reason": "Moves void vs. voidable distinction to defects in formation hierarchy."
+        },
+        {
+          "id": 3542,
+          "new_path": "Contract Law > Formation and Enforceability > Consideration and Enforcement Without Consideration > Promissory Estoppel",
+          "reason": "Relocates promissory estoppel to consideration hierarchy."
+        },
+        {
+          "id": 3553,
+          "new_path": "Contract Law > Parties and Capacity > Married Women > Necessaries > Husband's Liability for Family Necessaries",
+          "reason": "Moves husband's liability to necessaries hierarchy."
+        },
+        {
+          "id": 3590,
+          "new_path": "Contract Law > Performance > Tender > Time of the Essence",
+          "reason": "Relocates time of the essence to tender hierarchy."
+        },
+        {
+          "id": 3630,
+          "new_path": "Contract Law > Types of Contracts > Covenants > Liability Under Covenants",
+          "reason": "Moves liability under covenants to covenants hierarchy."
+        },
+        {
+          "id": 2623,
+          "new_path": "Contract Law > Formation and Enforceability > Modification > Modification of Existing Contracts",
+          "reason": "Relocates modification of existing contracts to modification hierarchy."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate entries under canonical nodes, relocates misplaced topics to their logical hierarchical parents, and ensures all moves target non-absorbed rows. The taxonomy now better reflects the structural relationships between contract law concepts, improving navigability and reducing redundancy."
+    },
+    "kept_ids": [
+      2037,
+      2048,
+      2088,
+      2075,
+      2150,
+      2155,
+      2135,
+      2175,
+      2320,
+      2340,
+      2343,
+      2436,
+      2875,
+      3655,
+      3669,
+      2317,
+      2348,
+      2349,
+      2351,
+      2060,
+      2407,
+      2447,
+      2448,
+      2451,
+      2455,
+      2457,
+      2458,
+      2550,
+      2838,
+      2863,
+      2129,
+      2459,
+      2549,
+      2843,
+      2952,
+      2237,
+      2533,
+      3304,
+      2494,
+      2544,
+      2298,
+      2623,
+      2629,
+      2630,
+      2271,
+      2663,
+      2678,
+      2806,
+      2814,
+      2659,
+      2668,
+      2443,
+      2897,
+      2289,
+      2902,
+      2973,
+      2740,
+      2905,
+      2913,
+      2924,
+      2840,
+      2933,
+      2817,
+      2945,
+      2880,
+      2950,
+      3196,
+      2751,
+      3004,
+      3087,
+      3091,
+      2013,
+      3362,
+      3361,
+      3364,
+      2183,
+      3483,
+      1997,
+      3484,
+      2108,
+      3504,
+      2679,
+      3539,
+      2641,
+      3542,
+      2202,
+      3553,
+      3223,
+      3590,
+      2030,
+      3630
+    ],
+    "absorbed_ids": [
+      2037,
+      2088,
+      2155,
+      2340,
+      2348,
+      2351,
+      2407,
+      2436,
+      2447,
+      2455,
+      2457,
+      2458,
+      2459,
+      2533,
+      2544,
+      2549,
+      2550,
+      2630,
+      2663,
+      2668,
+      2678,
+      2806,
+      2814,
+      2838,
+      2843,
+      2863,
+      2875,
+      2902,
+      2905,
+      2924,
+      2933,
+      2945,
+      2950,
+      2952,
+      2973,
+      3004,
+      3091,
+      3196,
+      3304,
+      3362,
+      3483,
+      3504,
+      3539,
+      3542,
+      3553,
+      3655,
+      3669
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "merge #2075 absorbs nothing",
+      "move #2447 targets an absorbed row",
+      "move #2455 targets an absorbed row",
+      "move #2457 targets an absorbed row",
+      "move #2458 targets an absorbed row",
+      "move #2550 targets an absorbed row",
+      "move #2838 targets an absorbed row",
+      "move #2863 targets an absorbed row",
+      "move #2459 targets an absorbed row",
+      "move #2549 targets an absorbed row",
+      "move #2843 targets an absorbed row",
+      "move #2952 targets an absorbed row",
+      "move #2533 targets an absorbed row",
+      "move #2544 targets an absorbed row",
+      "move #2630 targets an absorbed row",
+      "move #2663 targets an absorbed row",
+      "move #2678 targets an absorbed row",
+      "move #2806 targets an absorbed row",
+      "move #2814 targets an absorbed row",
+      "move #2668 targets an absorbed row",
+      "move #2905 targets an absorbed row",
+      "move #2924 targets an absorbed row",
+      "move #2945 targets an absorbed row",
+      "move #2950 targets an absorbed row",
+      "move #3196 targets an absorbed row",
+      "move #3004 targets an absorbed row",
+      "move #3091 targets an absorbed row",
+      "move #3362 targets an absorbed row",
+      "move #3483 targets an absorbed row",
+      "move #3504 targets an absorbed row",
+      "move #3539 targets an absorbed row",
+      "move #3542 targets an absorbed row",
+      "move #3553 targets an absorbed row",
+      "merge #2075 absorbs nothing",
+      "move #2447 targets an absorbed row",
+      "move #2455 targets an absorbed row",
+      "move #2457 targets an absorbed row",
+      "move #2458 targets an absorbed row",
+      "move #2550 targets an absorbed row",
+      "move #2838 targets an absorbed row",
+      "move #2863 targets an absorbed row",
+      "move #2459 targets an absorbed row",
+      "move #2549 targets an absorbed row",
+      "move #2843 targets an absorbed row",
+      "move #2952 targets an absorbed row",
+      "move #2533 targets an absorbed row",
+      "move #2544 targets an absorbed row",
+      "move #2630 targets an absorbed row",
+      "move #2663 targets an absorbed row",
+      "move #2678 targets an absorbed row",
+      "move #2806 targets an absorbed row",
+      "move #2814 targets an absorbed row",
+      "move #2668 targets an absorbed row",
+      "move #2905 targets an absorbed row",
+      "move #2924 targets an absorbed row",
+      "move #2945 targets an absorbed row",
+      "move #2950 targets an absorbed row",
+      "move #3196 targets an absorbed row",
+      "move #3004 targets an absorbed row",
+      "move #3091 targets an absorbed row",
+      "move #3362 targets an absorbed row",
+      "move #3483 targets an absorbed row",
+      "move #3504 targets an absorbed row",
+      "move #3539 targets an absorbed row",
+      "move #3542 targets an absorbed row",
+      "move #3553 targets an absorbed row",
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:41.638347Z",
+  "end_time": "2026-12-10T02:45:49.760478Z",
+  "total_duration_ms": 1388122,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

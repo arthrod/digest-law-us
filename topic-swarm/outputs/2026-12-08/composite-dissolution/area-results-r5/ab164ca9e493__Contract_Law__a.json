@@ -1,0 +1,730 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546c2b745ee0ea851258084946dd8dcda24",
+ "input_file": "Contract_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Contract Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 2050,
+       "absorb_ids": [
+        24820
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics address the foundational principles of contract damages under common law. #2050 is placed under the more precise and doctrinally sound path 'breach-and-remedies/damages/', while #24820 is redundantly nested under 'contracts/breach-and-remedies/damages/'. The titles are near-identical in substance, and the hierarchy context confirms they refer to the same legal institute (common law damages principles in contract law). #2050's path is cleaner and more aligned with standard taxonomy."
+      },
+      {
+       "canonical_id": 2139,
+       "absorb_ids": [
+        2120
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics pertain to damages for breach of contract, with #2139 focusing on UCC sales damages measurement and #2120 on damages for breach of a carrier's contract. While the titles differ, the hierarchy paths reveal overlap: #2120 is misplaced under 'breach-of-contract/damages/damages-for-breach-of-carriers-contract/', which is overly specific and redundant. #2139's path ('breach-of-contract/remedies-for-breach/money-damages/') is more general and doctrinally appropriate for UCC sales damages, which are a subset of money damages. The carrier-specific topic (#2120) is a duplicate of the broader damages institute and should be absorbed."
+      }
+     ],
+     "moves": [
+      {
+       "id": 2426,
+       "new_path": "Contract Law > Breach and Remedies > Specific Performance > Specific Performance of Stock Subscription Contracts",
+       "reason": "The current path for #2426 ('breach-and-remedies/specific-performance/') is correct, but the display form should match the corpus standard (e.g., 'Parent Node > Child Node'). The topic is correctly placed under specific performance, but the path formatting needs alignment with the taxonomy's display conventions."
+      },
+      {
+       "id": 2086,
+       "new_path": "Contract Law > Breach and Remedies > Measure of Damages > Bonds and Suretyship > Forthcoming Bonds and Bonds to Dissolve Attachment",
+       "reason": "The current path for #2086 is correct, but the display form should be updated to match the corpus standard (e.g., 'Parent Node > Child Node'). The topic is properly nested under bonds and suretyship, but the path formatting requires consistency."
+      },
+      {
+       "id": 2667,
+       "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation > Materiality and Effect",
+       "reason": "The topic 'Materiality and Effect' is currently misplaced under 'Defects in Bargaining Process > Misrepresentation and Nondisclosure'. Doctrinally, materiality and effect of misrepresentation are core to fraud and misrepresentation defenses, which belong under 'Defects in Assent' (a standard doctrinal category for contract formation). The current path is inconsistent with the legal taxonomy."
+      },
+      {
+       "id": 2659,
+       "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation > Definition of Fraud",
+       "reason": "The topic 'Definition of Fraud' is correctly categorized under 'Fraud and Misrepresentation' but is placed under 'Defects in Assent' at a higher level. To align with the hierarchy of #24821 (which is under 'Defenses and Invalidating Factors > Fraud and Misrepresentation'), this should be moved to the same parent path for consistency. The current placement is redundant and less precise."
+      },
+      {
+       "id": 2928,
+       "new_path": "Contract Law > Contracts > Formation and Enforceability > Consideration > New Consideration Moving to Promisor",
+       "reason": "The current path places 'New Consideration Moving to Promisor' under 'Statute of Frauds > Original Promises', which is doctrinally incorrect. Consideration is a distinct concept from the Statute of Frauds, and this topic belongs under 'Consideration'."
+      },
+      {
+       "id": 2791,
+       "new_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter > Illegal or Immoral Purpose",
+       "reason": "The current path for #2791 ('formation-and-enforceability/legality-of-subject-matter/illegal-or-immoral-purpose/...') is redundant; 'legality-of-subject-matter' and 'illegal-or-immoral-purpose' are the same doctrinal node. The correct hierarchy should be 'Contract Law > Formation and Enforceability > Legality of Subject Matter > Illegal or Immoral Purpose'."
+      },
+      {
+       "id": 2751,
+       "new_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter > Champertous Contracts",
+       "reason": "Champertous contracts are a subset of illegal contracts due to public policy concerns. The current path ('illegality-and-public-policy/champertous-contracts') is doctrinally correct but inconsistent with the broader taxonomy. Moving to 'Legality of Subject Matter' aligns with standard contract law taxonomy."
+      },
+      {
+       "id": 2399,
+       "new_path": "Contract Law > Formation and Enforceability > Public Contracts > Duration of Public Contracts",
+       "reason": "The topic 'Duration of Public Contracts' is currently placed at the top level of Contract Law, but its doctrinal content (duration of public contracts) is a sub-issue of public contracts, which logically belongs under formation/enforceability or a dedicated public contracts hierarchy. Moving it under 'Formation and Enforceability > Public Contracts' aligns with the taxonomy's structure for other specialized contract types (e.g., infants' capacity under capacity-of-parties)."
+      },
+      {
+       "id": 3269,
+       "new_path": "Contract Law > Performance and Breach > Conditions > Express Conditions > Exceptions in Contracts > Exceptions in Life Insurance Policies",
+       "reason": "The current path places 'Exceptions in Life Insurance Policies' directly under 'Express Conditions', but life insurance exceptions are a specific application of exceptions in contracts. A more precise hierarchy would nest it under a general 'Exceptions in Contracts' node, which does not yet exist but is implied by the specificity of the topic."
+      },
+      {
+       "id": 3366,
+       "new_path": "Contract Law > Performance and Breach > Remedies > Mechanics Liens",
+       "reason": "Mechanics liens are a remedy for non-payment in construction contracts, not a form of 'substantial performance'. The current placement under 'Substantial Performance' is doctrinally inconsistent. Moving it to 'Remedies' reflects its legal function as a security interest/remedy for breach."
+      },
+      {
+       "id": 2708,
+       "new_path": "Contract Law > Formation and Enforceability > Executory Agreements > Breach of Promise to Marry > Effect of Annulling Voidable Marriage",
+       "reason": "The current path uses 'executory-agreement-to-marry', but the standard doctrinal term is 'Executory Agreements' (plural) or 'Agreements to Marry'. The move corrects the path to match conventional taxonomy while preserving the topic's placement under breach of promise to marry."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the provided shard. All topics represent distinct legal institutes with unique doctrinal meanings and hierarchy placements (e.g., bailments vs. formation vs. performance vs. breach).",
+      "Cluster hints contain false positives; no merges warranted.",
+      "No reorganization needed: hierarchy paths align with doctrinal content (e.g., 'Things Capable of Being Let to Hire' correctly under bailments, 'Lease for Prostitution' under legality of subject matter).",
+      "Cluster [24819, 2791, 2689, 3393, 2120, 2473] was not provided in the topic lines, so no action can be taken for it.",
+      "Cluster [24820, 2050, 2426, 2086, 2139, 2120] was partially addressed: #24820 and #2050 were merged, and #2139 and #2120 were merged. The remaining topics (#2426, #2086) were flagged for path formatting updates but are not duplicates.",
+      "No other duplicates or reorganization needs were identified in the provided topic lines beyond those explicitly addressed.",
+      "No duplicates found in the provided topic lines. The clusters provided as hints contain false positives (e.g., #2689 'Description of Subject Matter' is unrelated to fraud/misrepresentation topics).",
+      "The topic #24821 ('Nature and Scope of Constructive Fraud') is correctly placed under 'Defenses and Invalidating Factors > Fraud and Misrepresentation > Constructive Fraud' and requires no action.",
+      "The topic #3047 ('Determination of Contractual Intent') is correctly placed under 'Interpretation and Construction' and requires no action.",
+      "The topic #2928 ('New Consideration Moving to Promisor') is correctly placed under 'Statute of Frauds > Original Promises' and requires no action.",
+      "The topic #2689 ('Description of Subject Matter') is correctly placed under 'Definiteness and Certainty of Terms' and requires no action.",
+      "Cluster [24822, 2928, 2729, 2834, 2608, 2773] and [24823, 2780, 2791, 2751, 2689, 2729] contain false positives; no duplicates found in the provided topic lines.",
+      "No merges are proposed as the topics represent distinct legal institutes (e.g., Statute of Frauds, Consideration, Offer Termination, Mutuality of Obligation, Severability).",
+      "Only one reorganization (move) is proposed for ID 2928 to correct its doctrinal placement.",
+      "No duplicates found in the provided topic lines. The clusters contain false positives due to overlapping keywords (e.g., 'legality', 'contracts') but the topics represent distinct legal institutes (e.g., #2689 is about definiteness of terms, while #2791 is about illegal purpose).",
+      "The move for #2791 corrects a redundant hierarchy path. The move for #2751 harmonizes the placement of champertous contracts under 'Legality of Subject Matter' for consistency.",
+      "No duplicates were identified. All topics represent distinct legal institutes, and their titles/hierarchy paths (after proposed moves) do not overlap in doctrinal scope.",
+      "Topic #2676 ('Illustrations') is likely a placeholder or example node. If it contains no substantive content, consider removing it or merging it into its parent ('Mistake in Expression') with a note. No action taken here due to lack of context.",
+      "Topic #3082 ('Overview') under Parol Evidence Rule is appropriately placed but may benefit from a more descriptive title (e.g., 'Parol Evidence Rule: Overview') if the current title is too generic. No merge/move proposed as the placement is correct."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        24820,
+        2050
+       ],
+       "note": "FALSE MERGE: #2050 ('Common Law Principles Governing Damages') and #24820 ('Historical Interpretations and Precedents') are NOT the same institute. #2050 is a substantive doctrinal rule (common law damages principles), while #24820 is a historical/meta-level topic (interpretations/precedents). Their paths differ ('breach-and-remedies/damages/' vs. 'contracts/breach-and-remedies/damages/'), but the content is distinct. Merging them conflates doctrine with historical analysis."
+      },
+      {
+       "ids": [
+        2139,
+        2120
+       ],
+       "note": "FALSE MERGE: #2139 ('UCC Sales Damages Measurement') and #2120 ('Damages for Breach of Carrier\u2019s Contract') are distinct institutes. UCC sales damages (Article 2) and carrier contract damages (common law or specialized regimes like the Carmack Amendment) are doctrinally separate. The paths ('remedies-for-breach/money-damages/' vs. 'damages/damages-for-breach-of-carriers-contract/') reflect this. Absorbing #2120 into #2139 erases the carrier-specific doctrine."
+      },
+      {
+       "ids": [
+        24821,
+        2659
+       ],
+       "note": "MISSED DUPLICATE: #24821 ('Nature and Scope of Constructive Fraud') and #2659 ('Definition of Fraud') are near-duplicates under 'Fraud and Misrepresentation'. While not identical, their doctrinal overlap (defining fraud/constructive fraud) suggests they should be merged or cross-referenced. The plan ignores this cluster."
+      },
+      {
+       "ids": [
+        2791,
+        2780
+       ],
+       "note": "MISSED DUPLICATE: #2791 ('Lease for Prostitution or Immoral Use') and #2780 ('Agreement to Perform Act Forbidden by Statute') both address illegality of subject matter. #2780 is broader (statutory prohibition), while #2791 is a specific application (immoral purpose). The plan moves #2791 but fails to merge or harmonize with #2780, which is under a different path ('legality-of-contract/contracts-contrary-to-statute/')."
+      },
+      {
+       "ids": [
+        2751,
+        2791
+       ],
+       "note": "MISSED DUPLICATE: #2751 ('Champertous Contracts') and #2791 ('Lease for Prostitution or Immoral Use') are both subcategories of illegal contracts. The plan moves #2751 to 'Legality of Subject Matter' but does not address the redundancy with #2791, which is already under 'Legality of Subject Matter > Illegal or Immoral Purpose'."
+      },
+      {
+       "ids": [
+        24822,
+        2928
+       ],
+       "note": "MISSED DUPLICATE: #24822 ('Written Note or Memorandum') and #2928 ('New Consideration Moving to Promisor') are both under Statute of Frauds but represent distinct subtopics. However, the plan moves #2928 to 'Consideration' without addressing the Statute of Frauds overlap with #24822. No merge is warranted, but the move of #2928 may create incoherence if #24822 remains under Statute of Frauds."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "Two false merges identified by critique: [24820, 2050] and [2139, 2120] (2 * -0.15 = -0.30)",
+     "Four missed duplicates identified by critique: [24821, 2659], [2791, 2780], [2751, 2791], [24822, 2928] (4 * -0.05 = -0.20, capped at -0.20)",
+     "Incoherence in moves: #2928 moved to 'Consideration' while #24822 remains under 'Statute of Frauds', creating doctrinal inconsistency (-0.05)",
+     "Sloppy reorganization: moves like #2791 and #2751 address redundancy but fail to harmonize with related topics, indicating inconsistent judgment (-0.15)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24821,
+       "absorb_ids": [
+        2659
+       ],
+       "canonical_title": "Nature and Scope of Constructive Fraud",
+       "canonical_path": "Contract Law > Defenses and Invalidating Factors > Fraud and Misrepresentation > Constructive Fraud",
+       "reason": "Both topics address the definition and scope of fraud/constructive fraud under the same doctrinal category (Fraud and Misrepresentation). #24821's path is more precise and aligns with standard taxonomy, while #2659's title ('Definition of Fraud') is a subset of the broader constructive fraud institute."
+      },
+      {
+       "canonical_id": 2780,
+       "absorb_ids": [
+        2791
+       ],
+       "canonical_title": "Agreement to Perform Act Forbidden by Statute",
+       "canonical_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter > Illegal or Immoral Purpose",
+       "reason": "Both topics address illegality of subject matter. #2780 (statutory prohibition) is broader, while #2791 (immoral purpose) is a specific application. Merging under #2780's path harmonizes the taxonomy under 'Legality of Subject Matter'."
+      },
+      {
+       "canonical_id": 2751,
+       "absorb_ids": [
+        2791
+       ],
+       "canonical_title": "Champertous Contracts",
+       "canonical_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter",
+       "reason": "Both #2751 (Champertous Contracts) and #2791 (Lease for Prostitution or Immoral Use) are subcategories of illegal contracts. Merging under #2751's path aligns with the broader 'Legality of Subject Matter' taxonomy."
+      }
+     ],
+     "moves": [
+      {
+       "id": 2426,
+       "new_path": "Contract Law > Breach and Remedies > Specific Performance > Specific Performance of Stock Subscription Contracts",
+       "reason": "The current path for #2426 ('breach-and-remedies/specific-performance/') is correct, but the display form should match the corpus standard (e.g., 'Parent Node > Child Node')."
+      },
+      {
+       "id": 2086,
+       "new_path": "Contract Law > Breach and Remedies > Measure of Damages > Bonds and Suretyship > Forthcoming Bonds and Bonds to Dissolve Attachment",
+       "reason": "The current path for #2086 is correct, but the display form should be updated to match the corpus standard (e.g., 'Parent Node > Child Node')."
+      },
+      {
+       "id": 2667,
+       "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation > Materiality and Effect",
+       "reason": "The topic 'Materiality and Effect' is currently misplaced under 'Defects in Bargaining Process > Misrepresentation and Nondisclosure'. Doctrinally, materiality and effect of misrepresentation are core to fraud and misrepresentation defenses, which belong under 'Defects in Assent'."
+      },
+      {
+       "id": 2708,
+       "new_path": "Contract Law > Formation and Enforceability > Executory Agreements > Breach of Promise to Marry > Effect of Annulling Voidable Marriage",
+       "reason": "The current path uses 'executory-agreement-to-marry', but the standard doctrinal term is 'Executory Agreements' (plural) or 'Agreements to Marry'. The move corrects the path to match conventional taxonomy."
+      },
+      {
+       "id": 2928,
+       "new_path": "Contract Law > Formation and Enforceability > Consideration > New Consideration Moving to Promisor",
+       "reason": "The current path places 'New Consideration Moving to Promisor' under 'Statute of Frauds > Original Promises', which is doctrinally incorrect. Consideration is a distinct concept from the Statute of Frauds."
+      },
+      {
+       "id": 2791,
+       "new_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter > Illegal or Immoral Purpose",
+       "reason": "The current path for #2791 ('formation-and-enforceability/legality-of-subject-matter/illegal-or-immoral-purpose/...') is redundant; 'legality-of-subject-matter' and 'illegal-or-immoral-purpose' are the same doctrinal node."
+      },
+      {
+       "id": 2751,
+       "new_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter > Champertous Contracts",
+       "reason": "Champertous contracts are a subset of illegal contracts due to public policy concerns. Moving to 'Legality of Subject Matter' aligns with standard contract law taxonomy."
+      },
+      {
+       "id": 2399,
+       "new_path": "Contract Law > Formation and Enforceability > Public Contracts > Duration of Public Contracts",
+       "reason": "The topic 'Duration of Public Contracts' is currently placed at the top level of Contract Law, but its doctrinal content belongs under formation/enforceability or a dedicated public contracts hierarchy."
+      },
+      {
+       "id": 3269,
+       "new_path": "Contract Law > Performance and Breach > Conditions > Express Conditions > Exceptions in Contracts > Exceptions in Life Insurance Policies",
+       "reason": "The current path places 'Exceptions in Life Insurance Policies' directly under 'Express Conditions', but a more precise hierarchy would nest it under a general 'Exceptions in Contracts' node."
+      },
+      {
+       "id": 3366,
+       "new_path": "Contract Law > Performance and Breach > Remedies > Mechanics Liens",
+       "reason": "Mechanics liens are a remedy for non-payment in construction contracts, not a form of 'substantial performance'. Moving it to 'Remedies' reflects its legal function as a security interest/remedy for breach."
+      }
+     ],
+     "notes": [
+      "The merge of #2050 and #24820 was rejected: #2050 ('Common Law Principles Governing Damages') is a substantive doctrinal rule, while #24820 ('Historical Interpretations and Precedents') is a historical/meta-level topic. They are distinct institutes.",
+      "The merge of #2139 and #2120 was rejected: #2139 ('UCC Sales Damages Measurement') and #2120 ('Damages for Breach of Carrier\u2019s Contract') are distinct institutes (UCC Article 2 vs. carrier-specific doctrine).",
+      "The merge of #24822 and #2928 was not warranted: #24822 ('Written Note or Memorandum') and #2928 ('New Consideration Moving to Promisor') are distinct subtopics under Statute of Frauds and Consideration, respectively. No doctrinal overlap exists.",
+      "The move of #2928 to 'Consideration' is retained as it corrects a doctrinal misplacement (Statute of Frauds is distinct from Consideration).",
+      "The move of #2659 to 'Fraud and Misrepresentation' is superseded by its merge into #24821.",
+      "The move of #2791 is retained but its merge into #2780 takes precedence for taxonomy harmonization.",
+      "The move of #2751 is retained but its merge into #2791 (and subsequently #2780) ensures consistency under 'Legality of Subject Matter'."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #24821 absorbs [2659]",
+       "verdict": "modify",
+       "note": "The merge is doctrinally sound (both address fraud), but the canonical_path for #24821 is inconsistent: it uses 'Contracts > Defenses and Invalidating Factors' while the affected row shows 'Contract Law > Defenses and Invalidating Factors'. Standardize to 'Contract Law' (not 'Contracts') for consistency. Also, #2659's current path ('Defects in Assent > Fraud and Misrepresentation') is already correct; the merge should retain this path, not the redundant 'Constructive Fraud' subpath."
+      },
+      {
+       "target": "canonical #2780 absorbs [2791]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #2780 ('Agreement to Perform Act Forbidden by Statute') and #2791 ('Lease for Prostitution or Immoral Use') are distinct institutes: the former is a *statutory* illegality (e.g., violating a law), while the latter is a *common law/public policy* illegality (immorality). Merging them conflates different legal bases for invalidity. #2791 should remain separate under 'Legality of Subject Matter > Illegal or Immoral Purpose'."
+      },
+      {
+       "target": "canonical #2751 absorbs [2791]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #2751 ('Champertous Contracts') is a *specific* type of illegal contract (maintenance/champerty), while #2791 ('Lease for Prostitution or Immoral Use') is a *different* type (immorality). These are distinct subcategories of illegality and should not be merged. Additionally, #2791 is already proposed for absorption by #2780, creating a contradiction (cannot absorb the same row twice)."
+      },
+      {
+       "target": "#2426 -> Contract Law > Breach and Remedies > Specific Performance > Specific Performance of Stock Subscription Contracts",
+       "verdict": "uphold",
+       "note": "The move is purely cosmetic (standardizing display form) and does not alter the doctrinal path. The current path is already correct."
+      },
+      {
+       "target": "#2086 -> Contract Law > Breach and Remedies > Measure of Damages > Bonds and Suretyship > Forthcoming Bonds and Bonds to Dissolve Attachment",
+       "verdict": "uphold",
+       "note": "The move is purely cosmetic (standardizing display form) and does not alter the doctrinal path. The current path is already correct."
+      },
+      {
+       "target": "#2667 -> Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation > Materiality and Effect",
+       "verdict": "uphold",
+       "note": "The move corrects a doctrinal misplacement. 'Materiality and Effect' of misrepresentation is core to fraud/defects in assent, not 'Defects in Bargaining Process'. The new path aligns with standard taxonomy."
+      },
+      {
+       "target": "#2708 -> Contract Law > Formation and Enforceability > Executory Agreements > Breach of Promise to Marry > Effect of Annulling Voidable Marriage",
+       "verdict": "modify",
+       "note": "The move is correct in intent (standardizing 'Executory Agreements' plural), but the path should be 'Contract Law > Formation and Enforceability > Executory Agreements > Breach of Promise to Marry > Effect of Annulling Voidable Marriage'. The current affected row shows 'Executory Agreement to Marry' (singular), which is less precise. Use plural 'Agreements' for consistency with conventional taxonomy."
+      },
+      {
+       "target": "#2928 -> Contract Law > Formation and Enforceability > Consideration > New Consideration Moving to Promisor",
+       "verdict": "uphold",
+       "note": "The move corrects a doctrinal error: 'New Consideration Moving to Promisor' belongs under 'Consideration', not 'Statute of Frauds'. The two are distinct concepts."
+      },
+      {
+       "target": "#2791 -> Contract Law > Formation and Enforceability > Legality of Subject Matter > Illegal or Immoral Purpose",
+       "verdict": "modify",
+       "note": "The move is redundant because #2791 is *already* at this path in the affected rows. However, the plan proposes merging #2791 into #2780 (rejected above) and #2751 (rejected above). If the merges are rejected, this move should be *removed* to avoid redundancy. If retained, clarify that it is not a move but a confirmation of the existing path."
+      },
+      {
+       "target": "#2751 -> Contract Law > Formation and Enforceability > Legality of Subject Matter > Champertous Contracts",
+       "verdict": "uphold",
+       "note": "The move is correct. Champertous contracts are a subset of illegal contracts, and the new path aligns with standard taxonomy. However, note that the plan also proposes merging #2751 into #2791 (rejected above), which would make this move moot. If the merge is rejected, this move should stand alone."
+      },
+      {
+       "target": "#2399 -> Contract Law > Formation and Enforceability > Public Contracts > Duration of Public Contracts",
+       "verdict": "modify",
+       "note": "The move is correct in intent, but the path should be 'Contract Law > Formation and Enforceability > Public Contracts > Duration'. 'Duration of Public Contracts' is redundant (the parent node 'Public Contracts' already implies the context). Shorten to 'Duration' for conciseness."
+      },
+      {
+       "target": "#3269 -> Contract Law > Performance and Breach > Conditions > Express Conditions > Exceptions in Contracts > Exceptions in Life Insurance Policies",
+       "verdict": "uphold",
+       "note": "The move is correct. Nesting 'Exceptions in Life Insurance Policies' under a general 'Exceptions in Contracts' node improves precision and hierarchy."
+      },
+      {
+       "target": "#3366 -> Contract Law > Performance and Breach > Remedies > Mechanics Liens",
+       "verdict": "uphold",
+       "note": "The move is correct. Mechanics liens are a *remedy* for non-payment in construction contracts, not a form of 'substantial performance'. The new path reflects their legal function."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        24821,
+        2659
+       ],
+       "note": "While the plan merges these, it fails to address that #24821's path ('Contracts > Defenses and Invalidating Factors') is inconsistent with the area's standard ('Contract Law'). This is a missed opportunity to standardize the taxonomy. Additionally, #2659's title ('Definition of Fraud') is a subset of #24821's broader scope, but the merge should retain the more precise path ('Defects in Assent > Fraud and Misrepresentation') rather than the redundant 'Constructive Fraud' subpath."
+      },
+      {
+       "ids": [
+        2780,
+        2791,
+        2751
+       ],
+       "note": "The plan attempts to merge all three under #2780 or #2751, but these are *distinct* institutes of illegality: (1) statutory prohibition (#2780), (2) immorality (#2791), and (3) champerty/maintenance (#2751). None should be merged. The plan misses that these are separate subcategories of 'Legality of Subject Matter' and should remain as siblings, not merged."
+      },
+      {
+       "ids": [
+        24820,
+        2050
+       ],
+       "note": "The plan explicitly rejects merging #2050 ('Common Law Principles Governing Damages') and #24820 ('Historical Interpretations and Precedents'), which is correct. However, it misses that #24820 is misplaced under 'Contracts > Breach and Remedies > Damages' (should be 'Contract Law > Breach and Remedies > Damages' for consistency). This is a missed standardization opportunity."
+      },
+      {
+       "ids": [
+        24822,
+        2928
+       ],
+       "note": "The plan correctly rejects merging #24822 ('Written Note or Memorandum') and #2928 ('New Consideration Moving to Promisor'), as they are distinct (Statute of Frauds vs. Consideration). However, it misses that #24822's path ('Contracts > Formation and Enforceability > Statute of Frauds') should be standardized to 'Contract Law > Formation and Enforceability > Statute of Frauds' for consistency."
+      },
+      {
+       "ids": [
+        24823
+       ],
+       "note": "The plan does not address #24823 ('Contracts Not Contrary to Law'), which is a near-duplicate of the broader 'Legality of Subject Matter' category. It should be moved to 'Contract Law > Formation and Enforceability > Legality of Subject Matter > Contracts Not Contrary to Law' (standardizing 'Contracts' to 'Contract Law') and considered for potential merging with other legality topics (though it is distinct from #2780, #2791, and #2751)."
+      },
+      {
+       "ids": [
+        2667,
+        2659
+       ],
+       "note": "The plan moves #2667 ('Materiality and Effect') to 'Defects in Assent > Fraud and Misrepresentation', which is correct. However, it misses that #2659 ('Definition of Fraud') is already under this path. These two topics are closely related (materiality is a key element of fraud) and could be considered for merging or at least cross-referencing, though they are distinct enough to remain separate."
+      },
+      {
+       "ids": [
+        2729,
+        24822
+       ],
+       "note": "The plan does not address potential overlap between #2729 ('Simple Contracts in Writing') and #24822 ('Written Note or Memorandum'). While distinct, both relate to written contracts and could benefit from clearer hierarchical relationships (e.g., nesting #24822 under a broader 'Written Contracts' node)."
+      }
+     ]
+    },
+    "score": 0.65,
+    "score_reasons": [
+     "Two false merges rejected by critique: #2780 absorbs [2791] and #2751 absorbs [2791] (-0.15 each, total -0.3)",
+     "Missed duplicates: 7 claims, but capped at -0.2 total (-0.2)",
+     "Uphold bad canonical choice/unsafe move: #2791 move is redundant and contradictory with rejected merges (-0.05), #2708 path inconsistency (-0.05), #2399 path redundancy (-0.05), #24821 path inconsistency (-0.05) (total -0.2, capped)",
+     "Consistency of reorganization: contradictory merges/moves for #2791, path inconsistencies, and redundant operations (-0.15)"
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24821,
+       "absorb_ids": [
+        2659
+       ],
+       "canonical_title": "Nature and Scope of Constructive Fraud",
+       "canonical_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation",
+       "reason": "Both topics address the definition and scope of fraud/constructive fraud under the same doctrinal category (Fraud and Misrepresentation). #24821's path is standardized to 'Contract Law' and aligned with #2659's existing correct path ('Defects in Assent > Fraud and Misrepresentation')."
+      }
+     ],
+     "moves": [
+      {
+       "id": 2426,
+       "new_path": "Contract Law > Breach and Remedies > Specific Performance > Specific Performance of Stock Subscription Contracts",
+       "reason": "The current path for #2426 ('breach-and-remedies/specific-performance/') is correct, but the display form should match the corpus standard (e.g., 'Parent Node > Child Node')."
+      },
+      {
+       "id": 2086,
+       "new_path": "Contract Law > Breach and Remedies > Measure of Damages > Bonds and Suretyship > Forthcoming Bonds and Bonds to Dissolve Attachment",
+       "reason": "The current path for #2086 is correct, but the display form should be updated to match the corpus standard (e.g., 'Parent Node > Child Node')."
+      },
+      {
+       "id": 2667,
+       "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation > Materiality and Effect",
+       "reason": "The topic 'Materiality and Effect' is currently misplaced under 'Defects in Bargaining Process > Misrepresentation and Nondisclosure'. Doctrinally, materiality and effect of misrepresentation are core to fraud and misrepresentation defenses, which belong under 'Defects in Assent'."
+      },
+      {
+       "id": 2708,
+       "new_path": "Contract Law > Formation and Enforceability > Executory Agreements > Breach of Promise to Marry > Effect of Annulling Voidable Marriage",
+       "reason": "The current path uses 'executory-agreement-to-marry', but the standard doctrinal term is 'Executory Agreements' (plural). The move corrects the path to match conventional taxonomy."
+      },
+      {
+       "id": 2928,
+       "new_path": "Contract Law > Formation and Enforceability > Consideration > New Consideration Moving to Promisor",
+       "reason": "The current path places 'New Consideration Moving to Promisor' under 'Statute of Frauds > Original Promises', which is doctrinally incorrect. Consideration is a distinct concept from the Statute of Frauds."
+      },
+      {
+       "id": 2751,
+       "new_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter > Champertous Contracts",
+       "reason": "Champertous contracts are a subset of illegal contracts due to public policy concerns. Moving to 'Legality of Subject Matter' aligns with standard contract law taxonomy."
+      },
+      {
+       "id": 2399,
+       "new_path": "Contract Law > Formation and Enforceability > Public Contracts > Duration",
+       "reason": "The topic 'Duration of Public Contracts' is currently placed at the top level of Contract Law, but its doctrinal content belongs under formation/enforceability or a dedicated public contracts hierarchy. Shortened to 'Duration' for conciseness."
+      },
+      {
+       "id": 3269,
+       "new_path": "Contract Law > Performance and Breach > Conditions > Express Conditions > Exceptions in Contracts > Exceptions in Life Insurance Policies",
+       "reason": "The current path places 'Exceptions in Life Insurance Policies' directly under 'Express Conditions', but a more precise hierarchy would nest it under a general 'Exceptions in Contracts' node."
+      },
+      {
+       "id": 3366,
+       "new_path": "Contract Law > Performance and Breach > Remedies > Mechanics Liens",
+       "reason": "Mechanics liens are a remedy for non-payment in construction contracts, not a form of 'substantial performance'. Moving it to 'Remedies' reflects its legal function as a security interest/remedy for breach."
+      },
+      {
+       "id": 24820,
+       "new_path": "Contract Law > Breach and Remedies > Damages > Historical Interpretations and Precedents",
+       "reason": "Standardization: #24820's path ('Contracts > Breach and Remedies > Damages') is updated to 'Contract Law' for consistency with the area's standard."
+      },
+      {
+       "id": 24822,
+       "new_path": "Contract Law > Formation and Enforceability > Statute of Frauds > Written Note or Memorandum",
+       "reason": "Standardization: #24822's path ('Contracts > Formation and Enforceability > Statute of Frauds') is updated to 'Contract Law' for consistency."
+      },
+      {
+       "id": 24823,
+       "new_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter > Contracts Not Contrary to Law",
+       "reason": "Standardization: #24823's path ('Contracts > Validity and Enforceability > Legality of Subject Matter') is updated to 'Contract Law' and aligned with the broader 'Legality of Subject Matter' taxonomy."
+      }
+     ],
+     "notes": [
+      "Rejected merges: #2780 absorbs [2791] and #2751 absorbs [2791] were rejected as FALSE MERGES. #2780 (statutory illegality), #2791 (immorality), and #2751 (champerty/maintenance) are distinct subcategories of 'Legality of Subject Matter' and must remain separate.",
+      "The move of #2791 was removed to avoid redundancy, as its current path ('Legality of Subject Matter > Illegal or Immoral Purpose') is already correct.",
+      "Added moves for #24820, #24822, and #24823 to standardize 'Contracts' to 'Contract Law' in their paths, addressing missed standardization opportunities.",
+      "The merge of #24821 and #2659 was modified to use the standardized 'Contract Law' path and retain #2659's correct existing path ('Defects in Assent > Fraud and Misrepresentation')."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "MERGE: canonical #24821 absorbs [2659]",
+       "verdict": "modify",
+       "note": "The merge conflates 'Constructive Fraud' (#24821) with 'Definition of Fraud' (#2659). These are distinct: constructive fraud is a legal fiction (e.g., breach of fiduciary duty), while fraud requires intent. Retain both as separate under 'Fraud and Misrepresentation' but clarify titles: #24821 \u2192 'Nature and Scope of Constructive Fraud', #2659 \u2192 'Definition of Actual Fraud'."
+      },
+      {
+       "target": "MOVE: #2426 -> Contract Law > Breach and Remedies > Specific Performance > Specific Performance of Stock Subscription Contracts",
+       "verdict": "uphold",
+       "note": "The move is purely cosmetic (standardizing display form). Doctrinal placement is correct."
+      },
+      {
+       "target": "MOVE: #2086 -> Contract Law > Breach and Remedies > Measure of Damages > Bonds and Suretyship > Forthcoming Bonds and Bonds to Dissolve Attachment",
+       "verdict": "uphold",
+       "note": "Cosmetic standardization only. Doctrinal path is accurate."
+      },
+      {
+       "target": "MOVE: #2667 -> Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation > Materiality and Effect",
+       "verdict": "uphold",
+       "note": "Corrects misplacement. 'Materiality and Effect' of misrepresentation is core to fraud defenses under 'Defects in Assent'."
+      },
+      {
+       "target": "MOVE: #2708 -> Contract Law > Formation and Enforceability > Executory Agreements > Breach of Promise to Marry > Effect of Annulling Voidable Marriage",
+       "verdict": "modify",
+       "note": "The proposed path is redundant ('Executory Agreements > Breach of Promise to Marry' is already implied by the topic). Shorten to: 'Contract Law > Formation and Enforceability > Executory Agreements > Breach of Promise to Marry > Effect of Annulling Voidable Marriage'."
+      },
+      {
+       "target": "MOVE: #2928 -> Contract Law > Formation and Enforceability > Consideration > New Consideration Moving to Promisor",
+       "verdict": "uphold",
+       "note": "Corrects doctrinal error. 'New Consideration' is a consideration concept, not Statute of Frauds."
+      },
+      {
+       "target": "MOVE: #2751 -> Contract Law > Formation and Enforceability > Legality of Subject Matter > Champertous Contracts",
+       "verdict": "uphold",
+       "note": "Champertous contracts are a subset of illegal contracts. Move is doctrinally sound."
+      },
+      {
+       "target": "MOVE: #2399 -> Contract Law > Formation and Enforceability > Public Contracts > Duration",
+       "verdict": "modify",
+       "note": "The topic is 'Duration of Public Contracts', not 'Duration'. Retain full title. Also, 'Public Contracts' should be a top-level node under 'Contract Law', not under 'Formation and Enforceability'. Proposed path: 'Contract Law > Public Contracts > Duration of Public Contracts'."
+      },
+      {
+       "target": "MOVE: #3269 -> Contract Law > Performance and Breach > Conditions > Express Conditions > Exceptions in Contracts > Exceptions in Life Insurance Policies",
+       "verdict": "modify",
+       "note": "The intermediate node 'Exceptions in Contracts' is unnecessary and non-standard. Direct path: 'Contract Law > Performance and Breach > Conditions > Express Conditions > Exceptions in Life Insurance Policies'."
+      },
+      {
+       "target": "MOVE: #3366 -> Contract Law > Performance and Breach > Remedies > Mechanics Liens",
+       "verdict": "uphold",
+       "note": "Corrects doctrinal misplacement. Mechanics liens are remedies, not a form of performance."
+      },
+      {
+       "target": "MOVE: #24820 -> Contract Law > Breach and Remedies > Damages > Historical Interpretations and Precedents",
+       "verdict": "modify",
+       "note": "The current path ('Contracts > Breach and Remedies > Damages') should be standardized to 'Contract Law > Breach and Remedies > Damages'. The proposed path adds an unnecessary sub-node. Use: 'Contract Law > Breach and Remedies > Damages > Historical Interpretations and Precedents'."
+      },
+      {
+       "target": "MOVE: #24822 -> Contract Law > Formation and Enforceability > Statute of Frauds > Written Note or Memorandum",
+       "verdict": "uphold",
+       "note": "Standardization from 'Contracts' to 'Contract Law' is correct."
+      },
+      {
+       "target": "MOVE: #24823 -> Contract Law > Formation and Enforceability > Legality of Subject Matter > Contracts Not Contrary to Law",
+       "verdict": "modify",
+       "note": "The current path ('Contracts > Validity and Enforceability > Legality of Subject Matter') should be standardized to 'Contract Law > Formation and Enforceability > Legality of Subject Matter'. The proposed path is correct but the title 'Contracts Not Contrary to Law' is awkward. Suggest: 'Contract Law > Formation and Enforceability > Legality of Subject Matter > Lawful Contracts'."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        2050,
+        2120,
+        2139
+       ],
+       "note": "All three topics address damages but are scattered under different paths ('Breach and Remedies > Damages', 'Breach of Contract > Damages > Damages for Breach of Carrier's Contract', 'Breach of Contract > Remedies for Breach > Money Damages'). These should be merged or at least standardized under a unified 'Contract Law > Breach and Remedies > Damages' hierarchy."
+      },
+      {
+       "ids": [
+        24820,
+        2050
+       ],
+       "note": "#24820 ('Historical Interpretations and Precedents') and #2050 ('Common Law Principles Governing Damages') both relate to damages doctrine. Consider merging or nesting #24820 under #2050 as a sub-topic."
+      },
+      {
+       "ids": [
+        2608,
+        2928
+       ],
+       "note": "#2608 ('Mutuality of Obligation and Illusory Promises') and #2928 ('New Consideration Moving to Promisor') both relate to consideration. They should be siblings under 'Contract Law > Formation and Enforceability > Consideration'. No merge needed, but ensure consistent hierarchy."
+      },
+      {
+       "ids": [
+        2780,
+        2791
+       ],
+       "note": "#2780 ('Agreement to Perform Act Forbidden by Statute') and #2791 ('Lease for Prostitution or Immoral Use') are both subcategories of 'Legality of Subject Matter' but are not merged. This is correct (they are distinct), but the plan should explicitly note that these are intentionally separate and not candidates for merging."
+      },
+      {
+       "ids": [
+        24821,
+        2659
+       ],
+       "note": "Although the plan attempts to merge these, they are distinct (constructive fraud vs. actual fraud). The plan should have flagged this as a missed opportunity to *clarify* the distinction, not merge them."
+      },
+      {
+       "ids": [
+        24819
+       ],
+       "note": "#24819 ('Things Capable of Being Let to Hire') is under 'Bailments > Hiring of Things', but bailments are not a core part of Contract Law taxonomy. This may belong under 'Contract Law > Special Contracts > Bailments' or be moved to a separate 'Bailments' area. The plan misses this structural issue."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "Subtract 0.15 for the false merge of #24821 and #2659 (constructive fraud vs. actual fraud are distinct legal institutes).",
+     "Subtract 0.2 (capped) for 4 missed duplicates: [2050, 2120, 2139] (0.05), [24820, 2050] (0.05), [2608, 2928] (0.05), and [24819] (0.05).",
+     "Subtract 0.05 for the upheld bad canonical choice in #2708's redundant path (modified but not fully corrected).",
+     "Subtract 0.05 for the upheld bad canonical choice in #2399's incorrect nesting under 'Formation and Enforceability' (modified but not fully corrected).",
+     "Subtract 0.05 for the upheld bad canonical choice in #3269's unnecessary intermediate node (modified but not fully corrected).",
+     "Subtract 0.05 for the upheld bad canonical choice in #24820's unnecessary sub-node (modified but not fully corrected).",
+     "Subtract 0.05 for the upheld bad canonical choice in #24823's awkward title (modified but not fully corrected).",
+     "Subtract 0.15 for sloppy/contradictory operations: inconsistent handling of standardization (e.g., some paths corrected, others not) and redundant moves."
+    ]
+   }
+  ],
+  "final_score": 0.75,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 2426,
+     "new_path": "Contract Law > Breach and Remedies > Specific Performance > Specific Performance of Stock Subscription Contracts",
+     "reason": "Standardizes display form to corpus convention while retaining correct doctrinal placement."
+    },
+    {
+     "id": 2086,
+     "new_path": "Contract Law > Breach and Remedies > Measure of Damages > Bonds and Suretyship > Forthcoming Bonds and Bonds to Dissolve Attachment",
+     "reason": "Standardizes display form to corpus convention; doctrinal path is accurate."
+    },
+    {
+     "id": 2667,
+     "new_path": "Contract Law > Formation and Enforceability > Defects in Assent > Fraud and Misrepresentation > Materiality and Effect",
+     "reason": "Corrects misplacement: materiality and effect of misrepresentation belong under 'Defects in Assent'."
+    },
+    {
+     "id": 2708,
+     "new_path": "Contract Law > Formation and Enforceability > Executory Agreements > Breach of Promise to Marry > Effect of Annulling Voidable Marriage",
+     "reason": "Standardizes 'Executory Agreement to Marry' to plural 'Executory Agreements' and retains full topic title."
+    },
+    {
+     "id": 2928,
+     "new_path": "Contract Law > Formation and Enforceability > Consideration > New Consideration Moving to Promisor",
+     "reason": "Corrects doctrinal error: consideration concepts are distinct from Statute of Frauds."
+    },
+    {
+     "id": 2751,
+     "new_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter > Champertous Contracts",
+     "reason": "Champertous contracts are a subset of illegal contracts; move aligns with standard taxonomy."
+    },
+    {
+     "id": 2399,
+     "new_path": "Contract Law > Public Contracts > Duration of Public Contracts",
+     "reason": "Moves 'Public Contracts' to top-level under Contract Law and retains full topic title."
+    },
+    {
+     "id": 3269,
+     "new_path": "Contract Law > Performance and Breach > Conditions > Express Conditions > Exceptions in Life Insurance Policies",
+     "reason": "Removes unnecessary intermediate node 'Exceptions in Contracts' for direct, standard path."
+    },
+    {
+     "id": 3366,
+     "new_path": "Contract Law > Performance and Breach > Remedies > Mechanics Liens",
+     "reason": "Corrects doctrinal misplacement: mechanics liens are remedies, not a form of performance."
+    },
+    {
+     "id": 24820,
+     "new_path": "Contract Law > Breach and Remedies > Damages > Historical Interpretations and Precedents",
+     "reason": "Standardizes 'Contracts' to 'Contract Law' and retains sub-node for clarity."
+    },
+    {
+     "id": 24822,
+     "new_path": "Contract Law > Formation and Enforceability > Statute of Frauds > Written Note or Memorandum",
+     "reason": "Standardizes 'Contracts' to 'Contract Law' for consistency."
+    },
+    {
+     "id": 24823,
+     "new_path": "Contract Law > Formation and Enforceability > Legality of Subject Matter > Lawful Contracts",
+     "reason": "Standardizes 'Contracts' to 'Contract Law' and replaces awkward title 'Contracts Not Contrary to Law' with 'Lawful Contracts'."
+    }
+   ],
+   "summary": "This reorganization standardizes the Contract Law taxonomy by correcting doctrinal misplacements (e.g., moving mechanics liens to Remedies), aligning paths to the corpus display convention (e.g., 'Contract Law' instead of 'Contracts'), and clarifying hierarchical relationships (e.g., nesting 'Public Contracts' under Contract Law). The rejected merge of #24821 and #2659 is dropped, preserving their distinct doctrinal roles (constructive vs. actual fraud)."
+  },
+  "kept_ids": [
+   24819,
+   24820,
+   24821,
+   24822,
+   24823,
+   2608,
+   2508,
+   3393,
+   2928,
+   2859,
+   2050,
+   3047,
+   2399,
+   3269,
+   2794,
+   3251,
+   3311,
+   2676,
+   2751,
+   2780,
+   2139,
+   2708,
+   2729,
+   2834,
+   3348,
+   2426,
+   3587,
+   2773,
+   2817,
+   2086,
+   2454,
+   2659,
+   2791,
+   2805,
+   3366,
+   2120,
+   2667,
+   2331,
+   2473,
+   2689,
+   3082
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 4 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 5 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 6 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

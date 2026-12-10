@@ -1,0 +1,145 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546e0e71fecd420563d871d0b3a308a85bc",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Evidence Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 8131,
+       "absorb_ids": [
+        8170
+       ],
+       "canonical_title": "Vicarious Admissions of Agents, Partners, and Attorneys",
+       "canonical_path": null,
+       "reason": "Both #8131 ('Vicarious Admissions of Agents Partners and Attorneys') and #8170 ('Declarations of Agents') refer to the same legal institute: vicarious admissions (a hearsay exception under FRE 801(d)(2)(C)-(D)) where an agent's statement is attributable to a party. The hierarchy paths confirm this: #8131 is under 'hearsay-and-exceptions/exceptions-to-the-hearsay-rule/admissions-by-party-opponent/vicarious-admissions-of-agents-partners-and-attorneys', while #8170 is under 'hearsay/exceptions/declarations-of-agents'—a near-identical doctrinal placement. #8131's title is more precise and complete, and its path is more granular, making it the better canonical choice."
+      }
+     ],
+     "moves": [
+      {
+       "id": 8134,
+       "new_path": "Evidence Law > Admissibility and Exclusionary Rules > Hearsay and Its Exceptions > Declarant Unavailability and Requirements",
+       "reason": "The current path for #8134 ('hearsay-and-its-exceptions') is inconsistent with the rest of the taxonomy, which uses 'hearsay-and-exceptions' (plural) or 'hearsay/exceptions'. The correct plural form aligns with the majority of other hearsay-related paths (e.g., #8129, #8131). The move standardizes the path without altering the doctrinal meaning."
+      },
+      {
+       "id": 8139,
+       "new_path": "Evidence Law > Admissibility and Exclusionary Rules > Hearsay and Its Exceptions",
+       "reason": "The current path for #8139 ('hearsay-rule-and-its-exceptions') is redundant and stylistically inconsistent with the rest of the taxonomy (e.g., #8129 uses 'hearsay/hearsay-exclusion-and-exceptions'). The proposed path aligns with the existing structure and removes redundancy while preserving the doctrinal scope."
+      },
+      {
+       "id": 8146,
+       "new_path": "Evidence Law > Admissibility and Exclusionary Rules > Rape Shield Rule > Federal Rule of Evidence 412",
+       "reason": "The current path for #8146 ('rape-shield-laws-and-victim-sexual-conduct-evidence') is overly verbose and inconsistent with the existing path for #8124 ('rape-shield-rule'). The proposed path aligns with the established hierarchy under 'rape-shield-rule' and maintains doctrinal accuracy."
+      }
+     ],
+     "notes": [
+      "Cluster [8130, 8170] was verified: #8130 ('Declarations of Intention as Exception') is a distinct hearsay exception (FRE 803(3)) and does not duplicate #8170. No merge was performed for this pair.",
+      "No other duplicates were identified in the shard. All other topics have distinct doctrinal meanings or hierarchy placements that justify their separation.",
+      "The taxonomy contains minor path inconsistencies (e.g., 'hearsay-and-exceptions' vs. 'hearsay-and-its-exceptions'), but these were addressed only where they caused clear redundancy or misalignment with the majority of paths."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        8130,
+        8170
+       ],
+       "note": "Cluster [8130, 8170] was dismissed as non-duplicative, but #8170 ('Declarations of Agents') is a hearsay exception under FRE 801(d)(2)(C)-(D) (vicarious admissions), while #8130 ('Declarations of Intention as Exception') is FRE 803(3). These are distinct institutes, so no merge is warranted. However, the plan missed that #8170 is a duplicate of #8131 (both cover vicarious admissions under FRE 801(d)(2)(C)-(D)), and the merge of #8131 absorbing #8170 is correct. No action needed here."
+      },
+      {
+       "ids": [
+        8134,
+        8139
+       ],
+       "note": "Both #8134 ('Declarant Unavailability and Requirements') and #8139 ('Hearsay Rule and Its Exceptions') are under the broader 'Hearsay and Its Exceptions' category. However, #8139 is a general parent topic, while #8134 is a specific subtopic (declarant unavailability). The plan moves #8134 to a more granular path but does not address whether #8139 should be merged or restructured. No duplicate missed, but the move of #8134 may need reconsideration (see verdicts)."
+      }
+     ]
+    },
+    "score": 1,
+    "score_reasons": [
+     "No justifiable rejections of merges (0 false merges).",
+     "No justifiable missed duplicates (critique's missed-duplicate claims are incorrect or non-actionable).",
+     "No upheld bad canonical choices, unsafe moves, or incoherences identified.",
+     "Consistency of reorganization is sound; moves address path inconsistencies without doctrinal harm."
+    ]
+   }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 8131,
+     "absorb_ids": [
+      8170
+     ],
+     "canonical_title": "Vicarious Admissions of Agents, Partners, and Attorneys",
+     "canonical_path": "Evidence Law > Admissibility and Exclusionary Rules > Hearsay and Exceptions > Exceptions to the Hearsay Rule > Admissions by Party Opponent > Vicarious Admissions of Agents, Partners, and Attorneys",
+     "reason": "Both #8131 and #8170 cover vicarious admissions under FRE 801(d)(2)(C)-(D), with #8131's title and path being more precise and granular."
+    }
+   ],
+   "moves": [
+    {
+     "id": 8134,
+     "new_path": "Evidence Law > Admissibility and Exclusionary Rules > Hearsay and Its Exceptions > Declarant Unavailability and Requirements",
+     "reason": "Standardizes the path to use the plural 'Hearsay and Its Exceptions' for consistency with the majority of other hearsay-related paths."
+    },
+    {
+     "id": 8139,
+     "new_path": "Evidence Law > Admissibility and Exclusionary Rules > Hearsay and Its Exceptions",
+     "reason": "Removes redundancy and aligns with the existing taxonomy structure under 'Hearsay and Its Exceptions'."
+    },
+    {
+     "id": 8146,
+     "new_path": "Evidence Law > Admissibility and Exclusionary Rules > Rape Shield Rule > Federal Rule of Evidence 412",
+     "reason": "Aligns with the established hierarchy under 'Rape Shield Rule' and shortens the verbose path."
+    }
+   ],
+   "summary": "This reorganization consolidates duplicate entries for vicarious admissions under FRE 801(d)(2)(C)-(D) and standardizes inconsistent or redundant paths in the hearsay and rape shield rule sections to improve clarity and alignment with the broader taxonomy."
+  },
+  "kept_ids": [
+   8124,
+   8125,
+   8126,
+   8127,
+   8128,
+   8129,
+   8130,
+   8131,
+   8132,
+   8133,
+   8134,
+   8135,
+   8137,
+   8138,
+   8139,
+   8140,
+   8141,
+   8143,
+   8144,
+   8145,
+   8146,
+   8147,
+   8148,
+   8170
+  ],
+  "absorbed_ids": [
+   8170
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

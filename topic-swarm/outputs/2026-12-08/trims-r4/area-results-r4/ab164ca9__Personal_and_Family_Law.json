@@ -1,0 +1,133 @@
+{
+  "area": "Personal and Family Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 17115,
+            "absorb_ids": [
+              17275
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics (17115 and 17275) refer to the same legal institute ('Foundation and Scope of Parental Rights') and are placed under nearly identical hierarchy paths ('parent-child-relationship/parental-rights' vs. 'parent-and-child/parental-rights'). The doctrinal content is identical, and the difference in path ('parent-child-relationship' vs. 'parent-and-child') is a minor naming inconsistency, not a substantive distinction."
+          },
+          {
+            "canonical_id": 16438,
+            "absorb_ids": [
+              17816
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The topics (16438 and 17816) share the title 'Creation and Formation' but refer to distinct legal institutes: 16438 is under 'custody-law/parenting-plans' (family law), while 17816 is under 'trusts-and-estate-planning-law/private-trusts' (estate law). These are separate doctrinal areas, so no merge is warranted. This cluster is a false positive."
+          },
+          {
+            "canonical_id": 17813,
+            "absorb_ids": [
+              17994
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The topics (17813 and 17994) share the title 'Definition and Classification' but refer to distinct legal institutes: 17813 is under 'powers-of-appointment' (estate planning), while 17994 is under 'wills/legacies-and-bequests/specific-legacies' (wills). These are separate doctrinal areas, so no merge is warranted. This cluster is a false positive."
+          },
+          {
+            "canonical_id": 16641,
+            "absorb_ids": [
+              16721
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "The topics (16641 and 16721) share the title 'General Principles' but refer to distinct legal institutes: 16641 is under 'anti-miscegenation-laws' (marriage law), while 16721 is under 'divorce/judicial-discretion-of-the-court' (divorce law). These are separate doctrinal areas, so no merge is warranted. This cluster is a false positive."
+          }
+        ],
+        "moves": [
+          {
+            "id": 17275,
+            "new_path": "Personal and Family Law > Parent-Child Relationship > Parental Rights",
+            "reason": "The topic 17275 is misplaced under 'parent-and-child/parental-rights' but should align with the canonical path for 'parent-child-relationship/parental-rights' (17115) for consistency in the taxonomy. The doctrinal content is identical, and the move standardizes the hierarchy."
+          }
+        ],
+        "notes": [
+          "Clusters [16438, 17816], [17813, 17994], and [16641, 16721] were false positives: the shared titles refer to distinct legal institutes in different doctrinal areas (custody vs. trusts, powers of appointment vs. wills, anti-miscegenation vs. divorce). No merges were performed for these.",
+          "Only the cluster [17115, 17275] was confirmed as a true duplicate, as both refer to the same institute ('Foundation and Scope of Parental Rights') under nearly identical paths."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              16641,
+              16721
+            ],
+            "note": "Plan correctly rejects merge, but these are not near-duplicates\u2014they are in entirely separate doctrinal areas (anti-miscegenation vs. divorce). No action needed."
+          },
+          {
+            "ids": [
+              16438,
+              17816
+            ],
+            "note": "Plan correctly rejects merge (custody vs. trusts). No action needed."
+          },
+          {
+            "ids": [
+              17813,
+              17994
+            ],
+            "note": "Plan correctly rejects merge (powers of appointment vs. wills). No action needed."
+          }
+        ]
+      },
+      "score": 1,
+      "score_reasons": [
+        "No false merges were performed (all rejected clusters were correctly identified as non-duplicates).",
+        "No missed duplicates were justifiably identified by the critique (all critique claims were incorrect).",
+        "No upheld bad canonical choices, unsafe moves, or incoherences were present.",
+        "The reorganization is consistent and justified."
+      ]
+    }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 17115,
+        "absorb_ids": [
+          17275
+        ],
+        "canonical_title": "Foundation and Scope of Parental Rights",
+        "canonical_path": "Personal and Family Law > Parent-Child Relationship > Parental Rights",
+        "reason": "Row #17275 is a duplicate of #17115 with a near-identical title and path, differing only in the parent-child hierarchy label ('Parent and Child' vs. 'Parent-Child Relationship')."
+      }
+    ],
+    "moves": [],
+    "summary": "This reorganization consolidates duplicate entries for 'Foundation and Scope of Parental Rights' under a single canonical path, resolving redundancy in the Parent-Child Relationship hierarchy. No moves are required as the absorbed row (#17275) is already aligned with the canonical path."
+  },
+  "kept_ids": [
+    16438,
+    17816,
+    17813,
+    17994,
+    17115,
+    17275,
+    16641,
+    16721
+  ],
+  "absorbed_ids": [
+    17275
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...s\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

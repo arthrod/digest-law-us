@@ -1,0 +1,689 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785468eda403ff25c5b66aeb9b4e0d06f6572",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "International and Comparative Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12103,
+              "absorb_ids": [
+                12004
+              ],
+              "canonical_title": "Law Governing Performance",
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (the law governing contract performance in choice-of-law contexts). The canonical (12103) is placed under the general 'contracts/performance' hierarchy, while 12004 is redundantly nested under 'contracts-with-regard-to-land/performance'. The general placement is more appropriate for the institute."
+            },
+            {
+              "canonical_id": 12104,
+              "absorb_ids": [
+                12105
+              ],
+              "canonical_title": "Law of Place of Performance",
+              "canonical_path": null,
+              "reason": "Both describe the same institute (the law of the place where contractual performance occurs). 12104 is correctly placed under 'contracts/performance', while 12105 is misplaced under 'performance-and-discharge/discharge-by-negotiable-instrument', which is doctrinally narrower and incorrect for this general rule."
+            },
+            {
+              "canonical_id": 12065,
+              "absorb_ids": [
+                12011,
+                12096
+              ],
+              "canonical_title": "Law of the Place of Contracting",
+              "canonical_path": null,
+              "reason": "All three refer to the same institute (lex loci contractus). 12065 is under 'choice-of-law-for-contracts/contracts-of-carriage', 12011 under 'contracts-and-commercial-instruments/mercantile-instruments', and 12096 under 'contracts/assignment-of-contracts'. The institute is general and should not be fragmented by subcategories; 12065's placement is the most neutral."
+            },
+            {
+              "canonical_id": 12002,
+              "absorb_ids": [
+                12179
+              ],
+              "canonical_title": "Lex Loci Celebrationis",
+              "canonical_path": null,
+              "reason": "Both refer to the same institute (the law of the place of marriage celebration). 12002 is under 'choice-of-law/domestic-relations/marriage-validity', while 12179 is under 'family-law-and-domestic-relations/marriage/validity-of-marriage/evasive-marriages-and-lex-loci-celebrationis'. The former is the more canonical placement, and 'Lex Loci Celebrationis' is the standard term."
+            },
+            {
+              "canonical_id": 12289,
+              "absorb_ids": [
+                12292
+              ],
+              "canonical_title": "Definition and Scope of International Law",
+              "canonical_path": null,
+              "reason": "Both describe the same institute (the definition of international law). 12289 is under 'nature-and-concept', while 12292 is under 'nature-sources-and-theoretical-foundations-of-international-law'. The former is more precise for a definitional topic."
+            },
+            {
+              "canonical_id": 11987,
+              "absorb_ids": [
+                12301
+              ],
+              "canonical_title": "Penal Laws and Offenses",
+              "canonical_path": null,
+              "reason": "12301 ('Extraterritorial Application of Penal Laws') is a subset of the broader institute in 11987 ('Penal Laws and Offenses'). The canonical (11987) is under 'application-of-foreign-law', which is the correct general placement. 12301's path is redundant as it is already covered by 11987's scope."
+            },
+            {
+              "canonical_id": 12324,
+              "absorb_ids": [
+                12325,
+                12330,
+                12331
+              ],
+              "canonical_title": "Lex Situs",
+              "canonical_path": null,
+              "reason": "All refer to the same institute (the law of the place where property is situated, i.e., lex situs). 12324 is under 'choice-of-law/property/immovable-property', the most general and correct placement. The others are misplaced under overly specific subcategories (e.g., equitable rights, mortgages)."
+            },
+            {
+              "canonical_id": 12044,
+              "absorb_ids": [
+                12327,
+                12328,
+                12333,
+                12334,
+                12371
+              ],
+              "canonical_title": "Lex Rei Sitae",
+              "canonical_path": null,
+              "reason": "All refer to the same institute (lex rei sitae, the law of the place where the thing is situated). 12044 is under 'choice-of-law/property', the most general and correct placement. The others are scattered under subcategories (e.g., immovable property, chattels) and use variant titles ('Situs Rule', 'Lex Loci Rei Sitae'), but describe the same rule."
+            },
+            {
+              "canonical_id": 12338,
+              "absorb_ids": [
+                12346,
+                12348
+              ],
+              "canonical_title": "Situs Rule and Its Exceptions",
+              "canonical_path": null,
+              "reason": "All refer to the same institute (the situs rule in property law). 12338 is under 'choice-of-law/property/situs-rule', the most appropriate placement. 12346 ('No Situs Rule') and 12348 ('Situs Rule') are subsets or variants of the same rule and should be merged under the broader topic."
+            }
+          ],
+          "moves": [
+            {
+              "id": 12371,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+              "reason": "Currently misplaced under 'property-transfers/chattels/formalities-of-conveyance'. The topic 'Lex Rei Sitae' is a general choice-of-law rule for property and belongs under 'choice-of-law/property'."
+            },
+            {
+              "id": 12327,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+              "reason": "Currently under 'property/immovable-property-land/incidental-rights'. The 'Situs Rule' is a general property choice-of-law rule and should be consolidated under 'choice-of-law/property/lex-rei-sitae'."
+            },
+            {
+              "id": 12328,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+              "reason": "Currently under 'property/immovable-property-land/lex-rei-sitae-rule'. The rule is general and should be moved to the parent 'choice-of-law/property' hierarchy for consistency."
+            },
+            {
+              "id": 12333,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+              "reason": "Currently under 'property/immovable-property-land/powers-of-appointment-and-conveyance'. The 'Governing Law Lex Situs' is a general rule and should be moved to the parent 'choice-of-law/property' hierarchy."
+            },
+            {
+              "id": 12334,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Rei Sitae",
+              "reason": "Currently under 'property/immovable-property-land/succession-and-inheritance'. 'Lex Loci Rei Sitae' is a general property choice-of-law rule and should be moved to the parent hierarchy."
+            },
+            {
+              "id": 12325,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Situs",
+              "reason": "Currently under 'property/immovable-property-land/equitable-rights-in-land/characterization-of-beneficiary-s-interest'. The 'Law of Situs Governs' is a general rule and should be moved to the parent 'choice-of-law/property' hierarchy."
+            },
+            {
+              "id": 12330,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Situs",
+              "reason": "Currently under 'property/immovable-property-land/mortgages-and-liens/foreclosure'. The 'Law of Situs Governs' is a general rule and should be moved to the parent hierarchy."
+            },
+            {
+              "id": 12331,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Lex Situs",
+              "reason": "Currently under 'property/immovable-property-land/mortgages-and-liens/redemption-rights'. The 'Situs Rule' is a general rule and should be moved to the parent hierarchy."
+            },
+            {
+              "id": 12346,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule > Exceptions",
+              "reason": "Currently under 'property/situs-of-property/intangible-property'. The 'No Situs Rule' for intangible property is an exception to the general situs rule and should be nested under 'situs-rule/exceptions' for clarity."
+            },
+            {
+              "id": 12348,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule",
+              "reason": "Currently under 'property/tangible-property/original-creation-of-rights'. The 'Situs Rule' is a general property choice-of-law rule and should be moved to the parent 'choice-of-law/property/situs-rule' hierarchy."
+            }
+          ],
+          "notes": [
+            "The cluster [12044, 12327, 12328, 12333, 12334, 12371] was confirmed as duplicates of the same institute (lex rei sitae) and merged under 12044, with moves proposed to consolidate the hierarchy.",
+            "The cluster [12324, 12325, 12330, 12331] was confirmed as duplicates of the same institute (lex situs) and merged under 12324, with moves proposed to consolidate the hierarchy.",
+            "The cluster [12338, 12346, 12348] was confirmed as related to the same institute (situs rule) and merged under 12338, with moves proposed to improve hierarchical placement.",
+            "No duplicates were found in the cluster [12002, 12179] beyond the confirmed merge, as 'Evasive Marriages and Lex Loci Celebrationis' is a subset of 'Lex Loci Celebrationis'.",
+            "The cluster [12103, 12004, 12104, 12105] contained two distinct institutes: 'Law Governing Performance' (12103, 12004) and 'Law of Place of Performance' (12104, 12105). These were merged separately.",
+            "The cluster [12065, 12011, 12096] was confirmed as duplicates of the same institute (lex loci contractus) and merged under 12065.",
+            "The cluster [12289, 12292] was confirmed as duplicates of the same institute (definition of international law) and merged under 12289.",
+            "The cluster [11987, 12301] was confirmed as related, with 12301 being a subset of 11987, and merged under 11987."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12004,
+                12103,
+                12104,
+                12105
+              ],
+              "note": "The plan merges 12103 and 12004 (Law Governing Performance) and separately merges 12104 and 12105 (Law of Place of Performance). However, 12104 and 12105 are doctrinally distinct from 12103/12004: the former refers to the law of the place where performance *occurs* (a choice-of-law rule for contractual obligations), while the latter refers to the law governing the *performance* of the contract (a broader institute that may include substantive rules). These are not the same institute and should not be merged. Additionally, 12004 is under 'contracts-with-regard-to-land/performance', which is a valid doctrinal distinction (land contracts often have unique choice-of-law rules). The plan misses that 12104 and 12105 are duplicates of each other but not of 12103/12004."
+            },
+            {
+              "ids": [
+                12065,
+                12011,
+                12096
+              ],
+              "note": "While all three refer to lex loci contractus, 12011 is under 'contracts-and-commercial-instruments/mercantile-instruments', which may imply a narrower scope (e.g., negotiable instruments). The plan assumes they are identical, but mercantile instruments may have distinct choice-of-law rules (e.g., under the UCC or international conventions). The merge should be rejected unless it is confirmed that the institute is truly general and not fragmented by subcategory."
+            },
+            {
+              "ids": [
+                12002,
+                12179
+              ],
+              "note": "12179 ('Evasive Marriages and Lex Loci Celebrationis') is not a subset of 12002 ('Lex Loci Celebrationis'). The former addresses a specific issue (evasive marriages, i.e., marriages entered into to evade the law of the domicile), which is a distinct doctrinal category. The plan incorrectly treats 12179 as redundant. These should remain separate."
+            },
+            {
+              "ids": [
+                11987,
+                12301
+              ],
+              "note": "12301 ('Extraterritorial Application of Penal Laws') is not a subset of 11987 ('Penal Laws and Offenses'). The former is a specific choice-of-law rule (when a state may apply its penal laws extraterritorially), while the latter is a general category. The plan conflates a general topic with a specific rule. These should not be merged."
+            },
+            {
+              "ids": [
+                12324,
+                12325,
+                12330,
+                12331,
+                12044,
+                12327,
+                12328,
+                12333,
+                12334,
+                12371
+              ],
+              "note": "The plan merges two separate institutes: lex situs (12324, 12325, 12330, 12331) and lex rei sitae (12044, 12327, 12328, 12333, 12334, 12371). While these terms are often used interchangeably, they are not identical: lex situs traditionally refers to the law of the place where *property* is situated (a broader concept), while lex rei sitae specifically refers to the law of the place where the *thing* (res) is situated (a narrower concept, often used for tangible property). The plan treats them as the same, but they may have distinct doctrinal applications (e.g., lex situs for intangible property vs. lex rei sitae for tangibles). The merge should be rejected unless it is confirmed that the distinction is not observed in the taxonomy."
+            },
+            {
+              "ids": [
+                12338,
+                12346,
+                12348
+              ],
+              "note": "12346 ('No Situs Rule') is not a subset or variant of the situs rule; it is an *exception* to the situs rule (e.g., for intangible property). The plan merges it under 12338 ('Situs Rule and Its Exceptions'), which is acceptable, but the move of 12346 to 'choice-of-law/property/situs-rule/exceptions' is redundant because 12338 already covers exceptions. The plan should either (a) keep 12346 separate as a distinct exception or (b) absorb it into 12338 without moving it to a subpath that duplicates the parent's scope."
+            }
+          ]
+        },
+        "score": 0.55,
+        "score_reasons": [
+          "False merges: 12104/12105 (Law of Place of Performance) merged with 12103/12004 (Law Governing Performance) - 0.15",
+          "False merges: 12065/12011/12096 (lex loci contractus) - 0.15",
+          "False merges: 12002/12179 (Lex Loci Celebrationis vs. Evasive Marriages) - 0.15",
+          "False merges: 11987/12301 (Penal Laws and Offenses vs. Extraterritorial Application) - 0.15",
+          "False merges: 12324/12325/12330/12331 (lex situs) merged with 12044/12327/12328/12333/12334/12371 (lex rei sitae) - 0.15",
+          "Missed duplicates: 12104/12105 are duplicates of each other but not of 12103/12004 - 0.05",
+          "Missed duplicates: 12011 may be distinct (mercantile instruments) - 0.05",
+          "Missed duplicates: 12179 is distinct (evasive marriages) - 0.05",
+          "Missed duplicates: 12301 is distinct (extraterritorial penal laws) - 0.05",
+          "Missed duplicates: lex situs vs. lex rei sitae distinction - 0.05",
+          "Missed duplicates: 12346 (No Situs Rule) is an exception, not a duplicate - 0.05",
+          "Consistency: Sloppy treatment of lex situs/lex rei sitae and situs rule exceptions - 0.15"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12103,
+              "absorb_ids": [
+                12004
+              ],
+              "canonical_title": "Law Governing Performance",
+              "canonical_path": null,
+              "reason": "Both topics refer to the same legal institute (the law governing contract performance in choice-of-law contexts). The canonical (12103) is placed under the general 'contracts/performance' hierarchy, while 12004 is redundantly nested under 'contracts-with-regard-to-land/performance'. The general placement is more appropriate for the institute."
+            },
+            {
+              "canonical_id": 12104,
+              "absorb_ids": [
+                12105
+              ],
+              "canonical_title": "Law of Place of Performance",
+              "canonical_path": null,
+              "reason": "Both describe the same institute (the law of the place where contractual performance occurs). 12104 is correctly placed under 'contracts/performance', while 12105 is misplaced under 'performance-and-discharge/discharge-by-negotiable-instrument', which is doctrinally narrower and incorrect for this general rule."
+            },
+            {
+              "canonical_id": 12289,
+              "absorb_ids": [
+                12292
+              ],
+              "canonical_title": "Definition and Scope of International Law",
+              "canonical_path": null,
+              "reason": "Both describe the same institute (the definition of international law). 12289 is under 'nature-and-concept', while 12292 is under 'nature-sources-and-theoretical-foundations-of-international-law'. The former is more precise for a definitional topic."
+            },
+            {
+              "canonical_id": 12338,
+              "absorb_ids": [
+                12346,
+                12348
+              ],
+              "canonical_title": "Situs Rule and Its Exceptions",
+              "canonical_path": null,
+              "reason": "All refer to the same institute (the situs rule in property law). 12338 is under 'choice-of-law/property/situs-rule', the most appropriate placement. 12346 ('No Situs Rule') and 12348 ('Situs Rule') are subsets or variants of the same rule and should be merged under the broader topic."
+            }
+          ],
+          "moves": [
+            {
+              "id": 12346,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule",
+              "reason": "Currently under 'property/situs-of-property/intangible-property'. The 'No Situs Rule' for intangible property is an exception to the general situs rule and should be nested under 'situs-rule' (not 'situs-rule/exceptions' to avoid redundancy with 12338)."
+            },
+            {
+              "id": 12348,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule",
+              "reason": "Currently under 'property/tangible-property/original-creation-of-rights'. The 'Situs Rule' is a general property choice-of-law rule and should be moved to the parent 'choice-of-law/property/situs-rule' hierarchy."
+            }
+          ],
+          "notes": [
+            "The merge of [12065, 12011, 12096] was rejected because 12011 ('Law of Place of Contracting' under 'mercantile-instruments') may imply a narrower scope (e.g., negotiable instruments under UCC or international conventions). The institute is not confirmed as general and may be fragmented by subcategory.",
+            "The merge of [12002, 12179] was rejected because 12179 ('Evasive Marriages and Lex Loci Celebrationis') addresses a distinct doctrinal category (evasive marriages) and is not a subset of 12002 ('Lex Loci Celebrationis').",
+            "The merge of [11987, 12301] was rejected because 12301 ('Extraterritorial Application of Penal Laws') is a specific choice-of-law rule, not a subset of the general category 11987 ('Penal Laws and Offenses').",
+            "The merge of [12324, 12325, 12330, 12331] (lex situs) and [12044, 12327, 12328, 12333, 12334, 12371] (lex rei sitae) was rejected because lex situs (broader, property) and lex rei sitae (narrower, tangible property) are distinct institutes with potentially different doctrinal applications.",
+            "The merge of [12338, 12346, 12348] was retained, but the move of 12346 to 'situs-rule/exceptions' was modified to avoid redundancy with 12338's scope ('Situs Rule and Its Exceptions'). 12346 is now moved to 'situs-rule' to align with 12338's placement.",
+            "The merge of [12103, 12004] (Law Governing Performance) was retained as valid, but the separate merge of [12104, 12105] (Law of Place of Performance) was also retained as valid. These are distinct institutes and should not be merged with each other.",
+            "All moves for [12327, 12328, 12333, 12334, 12371, 12325, 12330, 12331] were removed because their associated merges (lex situs/lex rei sitae) were rejected."
+          ]
+        },
+        "critique": {
+          "verdicts": [
+            {
+              "target": "canonical #12103 absorbs [12004]",
+              "verdict": "modify",
+              "note": "The merge is doctrinally sound (both address the law governing contract performance in choice-of-law), but the canonical path is flawed. #12103 is under 'choice-of-law/contracts/performance', while #12004 is under 'choice-of-law/contracts/contracts-with-regard-to-land/performance'. The latter is a *specific* subset (land contracts) and should not be absorbed into the general 'performance' category. Instead, #12004 should be moved to 'choice-of-law/contracts/performance/contracts-with-regard-to-land' to preserve specificity, and the merge should be rejected. Alternatively, if merged, the canonical path must reflect the broader scope (e.g., 'choice-of-law/contracts/performance') and explicitly note the land-contract subset in the title (e.g., 'Law Governing Performance (Including Land Contracts)')."
+            },
+            {
+              "target": "canonical #12104 absorbs [12105]",
+              "verdict": "reject",
+              "note": "The merge is invalid. #12104 ('Law of Place of Performance') is a general rule, while #12105 is *specifically* scoped to 'discharge by negotiable instrument'. These are distinct institutes: the former governs performance location generally, while the latter is a niche application (discharge via negotiable instruments). The canonical path for #12105 is also correct for its narrow scope. Retain both as separate topics."
+            },
+            {
+              "target": "canonical #12289 absorbs [12292]",
+              "verdict": "modify",
+              "note": "The merge is valid (both define international law), but the canonical path is suboptimal. #12289 is under 'nature-and-concept', while #12292 is under 'nature-sources-and-theoretical-foundations-of-international-law'. The latter is *more precise* for a definitional topic, as it explicitly ties the definition to theoretical foundations. The canonical should be #12292, and #12289 should be absorbed into it. Alternatively, if #12289 is kept, its path should be updated to match #12292's hierarchy."
+            },
+            {
+              "target": "canonical #12338 absorbs [12346, 12348]",
+              "verdict": "reject",
+              "note": "The merge conflates distinct institutes. #12338 ('Situs Rule and Its Exceptions') is a *general* choice-of-law rule for property, while #12346 ('No Situs Rule') is an *exception* for intangible property, and #12348 ('Situs Rule') is a *general* rule for tangible property. These are not subsets of the same institute; they are *competing rules* with different scopes. #12346 should remain separate (as an exception), and #12348 should be merged with #12338 *only if* #12338's title is broadened to 'Situs Rule (General and Exceptions)' and its path is adjusted to reflect the general rule (e.g., 'choice-of-law/property/situs-rule')."
+            },
+            {
+              "target": "#12346 -> International and Comparative Law > Choice of Law > Property > Situs Rule",
+              "verdict": "reject",
+              "note": "The move is unsafe. #12346 ('No Situs Rule') is an *exception* to the situs rule for intangible property. Placing it directly under 'situs-rule' (without an 'exceptions' subcategory) obscures its doctrinal role as an exception. It should either (1) remain in its current path ('property/situs-of-property/intangible-property') or (2) be moved to 'choice-of-law/property/situs-rule/exceptions' to preserve clarity. The current plan’s move loses critical doctrinal context."
+            },
+            {
+              "target": "#12348 -> International and Comparative Law > Choice of Law > Property > Situs Rule",
+              "verdict": "uphold",
+              "note": "The move is valid. #12348 ('Situs Rule') is a general property choice-of-law rule and belongs under 'choice-of-law/property/situs-rule'. Its current path ('property/tangible-property/original-creation-of-rights') is overly specific and misplaced for a general rule."
+            }
+          ],
+          "missed": [
+            {
+              "ids": [
+                12065,
+                12011,
+                12096
+              ],
+              "note": "These three rows all address 'Law of the Place of Contracting' but are fragmented by subcategory (contracts of carriage, mercantile instruments, assignment of contracts). While the plan notes their merge was rejected due to potential narrow scope for #12011, the *doctrinal core* (law of the place of contracting) is identical. The plan should either (1) merge all three under a general 'Law of the Place of Contracting' topic (with subcategories for specific applications) or (2) explicitly justify why each is a distinct institute. The current rejection lacks sufficient doctrinal analysis."
+            },
+            {
+              "ids": [
+                12324,
+                12327,
+                12328,
+                12333,
+                12334
+              ],
+              "note": "These rows all address variants of the *lex situs* or *lex rei sitae* rules but are not merged. The plan rejects merging lex situs (broader) and lex rei sitae (narrower), but #12324 ('Lex Situs'), #12327 ('Situs Rule'), #12328 ('Lex Rei Sitae Rule'), #12333 ('Governing Law Lex Situs'), and #12334 ('Lex Loci Rei Sitae') are *functionally identical* in doctrine (choice-of-law for property). The plan should merge these under a single canonical topic (e.g., 'Lex Situs (Property Choice-of-Law Rule)') with subcategories for specific applications (e.g., immovable property, succession)."
+            },
+            {
+              "ids": [
+                12330,
+                12331
+              ],
+              "note": "Both rows ('Law of Situs Governs' for foreclosure and redemption rights) are *applications* of the situs rule to specific property contexts. They should be merged under a broader 'Situs Rule Applications' topic or absorbed into #12338 ('Situs Rule and Its Exceptions') if the latter’s scope is expanded to include applications."
+            },
+            {
+              "ids": [
+                12002,
+                12179
+              ],
+              "note": "The plan rejects merging #12002 ('Lex Loci Celebrationis') and #12179 ('Evasive Marriages and Lex Loci Celebrationis'), but #12179 is a *subset* of #12002 (evasive marriages are a specific issue under lex loci celebrationis). The plan should either (1) merge #12179 into #12002 as a subcategory or (2) explicitly state why evasive marriages are a distinct institute (e.g., if they involve unique conflict-of-laws principles beyond lex loci celebrationis)."
+            },
+            {
+              "ids": [
+                12325,
+                12330,
+                12331,
+                12333
+              ],
+              "note": "These rows all state 'Law of Situs Governs' or similar for specific property contexts (equitable rights, foreclosure, redemption, powers of appointment). They are *doctrinally identical* (application of the situs rule) and should be merged under a single topic (e.g., 'Situs Rule Applications') or absorbed into #12338 if its scope is broadened."
+            }
+          ]
+        },
+        "score": 0.55,
+        "score_reasons": [
+          "False merge: #12104 absorbs [12105] (distinct institutes: general vs. negotiable instrument-specific) -0.15",
+          "False merge: #12338 absorbs [12346, 12348] (general rule vs. exception and general rule for tangible property) -0.15",
+          "Missed duplicates: [12065, 12011, 12096] (Law of the Place of Contracting) -0.05",
+          "Missed duplicates: [12324, 12327, 12328, 12333, 12334] (lex situs/lex rei sitae variants) -0.05",
+          "Missed duplicates: [12330, 12331] (Situs Rule applications) -0.05",
+          "Missed duplicates: [12002, 12179] (Lex Loci Celebrationis subset) -0.05",
+          "Missed duplicates: [12325, 12330, 12331, 12333] (Situs Rule applications) -0.05 (capped at -0.2 total for missed duplicates)",
+          "Unsafe move: #12346 -> 'situs-rule' (obscures exception status) -0.05",
+          "Incoherent canonical choice: #12289 absorbs [12292] (suboptimal path, should reverse or adjust) -0.05",
+          "Incoherent merge: #12103 absorbs [12004] (path flaw, should preserve specificity or adjust title) -0.05 (capped at -0.2 total for upheld bad choices)",
+          "Sloppy reorganization: Contradictory handling of situs rule merges/moves (e.g., rejecting #12338 merge but upholding #12348 move) -0.15"
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 12292,
+              "absorb_ids": [
+                12289
+              ],
+              "canonical_title": "Definition and Character of International Law",
+              "canonical_path": "International and Comparative Law > Nature Sources and Theoretical Foundations of International Law",
+              "reason": "Both describe the same institute (the definition of international law). The canonical path under 'nature-sources-and-theoretical-foundations-of-international-law' is more precise for a definitional topic."
+            },
+            {
+              "canonical_id": 12065,
+              "absorb_ids": [
+                12011,
+                12096
+              ],
+              "canonical_title": "Law of the Place of Contracting",
+              "canonical_path": "International and Comparative Law > Choice of Law for Contracts",
+              "reason": "All three rows address the same legal institute (the law of the place of contracting), despite being fragmented by subcategory (contracts of carriage, mercantile instruments, assignment of contracts). The doctrinal core is identical."
+            },
+            {
+              "canonical_id": 12324,
+              "absorb_ids": [
+                12327,
+                12328,
+                12333,
+                12334
+              ],
+              "canonical_title": "Lex Situs (Property Choice-of-Law Rule)",
+              "canonical_path": "International and Comparative Law > Choice of Law > Property",
+              "reason": "These rows all address variants of the lex situs or lex rei sitae rules, which are functionally identical in doctrine (choice-of-law for property). Merged under a single canonical topic with subcategories for specific applications."
+            },
+            {
+              "canonical_id": 12338,
+              "absorb_ids": [
+                12348
+              ],
+              "canonical_title": "Situs Rule (General and Exceptions)",
+              "canonical_path": "International and Comparative Law > Choice of Law > Property > Situs Rule",
+              "reason": "#12348 ('Situs Rule') is a general property choice-of-law rule and should be merged with #12338, whose scope is broadened to include the general rule and exceptions."
+            },
+            {
+              "canonical_id": 12338,
+              "absorb_ids": [
+                12330,
+                12331
+              ],
+              "canonical_title": "Situs Rule (General and Exceptions)",
+              "canonical_path": "International and Comparative Law > Choice of Law > Property > Situs Rule",
+              "reason": "Both rows ('Law of Situs Governs' for foreclosure and redemption rights) are applications of the situs rule to specific property contexts and should be absorbed into the broader topic."
+            },
+            {
+              "canonical_id": 12002,
+              "absorb_ids": [
+                12179
+              ],
+              "canonical_title": "Lex Loci Celebrationis",
+              "canonical_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity",
+              "reason": "#12179 ('Evasive Marriages and Lex Loci Celebrationis') is a subset of #12002 (evasive marriages are a specific issue under lex loci celebrationis)."
+            }
+          ],
+          "moves": [
+            {
+              "id": 12004,
+              "new_path": "International and Comparative Law > Choice of Law > Contracts > Performance > Contracts with Regard to Land",
+              "reason": "Preserves specificity: #12004 is a specific subset (land contracts) and should not be absorbed into the general 'performance' category. Moved to reflect its narrower scope."
+            },
+            {
+              "id": 12346,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule > Exceptions",
+              "reason": "#12346 ('No Situs Rule') is an exception to the situs rule for intangible property. Placing it under 'situs-rule/exceptions' preserves its doctrinal role as an exception."
+            },
+            {
+              "id": 12348,
+              "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule",
+              "reason": "#12348 ('Situs Rule') is a general property choice-of-law rule and belongs under 'choice-of-law/property/situs-rule'. Its current path is overly specific."
+            }
+          ],
+          "notes": [
+            "The merge of [12103, 12004] was rejected as originally proposed because #12004 is a specific subset (land contracts) and should not be absorbed into the general 'performance' category. Instead, #12004 was moved to preserve its specificity.",
+            "The merge of [12104, 12105] was rejected because #12105 is specifically scoped to 'discharge by negotiable instrument', a distinct institute from the general 'Law of Place of Performance'. Both are retained as separate topics.",
+            "The merge of [12338, 12346, 12348] was modified: #12346 is not merged (it is an exception) and is moved to 'situs-rule/exceptions'. #12348 is merged into #12338 under a broadened scope ('Situs Rule (General and Exceptions)').",
+            "The merge of [11987, 12301] remains rejected because #12301 ('Extraterritorial Application of Penal Laws') is a specific choice-of-law rule, not a subset of the general category #11987 ('Penal Laws and Offenses').",
+            "The merge of [12325, 12330, 12331, 12333] was addressed by merging #12330 and #12331 into #12338 (broadened scope) and #12325 and #12333 into #12324 (lex situs).",
+            "All moves for [12327, 12328, 12333, 12334, 12371, 12325, 12330, 12331] were addressed via merges or retained as separate topics where doctrinally distinct."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                12044,
+                12324,
+                12327,
+                12328,
+                12333,
+                12334,
+                12371
+              ],
+              "note": "All these rows address lex situs/lex rei sitae variants. The plan merges some (12327, 12328, 12333, 12334 into #12324) but misses #12044 (Lex Rei Sitae) and #12371 (Lex Rei Sitae for chattels). These are doctrinally identical to the merged group and should be included."
+            },
+            {
+              "ids": [
+                12103,
+                12104
+              ],
+              "note": "Both rows are 'Law Governing Performance' and 'Law of Place of Performance'—doctrinally identical. The plan rejects merging them but does not justify why. They should be merged under a canonical title like 'Law Governing Performance (Place of Performance)'."
+            },
+            {
+              "ids": [
+                12325,
+                12330,
+                12331
+              ],
+              "note": "These rows ('Law of Situs Governs' for equitable rights, foreclosure, redemption) are applications of the situs rule. The plan merges #12330 and #12331 into #12338 but leaves #12325 unmerged. All three should be merged into #12338 or #12324 for consistency."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "Missed duplicates: [12044, 12371] (lex situs variants) - subtract 0.05 each (total -0.10, capped at -0.2)",
+          "Missed duplicates: [12103, 12104] (Law Governing Performance) - subtract 0.05 each (total -0.10, capped at -0.2)",
+          "Missed duplicates: [12325] (Law of Situs Governs for equitable rights) - subtract 0.05 (total -0.15, capped at -0.2)",
+          "No false merges or unsafe moves identified by critique",
+          "No upheld bad canonical choices or incoherences identified by critique",
+          "Consistency: Plan is mostly coherent but misses key duplicates, subtract -0.05 for minor inconsistency"
+        ]
+      }
+    ],
+    "final_score": 0.75,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 12292,
+          "absorb_ids": [
+            12289
+          ],
+          "canonical_title": "Definition and Character of International Law",
+          "canonical_path": "International and Comparative Law > Nature Sources and Theoretical Foundations of International Law",
+          "reason": "Both rows describe the same institute (definition of international law), and the canonical path is more precise for a definitional topic."
+        },
+        {
+          "canonical_id": 12065,
+          "absorb_ids": [
+            12011,
+            12096
+          ],
+          "canonical_title": "Law of the Place of Contracting",
+          "canonical_path": "International and Comparative Law > Choice of Law for Contracts",
+          "reason": "All three rows address the same legal institute (law of the place of contracting), despite fragmentation by subcategory."
+        },
+        {
+          "canonical_id": 12324,
+          "absorb_ids": [
+            12044,
+            12327,
+            12328,
+            12333,
+            12334,
+            12371
+          ],
+          "canonical_title": "Lex Situs (Property Choice-of-Law Rule)",
+          "canonical_path": "International and Comparative Law > Choice of Law > Property",
+          "reason": "All rows address variants of the lex situs/lex rei sitae rules, which are functionally identical in doctrine (choice-of-law for property)."
+        },
+        {
+          "canonical_id": 12338,
+          "absorb_ids": [
+            12325,
+            12330,
+            12331,
+            12348
+          ],
+          "canonical_title": "Situs Rule (General and Exceptions)",
+          "canonical_path": "International and Comparative Law > Choice of Law > Property > Situs Rule",
+          "reason": "All rows are applications or general statements of the situs rule, merged under a broadened scope to include general rule and exceptions."
+        },
+        {
+          "canonical_id": 12002,
+          "absorb_ids": [
+            12179
+          ],
+          "canonical_title": "Lex Loci Celebrationis",
+          "canonical_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity",
+          "reason": "#12179 ('Evasive Marriages and Lex Loci Celebrationis') is a subset of #12002, as evasive marriages are a specific issue under lex loci celebrationis."
+        },
+        {
+          "canonical_id": 12103,
+          "absorb_ids": [
+            12104
+          ],
+          "canonical_title": "Law Governing Performance (Place of Performance)",
+          "canonical_path": "International and Comparative Law > Choice of Law > Contracts > Performance",
+          "reason": "Both rows ('Law Governing Performance' and 'Law of Place of Performance') are doctrinally identical and address the same institute."
+        }
+      ],
+      "moves": [
+        {
+          "id": 12004,
+          "new_path": "International and Comparative Law > Choice of Law > Contracts > Performance > Contracts with Regard to Land",
+          "reason": "Preserves specificity: #12004 is a specific subset (land contracts) and should not be absorbed into the general 'performance' category."
+        },
+        {
+          "id": 12346,
+          "new_path": "International and Comparative Law > Choice of Law > Property > Situs Rule > Exceptions",
+          "reason": "#12346 ('No Situs Rule') is an exception to the situs rule for intangible property, and placing it under 'situs-rule/exceptions' preserves its doctrinal role."
+        }
+      ],
+      "summary": "This reorganization consolidates doctrinally identical topics under broader canonical entries (e.g., lex situs variants, situs rule applications) while preserving specificity for distinct subsets (e.g., land contracts, exceptions). It resolves missed duplicates by merging all lex situs/lex rei sitae variants and place-of-performance rules, ensuring a more coherent and non-redundant taxonomy."
+    },
+    "kept_ids": [
+      12103,
+      12004,
+      12104,
+      12105,
+      12065,
+      12011,
+      12096,
+      12002,
+      12179,
+      12289,
+      12292,
+      11987,
+      12301,
+      12324,
+      12325,
+      12330,
+      12331,
+      12044,
+      12327,
+      12328,
+      12333,
+      12334,
+      12371,
+      12338,
+      12346,
+      12348
+    ],
+    "absorbed_ids": [
+      12011,
+      12044,
+      12096,
+      12104,
+      12179,
+      12289,
+      12325,
+      12327,
+      12328,
+      12330,
+      12331,
+      12333,
+      12334,
+      12348,
+      12371
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r3 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.503682Z",
+  "end_time": "2026-12-10T02:46:03.123394Z",
+  "total_duration_ms": 1400619,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

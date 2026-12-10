@@ -1,0 +1,197 @@
+{
+ "round": 5,
+ "name": "composite-root dissolution",
+ "date": "2026-12-08",
+ "totals": {
+  "rows_before": 21995,
+  "rows_after": 21992,
+  "composite_roots_before": 10,
+  "composite_roots_after": 0,
+  "composite_rows_moved": 60,
+  "anchor_rows_absorbed": 3,
+  "areas_before": 45,
+  "areas_after": 35,
+  "removed_total": 1866
+ },
+ "swarm": {
+  "workflow": "topic-dedupe-swarm",
+  "deployment": "digest-topic-swarm",
+  "executions": 22,
+  "execution_ids": {
+   "Bankruptcy_Insolvency_and_Restructuring_Law__a.json": "ab164ca9e49354318675c4d1058785466ba18e79677954b9838b04ac44557c89",
+   "Bankruptcy_Insolvency_and_Restructuring_Law__alt-fin.json": "ab164ca9e49354318675c4d105878546a768c0923cfe5f2a959d6177787d6e2d",
+   "Constitutional_and_Civil_Rights_Law__a.json": "ab164ca9e49354318675c4d1058785462b54d112f197566c9095f30ae43ad8bb",
+   "Contract_Law__a.json": "ab164ca9e49354318675c4d105878546c2b745ee0ea851258084946dd8dcda24",
+   "Corporate_Law__a.json": "ab164ca9e49354318675c4d1058785460914ec670fe453cab3d2314f555b1e2b",
+   "Criminal_Law__a.json": "ab164ca9e49354318675c4d105878546b39052aeda34584490f6007a07b0f4a7",
+   "Environmental_and_Natural_Resource_Law__a.json": "ab164ca9e49354318675c4d105878546666c483235a151dbb158dc04bfde75c3",
+   "Evidence_Law__a.json": "ab164ca9e49354318675c4d10587854693e707c29abc58a19878b69baf2dc78c",
+   "Finance_and_Lending_Law__alt.json": "ab164ca9e49354318675c4d10587854640605087fdae5ffaa0ff0a05789b7be3",
+   "IP_Law__a.json": "ab164ca9e49354318675c4d10587854629003616f1f056209c0211801bb157c7",
+   "International_and_Comparative_Law__a.json": "ab164ca9e49354318675c4d105878546da353f085c5359b0a0cc1fa7366e8e5b",
+   "Jurisprudence_and_Legal_Method__a.json": "ab164ca9e49354318675c4d105878546fe9b74f126c053e0b7e50ce10159c9ac",
+   "Law_of_Obligations__alt.json": "ab164ca9e49354318675c4d105878546b96d13a88bb15db988aca1deb31acf5d",
+   "Law_of_Wrongdoing__a.json": "ab164ca9e49354318675c4d1058785460b8e94ae9b535e5781b96d367ffaafa1",
+   "Legal_Profession_and_Access_to_Justice__a.json": "ab164ca9e49354318675c4d105878546ea9104f282ff5587b05f792ab5d0178d",
+   "Personal_and_Family_Law__a.json": "ab164ca9e49354318675c4d105878546fde3c045a4035d9b864f52ba2aa19fda",
+   "Procedural_Law__a.json": "ab164ca9e49354318675c4d105878546f6da4e4e7b515053b5c9f661458707db",
+   "Public_and_Administrative_Law__a.json": "ab164ca9e49354318675c4d105878546060a816b4c71576ca7cc4af52bbb86df",
+   "Real_Estate_Law__a.json": "ab164ca9e49354318675c4d1058785467b53033da90654e68a2c3090e0f97e45",
+   "Remedies_Law__alt.json": "ab164ca9e49354318675c4d10587854657cd13fa300b55d29edfa29c6184ddab",
+   "Tax_and_Revenue_Law__a.json": "ab164ca9e49354318675c4d105878546b18de5dfae6455129ccf4f4c585d6bf7",
+   "Transportation_Law__alt.json": "ab164ca9e49354318675c4d105878546658229e0b71657799bd8b83290d2bdad"
+  },
+  "target_area_counts": {
+   "Bankruptcy Insolvency and Restructuring Law": 10,
+   "Corporate Law": 5,
+   "Law of Wrongdoing": 3,
+   "Criminal Law": 5,
+   "International and Comparative Law": 2,
+   "Legal Profession and Access to Justice": 2,
+   "Personal and Family Law": 3,
+   "Jurisprudence and Legal Method": 1,
+   "Contract Law": 4,
+   "Procedural Law": 5,
+   "Evidence Law": 6,
+   "Remedies Law": 1,
+   "Real Estate Law": 9,
+   "IP Law": 2,
+   "Public and Administrative Law": 1,
+   "Tax and Revenue Law": 1
+  }
+ },
+ "rejected_ops": [
+  {
+   "id": 24815,
+   "rejected": "merge into 13831 (ratification) \u2014 different legal institute; moved to Legal Profession and Access to Justice instead"
+  },
+  {
+   "id": 24843,
+   "rejected": "merge into 945 (recovery of property by trustee) \u2014 different institute; moved to Bankruptcy Insolvency and Restructuring Law under own path"
+  }
+ ],
+ "applied_absorbs": {
+  "24812": [
+   6430
+  ],
+  "24830": [
+   619
+  ],
+  "24855": [
+   17820
+  ]
+ },
+ "invariants": {
+  "duplicate_locations": 0,
+  "url_mismatches": 0,
+  "exact_area_title_path_dups": 0,
+  "dangling_removals": 0
+ },
+ "areas": {
+  "Agriculture Law": {
+   "rows": 3
+  },
+  "Banking Law": {
+   "rows": 23
+  },
+  "Bankruptcy Insolvency and Restructuring Law": {
+   "rows": 897
+  },
+  "Capital Markets Law": {
+   "rows": 128
+  },
+  "Commercial and Trade Law": {
+   "rows": 306
+  },
+  "Constitutional and Civil Rights Law": {
+   "rows": 475
+  },
+  "Contract Law": {
+   "rows": 1524
+  },
+  "Corporate Law": {
+   "rows": 1992
+  },
+  "Criminal Law": {
+   "rows": 1179
+  },
+  "Ecclesiastical Law": {
+   "rows": 1
+  },
+  "Education Law": {
+   "rows": 8
+  },
+  "Energy Law": {
+   "rows": 4
+  },
+  "Environmental and Natural Resource Law": {
+   "rows": 398
+  },
+  "Evidence Law": {
+   "rows": 1428
+  },
+  "Finance and Lending Law": {
+   "rows": 1303
+  },
+  "Food and Drug Law": {
+   "rows": 8
+  },
+  "Health Law": {
+   "rows": 18
+  },
+  "IP Law": {
+   "rows": 464
+  },
+  "Information Security Law": {
+   "rows": 15
+  },
+  "Insurance Law": {
+   "rows": 692
+  },
+  "International and Comparative Law": {
+   "rows": 433
+  },
+  "Jurisprudence and Legal Method": {
+   "rows": 655
+  },
+  "Labor and Employment Law": {
+   "rows": 123
+  },
+  "Law of Obligations": {
+   "rows": 491
+  },
+  "Law of Wrongdoing": {
+   "rows": 1422
+  },
+  "Legal Profession and Access to Justice": {
+   "rows": 173
+  },
+  "Municipal Law": {
+   "rows": 275
+  },
+  "Personal and Family Law": {
+   "rows": 1596
+  },
+  "Procedural Law": {
+   "rows": 1534
+  },
+  "Public and Administrative Law": {
+   "rows": 396
+  },
+  "Real Estate Law": {
+   "rows": 2331
+  },
+  "Remedies Law": {
+   "rows": 1346
+  },
+  "Tax and Revenue Law": {
+   "rows": 270
+  },
+  "Telecommunications Media and Entertainment Law": {
+   "rows": 2
+  },
+  "Transportation Law": {
+   "rows": 79
+  }
+ }
+}

@@ -1,0 +1,364 @@
+{
+  "round": 8,
+  "name": "final validation of proposed deduplications (adjudication)",
+  "date": "2026-12-09",
+  "baseline_commit": "e0a5d8c3cc8e17a4c333e95e297a77c4aca8a6d3",
+  "baseline": {
+    "original_topics": 24862,
+    "surviving_topics": 22503,
+    "absorbed_topics": 2359
+  },
+  "subsequent_runs_reconciled": "none (branch HEAD == baseline commit; no workflow executions after r7 at start of r8)",
+  "absorbed_topics_reviewed": 2359,
+  "verdict_counts": {
+    "REVERSE_MERGE": 1012,
+    "CHANGE_CANONICAL": 104,
+    "CONFIRM_MERGE": 1196,
+    "INSUFFICIENT_EVIDENCE": 47
+  },
+  "counts_by_area": {
+    "Banking Law": {
+      "total": 3,
+      "verdicts": {
+        "REVERSE_MERGE": 2,
+        "CHANGE_CANONICAL": 1
+      }
+    },
+    "Bankruptcy Insolvency and Restructuring Law": {
+      "total": 113,
+      "verdicts": {
+        "REVERSE_MERGE": 62,
+        "CONFIRM_MERGE": 51
+      }
+    },
+    "Capital Markets Law": {
+      "total": 1,
+      "verdicts": {
+        "REVERSE_MERGE": 1
+      }
+    },
+    "Commercial and Trade Law": {
+      "total": 7,
+      "verdicts": {
+        "CONFIRM_MERGE": 2,
+        "REVERSE_MERGE": 4,
+        "CHANGE_CANONICAL": 1
+      }
+    },
+    "Constitutional and Civil Rights Law": {
+      "total": 37,
+      "verdicts": {
+        "CONFIRM_MERGE": 28,
+        "REVERSE_MERGE": 6,
+        "CHANGE_CANONICAL": 3
+      }
+    },
+    "Contract Law": {
+      "total": 158,
+      "verdicts": {
+        "CONFIRM_MERGE": 98,
+        "REVERSE_MERGE": 55,
+        "CHANGE_CANONICAL": 5
+      }
+    },
+    "Corporate Law": {
+      "total": 529,
+      "verdicts": {
+        "CONFIRM_MERGE": 169,
+        "REVERSE_MERGE": 310,
+        "INSUFFICIENT_EVIDENCE": 17,
+        "CHANGE_CANONICAL": 33
+      }
+    },
+    "Criminal Law": {
+      "total": 117,
+      "verdicts": {
+        "CONFIRM_MERGE": 76,
+        "REVERSE_MERGE": 36,
+        "CHANGE_CANONICAL": 5
+      }
+    },
+    "Education Law": {
+      "total": 1,
+      "verdicts": {
+        "CONFIRM_MERGE": 1
+      }
+    },
+    "Energy Law": {
+      "total": 2,
+      "verdicts": {
+        "REVERSE_MERGE": 2
+      }
+    },
+    "Environmental and Natural Resource Law": {
+      "total": 33,
+      "verdicts": {
+        "CONFIRM_MERGE": 9,
+        "REVERSE_MERGE": 23,
+        "INSUFFICIENT_EVIDENCE": 1
+      }
+    },
+    "Evidence Law": {
+      "total": 109,
+      "verdicts": {
+        "CONFIRM_MERGE": 63,
+        "REVERSE_MERGE": 40,
+        "CHANGE_CANONICAL": 5,
+        "INSUFFICIENT_EVIDENCE": 1
+      }
+    },
+    "Finance and Lending Law": {
+      "total": 217,
+      "verdicts": {
+        "REVERSE_MERGE": 82,
+        "CONFIRM_MERGE": 123,
+        "INSUFFICIENT_EVIDENCE": 12
+      }
+    },
+    "Food and Drug Law": {
+      "total": 1,
+      "verdicts": {
+        "REVERSE_MERGE": 1
+      }
+    },
+    "IP Law": {
+      "total": 23,
+      "verdicts": {
+        "CONFIRM_MERGE": 19,
+        "REVERSE_MERGE": 4
+      }
+    },
+    "Information Security Law": {
+      "total": 2,
+      "verdicts": {
+        "CONFIRM_MERGE": 2
+      }
+    },
+    "Insurance Law": {
+      "total": 14,
+      "verdicts": {
+        "REVERSE_MERGE": 3,
+        "CONFIRM_MERGE": 11
+      }
+    },
+    "International and Comparative Law": {
+      "total": 24,
+      "verdicts": {
+        "REVERSE_MERGE": 18,
+        "CONFIRM_MERGE": 6
+      }
+    },
+    "Jurisprudence and Legal Method": {
+      "total": 66,
+      "verdicts": {
+        "REVERSE_MERGE": 39,
+        "CONFIRM_MERGE": 27
+      }
+    },
+    "Labor and Employment Law": {
+      "total": 3,
+      "verdicts": {
+        "REVERSE_MERGE": 1,
+        "CONFIRM_MERGE": 2
+      }
+    },
+    "Law of Obligations": {
+      "total": 139,
+      "verdicts": {
+        "CONFIRM_MERGE": 47,
+        "REVERSE_MERGE": 81,
+        "CHANGE_CANONICAL": 8,
+        "INSUFFICIENT_EVIDENCE": 3
+      }
+    },
+    "Law of Wrongdoing": {
+      "total": 68,
+      "verdicts": {
+        "CONFIRM_MERGE": 32,
+        "REVERSE_MERGE": 35,
+        "CHANGE_CANONICAL": 1
+      }
+    },
+    "Legal Profession and Access to Justice": {
+      "total": 5,
+      "verdicts": {
+        "REVERSE_MERGE": 3,
+        "CONFIRM_MERGE": 2
+      }
+    },
+    "Municipal Law": {
+      "total": 8,
+      "verdicts": {
+        "CONFIRM_MERGE": 8
+      }
+    },
+    "Personal and Family Law": {
+      "total": 120,
+      "verdicts": {
+        "CONFIRM_MERGE": 53,
+        "REVERSE_MERGE": 66,
+        "INSUFFICIENT_EVIDENCE": 1
+      }
+    },
+    "Procedural Law": {
+      "total": 64,
+      "verdicts": {
+        "CONFIRM_MERGE": 16,
+        "REVERSE_MERGE": 43,
+        "CHANGE_CANONICAL": 5
+      }
+    },
+    "Public and Administrative Law": {
+      "total": 9,
+      "verdicts": {
+        "REVERSE_MERGE": 2,
+        "CONFIRM_MERGE": 7
+      }
+    },
+    "Real Estate Law": {
+      "total": 420,
+      "verdicts": {
+        "CONFIRM_MERGE": 297,
+        "INSUFFICIENT_EVIDENCE": 10,
+        "REVERSE_MERGE": 79,
+        "CHANGE_CANONICAL": 34
+      }
+    },
+    "Remedies Law": {
+      "total": 47,
+      "verdicts": {
+        "CONFIRM_MERGE": 38,
+        "REVERSE_MERGE": 5,
+        "CHANGE_CANONICAL": 3,
+        "INSUFFICIENT_EVIDENCE": 1
+      }
+    },
+    "Tax and Revenue Law": {
+      "total": 16,
+      "verdicts": {
+        "INSUFFICIENT_EVIDENCE": 1,
+        "REVERSE_MERGE": 9,
+        "CONFIRM_MERGE": 6
+      }
+    },
+    "Transportation Law": {
+      "total": 3,
+      "verdicts": {
+        "CONFIRM_MERGE": 3
+      }
+    }
+  },
+  "incorrect_consolidations_identified": 1012,
+  "unsupported_consolidations_identified": 47,
+  "canonical_changes": 104,
+  "agent_disagreement": {
+    "executions": 47,
+    "models_per_execution": [
+      "mistral-large-latest",
+      "mistral-medium-latest",
+      "mistral-small-latest"
+    ],
+    "critique_verdicts": {
+      "uphold": 77,
+      "modify": 125,
+      "reject": 25
+    },
+    "ids_with_critique": 226,
+    "swarm_confirm_overridden_by_adjudicator": 5,
+    "exec_score_distribution": {
+      "1": 6,
+      "0.95": 285,
+      "0.85": 974,
+      "0.65": 245,
+      "0.72": 109,
+      "0.75": 547,
+      "0.55": 185,
+      "0.9": 8
+    }
+  },
+  "regression_cases": {
+    "1662->1870": "REVERSE_MERGE (executive-orders overview vs area overview; distinct levels of generality)",
+    "3542->2641": "REVERSE_MERGE (Restatement (Second) of Contracts s.139 SoF exception vs general s.90 doctrine; specialized application not subsumed)",
+    "3539->2679": "REVERSE_MERGE (SoF-specific void/voidable application vs general formation doctrine; taxonomy-only evidence insufficient)",
+    "2266->3298": "CONFIRM_MERGE (same discharge doctrine; debt-vs-contract framing immaterial; canonical placement correct)",
+    "3337->3045": "CHANGE_CANONICAL to 3337 (same institute; Order of Performance is the doctrinally correct placement, not Interpretation)"
+  },
+  "evidence_availability": {
+    "body_content": "not available; taxonomy metadata (title/area/hierarchy_path/location) only",
+    "taxonomy_only_rows": 2359
+  },
+  "url_collisions": {
+    "absorbed_rows_sharing_canonical_url": 63,
+    "reversed_with_proposed_slug": 14,
+    "confirmed_same_node": 49
+  },
+  "new_dedup_candidates_introduced": 0,
+  "final_proposed": {
+    "live_topics": 23516,
+    "removed_topics": 1346,
+    "total": 24862,
+    "restorations": 1059
+  },
+  "validation": [
+    {
+      "check": "every absorbed id has exactly one verdict",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "every confirmed removal points to a valid surviving canonical (after canonical changes)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "no topic simultaneously retained and removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no canonical chains cyclic or dangling",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no topic absorbed more than once",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no distinct doctrine removed solely due to URL collision",
+      "ok": true,
+      "detail": "14 collision rows reversed with proposed slug; 49 collision rows confirmed as true same-node duplicates"
+    },
+    {
+      "check": "canonical changes preserve historical references",
+      "ok": true,
+      "detail": "every CHANGE_CANONICAL group has a recorded old->new keeper change covering all historical absorbees"
+    },
+    {
+      "check": "no unrelated live topics modified",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no new deduplication candidates introduced",
+      "ok": true,
+      "detail": "new removals beyond baseline: ['13', '1342', '14122', '14251', '14296', '14964', '1638', '18842', '18903', '1997', '20285', '20303', '20491', '20829', '20832', '21116', '21194', '2135', '22564', '23221', '3045', '3711', '3713', '3727', '3742', '3841', '3944', '3959', '4008', '4042', '4112', '4139', '4194', '4244', '4366', '4541', '4595', '4627', '4821', '5541', '6383', '6552', '6574', '6631', '6861', '8192', '8225']"
+    },
+    {
+      "check": "counts reconcile",
+      "ok": true,
+      "detail": "live=23516 removed=1346"
+    },
+    {
+      "check": "proposed snapshot: no duplicate locations among restored-with-original-URL rows",
+      "ok": true,
+      "detail": "collision rows restored only with proposed_slug (not in snapshot at original URL)"
+    },
+    {
+      "check": "proposed snapshot: URL convention holds for unchanged live rows",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546013e0c5d933558e4a6dfb11d62a997fe",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Bankruptcy Insolvency and Restructuring Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 522,
+       "absorb_ids": [
+        212,
+        741,
+        760,
+        903
+       ],
+       "canonical_title": "Nondischargeable Debts",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-in-bankruptcy/debts-excepted-from-discharge/nondischargeable-debts/",
+       "reason": "All absorbed entries (212, 741, 760, 903) refer to the same legal institute of debts excepted from discharge in bankruptcy, despite slight title variations (e.g., 'Non Dischargeable Debts' vs. 'Nondischargeable Debts'). The canonical path (522) is the most precise and doctrinally sound, as it explicitly places the topic under 'discharge-in-bankruptcy/debts-excepted-from-discharge'. The other paths are either redundant (212) or misplaced (741, 760, 903)."
+      },
+      {
+       "canonical_id": 937,
+       "absorb_ids": [
+        124,
+        126,
+        127,
+        250,
+        289
+       ],
+       "canonical_title": "Appointment and Oversight of Trustees",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/",
+       "reason": "All absorbed entries (124, 126, 127, 250, 289) pertain to the appointment, election, and oversight of trustees in bankruptcy. The canonical path (937) is the most general and correct placement, while the others are either redundant (124, 126, 127, 289) or misplaced (250, which uses 'bankruptcy-estate-administration' instead of 'administration-of-the-estate'). The canonical title is broadened to reflect the full scope of the institute."
+      }
+     ],
+     "moves": [
+      {
+       "id": 52,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/disapproval-of-trustee-election/",
+       "reason": "The current path for #52 ('appointment-and-oversight-of-trustees/disapproval-of-trustee-election') is correct, but the parent node 'appointment-and-oversight-of-trustees' is not explicitly listed in the hierarchy. This move ensures consistency with the canonical path for trustees (937) and clarifies its placement under 'appointment-and-oversight-of-trustees'."
+      },
+      {
+       "id": 58,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/compensation-and-fees/payments-in-contemplation-of-bankruptcy/",
+       "reason": "The current path for #58 ('compensation-and-fees/attorney-fees/payments-in-contemplation-of-bankruptcy') is misplaced. Payments in contemplation of bankruptcy are not limited to attorney fees and should be moved directly under 'compensation-and-fees' for broader doctrinal accuracy."
+      },
+      {
+       "id": 64,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/creditors-meetings/first-meeting-of-creditors/notice-and-calling/",
+       "reason": "The current path for #64 ('notice-and-calling-of-first-meeting') is redundant with #62 ('first-meeting-of-creditors'). The move aligns it as a subtopic under 'first-meeting-of-creditors' for hierarchical clarity."
+      },
+      {
+       "id": 66,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/custody-and-control-of-the-debtor/protection-and-detention-of-bankrupts/",
+       "reason": "The current path is correct, but the title 'Protection and Detention of Bankrupts' is more precise than the parent node 'custody-and-control-of-the-debtor'. No structural change is needed, but the move ensures consistency with the hierarchy."
+      }
+     ],
+     "notes": [
+      "Cluster [522, 212, 741, 760, 903] was verified as duplicates of the same legal institute (nondischargeable debts) and merged under canonical ID 522.",
+      "Cluster [937, 124, 126, 127, 250, 289] was verified as duplicates or near-duplicates of the same legal institute (appointment and oversight of trustees) and merged under canonical ID 937.",
+      "No other duplicates were identified outside the provided clusters.",
+      "Moves were proposed only where hierarchical placement was inconsistent or redundant with doctrinal content."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "merge canonical #522 absorbs [212, 741, 760, 903]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #741 ('Non Dischargeable Judgments') and #760 ('Non Dischargeable Judgments for Penal Fines Alimony and Support') are distinct legal institutes: #741 pertains to judgments as provable claims (11 U.S.C. § 502), while #760 addresses exceptions to discharge under 11 U.S.C. § 523(a)(1)(A), (5), (8). #903 ('Stay of Proceedings on Nondischargeable Debts') is a procedural rule (11 U.S.C. § 362(b)(2)(C)), not a substantive exception. Only #212 and #522 are true duplicates of the same institute (nondischargeable debts under § 523)."
+      },
+      {
+       "target": "merge canonical #937 absorbs [124, 126, 127, 250, 289]",
+       "verdict": "modify",
+       "note": "BAD CANONICAL CHOICE. #937's title ('Appointment of Trustees') is narrower than the scope of the cluster. #124 ('Bonds of Trustees'), #126 ('Number of Trustees'), and #127 ('Removal of Trustees') are distinct sub-institutes under the broader 'Appointment and Oversight of Trustees' umbrella. Retain #937 as canonical but RENAME to 'Appointment, Oversight, and Removal of Trustees' and REPATH to 'bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/'. Exclude #250 ('Appointment by Referee')—this is a procedural subtopic (11 U.S.C. § 322) and should remain separate or be merged with a more precise canonical."
+      },
+      {
+       "target": "move #52 -> bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/disapproval-of-trustee-election/",
+       "verdict": "uphold",
+       "note": "The move aligns with the hierarchical structure and doctrinal content. No issues detected."
+      },
+      {
+       "target": "move #58 -> bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/compensation-and-fees/payments-in-contemplation-of-bankruptcy/",
+       "verdict": "uphold",
+       "note": "The current path ('attorney-fees') is indeed misplaced. Payments in contemplation of bankruptcy (11 U.S.C. § 547(e)(2)) are broader than attorney fees and belong under 'compensation-and-fees'."
+      },
+      {
+       "target": "move #64 -> bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/creditors-meetings/first-meeting-of-creditors/notice-and-calling/",
+       "verdict": "modify",
+       "note": "UNSAFE MOVE. The current title ('Notice and Calling of First Meeting') is a distinct subtopic of 'Creditors Meetings' (11 U.S.C. § 341). Forcing it under 'first-meeting-of-creditors' loses granularity. Instead, REPATH to 'bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/creditors-meetings/notice-and-calling-of-first-meeting/' to preserve the hierarchy."
+      },
+      {
+       "target": "move #66 -> bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/custody-and-control-of-the-debtor/protection-and-detention-of-bankrupts/",
+       "verdict": "reject",
+       "note": "INCOHERENCE. The proposed path is identical to the current path (see affected row #66). No move is needed. If the intent was to rename the parent node, this is not a move operation."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        124,
+        126,
+        127
+       ],
+       "note": "These are distinct but closely related sub-institutes under 'Appointment and Oversight of Trustees' (bonds, number, removal). The plan fails to merge them into a coherent sub-hierarchy under the canonical #937 (post-modification)."
+      },
+      {
+       "ids": [
+        250,
+        289
+       ],
+       "note": "#250 ('Appointment by Referee') and #289 ('Election and Appointment of Trustees') are near-duplicates but not merged. #289 is broader and should absorb #250 under a refined canonical path (e.g., 'appointment-and-oversight-of-trustees/appointment-by-referee')."
+      },
+      {
+       "ids": [
+        741,
+        760
+       ],
+       "note": "These are distinct institutes (judgments as provable claims vs. exceptions to discharge) but were incorrectly grouped in the same merge. They should remain separate or be reclassified under their respective doctrinal paths."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "False merge: #522 absorbs #741, #760, #903 (3 distinct institutes) → -0.15 * 3 = -0.45",
+     "Bad canonical choice: #937's title/path too narrow for cluster → -0.05",
+     "Unsafe move: #64 forced under 'first-meeting-of-creditors' → -0.05",
+     "Incoherence: #66 move is redundant (no actual change) → -0.05",
+     "Missed duplicates: [124, 126, 127] (1 claim) → -0.05, [250, 289] (1 claim) → -0.05, [741, 760] (1 claim) → -0.05 (total -0.15, capped at -0.2)",
+     "Consistency: Sloppy ops (e.g., redundant move, unsafe hierarchy) → -0.1"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 522,
+       "absorb_ids": [
+        212
+       ],
+       "canonical_title": "Nondischargeable Debts",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-in-bankruptcy/debts-excepted-from-discharge/nondischargeable-debts/",
+       "reason": "All absorbed entries (212) refer to the same legal institute of debts excepted from discharge in bankruptcy, despite slight title variations (e.g., 'Non Dischargeable Debts' vs. 'Nondischargeable Debts'). The canonical path (522) is the most precise and doctrinally sound, as it explicitly places the topic under 'discharge-in-bankruptcy/debts-excepted-from-discharge'."
+      },
+      {
+       "canonical_id": 937,
+       "absorb_ids": [
+        124,
+        126,
+        127
+       ],
+       "canonical_title": "Appointment, Oversight, and Removal of Trustees",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/",
+       "reason": "All absorbed entries (124, 126, 127) pertain to the appointment, oversight, and removal of trustees in bankruptcy. The canonical path (937) is the most general and correct placement, while the others are redundant or misplaced. The canonical title is broadened to reflect the full scope of the institute."
+      },
+      {
+       "canonical_id": 289,
+       "absorb_ids": [
+        250
+       ],
+       "canonical_title": "Election and Appointment of Trustees",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/appointment-by-referee/",
+       "reason": "#250 ('Appointment by Referee') and #289 ('Election and Appointment of Trustees') are near-duplicates. #289 is broader and absorbs #250 under a refined canonical path."
+      }
+     ],
+     "moves": [
+      {
+       "id": 52,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/disapproval-of-trustee-election/",
+       "reason": "The current path for #52 ('appointment-and-oversight-of-trustees/disapproval-of-trustee-election') is correct, but the parent node 'appointment-and-oversight-of-trustees' is not explicitly listed in the hierarchy. This move ensures consistency with the canonical path for trustees (937) and clarifies its placement under 'appointment-and-oversight-of-trustees'."
+      },
+      {
+       "id": 58,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/compensation-and-fees/payments-in-contemplation-of-bankruptcy/",
+       "reason": "The current path for #58 ('compensation-and-fees/attorney-fees/payments-in-contemplation-of-bankruptcy') is misplaced. Payments in contemplation of bankruptcy are not limited to attorney fees and should be moved directly under 'compensation-and-fees' for broader doctrinal accuracy."
+      },
+      {
+       "id": 64,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/creditors-meetings/notice-and-calling-of-first-meeting/",
+       "reason": "The current title ('Notice and Calling of First Meeting') is a distinct subtopic of 'Creditors Meetings' (11 U.S.C. § 341). The repath preserves the hierarchy and granularity."
+      }
+     ],
+     "notes": [
+      "Rejected merge of #522 absorbing [741, 760, 903] because #741 ('Non Dischargeable Judgments') and #760 ('Non Dischargeable Judgments for Penal Fines Alimony and Support') are distinct legal institutes (judgments as provable claims vs. exceptions to discharge), and #903 ('Stay of Proceedings on Nondischargeable Debts') is a procedural rule, not a substantive exception. Only #212 and #522 are true duplicates of the same institute (nondischargeable debts under § 523).",
+      "Modified merge of #937 to absorb [124, 126, 127] under the renamed canonical title 'Appointment, Oversight, and Removal of Trustees' and repathed to 'bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/'. Excluded #250 as it is a procedural subtopic and merged it separately under #289.",
+      "Rejected move of #66 because the proposed path was identical to the current path, making the move unnecessary.",
+      "Added merge of #289 absorbing [250] to address the missed duplicate for near-identical institutes under 'appointment-and-oversight-of-trustees'."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "merge #522 absorbs [212]",
+       "verdict": "uphold",
+       "note": "Both #522 and #212 refer to the same legal institute (nondischargeable debts under § 523). The canonical path and title are doctrinally precise."
+      },
+      {
+       "target": "merge #937 absorbs [124, 126, 127]",
+       "verdict": "modify",
+       "note": "Reject absorption of #124 ('Bonds of Trustees')—this is a distinct subtopic (surety requirements) unrelated to appointment/oversight/removal. Retain #124 as separate. Absorb only [126, 127] under #937 with canonical title 'Appointment, Oversight, and Removal of Trustees'."
+      },
+      {
+       "target": "merge #289 absorbs [250]",
+       "verdict": "modify",
+       "note": "The canonical path for #289 ('bankruptcy-estates-and-trustees/election-and-appointment-of-trustees/') is inconsistent with the proposed path ('appointment-and-oversight-of-trustees/appointment-by-referee'). Either (a) repath #289 to match #250's hierarchy, or (b) absorb #250 into #937 (not #289) since #250 is a procedural subtopic of trustee appointment. Prefer (b)."
+      },
+      {
+       "target": "move #52",
+       "verdict": "reject",
+       "note": "The current path for #52 is already correct and explicit ('appointment-and-oversight-of-trustees/disapproval-of-trustee-election'). The move is redundant and risks breaking existing links."
+      },
+      {
+       "target": "move #58",
+       "verdict": "uphold",
+       "note": "Payments in contemplation of bankruptcy are not limited to attorney fees. The move to 'compensation-and-fees/payments-in-contemplation-of-bankruptcy' is doctrinally sound."
+      },
+      {
+       "target": "move #64",
+       "verdict": "uphold",
+       "note": "The move preserves the hierarchy and granularity for § 341 meetings. No doctrinal or structural issues."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        126,
+        289
+       ],
+       "note": "#126 ('Number of Trustees') and #289 ('Election and Appointment of Trustees') are near-duplicates under the broader institute of trustee appointment. The plan merges #289 with #250 but misses merging #126 with #289 (or #937)."
+      },
+      {
+       "ids": [
+        127,
+        937
+       ],
+       "note": "#127 ('Removal of Trustees') is a subtopic of #937's canonical title ('Appointment, Oversight, and Removal of Trustees'). The plan absorbs #127 into #937, but the canonical path for #937 ('trustees-in-bankruptcy/appointment-of-trustees') is too narrow. The path should be updated to include 'oversight-and-removal' to reflect the merged scope."
+      },
+      {
+       "ids": [
+        250,
+        937
+       ],
+       "note": "#250 ('Appointment by Referee') is a procedural subtopic of trustee appointment, which is already covered by #937's scope. The plan merges #250 into #289, but #937 is the more appropriate canonical parent for all appointment-related subtopics."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "False merge: #937 absorbs [124] (Bonds of Trustees is a distinct institute) → -0.15",
+     "Missed duplicate: [126, 289] (near-duplicates under trustee appointment) → -0.05",
+     "Missed duplicate: [250, 937] (procedural subtopic of trustee appointment) → -0.05",
+     "Missed duplicate: [127, 937] (path inconsistency for merged scope) → -0.05 (capped at -0.15 total for missed duplicates)",
+     "Unsafe move: #52 (redundant move risks breaking links) → -0.05",
+     "Incoherence: #289 absorbs [250] with inconsistent canonical path → -0.05",
+     "Consistency: Sloppy reorganization (e.g., path mismatches, redundant moves) → -0.1"
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 522,
+       "absorb_ids": [
+        212
+       ],
+       "canonical_title": "Nondischargeable Debts",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/discharge-in-bankruptcy/debts-excepted-from-discharge/nondischargeable-debts/",
+       "reason": "All absorbed entries (212) refer to the same legal institute of debts excepted from discharge in bankruptcy, despite slight title variations (e.g., 'Non Dischargeable Debts' vs. 'Nondischargeable Debts'). The canonical path (522) is the most precise and doctrinally sound, as it explicitly places the topic under 'discharge-in-bankruptcy/debts-excepted-from-discharge'."
+      },
+      {
+       "canonical_id": 937,
+       "absorb_ids": [
+        126,
+        127,
+        250,
+        289
+       ],
+       "canonical_title": "Appointment, Oversight, and Removal of Trustees",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/",
+       "reason": "All absorbed entries (126, 127, 250, 289) pertain to the appointment, oversight, and removal of trustees in bankruptcy. The canonical path (937) is the most general and correct placement, while the others are redundant or misplaced. The canonical title is broadened to reflect the full scope of the institute."
+      }
+     ],
+     "moves": [
+      {
+       "id": 58,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/compensation-and-fees/payments-in-contemplation-of-bankruptcy/",
+       "reason": "The current path for #58 ('compensation-and-fees/attorney-fees/payments-in-contemplation-of-bankruptcy') is misplaced. Payments in contemplation of bankruptcy are not limited to attorney fees and should be moved directly under 'compensation-and-fees' for broader doctrinal accuracy."
+      },
+      {
+       "id": 64,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/creditors-meetings/notice-and-calling-of-first-meeting/",
+       "reason": "The current title ('Notice and Calling of First Meeting') is a distinct subtopic of 'Creditors Meetings' (11 U.S.C. § 341). The repath preserves the hierarchy and granularity."
+      }
+     ],
+     "notes": [
+      "Rejected merge of #522 absorbing [741, 760, 903] because #741 ('Non Dischargeable Judgments') and #760 ('Non Dischargeable Judgments for Penal Fines Alimony and Support') are distinct legal institutes (judgments as provable claims vs. exceptions to discharge), and #903 ('Stay of Proceedings on Nondischargeable Debts') is a procedural rule, not a substantive exception. Only #212 and #522 are true duplicates of the same institute (nondischargeable debts under § 523).",
+      "Rejected move of #52 because the current path ('appointment-and-oversight-of-trustees/disapproval-of-trustee-election') is already correct and explicit. The move was redundant and risked breaking existing links.",
+      "Rejected move of #66 because the proposed path was identical to the current path, making the move unnecessary.",
+      "Modified merge of #937 to absorb [126, 127, 250, 289] under the canonical title 'Appointment, Oversight, and Removal of Trustees' and repathed to 'bankruptcy-insolvency-and-restructuring-law/administration-of-the-estate/appointment-and-oversight-of-trustees/'. This addresses the missed duplicates and ensures all appointment-related subtopics are consolidated under the most appropriate canonical parent.",
+      "Excluded #124 ('Bonds of Trustees') from the merge as it is a distinct subtopic (surety requirements) unrelated to appointment/oversight/removal."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        124,
+        126,
+        127,
+        250,
+        289,
+        937
+       ],
+       "note": "All relate to trustees (appointment, oversight, removal, bonds). #124 (Bonds of Trustees) is a distinct but closely related subtopic of trustee administration and should be merged into the canonical #937 cluster under a broader title like 'Trustee Administration: Appointment, Oversight, Removal, and Bonds' to avoid fragmentation."
+      },
+      {
+       "ids": [
+        212,
+        522,
+        741,
+        760,
+        903
+       ],
+       "note": "While #212 and #522 are true duplicates, #741 and #760 (Non Dischargeable Judgments) are doctrinally distinct from #522 (Nondischargeable Debts under § 523). However, #903 (Stay of Proceedings on Nondischargeable Debts) is a procedural rule tied to § 523 exceptions and could be merged with #522 under a title like 'Nondischargeable Debts and Related Proceedings' if the plan aims for broader consolidation. The current rejection is correct, but the missed opportunity for #903 is noted."
+      }
+     ]
+    },
+    "score": 0.95,
+    "score_reasons": [
+     "No false merges identified by critique (no unjustified rejections of merges).",
+     "Missed duplicate: #124 (Bonds of Trustees) should be merged with #937 cluster (subtract 0.05).",
+     "Missed duplicate: #903 (Stay of Proceedings on Nondischargeable Debts) could be merged with #522 (subtract 0.05, capped at -0.1 total for missed duplicates).",
+     "No upheld bad canonical choices, unsafe moves, or incoherences identified.",
+     "Overall reorganization is consistent and justified."
+    ]
+   }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 522,
+     "absorb_ids": [
+      212
+     ],
+     "canonical_title": "Nondischargeable Debts",
+     "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Discharge in Bankruptcy > Debts Excepted From Discharge > Nondischargeable Debts",
+     "reason": "Entries #212 and #522 both address the same legal institute of debts excepted from discharge under § 523, with only minor title variations."
+    },
+    {
+     "canonical_id": 937,
+     "absorb_ids": [
+      124,
+      126,
+      127,
+      250,
+      289
+     ],
+     "canonical_title": "Trustee Administration: Appointment, Oversight, Removal, and Bonds",
+     "canonical_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Appointment and Oversight of Trustees",
+     "reason": "All absorbed entries (#124, #126, #127, #250, #289) pertain to trustee administration, including appointment, oversight, removal, and bonds, consolidating related subtopics under a broader doctrinally sound title."
+    }
+   ],
+   "moves": [
+    {
+     "id": 58,
+     "new_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Compensation and Fees > Payments in Contemplation of Bankruptcy",
+     "reason": "Payments in contemplation of bankruptcy are not limited to attorney fees and are better placed directly under 'Compensation and Fees' for broader doctrinal accuracy."
+    },
+    {
+     "id": 64,
+     "new_path": "Bankruptcy Insolvency and Restructuring Law > Administration of the Estate > Creditors Meetings > Notice and Calling of First Meeting",
+     "reason": "The current title ('Notice and Calling of First Meeting') is a distinct subtopic of 'Creditors Meetings' (11 U.S.C. § 341), and the repath preserves hierarchy and granularity."
+    }
+   ],
+   "summary": "This reorganization consolidates fragmented entries on trustee administration and nondischargeable debts under broader, doctrinally precise titles and paths. It also corrects misplaced entries (e.g., payments in contemplation of bankruptcy) to improve hierarchical accuracy."
+  },
+  "kept_ids": [
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   124,
+   126,
+   127,
+   212,
+   250,
+   289,
+   522,
+   741,
+   760,
+   903,
+   937
+  ],
+  "absorbed_ids": [
+   124,
+   126,
+   127,
+   212,
+   250,
+   289
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ReadTimeout: ",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

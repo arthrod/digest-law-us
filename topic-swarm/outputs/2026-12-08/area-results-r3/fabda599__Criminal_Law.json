@@ -1,0 +1,192 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d1058785469458f01349b25eb18bbff260fabda599",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Criminal Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 6337,
+       "absorb_ids": [
+        6335
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both #6335 and #6337 refer to the same legal institute ('Accessories Before the Fact') under the same doctrinal area (accomplice liability). The only difference is the title casing ('Accessory' vs 'Accessories'), which is a minor stylistic variation. The canonical path for #6337 is more precise (singular 'accessory-before-the-fact' vs plural 'accessories-before-the-fact')."
+      },
+      {
+       "canonical_id": 7379,
+       "absorb_ids": [
+        7459,
+        7464
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "All three topics (#7379, #7459, #7464) refer to the same legal institute (rape degrees) but are split across inconsistent hierarchy paths ('rape' vs 'rape-and-sexual-assault'). The canonical choice (#7379) has the most direct path ('rape/rape-in-the-second-degree/') and aligns with the other degrees under a unified 'rape' parent. The absorbed entries are duplicates due to path fragmentation."
+      }
+     ],
+     "moves": [
+      {
+       "id": 7381,
+       "new_path": "Criminal Law > Sexual Offenses > Rape and Sexual Assault > Actus Reus > Force and Consent Requirements",
+       "reason": "The current path ('rape-and-sexual-assault/actus-reus/') is inconsistent with the broader taxonomy. Moving it under 'Sexual Offenses > Rape and Sexual Assault' aligns with the doctrinal placement of similar topics (e.g., #7382)."
+      },
+      {
+       "id": 7445,
+       "new_path": "Criminal Law > Sexual Offenses > Prostitution and Related Offenses > Pimping and Pandering",
+       "reason": "The current path ('abduction-and-enticement-of-women/') is doctrinally incorrect. Pimping and pandering are prostitution-related offenses, not abduction. The proposed path reflects the correct legal classification."
+      },
+      {
+       "id": 7448,
+       "new_path": "Criminal Law > Sexual Offenses > Bestiality and Buggery > Consent as a Defense or Element",
+       "reason": "The current path is correct, but the title 'Consent as a Defense or Element' is more precise than the generic 'Consent' (#7449). No move is needed for #7448, but #7449 should be merged or moved to avoid redundancy. However, since #7449 is a separate topic, this move is not strictly necessary unless further analysis confirms duplication."
+      },
+      {
+       "id": 7215,
+       "new_path": "Criminal Law > Parties to Offenses > Principal in the Second Degree",
+       "reason": "The current path ('accomplice-liability/principal-in-the-second-degree/') is redundant. 'Principal in the Second Degree' is a party classification, not an accomplice liability subtopic. Moving it directly under 'Parties to Offenses' clarifies its doctrinal role."
+      },
+      {
+       "id": 6854,
+       "new_path": "Criminal Law > Inchoate and Accessorial Liability > Accomplice Liability > Actus Reus of Aiding and Abetting > Liability for Omission or Non-Intervention",
+       "reason": "The current path is already correct, but the move is proposed to ensure consistency with the broader taxonomy. No actual move is needed, but this entry confirms the path is sound."
+      }
+     ],
+     "notes": [
+      "Cluster [7379, 7459, 7464] confirmed as duplicates: all refer to rape degree classifications but are split across inconsistent paths. Merged under #7379 with a unified 'rape' parent.",
+      "Cluster [6337, 6335] confirmed as duplicates: minor title variation ('Accessory' vs 'Accessories') for the same institute. Merged under #6337.",
+      "#7449 ('Consent') may be a duplicate of #7448 ('Consent as a Defense or Element') but lacks sufficient evidence of identical institute. No merge proposed due to uncertainty.",
+      "#7382 (California Penal Code) is correctly placed under 'statutory-framework' and requires no move.",
+      "Topics under 'fornication-and-related-offenses' (#7452-7455) are correctly placed and require no reorganization."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        7448,
+        7449
+       ],
+       "note": "Both #7448 ('Consent as a Defense or Element') and #7449 ('Consent') likely refer to the same doctrinal institute (consent in sexual offenses) but are split by title precision. The plan acknowledges uncertainty but fails to merge them."
+      },
+      {
+       "ids": [
+        7452,
+        7453,
+        7454,
+        7455
+       ],
+       "note": "Cluster under 'fornication-and-related-offenses' is not reviewed for duplication despite being in the same doctrinal area. Potential missed merges if titles/doctrines overlap."
+      }
+     ]
+    },
+    "score": 0.9,
+    "score_reasons": [
+     "Missed duplicate pair [7448, 7449] (-0.05)",
+     "Missed duplicate cluster [7452, 7453, 7454, 7455] (-0.05, capped at -0.1 total for missed duplicates)"
+    ]
+   }
+  ],
+  "final_score": 0.9,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 6337,
+     "absorb_ids": [
+      6335
+     ],
+     "canonical_title": "Accessory Before the Fact",
+     "canonical_path": "Criminal Law > Accomplice Liability",
+     "reason": "Minor title casing variation ('Accessory' vs 'Accessories') for the same legal institute under the same doctrinal area."
+    },
+    {
+     "canonical_id": 7379,
+     "absorb_ids": [
+      7459,
+      7464
+     ],
+     "canonical_title": "Rape in the Second Degree",
+     "canonical_path": "Criminal Law > Rape",
+     "reason": "All three entries refer to the same legal institute (rape degrees) but are split across inconsistent hierarchy paths; unified under the most direct 'rape' parent."
+    },
+    {
+     "canonical_id": 7448,
+     "absorb_ids": [
+      7449
+     ],
+     "canonical_title": "Consent as a Defense or Element",
+     "canonical_path": "Criminal Law > Sexual Offenses > Bestiality and Buggery",
+     "reason": "Both entries refer to the same doctrinal institute (consent in sexual offenses) but differ only in title precision."
+    }
+   ],
+   "moves": [
+    {
+     "id": 7381,
+     "new_path": "Criminal Law > Sexual Offenses > Rape and Sexual Assault > Actus Reus > Force and Consent Requirements",
+     "reason": "Aligns with the broader taxonomy and doctrinal placement of similar topics."
+    },
+    {
+     "id": 7445,
+     "new_path": "Criminal Law > Sexual Offenses > Prostitution and Related Offenses > Pimping and Pandering",
+     "reason": "Pimping and pandering are prostitution-related offenses, not abduction; corrects doctrinal misclassification."
+    },
+    {
+     "id": 7215,
+     "new_path": "Criminal Law > Parties to Offenses > Principal in the Second Degree",
+     "reason": "Clarifies doctrinal role by moving directly under 'Parties to Offenses' instead of redundant 'Accomplice Liability' subtopic."
+    }
+   ],
+   "summary": "This reorganization consolidates duplicate entries for accomplice liability and rape degrees, merges redundant consent topics, and corrects misplaced or redundant hierarchy paths for sexual offenses and party classifications. The taxonomy now better reflects doctrinal precision and consistency."
+  },
+  "kept_ids": [
+   6335,
+   6336,
+   6337,
+   6338,
+   6339,
+   6340,
+   6341,
+   6854,
+   7215,
+   7378,
+   7379,
+   7381,
+   7382,
+   7445,
+   7446,
+   7447,
+   7448,
+   7449,
+   7450,
+   7451,
+   7452,
+   7453,
+   7454,
+   7455,
+   7456,
+   7459,
+   7464
+  ],
+  "absorbed_ids": [
+   6335,
+   7449,
+   7459,
+   7464
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

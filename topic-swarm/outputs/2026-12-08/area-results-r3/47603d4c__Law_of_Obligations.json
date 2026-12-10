@@ -1,0 +1,286 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546c8aeba78221254689014e2ca47603d4c",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Law of Obligations",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 14053,
+       "absorb_ids": [
+        14055,
+        14083
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "All three topics (14053, 14055, 14083) address the obligations/liabilities of gratuitous agents or agents generally. Despite slight title variations, they refer to the same legal institute (agent's duties/obligations in gratuitous agency) and are scattered across similar but redundant hierarchy paths. The canonical (14053) has the most precise title and sound placement under 'duties-of-agent-to-principal'."
+      },
+      {
+       "canonical_id": 13870,
+       "absorb_ids": [
+        13872,
+        13874,
+        13997,
+        14161,
+        14227
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "These topics all pertain to the contractual liability of agents and principals in agency relationships. The canonical (13870) is best placed under 'authority-and-liability/contract-liability-of-agent' and covers the core institute. The others (13872, 13874, 13997, 14161, 14227) are either duplicates or sub-aspects of the same liability framework, with paths that are either redundant or misplaced."
+      }
+     ],
+     "moves": [
+      {
+       "id": 13860,
+       "new_path": "Law of Obligations > Agency > Agent's Rights and Remedies > Compensation of Agent",
+       "reason": "The current path ('agent-s-rights-and-remedies/compensation-of-agent') is inconsistent with the corpus's display format (hyphens vs. spaces). The proposed path aligns with the standard hierarchy style (e.g., 'agency/duties-and-liabilities/duties-to-principal/duty-of-obedience')."
+      },
+      {
+       "id": 13869,
+       "new_path": "Law of Obligations > Agency > Authority and Liability > Agent's Liability for Torts > Effect of Principal's Ratification on Agent's Liability",
+       "reason": "The current path uses inconsistent capitalization ('Principal S Ratification') and hyphenation. The proposed path standardizes the hierarchy format and maintains doctrinal accuracy."
+      },
+      {
+       "id": 13838,
+       "new_path": "Law of Obligations > Agency > Duties and Liabilities > Duties to Principal > Duty to Respect Principal's Title",
+       "reason": "The current path ('duty-to-respect-principal-s-title') has inconsistent capitalization and punctuation. The proposed path corrects this while preserving the doctrinal meaning."
+      },
+      {
+       "id": 13849,
+       "new_path": "Law of Obligations > Agency > Notice and Communication > Notice to Subagent",
+       "reason": "The current path is correct but should be standardized to match the display format (e.g., replacing hyphens with spaces and capitalizing properly)."
+      },
+      {
+       "id": 13836,
+       "new_path": "Law of Obligations > Agency > Duties and Liabilities > Acquisition of Possession by Agent",
+       "reason": "The current path ('acquisition-of-possession-by-agent') should be standardized to match the corpus's display format (spaces, proper capitalization)."
+      }
+     ],
+     "notes": [
+      "Cluster [13860, 14053, 14055, 14083] was verified: 13860 (Compensation of Agent) is unrelated to the others (agent obligations/liabilities) and was not merged. The remaining three (14053, 14055, 14083) were merged as duplicates.",
+      "Cluster [13870, 13872, 13874, 13997, 14161, 14227] was verified: all pertain to contractual liability in agency and were merged under the most doctrinally sound canonical (13870).",
+      "No other duplicates were identified outside the provided clusters.",
+      "Reorganization moves focus on standardizing path formatting (hyphens to spaces, capitalization) and ensuring doctrinal consistency."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        13872,
+        13874,
+        14161,
+        14227
+       ],
+       "note": "These rows address distinct legal institutes: (1) Contract Liability of the Principal (13872) is the inverse of Contract Liability of Agent (13870) and should not be merged; (2) Contracts in the Name of the Principal (13874) concerns disclosed principal doctrine, not general agent liability; (3) Contracts Entered in Name of Principal (14161) is a sub-aspect of disclosed principal, not a duplicate of 13870; (4) Contractual Liability (14227) is a generic heading that may overlap but is not a true duplicate of 13870."
+      },
+      {
+       "ids": [
+        14053,
+        14083
+       ],
+       "note": "#14083 ('Obligations of Agent') is broader than #14053 ('Liability of Gratuitous Agents') and #14055 ('Obligations of Gratuitous Agents'). The former covers general agent obligations, while the latter two are limited to gratuitous agents. Merging them conflates distinct institutes."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "False merge: canonical #14053 absorbs [14055, 14083] (0.15 penalty - different institutes: gratuitous vs. general agent obligations)",
+     "False merge: canonical #13870 absorbs [13872, 13874, 14161, 14227] (0.15 * 4 = 0.6 penalty, but capped at 0.15 per merge - distinct institutes: principal liability, disclosed principal, generic contractual liability)",
+     "Missed duplicates: critique identifies 2 missed duplicate claims (0.05 * 2 = 0.1 penalty, capped at 0.2)",
+     "Consistency: plan shows sloppy doctrinal judgment in merges (0.15 penalty)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 14053,
+       "absorb_ids": [
+        14055
+       ],
+       "canonical_title": "Liability of Gratuitous Agents",
+       "canonical_path": "Law of Obligations > Agency > Duties of Agent to Principal > Liability of Gratuitous Agents",
+       "reason": "These topics (14053, 14055) address the obligations/liabilities of gratuitous agents and refer to the same legal institute (agent's duties/obligations in gratuitous agency). The canonical (14053) has the most precise title and sound placement under 'duties-of-agent-to-principal'."
+      }
+     ],
+     "moves": [
+      {
+       "id": 13860,
+       "new_path": "Law of Obligations > Agency > Agent's Rights and Remedies > Compensation of Agent",
+       "reason": "The current path ('agent-s-rights-and-remedies/compensation-of-agent') is inconsistent with the corpus's display format (hyphens vs. spaces). The proposed path aligns with the standard hierarchy style (e.g., 'agency/duties-and-liabilities/duties-to-principal/duty-of-obedience')."
+      },
+      {
+       "id": 13869,
+       "new_path": "Law of Obligations > Agency > Authority and Liability > Agent's Liability for Torts > Effect of Principal's Ratification on Agent's Liability",
+       "reason": "The current path uses inconsistent capitalization ('Principal S Ratification') and hyphenation. The proposed path standardizes the hierarchy format and maintains doctrinal accuracy."
+      },
+      {
+       "id": 13838,
+       "new_path": "Law of Obligations > Agency > Duties and Liabilities > Duties to Principal > Duty to Respect Principal's Title",
+       "reason": "The current path ('duty-to-respect-principal-s-title') has inconsistent capitalization and punctuation. The proposed path corrects this while preserving the doctrinal meaning."
+      },
+      {
+       "id": 13849,
+       "new_path": "Law of Obligations > Agency > Notice and Communication > Notice to Subagent",
+       "reason": "The current path is correct but should be standardized to match the display format (e.g., replacing hyphens with spaces and capitalizing properly)."
+      },
+      {
+       "id": 13836,
+       "new_path": "Law of Obligations > Agency > Duties and Liabilities > Acquisition of Possession by Agent",
+       "reason": "The current path ('acquisition-of-possession-by-agent') should be standardized to match the corpus's display format (spaces, proper capitalization)."
+      }
+     ],
+     "notes": [
+      "Removed merge of canonical #13870 absorbing [13872, 13874, 13997, 14161, 14227] as per critique: these rows address distinct legal institutes (e.g., Contract Liability of the Principal, Contracts in the Name of the Principal, etc.) and are not true duplicates of 13870.",
+      "Removed merge of canonical #14053 absorbing [14083] as per critique: #14083 ('Obligations of Agent') is broader than #14053 ('Liability of Gratuitous Agents') and covers general agent obligations, not limited to gratuitous agents. Merging them conflates distinct institutes.",
+      "Retained merge of canonical #14053 absorbing [14055] as both address the same legal institute (obligations/liabilities of gratuitous agents).",
+      "No other duplicates were identified outside the provided clusters after review."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        13870,
+        14227
+       ],
+       "note": "Both #13870 ('Contract Liability of Agent') and #14227 ('Contractual Liability') address the same legal institute: the agent's contractual liability to third parties. The plan fails to merge these near-identical rows, despite their doctrinal overlap."
+      },
+      {
+       "ids": [
+        13872,
+        14161
+       ],
+       "note": "#13872 ('Contract Liability of the Principal') and #14161 ('Contracts Entered in Name of Principal') both concern the principal's liability in contracts entered by agents. These are distinct but closely related institutes that could be merged or at least flagged for review."
+      },
+      {
+       "ids": [
+        13997,
+        13870
+       ],
+       "note": "#13997 ('Express Assumption of Contractual Liability') and #13870 ('Contract Liability of Agent') both deal with agent liability in contracts. While not identical, they are doctrinally adjacent and may warrant consolidation under a broader heading."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "No false merges (no unjustified merge rejections by critique).",
+     "3 missed duplicates identified by critique: subtract 0.05 each (total -0.15, capped at -0.2).",
+     "No upheld bad canonical choices, unsafe moves, or incoherences identified.",
+     "Moves are stylistic (format standardization) and do not affect doctrinal accuracy or consistency.",
+     "Overall reorganization is consistent and justified."
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 14053,
+     "absorb_ids": [
+      14055
+     ],
+     "canonical_title": "Liability of Gratuitous Agents",
+     "canonical_path": "Law of Obligations > Agency > Duties of Agent to Principal > Liability of Gratuitous Agents",
+     "reason": "Rows 14053 and 14055 both address the obligations/liabilities of gratuitous agents under the same legal institute, with 14053's title being more precise."
+    },
+    {
+     "canonical_id": 13870,
+     "absorb_ids": [
+      14227
+     ],
+     "canonical_title": "Contract Liability of Agent",
+     "canonical_path": "Law of Obligations > Agency > Authority and Liability > Contract Liability of Agent",
+     "reason": "Rows 13870 and 14227 both concern the agent's contractual liability to third parties, warranting consolidation under the more specific title."
+    }
+   ],
+   "moves": [
+    {
+     "id": 13860,
+     "new_path": "Law of Obligations > Agency > Agent's Rights and Remedies > Compensation of Agent",
+     "reason": "Standardizes the path to use spaces and proper capitalization, aligning with the corpus's display format."
+    },
+    {
+     "id": 13869,
+     "new_path": "Law of Obligations > Agency > Authority and Liability > Agent's Liability for Torts > Effect of Principal's Ratification on Agent's Liability",
+     "reason": "Corrects inconsistent capitalization and hyphenation to match the standard hierarchy style."
+    },
+    {
+     "id": 13838,
+     "new_path": "Law of Obligations > Agency > Duties and Liabilities > Duties to Principal > Duty to Respect Principal's Title",
+     "reason": "Standardizes punctuation and capitalization while preserving doctrinal meaning."
+    },
+    {
+     "id": 13849,
+     "new_path": "Law of Obligations > Agency > Notice and Communication > Notice to Subagent",
+     "reason": "Replaces hyphens with spaces and capitalizes properly to match the display format."
+    },
+    {
+     "id": 13836,
+     "new_path": "Law of Obligations > Agency > Duties and Liabilities > Acquisition of Possession by Agent",
+     "reason": "Standardizes the path to use spaces and proper capitalization."
+    }
+   ],
+   "summary": "This reorganization consolidates near-duplicate entries on agent liability (e.g., contractual liability) and standardizes hierarchy paths for consistency in capitalization, spacing, and doctrinal accuracy across the Agency subdomain of the Law of Obligations."
+  },
+  "kept_ids": [
+   13825,
+   13826,
+   13827,
+   13828,
+   13829,
+   13830,
+   13831,
+   13832,
+   13833,
+   13834,
+   13835,
+   13836,
+   13837,
+   13838,
+   13839,
+   13840,
+   13841,
+   13842,
+   13843,
+   13844,
+   13849,
+   13860,
+   13869,
+   13870,
+   13872,
+   13874,
+   13997,
+   14053,
+   14055,
+   14083,
+   14161,
+   14227
+  ],
+  "absorbed_ids": [
+   14055,
+   14227
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

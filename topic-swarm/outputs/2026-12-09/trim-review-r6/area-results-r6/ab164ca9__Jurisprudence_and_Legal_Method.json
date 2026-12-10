@@ -1,0 +1,159 @@
+{
+  "area": "Jurisprudence and Legal Method",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 13155,
+            "absorb_ids": [
+              13110
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics address the foundational definition and nature of law, with #13155's title ('Definition and Nature of Law') being more general and accurate for the jurisprudential institute. #13110's title ('Definition and Nature of Common Law') is a subset of the broader concept and appears to be a misplacement or duplicate filing under 'common-law' instead of the root jurisprudence category."
+          },
+          {
+            "canonical_id": 13165,
+            "absorb_ids": [
+              13648
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics are titled 'General Principles' and represent the same doctrinal concept of general interpretive principles in jurisprudence. #13165 is correctly placed under 'doctrines-and-rules-of-interpretation', while #13648 is misplaced under 'temporal-operation-of-statutes'. The former is the canonical placement for general interpretive principles."
+          },
+          {
+            "canonical_id": 13518,
+            "absorb_ids": [
+              13536
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both topics are titled 'Insurance Provisions' and refer to historical state statutory compilations (North Dakota Revised Code of 1899 and West Virginia Code of 1906). These are duplicates of the same legal institute (state insurance provisions) filed under different state compilations. #13518 is retained as canonical due to its placement under 'codified-laws', which is a more standard categorization for such provisions."
+          }
+        ],
+        "moves": [
+          {
+            "id": 13382,
+            "new_path": "Legislative Process > Bills and Draft Legislation > Definition and Nature of a Bill",
+            "reason": "The current path is correct, but the display form should match the corpus convention (using ' > ' separators). No actual move is needed, but this confirms the placement is doctrinally sound."
+          }
+        ],
+        "notes": [
+          "Cluster [13155, 13382] was investigated but no duplication found: 'Definition and Nature of Law' (jurisprudential) and 'Definition and Nature of a Bill' (legislative process) are distinct institutes.",
+          "Cluster [13110, 13155] was merged as described above.",
+          "Cluster [13165, 13648] was merged as described above.",
+          "Cluster [13518, 13536] was merged as described above."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              13110,
+              13155
+            ],
+            "note": "These are NOT duplicates. #13110 ('Definition and Nature of Common Law') addresses the specific legal tradition of common law, while #13155 ('Definition and Nature of Law') is a broader jurisprudential concept. Merging them conflates distinct institutes."
+          },
+          {
+            "ids": [
+              13165,
+              13648
+            ],
+            "note": "These are NOT duplicates. #13165 ('General Principles' under 'Doctrines and Rules of Interpretation') pertains to interpretive principles, while #13648 ('General Principles' under 'Temporal Operation of Statutes') pertains to temporal statutory application. Different doctrinal scopes."
+          },
+          {
+            "ids": [
+              13518,
+              13536
+            ],
+            "note": "These are NOT duplicates. #13518 (North Dakota Revised Code of 1899) and #13536 (West Virginia Code of 1906) are state-specific statutory provisions. Merging them erases jurisdictional distinctions critical to legal research."
+          }
+        ]
+      },
+      "score": 0.55,
+      "score_reasons": [
+        "3 false merges (13155-13110, 13165-13648, 13518-13536) each subtract 0.15: -0.45 total",
+        "No upheld bad canonical choices, unsafe moves, or incoherences detected",
+        "No consistency issues in reorganization judgment",
+        "Critique correctly identifies all 3 merges as false; no missed duplicates or other penalties apply"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [],
+        "moves": [
+          {
+            "id": 13382,
+            "new_path": "Legislative Process > Bills and Draft Legislation > Definition and Nature of a Bill",
+            "reason": "The current path is correct, but the display form should match the corpus convention (using ' > ' separators). No actual move is needed, but this confirms the placement is doctrinally sound."
+          }
+        ],
+        "notes": [
+          "Cluster [13155, 13382] was investigated but no duplication found: 'Definition and Nature of Law' (jurisprudential) and 'Definition and Nature of a Bill' (legislative process) are distinct institutes.",
+          "Cluster [13110, 13155] was rejected for merge: #13110 ('Definition and Nature of Common Law') addresses the specific legal tradition of common law, while #13155 ('Definition and Nature of Law') is a broader jurisprudential concept. Merging them conflates distinct institutes.",
+          "Cluster [13165, 13648] was rejected for merge: #13165 ('General Principles' under 'Doctrines and Rules of Interpretation') pertains to interpretive principles, while #13648 ('General Principles' under 'Temporal Operation of Statutes') pertains to temporal statutory application. Different doctrinal scopes.",
+          "Cluster [13518, 13536] was rejected for merge: #13518 (North Dakota Revised Code of 1899) and #13536 (West Virginia Code of 1906) are state-specific statutory provisions. Merging them erases jurisdictional distinctions critical to legal research."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              13518,
+              13536
+            ],
+            "note": "Both rows share the title 'Insurance Provisions' but are under different state-specific statutory paths (North Dakota Revised Code of 1899 vs. West Virginia Code of 1906). While the plan correctly rejects merging them due to jurisdictional distinctions, the titles are identical and may cause confusion. Consider adding jurisdictional qualifiers to the titles (e.g., 'Insurance Provisions (North Dakota Revised Code of 1899)') to avoid ambiguity."
+          }
+        ]
+      },
+      "score": 0.95,
+      "score_reasons": [
+        "No false merges (no merges attempted).",
+        "No upheld bad canonical choices, unsafe moves, or incoherences.",
+        "One missed duplicate identified by critique (identical titles for [13518, 13536]), but plan correctly rejects merge due to jurisdictional distinctions. Deduction: -0.05 (capped at -0.2).",
+        "Consistency of reorganization is sound; no contradictory or unjustified operations."
+      ]
+    }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [],
+    "moves": [
+      {
+        "id": 13382,
+        "new_path": "Legislative Process > Bills and Draft Legislation > Definition and Nature of a Bill",
+        "reason": "Confirms the existing placement is doctrinally sound and aligns with corpus display conventions."
+      }
+    ],
+    "summary": "The reorganization confirms the correct placement of 'Definition and Nature of a Bill' under its existing hierarchical path and ensures display form consistency. No merges were required, as all investigated clusters were correctly rejected due to distinct doctrinal or jurisdictional scopes."
+  },
+  "kept_ids": [
+    13110,
+    13155,
+    13165,
+    13382,
+    13518,
+    13536,
+    13648
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value=\"[ThinkChunk(thinking=[Te...=Unset(), closed=True)]\", input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...=Unset(), closed=True)]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

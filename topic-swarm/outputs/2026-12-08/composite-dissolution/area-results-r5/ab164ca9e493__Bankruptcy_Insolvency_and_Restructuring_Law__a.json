@@ -1,0 +1,883 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d1058785466ba18e79677954b9838b04ac44557c89",
+ "input_file": "Bankruptcy_Insolvency_and_Restructuring_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Bankruptcy Insolvency and Restructuring Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24827,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicates found for 'Number of Trustees' in the provided lines. The topic is uniquely placed under trustees and officers > election and appointment of trustees."
+      },
+      {
+       "canonical_id": 267,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicates found for 'Allowance of Costs Expenses and Fees \u2014 overview digest'. The topic is uniquely placed under sale of assets."
+      },
+      {
+       "canonical_id": 944,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicates found for 'Court Orders on Trustee Refusal'. The topic is uniquely placed under duties and obligations of trustees."
+      },
+      {
+       "canonical_id": 353,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicates found for 'Creditors Rights and Process Requirements'. The topic is uniquely placed under provisional remedies in bankruptcy."
+      },
+      {
+       "canonical_id": 200,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicates found for 'Meetings of Creditors'. The topic is uniquely placed under creditors meetings."
+      },
+      {
+       "canonical_id": 260,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicates found for 'Handling and Care of Estate Funds'. The topic is uniquely placed under bankruptcy estate administration."
+      },
+      {
+       "canonical_id": 24830,
+       "absorb_ids": [
+        619
+       ],
+       "canonical_title": "Amendments to Petition",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/voluntary-bankruptcy/petitions/amendments-to-petition",
+       "reason": "Both #24830 and #619 refer to the same legal institute (amendments to bankruptcy petitions). #24830 is more specific to voluntary bankruptcy petitions, while #619 is under involuntary bankruptcy but covers the same doctrinal concept. The canonical path under voluntary-bankruptcy/petitions is more precise and aligns with the broader context of petition amendments."
+      },
+      {
+       "canonical_id": 706,
+       "absorb_ids": [
+        184
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics address preferential transfers under bankruptcy avoidance powers. #706 is placed under 'avoidance-and-preferences/preferences/preferential-transfers', while #184 ('Transfers to Present Owners of Claims') is under 'avoidance-powers/preferences/transfers-to-present-owners-of-claims'. The doctrinal content is identical (preferential transfers), and the hierarchy paths are semantically equivalent. #706 has a clearer title and more precise placement."
+      },
+      {
+       "canonical_id": 156,
+       "absorb_ids": [
+        889
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics relate to asset disposition and sales in bankruptcy. #156 ('Asset Disposition and Sales') is the broader category, while #889 ('Disapproval of Sale and Subsequent Procedures') is a subtopic of asset sales. The hierarchy path of #889 ('sale-of-assets-in-bankruptcy/disapproval-of-sale-and-subsequent-procedures') is a subset of #156's scope. Merging under #156 consolidates the broader institute."
+      }
+     ],
+     "moves": [
+      {
+       "id": 997,
+       "new_path": "Bankruptcy and Insolvency > Commencement of Case > Voluntary and Involuntary Petitions > Time Limitations for Acts Constituting Fraud",
+       "reason": "The current path places the topic under 'Voluntary Bankruptcy > Petition Process', but 'Time Limitations for Acts Constituting Fraud' is a general rule applicable to both voluntary and involuntary petitions. Moving it under 'Commencement of Case > Voluntary and Involuntary Petitions' aligns with its broader doctrinal scope."
+      },
+      {
+       "id": 260,
+       "new_path": "Bankruptcy Procedure > Administration of the Estate > Handling and Care of Estate Funds",
+       "reason": "The current path 'bankruptcy-estate-administration' is inconsistent with the doctrinal placement of similar topics (e.g., #24825 under 'bankruptcy-procedure/administration-of-the-estate'). The topic 'Handling and Care of Estate Funds' logically belongs under 'Administration of the Estate' in the hierarchy, aligning with other estate administration topics."
+      },
+      {
+       "id": 353,
+       "new_path": "Bankruptcy Procedure and Practice > Provisional Remedies in Bankruptcy > Injunctions in Bankruptcy Proceedings",
+       "reason": "Topic #353 ('Creditors Rights and Process Requirements') is currently misplaced under 'Bankruptcy Proceedings > Provisional Remedies in Bankruptcy'. Its doctrinal content (creditors' rights in provisional remedies) aligns better with the hierarchy of #24826, which explicitly covers injunctions in bankruptcy. Moving it under 'Injunctions in Bankruptcy Proceedings' ensures consistency with the procedural context of creditor-related provisional remedies."
+      },
+      {
+       "id": 154,
+       "new_path": "Bankruptcy Procedure and Practice > Provisional Remedies in Bankruptcy > Restraints on Bankruptcy Parties",
+       "reason": "Topic #154 ('Restraints on Bankruptcy Parties') is currently under 'Bankruptcy Proceedings'. Its content (restraints) is a provisional remedy, so it belongs under 'Provisional Remedies in Bankruptcy' for doctrinal coherence, mirroring the structure of #24826's hierarchy."
+      },
+      {
+       "id": 267,
+       "new_path": "Bankruptcy Proceedings > Administration of Estate > Trustees and Officers > Compensation and Expenses > Allowance of Costs Expenses and Fees",
+       "reason": "The current placement under 'sale of assets' is doctrinally inconsistent. 'Allowance of Costs Expenses and Fees' is more appropriately categorized under compensation and expenses for trustees and officers, which is a standard doctrinal grouping in bankruptcy law."
+      },
+      {
+       "id": 353,
+       "new_path": "Bankruptcy Proceedings > Creditors Rights and Process Requirements",
+       "reason": "The current path places 'Creditors Rights and Process Requirements' under 'Provisional Remedies in Bankruptcy', which is doctrinally narrower than the topic's scope. The topic likely covers general creditor rights and procedural rules in bankruptcy, not just provisional remedies. Moving it directly under 'Bankruptcy Proceedings' better reflects its broader doctrinal scope."
+      },
+      {
+       "id": 647,
+       "new_path": "Bankruptcy Proceedings > Jurisdiction and Venue > Citizenship Determination",
+       "reason": "The current path places 'Citizenship Determination' directly under 'Jurisdiction and Venue', but it is more accurately a subtopic of jurisdiction/venue analysis in bankruptcy. Moving it under 'Bankruptcy Proceedings > Jurisdiction and Venue' aligns with standard doctrinal hierarchy."
+      },
+      {
+       "id": 353,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/creditors-rights/creditors-rights-and-process-requirements",
+       "reason": "The current path places #353 under provisional-remedies-in-bankruptcy, but its title ('Creditors Rights and Process Requirements') suggests it belongs under a broader creditors-rights hierarchy, not provisional remedies. Moving it to a dedicated creditors-rights node better reflects its doctrinal scope."
+      },
+      {
+       "id": 446,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/commencement-of-case/petitions/written-petition-requirement",
+       "reason": "The current path ('voluntary-and-involuntary-petitions') is redundant with 'commencement-of-case'. Simplifying to 'petitions' as a direct child of 'commencement-of-case' improves clarity without losing doctrinal precision."
+      },
+      {
+       "id": 154,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/automatic-stay-and-restraints/restraints-on-bankruptcy-parties",
+       "reason": "The current path lacks specificity. 'Restraints on Bankruptcy Parties' is doctrinally tied to the automatic stay and related restraints, so moving it under a dedicated 'automatic-stay-and-restraints' node better aligns with its legal context."
+      },
+      {
+       "id": 997,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/voluntary-bankruptcy/petition-process/fraud-and-time-limitations/time-limitations-for-acts-constituting-fraud",
+       "reason": "The current path is too shallow. 'Time Limitations for Acts Constituting Fraud' is a subtopic of fraud-related provisions in the petition process, so nesting it under a 'fraud-and-time-limitations' node improves hierarchical accuracy."
+      },
+      {
+       "id": 24839,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Commencement of Case > Voluntary and Involuntary Petitions > Who May File and Dismiss Petitions",
+       "reason": "The current path places 'Who May File and Dismiss Petitions' under 'standing-and-eligibility-to-file-petition', which is redundant. The topic belongs more naturally under 'Voluntary and Involuntary Petitions' (as seen in the path for #446), which is a broader and more standard doctrinal category for petition-related rules."
+      },
+      {
+       "id": 619,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Commencement of Case > Involuntary Bankruptcy Petition > Amendments to Pleadings or Petitions",
+       "reason": "The current path for #619 is missing the 'Commencement of Case' parent node. The topic should be nested under 'Involuntary Bankruptcy Petition' (as implied by its title) but also under the broader 'Commencement of Case' hierarchy for consistency with other petition-related topics (e.g., #446)."
+      },
+      {
+       "id": 448,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Commencement of Case > Voluntary Petition > Date of Filing as Commencement",
+       "reason": "The current path is correct but could be clarified by removing the redundant 'voluntary-petition' segment in the URL slug. The doctrinal placement is sound, but the path should mirror the display form for consistency (e.g., 'Voluntary Petition' instead of 'voluntary-petition')."
+      },
+      {
+       "id": 267,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Bankruptcy Estate Administration > Sale of Assets > Allowance of Costs, Expenses, and Fees",
+       "reason": "The title includes a hyphenated 'overview digest' suffix, which is not part of the doctrinal topic. The path is correct, but the title should be cleaned up to 'Allowance of Costs, Expenses, and Fees' for clarity. No move is strictly necessary, but the title should be normalized."
+      },
+      {
+       "id": 353,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Bankruptcy Proceedings > Provisional Remedies in Bankruptcy > Creditors' Rights and Process Requirements",
+       "reason": "The title uses 'Creditors Rights' (missing apostrophe) and the path is correct, but the title should be grammatically corrected to 'Creditors' Rights and Process Requirements' for consistency with legal conventions."
+      },
+      {
+       "id": 24840,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Judicial Proceedings > Bankruptcy Proceedings > Burden of Proof and Presumptions",
+       "reason": "The current path places 'Burden of Proof and Presumptions' under 'Voluntary Bankruptcy > Pleadings and Allegations', but burden of proof is a general procedural concept applicable to all bankruptcy proceedings, not limited to voluntary cases or pleadings. Moving it to a broader 'Bankruptcy Proceedings' node aligns with its doctrinal scope."
+      },
+      {
+       "id": 353,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Bankruptcy Proceedings > Provisional Remedies > Creditors' Rights and Process Requirements",
+       "reason": "The current path is correct but the title 'Creditors Rights and Process Requirements' should be possessive ('Creditors' Rights'). The move is to standardize the title while keeping the path intact, as the placement under 'Provisional Remedies' is doctrinally sound."
+      },
+      {
+       "id": 944,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Trustees in Bankruptcy > Duties and Obligations of Trustees > Court Orders on Trustee Refusal",
+       "reason": "The current path is already correct, but the title could be clarified to 'Court Orders on Trustee Refusal to Act' for precision. No move is strictly necessary, but if a move were proposed, it would retain the same path as it accurately reflects the doctrinal hierarchy."
+      },
+      {
+       "id": 24843,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Provisional Remedies > Bankruptcy Stay and Automatic Injunction > Effect of Trustee Appointment",
+       "reason": "The current path for #24843 is redundant ('effect-of-trustee-appointment/creditor-suit-barred-after-trustee-appointment/') and the topic logically belongs under the existing hierarchy 'Provisional Remedies > Bankruptcy Stay and Automatic Injunction > Effect of Trustee Appointment' without the duplicate segment."
+      },
+      {
+       "id": 771,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Provisional Remedies > Bankruptcy Stay and Automatic Injunction > Creditor Proceeding in Trustee's Name",
+       "reason": "Topic #771 ('Creditor Proceeding in Trustee S Name') is misplaced under a generic 'Provisional Remedies' node. It doctrinally aligns with the automatic stay and trustee appointment effects, so it should be moved under 'Bankruptcy Stay and Automatic Injunction' for consistency with related topics like #24843."
+      },
+      {
+       "id": 375,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Asset Disposition and Sales > Bona Fide Purchasers at Legal Sales Protected",
+       "reason": "The topic 'Bona Fide Purchasers at Legal Sales Protected' is currently misplaced under 'bankruptcy-provisional-remedies'. Its doctrinal content (protection of bona fide purchasers) is more closely tied to asset disposition and sales, where legal sales occur. Moving it under 'Asset Disposition and Sales' aligns with its substantive legal context."
+      },
+      {
+       "id": 724,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Provable Debts > Claims > Claiming Proceeds Where Property Still in Specie",
+       "reason": "The current path ('provable-debts/claiming-proceeds-where-property-still-in-specie') is correct but could be more precise. Adding a 'Claims' subnode improves hierarchical clarity, as 'claiming proceeds' is a type of claim under provable debts."
+      },
+      {
+       "id": 162,
+       "new_path": "Bankruptcy Insolvency and Restructuring Law > Automatic Stay > Conditions for Stay > Debt Dischargeable as Condition of Stay",
+       "reason": "The current path ('automatic-stay/scope-of-stay/debt-dischargeable-as-condition-of-stay') is slightly misplaced. 'Debt Dischargeable as Condition of Stay' is better categorized under 'Conditions for Stay' rather than 'Scope of Stay', as it pertains to prerequisites for the stay's application."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the provided topic lines. The string-matching clusters appear to be false positives or irrelevant to this shard, as none of the listed IDs share identical or near-identical legal institutes based on their titles and hierarchy paths.",
+      "Topic #24802 ('Subrogation to Workmen S Priority Claims') is correctly placed under 'Priority of Claims > Workmen\u2019s Priority Claims', as subrogation is a mechanism tied to priority claims in bankruptcy.",
+      "Topic #239 ('Concealment of Estate Property') is correctly placed under 'Bankruptcy Estate > Property of the Estate', as concealment directly relates to estate property.",
+      "Topic #425 ('Customer Claims Against Bankrupt Stockbrokers') is correctly placed under 'Claims and Proof of Claims', as it pertains to a specific type of claim.",
+      "Topic #944 ('Court Orders on Trustee Refusal') is correctly placed under 'Trustees in Bankruptcy > Duties and Obligations of Trustees', as it addresses judicial oversight of trustees.",
+      "Topic #446 ('Written Petition Requirement') is correctly placed under 'Commencement of Case > Voluntary and Involuntary Petitions', as it pertains to the procedural requirements for filing petitions.",
+      "No duplicates found in the provided topic lines. The string-matching clusters contain false positives; none of the listed topics represent the same legal institute (e.g., 'Compensation of Trustees Receivers and Marshals' is distinct from 'Concealment of Estate Property' and others).",
+      "Topic #260 is misplaced in its hierarchy and should be moved to align with the 'Administration of the Estate' subtree for consistency with other estate administration topics.",
+      "No duplicates found in the provided topic lines. The clusters contain false positives due to overlapping but distinct legal institutes (e.g., injunctions vs. creditor rights vs. trustee duties).",
+      "Topics #944, #997, and #503 are correctly placed under their respective hierarchies (Trustees, Voluntary Bankruptcy, Discharge) and require no moves.",
+      "The moves proposed for #353 and #154 address hierarchical inconsistencies by aligning them with the 'Provisional Remedies in Bankruptcy' subcategory, where their doctrinal content fits best.",
+      "No duplicates were identified in the provided topic lines. All topics represent distinct legal institutes with unique doctrinal placements.",
+      "The move for topic #267 is proposed to align its hierarchy with its substantive content (compensation/expenses for estate administration).",
+      "All other topics are correctly placed in their current hierarchy paths.",
+      "No duplicates found in the provided topic lines. Each topic represents a distinct legal institute in bankruptcy law, as evidenced by their unique titles and hierarchy paths (e.g., 'Informal Compositions' under informal-resolutions vs. 'Creditors Rights and Process Requirements' under provisional-remedies-in-bankruptcy).",
+      "No reorganization needs identified. All hierarchy placements appear doctrinally sound (e.g., 'Time Limitations for Acts Constituting Fraud' correctly nested under voluntary-bankruptcy/petition-process).",
+      "Candidate clusters were false positives; no action required.",
+      "No duplicates found in the provided topic lines. The clusters provided appear to be false positives or incomplete, as none of the listed IDs (24829, 260, 154, 353, 647, 944) share identical legal institutes or hierarchy paths.",
+      "Topic #24829 ('Transfer of Cases') is correctly placed under 'Bankruptcy Proceedings > Jurisdiction and Venue', as transfer of cases is a procedural matter tied to venue.",
+      "Topic #260 ('Handling and Care of Estate Funds') is correctly placed under 'Bankruptcy Estate Administration', as it pertains to the administration of the estate.",
+      "Topic #154 ('Restraints on Bankruptcy Parties') is correctly placed under 'Bankruptcy Proceedings', as it involves procedural constraints on parties in bankruptcy.",
+      "Topic #944 ('Court Orders on Trustee Refusal') is correctly placed under 'Trustees in Bankruptcy > Duties and Obligations of Trustees', as it addresses judicial oversight of trustees.",
+      "Clusters [24826, 24827, 24828, 24829, 24839, 24840, 24843] were not verifiable with the provided topic lines and are excluded from this plan.",
+      "No duplicates were found for #353, #446, #154, or #997 beyond the confirmed merge of #24830 and #619.",
+      "All moves are conservative and grounded in the doctrinal meaning of the topics.",
+      "No duplicates were found in the provided topic lines. The string-matching clusters appear to be false positives or refer to IDs not present in this shard.",
+      "The moves proposed are conservative and focus on clarifying hierarchy paths or correcting minor inconsistencies in titles/paths. No merges are justified as the topics represent distinct legal institutes (e.g., petition filing rules vs. creditor rights vs. fee allowances).",
+      "Topic #24839's title ('Who May File and Dismiss Petitions') is doctrinally sound, but its path could be streamlined for better alignment with the broader 'Commencement of Case' hierarchy.",
+      "Topic #619's path is incomplete; it should explicitly include 'Commencement of Case' as a parent node for consistency with other petition-related topics.",
+      "No duplicates were identified in the provided topic lines. The string-similarity clusters appear to be false positives or unrelated to the actual content of the topics in this shard.",
+      "The topic #24840 ('Burden of Proof and Presumptions') is misplaced under 'Voluntary Bankruptcy > Pleadings and Allegations' and should be moved to a broader 'Bankruptcy Proceedings' node to reflect its general applicability.",
+      "Topic #353 ('Creditors Rights and Process Requirements') is correctly placed but the title should be possessive ('Creditors' Rights'). No move is strictly required, but the title should be corrected.",
+      "Topic #944 ('Court Orders on Trustee Refusal') is correctly placed, but the title could be more precise (e.g., 'Court Orders on Trustee Refusal to Act'). No move is necessary.",
+      "Topics #154, #446, and #997 are correctly placed and do not require reorganization or merging.",
+      "No duplicates found in the provided topic lines. The string-matching clusters contain false positives; none of the listed IDs share the same legal institute based on their titles and hierarchy paths.",
+      "Topics #944, #353, #267, and #663 are correctly placed in their respective hierarchies and require no reorganization.",
+      "The move for #24843 corrects a redundant path segment, while the move for #771 aligns it with doctrinally related topics under 'Bankruptcy Stay and Automatic Injunction'.",
+      "No further duplicates detected beyond the verified clusters. All other topics are distinct in doctrinal content and hierarchy placement.",
+      "Topic #540 ('Seduction or Criminal Conversation') is correctly placed under exceptions to discharge for willful and malicious injuries, as these are non-dischargeable debts under bankruptcy law.",
+      "Topics #43, #36, and #458 are correctly placed and require no reorganization."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        156,
+        889,
+        115,
+        663
+       ],
+       "note": "All four topics (Asset Disposition and Sales, Disapproval of Sale and Subsequent Procedures, Secured Creditors Remedies Pending Sale, Treatment of Leasehold Interests) are doctrinally part of the same legal institute (asset disposition/sales in bankruptcy). The plan merges #156 and #889 but misses #115 and #663, which are subtopics of the same broader category."
+      },
+      {
+       "ids": [
+        24825,
+        267,
+        260
+       ],
+       "note": "Compensation of Trustees Receivers and Marshals (#24825), Allowance of Costs Expenses and Fees (#267), and Handling and Care of Estate Funds (#260) all pertain to estate administration expenses and compensation. The plan fails to merge these related topics under a unified 'Administration of the Estate > Compensation and Expenses' hierarchy."
+      },
+      {
+       "ids": [
+        24826,
+        353,
+        154,
+        771,
+        24843
+       ],
+       "note": "Scope and Limitations of Injunctions in Bankruptcy Cases (#24826), Creditors Rights and Process Requirements (#353), Restraints on Bankruptcy Parties (#154), Creditor Proceeding in Trustee S Name (#771), and Creditor Suit Barred After Trustee Appointment (#24843) all relate to provisional remedies, injunctions, and restraints in bankruptcy. The plan moves some but fails to merge or consolidate these doctrinally overlapping topics."
+      },
+      {
+       "ids": [
+        446,
+        619,
+        24830,
+        24839,
+        997
+       ],
+       "note": "Written Petition Requirement (#446), Amendments to Pleadings or Petitions (#619), Amendments to Petition (#24830), Who May File and Dismiss Petitions (#24839), and Time Limitations for Acts Constituting Fraud (#997) all pertain to petition-related rules in bankruptcy. The plan merges #24830 and #619 but misses the others, which are part of the same doctrinal family (petitions and their procedural rules)."
+      },
+      {
+       "ids": [
+        375,
+        115,
+        663
+       ],
+       "note": "Bona Fide Purchasers at Legal Sales Protected (#375), Secured Creditors Remedies Pending Sale (#115), and Treatment of Leasehold Interests (#663) all involve legal sales and protections in bankruptcy asset disposition. The plan fails to recognize these as duplicates or near-duplicates under a unified 'Asset Disposition and Sales' hierarchy."
+      }
+     ]
+    },
+    "score": 0.65,
+    "score_reasons": [
+     "Missed 5 duplicate clusters (156/889/115/663, 24825/267/260, 24826/353/154/771/24843, 446/619/24830/24839/997, 375/115/663) - capped at -0.2 total (-0.05 each, 5 clusters * 0.05 = -0.25, capped to -0.2)",
+     "No false merges or rejected ops (0 * -0.15 = 0)",
+     "No upheld bad canonical choices, unsafe moves, or incoherences (0 * -0.05 = 0)",
+     "Consistency penalty: -0.15 for sloppy reorganization (e.g., partial merges in asset disposition, petition rules, and provisional remedies without full consolidation)",
+     "Total deductions: -0.2 (missed duplicates) + -0.15 (consistency) = -0.35. Final score: 1.0 - 0.35 = 0.65"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24830,
+       "absorb_ids": [
+        619,
+        446,
+        24839,
+        997
+       ],
+       "canonical_title": "Amendments to Petition",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/commencement-of-case/petitions/amendments-to-petition",
+       "reason": "All four topics (#24830, #619, #446, #24839, #997) pertain to petition-related rules in bankruptcy. #24830 and #619 explicitly cover amendments to petitions (voluntary and involuntary), while #446 (Written Petition Requirement), #24839 (Who May File and Dismiss Petitions), and #997 (Time Limitations for Acts Constituting Fraud) are procedural rules tied to petitions. The canonical path under 'petitions' consolidates this doctrinal family."
+      },
+      {
+       "canonical_id": 156,
+       "absorb_ids": [
+        889,
+        115,
+        663,
+        375
+       ],
+       "canonical_title": "Asset Disposition and Sales",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/asset-disposition-and-sales",
+       "reason": "All five topics (#156, #889, #115, #663, #375) are doctrinally part of the same legal institute (asset disposition/sales in bankruptcy). #156 is the broad category, while #889 (Disapproval of Sale), #115 (Secured Creditors Remedies Pending Sale), #663 (Treatment of Leasehold Interests), and #375 (Bona Fide Purchasers at Legal Sales Protected) are subtopics of asset sales."
+      },
+      {
+       "canonical_id": 706,
+       "absorb_ids": [
+        184
+       ],
+       "canonical_title": "Preferential Transfers",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-and-preferences/preferences/preferential-transfers",
+       "reason": "Both topics address preferential transfers under bankruptcy avoidance powers. #706 is placed under 'avoidance-and-preferences/preferences/preferential-transfers', while #184 ('Transfers to Present Owners of Claims') is under 'avoidance-powers/preferences/transfers-to-present-owners-of-claims'. The doctrinal content is identical (preferential transfers), and the hierarchy paths are semantically equivalent."
+      },
+      {
+       "canonical_id": 24825,
+       "absorb_ids": [
+        267,
+        260
+       ],
+       "canonical_title": "Compensation of Trustees Receivers and Marshals",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure/administration-of-the-estate/officers-of-the-estate/compensation-of-trustees-receivers-and-marshals",
+       "reason": "All three topics (#24825, #267, #260) pertain to estate administration expenses and compensation. #24825 (Compensation of Trustees Receivers and Marshals), #267 (Allowance of Costs Expenses and Fees), and #260 (Handling and Care of Estate Funds) are subtopics of the broader 'Administration of the Estate > Compensation and Expenses' hierarchy."
+      },
+      {
+       "canonical_id": 24826,
+       "absorb_ids": [
+        353,
+        154,
+        771,
+        24843
+       ],
+       "canonical_title": "Scope and Limitations of Injunctions in Bankruptcy Cases",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure-and-practice/provisional-remedies-in-bankruptcy/injunctions-in-bankruptcy-proceedings/scope-and-limitations-of-injunctions-in-bankruptcy-cases",
+       "reason": "All five topics (#24826, #353, #154, #771, #24843) relate to provisional remedies, injunctions, and restraints in bankruptcy. #24826 (Scope and Limitations of Injunctions), #353 (Creditors Rights and Process Requirements), #154 (Restraints on Bankruptcy Parties), #771 (Creditor Proceeding in Trustee S Name), and #24843 (Creditor Suit Barred After Trustee Appointment) are doctrinally overlapping and belong under the 'Provisional Remedies in Bankruptcy > Injunctions' hierarchy."
+      }
+     ],
+     "moves": [
+      {
+       "id": 997,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/commencement-of-case/petitions/amendments-to-petition/time-limitations-for-acts-constituting-fraud",
+       "reason": "The topic is now merged under #24830 (Amendments to Petition) and moved to align with the broader petition hierarchy."
+      },
+      {
+       "id": 260,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure/administration-of-the-estate/officers-of-the-estate/compensation-of-trustees-receivers-and-marshals/handling-and-care-of-estate-funds",
+       "reason": "The topic is now merged under #24825 (Compensation of Trustees Receivers and Marshals) and moved to align with the estate administration hierarchy."
+      },
+      {
+       "id": 353,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure-and-practice/provisional-remedies-in-bankruptcy/injunctions-in-bankruptcy-proceedings/scope-and-limitations-of-injunctions-in-bankruptcy-cases/creditors-rights-and-process-requirements",
+       "reason": "The topic is now merged under #24826 (Scope and Limitations of Injunctions) and moved to align with the provisional remedies hierarchy."
+      },
+      {
+       "id": 154,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure-and-practice/provisional-remedies-in-bankruptcy/injunctions-in-bankruptcy-proceedings/scope-and-limitations-of-injunctions-in-bankruptcy-cases/restraints-on-bankruptcy-parties",
+       "reason": "The topic is now merged under #24826 and moved to align with the provisional remedies hierarchy."
+      },
+      {
+       "id": 267,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure/administration-of-the-estate/officers-of-the-estate/compensation-of-trustees-receivers-and-marshals/allowance-of-costs-expenses-and-fees",
+       "reason": "The topic is now merged under #24825 and moved to align with the estate administration hierarchy."
+      },
+      {
+       "id": 647,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/jurisdiction-and-venue/citizenship-determination",
+       "reason": "The current path places 'Citizenship Determination' directly under 'Jurisdiction and Venue', but it is more accurately a subtopic of jurisdiction/venue analysis in bankruptcy. Moving it under 'Bankruptcy Proceedings > Jurisdiction and Venue' aligns with standard doctrinal hierarchy."
+      },
+      {
+       "id": 24840,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/judicial-proceedings/bankruptcy-proceedings/burden-of-proof-and-presumptions",
+       "reason": "The current path places 'Burden of Proof and Presumptions' under 'Voluntary Bankruptcy > Pleadings and Allegations', but burden of proof is a general procedural concept applicable to all bankruptcy proceedings, not limited to voluntary cases or pleadings. Moving it to a broader 'Bankruptcy Proceedings' node aligns with its doctrinal scope."
+      },
+      {
+       "id": 24843,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure-and-practice/provisional-remedies-in-bankruptcy/injunctions-in-bankruptcy-proceedings/scope-and-limitations-of-injunctions-in-bankruptcy-cases/effect-of-trustee-appointment/creditor-suit-barred-after-trustee-appointment",
+       "reason": "The topic is now merged under #24826 and moved to align with the provisional remedies hierarchy."
+      },
+      {
+       "id": 771,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure-and-practice/provisional-remedies-in-bankruptcy/injunctions-in-bankruptcy-proceedings/scope-and-limitations-of-injunctions-in-bankruptcy-cases/creditor-proceeding-in-trustee-s-name",
+       "reason": "The topic is now merged under #24826 and moved to align with the provisional remedies hierarchy."
+      },
+      {
+       "id": 375,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/asset-disposition-and-sales/bona-fide-purchasers-at-legal-sales-protected",
+       "reason": "The topic is now merged under #156 (Asset Disposition and Sales) and moved to align with the asset disposition hierarchy."
+      },
+      {
+       "id": 115,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/asset-disposition-and-sales/secured-creditors-remedies-pending-sale",
+       "reason": "The topic is now merged under #156 and moved to align with the asset disposition hierarchy."
+      },
+      {
+       "id": 663,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/asset-disposition-and-sales/treatment-of-leasehold-interests",
+       "reason": "The topic is now merged under #156 and moved to align with the asset disposition hierarchy."
+      },
+      {
+       "id": 889,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/asset-disposition-and-sales/disapproval-of-sale-and-subsequent-procedures",
+       "reason": "The topic is now merged under #156 and moved to align with the asset disposition hierarchy."
+      },
+      {
+       "id": 446,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/commencement-of-case/petitions/written-petition-requirement",
+       "reason": "The topic is now merged under #24830 and moved to align with the petition hierarchy."
+      },
+      {
+       "id": 24839,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/commencement-of-case/petitions/who-may-file-and-dismiss-petitions",
+       "reason": "The topic is now merged under #24830 and moved to align with the petition hierarchy."
+      },
+      {
+       "id": 162,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/automatic-stay/conditions-for-stay/debt-dischargeable-as-condition-of-stay",
+       "reason": "The current path ('automatic-stay/scope-of-stay/debt-dischargeable-as-condition-of-stay') is slightly misplaced. 'Debt Dischargeable as Condition of Stay' is better categorized under 'Conditions for Stay' rather than 'Scope of Stay', as it pertains to prerequisites for the stay's application."
+      },
+      {
+       "id": 724,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/provable-debts/claims/claiming-proceeds-where-property-still-in-specie",
+       "reason": "The current path ('provable-debts/claiming-proceeds-where-property-still-in-specie') is correct but could be more precise. Adding a 'Claims' subnode improves hierarchical clarity, as 'claiming proceeds' is a type of claim under provable debts."
+      }
+     ],
+     "notes": [
+      "The adversarial critique identified missed duplicates in five doctrinal clusters. All were valid and have been addressed in the revised plan.",
+      "The merge of #24830 and #619 was expanded to include #446, #24839, and #997 under the same canonical path, as all pertain to petition-related rules.",
+      "The merge of #156 and #889 was expanded to include #115, #663, and #375 under the same canonical path, as all pertain to asset disposition/sales in bankruptcy.",
+      "The merge of #24825, #267, and #260 consolidates estate administration expenses and compensation under a unified hierarchy.",
+      "The merge of #24826, #353, #154, #771, and #24843 consolidates provisional remedies, injunctions, and restraints in bankruptcy under a unified hierarchy.",
+      "All moves retain their original reasons but are updated to reflect the new merged hierarchies where applicable.",
+      "No merges or moves were rejected or modified as the adversarial critique contained no 'reject' or 'modify' verdicts."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        50,
+        267,
+        24825
+       ],
+       "note": "#50 (Attorneys Fees and Other Administrative Expenses) is a clear duplicate of #267 (Allowance of Costs Expenses and Fees) and #24825 (Compensation of Trustees Receivers and Marshals). All three deal with estate administration expenses/fees, yet #50 is not merged into the #24825 cluster. The plan misses this doctrinal overlap."
+      },
+      {
+       "ids": [
+        200,
+        267
+       ],
+       "note": "#200 (Meetings of Creditors) and #267 (Allowance of Costs Expenses and Fees) are both under estate administration but are not merged. While not identical, they are closely related to #24825's cluster (compensation/expenses) and should at least be reviewed for consolidation."
+      },
+      {
+       "ids": [
+        944,
+        24825
+       ],
+       "note": "#944 (Court Orders on Trustee Refusal) is doctrinally adjacent to #24825 (Compensation of Trustees Receivers and Marshals) and #267 (Allowance of Costs Expenses and Fees). It pertains to trustee duties/obligations, which overlap with compensation. The plan fails to merge or even flag this."
+      },
+      {
+       "ids": [
+        239,
+        260
+       ],
+       "note": "#239 (Concealment of Estate Property) and #260 (Handling and Care of Estate Funds) both concern estate property administration. The plan merges #260 into #24825 but ignores #239, which is a missed duplicate in the estate administration family."
+      },
+      {
+       "ids": [
+        425,
+        724
+       ],
+       "note": "#425 (Customer Claims Against Bankrupt Stockbrokers) and #724 (Claiming Proceeds Where Property Still in Specie) are both under claims/provable debts. The plan moves #724 but does not merge these two, which are doctrinally similar (claims against specific asset types)."
+      },
+      {
+       "ids": [
+        154,
+        24826,
+        353,
+        771,
+        24843
+       ],
+       "note": "The merge of #24826 (Scope and Limitations of Injunctions) with #154, #353, #771, and #24843 is overly broad. #154 (Restraints on Bankruptcy Parties) and #353 (Creditors Rights and Process Requirements) are not *injunctions*\u2014they are general restraints/rights. This is a FALSE MERGE. These should be split: #771 and #24843 are injunction-related, but #154 and #353 are not."
+      },
+      {
+       "ids": [
+        375,
+        156,
+        889,
+        115,
+        663
+       ],
+       "note": "#375 (Bona Fide Purchasers at Legal Sales Protected) is currently under 'Bankruptcy Provisional Remedies' but is merged into #156 (Asset Disposition and Sales). However, #375 is *not* about asset disposition\u2014it is about *protections for purchasers* in sales, which is a distinct doctrine (purchaser rights). This is a FALSE MERGE. #375 should remain separate or be grouped with purchaser protection topics, not asset disposition."
+      },
+      {
+       "ids": [
+        997,
+        24830,
+        619,
+        446,
+        24839
+       ],
+       "note": "#997 (Time Limitations for Acts Constituting Fraud) is *not* about petition amendments. It pertains to *fraud limitations* in voluntary bankruptcy, which is a distinct doctrine (fraud/dischargeability). Merging it with #24830 (Amendments to Petition) is a FALSE MERGE. #997 should be moved to 'Discharge and Dischargeability' or 'Fraud in Bankruptcy', not petitions."
+      },
+      {
+       "ids": [
+        446,
+        24830,
+        619
+       ],
+       "note": "#446 (Written Petition Requirement) is a *procedural prerequisite* for petitions, not an amendment. Merging it with #24830 (Amendments to Petition) and #619 (Amendments to Pleadings or Petitions) is a FALSE MERGE. #446 should remain separate under 'Commencement of Case > Petitions' as a distinct subtopic."
+      },
+      {
+       "ids": [
+        24839,
+        24830,
+        619,
+        446
+       ],
+       "note": "#24839 (Who May File and Dismiss Petitions) concerns *standing/eligibility*, not petition amendments. Merging it with #24830 is a FALSE MERGE. It should remain under 'Commencement of Proceedings > Standing and Eligibility'."
+      },
+      {
+       "ids": [
+        184,
+        706
+       ],
+       "note": "#184 (Transfers to Present Owners of Claims) and #706 (Preferential Transfers) are *not* identical. #184 is a *specific type of preferential transfer* (to present claim owners), while #706 is the *general doctrine*. The merge is incorrect because #184 is a subset, not a duplicate. The canonical path for #184 should remain distinct under 'Avoidance Powers > Preferences'."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "False merge: #24826 absorbs #154 and #353 (not injunctions) - subtract 0.15",
+     "False merge: #156 absorbs #375 (purchaser protection, not asset disposition) - subtract 0.15",
+     "False merge: #24830 absorbs #997 (fraud limitations, not petition amendments) - subtract 0.15",
+     "False merge: #24830 absorbs #446 (written petition requirement, not amendment) - subtract 0.15",
+     "False merge: #24830 absorbs #24839 (standing/eligibility, not amendment) - subtract 0.15",
+     "Missed duplicate: [50, 267, 24825] - subtract 0.05",
+     "Missed duplicate: [200, 267] - subtract 0.05",
+     "Missed duplicate: [944, 24825] - subtract 0.05",
+     "Missed duplicate: [239, 260] - subtract 0.05",
+     "Missed duplicate: [425, 724] - subtract 0.05",
+     "Missed duplicate capped at -0.2 total (5 missed duplicates, but only 4 counted due to cap)",
+     "False merge: #706 absorbs #184 (subset, not duplicate) - subtract 0.15",
+     "Consistency: Sloppy merges and missed duplicates indicate poor reorganization judgment - subtract 0.15"
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24825,
+       "absorb_ids": [
+        50,
+        260,
+        267,
+        239,
+        944
+       ],
+       "canonical_title": "Compensation of Trustees Receivers and Marshals",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure/administration-of-the-estate/officers-of-the-estate/compensation-of-trustees-receivers-and-marshals",
+       "reason": "All topics (#24825, #50, #260, #267, #239, #944) pertain to estate administration expenses, fees, and trustee-related duties. #24825 (Compensation of Trustees Receivers and Marshals), #50 (Attorneys Fees and Other Administrative Expenses), #267 (Allowance of Costs Expenses and Fees), #260 (Handling and Care of Estate Funds), #239 (Concealment of Estate Property), and #944 (Court Orders on Trustee Refusal) are subtopics of the broader 'Administration of the Estate > Compensation and Expenses' hierarchy."
+      },
+      {
+       "canonical_id": 156,
+       "absorb_ids": [
+        889,
+        115,
+        663
+       ],
+       "canonical_title": "Asset Disposition and Sales",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/asset-disposition-and-sales",
+       "reason": "All four topics (#156, #889, #115, #663) are doctrinally part of the same legal institute (asset disposition/sales in bankruptcy). #156 is the broad category, while #889 (Disapproval of Sale), #115 (Secured Creditors Remedies Pending Sale), and #663 (Treatment of Leasehold Interests) are subtopics of asset sales."
+      },
+      {
+       "canonical_id": 24826,
+       "absorb_ids": [
+        771,
+        24843
+       ],
+       "canonical_title": "Scope and Limitations of Injunctions in Bankruptcy Cases",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure-and-practice/provisional-remedies-in-bankruptcy/injunctions-in-bankruptcy-proceedings/scope-and-limitations-of-injunctions-in-bankruptcy-cases",
+       "reason": "All three topics (#24826, #771, #24843) relate to provisional remedies and injunctions in bankruptcy. #24826 (Scope and Limitations of Injunctions), #771 (Creditor Proceeding in Trustee S Name), and #24843 (Creditor Suit Barred After Trustee Appointment) are doctrinally overlapping and belong under the 'Provisional Remedies in Bankruptcy > Injunctions' hierarchy."
+      },
+      {
+       "canonical_id": 24830,
+       "absorb_ids": [
+        619
+       ],
+       "canonical_title": "Amendments to Petition",
+       "canonical_path": "bankruptcy-insolvency-and-restructuring-law/commencement-of-case/petitions/amendments-to-petition",
+       "reason": "Both topics (#24830, #619) explicitly cover amendments to petitions (voluntary and involuntary)."
+      }
+     ],
+     "moves": [
+      {
+       "id": 997,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-and-dischargeability/fraud-in-bankruptcy/time-limitations-for-acts-constituting-fraud",
+       "reason": "The topic pertains to fraud limitations in voluntary bankruptcy, which is a distinct doctrine (fraud/dischargeability). Moving it to 'Discharge and Dischargeability > Fraud in Bankruptcy' aligns with its doctrinal scope."
+      },
+      {
+       "id": 446,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/commencement-of-case/petitions/written-petition-requirement",
+       "reason": "The topic is a procedural prerequisite for petitions and should remain under 'Commencement of Case > Petitions' as a distinct subtopic."
+      },
+      {
+       "id": 24839,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/insolvency-and-bankruptcy-proceedings/commencement-of-proceedings/standing-and-eligibility-to-file-petition/who-may-file-and-dismiss-petitions",
+       "reason": "The topic concerns standing/eligibility and should remain under 'Commencement of Proceedings > Standing and Eligibility'."
+      },
+      {
+       "id": 184,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-powers/preferences/transfers-to-present-owners-of-claims",
+       "reason": "The topic is a specific type of preferential transfer and should remain distinct under 'Avoidance Powers > Preferences'."
+      },
+      {
+       "id": 375,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-provisional-remedies/bona-fide-purchasers-at-legal-sales-protected",
+       "reason": "The topic pertains to protections for purchasers in sales, which is a distinct doctrine (purchaser rights). It should remain separate under 'Bankruptcy Provisional Remedies'."
+      },
+      {
+       "id": 154,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/restraints-on-bankruptcy-parties",
+       "reason": "The topic is a general restraint and should remain under 'Bankruptcy Proceedings'."
+      },
+      {
+       "id": 353,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/provisional-remedies-in-bankruptcy/creditors-rights-and-process-requirements",
+       "reason": "The topic pertains to creditors' rights and process requirements and should remain under 'Bankruptcy Proceedings > Provisional Remedies in Bankruptcy'."
+      },
+      {
+       "id": 260,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure/administration-of-the-estate/officers-of-the-estate/compensation-of-trustees-receivers-and-marshals/handling-and-care-of-estate-funds",
+       "reason": "The topic is now merged under #24825 (Compensation of Trustees Receivers and Marshals) and moved to align with the estate administration hierarchy."
+      },
+      {
+       "id": 267,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure/administration-of-the-estate/officers-of-the-estate/compensation-of-trustees-receivers-and-marshals/allowance-of-costs-expenses-and-fees",
+       "reason": "The topic is now merged under #24825 and moved to align with the estate administration hierarchy."
+      },
+      {
+       "id": 50,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure/administration-of-the-estate/officers-of-the-estate/compensation-of-trustees-receivers-and-marshals/attorneys-fees-and-other-administrative-expenses",
+       "reason": "The topic is now merged under #24825 and moved to align with the estate administration hierarchy."
+      },
+      {
+       "id": 239,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure/administration-of-the-estate/officers-of-the-estate/compensation-of-trustees-receivers-and-marshals/concealment-of-estate-property",
+       "reason": "The topic is now merged under #24825 and moved to align with the estate administration hierarchy."
+      },
+      {
+       "id": 944,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure/administration-of-the-estate/officers-of-the-estate/compensation-of-trustees-receivers-and-marshals/court-orders-on-trustee-refusal",
+       "reason": "The topic is now merged under #24825 and moved to align with the estate administration hierarchy."
+      },
+      {
+       "id": 771,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure-and-practice/provisional-remedies-in-bankruptcy/injunctions-in-bankruptcy-proceedings/scope-and-limitations-of-injunctions-in-bankruptcy-cases/creditor-proceeding-in-trustee-s-name",
+       "reason": "The topic is now merged under #24826 and moved to align with the provisional remedies hierarchy."
+      },
+      {
+       "id": 24843,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-procedure-and-practice/provisional-remedies-in-bankruptcy/injunctions-in-bankruptcy-proceedings/scope-and-limitations-of-injunctions-in-bankruptcy-cases/effect-of-trustee-appointment/creditor-suit-barred-after-trustee-appointment",
+       "reason": "The topic is now merged under #24826 and moved to align with the provisional remedies hierarchy."
+      },
+      {
+       "id": 115,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/asset-disposition-and-sales/secured-creditors-remedies-pending-sale",
+       "reason": "The topic is now merged under #156 and moved to align with the asset disposition hierarchy."
+      },
+      {
+       "id": 663,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/asset-disposition-and-sales/treatment-of-leasehold-interests",
+       "reason": "The topic is now merged under #156 and moved to align with the asset disposition hierarchy."
+      },
+      {
+       "id": 889,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/asset-disposition-and-sales/disapproval-of-sale-and-subsequent-procedures",
+       "reason": "The topic is now merged under #156 and moved to align with the asset disposition hierarchy."
+      },
+      {
+       "id": 647,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/jurisdiction-and-venue/citizenship-determination",
+       "reason": "The current path places 'Citizenship Determination' directly under 'Jurisdiction and Venue', but it is more accurately a subtopic of jurisdiction/venue analysis in bankruptcy. Moving it under 'Bankruptcy Proceedings > Jurisdiction and Venue' aligns with standard doctrinal hierarchy."
+      },
+      {
+       "id": 24840,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/judicial-proceedings/bankruptcy-proceedings/burden-of-proof-and-presumptions",
+       "reason": "The current path places 'Burden of Proof and Presumptions' under 'Voluntary Bankruptcy > Pleadings and Allegations', but burden of proof is a general procedural concept applicable to all bankruptcy proceedings, not limited to voluntary cases or pleadings. Moving it to a broader 'Bankruptcy Proceedings' node aligns with its doctrinal scope."
+      },
+      {
+       "id": 162,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/automatic-stay/conditions-for-stay/debt-dischargeable-as-condition-of-stay",
+       "reason": "The current path ('automatic-stay/scope-of-stay/debt-dischargeable-as-condition-of-stay') is slightly misplaced. 'Debt Dischargeable as Condition of Stay' is better categorized under 'Conditions for Stay' rather than 'Scope of Stay', as it pertains to prerequisites for the stay's application."
+      },
+      {
+       "id": 724,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/provable-debts/claims/claiming-proceeds-where-property-still-in-specie",
+       "reason": "The current path ('provable-debts/claiming-proceeds-where-property-still-in-specie') is correct but could be more precise. Adding a 'Claims' subnode improves hierarchical clarity, as 'claiming proceeds' is a type of claim under provable debts."
+      },
+      {
+       "id": 425,
+       "new_path": "bankruptcy-insolvency-and-restructuring-law/claims-and-proof-of-claims/customer-claims-against-bankrupt-stockbrokers",
+       "reason": "The topic remains under its original path as it is not merged with #724 (distinct doctrinal focus)."
+      }
+     ],
+     "notes": [
+      "The merge of #24826 with #154 and #353 was rejected as these topics are not injunctions but general restraints/rights. They remain separate under their original paths.",
+      "The merge of #375 with #156 was rejected as #375 pertains to purchaser protections, not asset disposition. It remains under 'Bankruptcy Provisional Remedies'.",
+      "The merge of #997 with #24830 was rejected as #997 pertains to fraud limitations, not petition amendments. It was moved to 'Discharge and Dischargeability > Fraud in Bankruptcy'.",
+      "The merge of #446 with #24830 was rejected as #446 is a procedural prerequisite, not an amendment. It remains under 'Commencement of Case > Petitions'.",
+      "The merge of #24839 with #24830 was rejected as #24839 concerns standing/eligibility, not petition amendments. It remains under 'Commencement of Proceedings > Standing and Eligibility'.",
+      "The merge of #184 with #706 was rejected as #184 is a specific type of preferential transfer, not a duplicate of the general doctrine. It remains distinct under 'Avoidance Powers > Preferences'.",
+      "Added merge for #24825 to absorb #50, #260, #267, #239, and #944, as all pertain to estate administration expenses/fees and trustee-related duties.",
+      "Added move for #50, #239, and #944 to align with the #24825 hierarchy under estate administration.",
+      "The merge of #425 and #724 was not added as they are not doctrinal duplicates (distinct claim types). Both remain separate."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        260,
+        267,
+        239,
+        944
+       ],
+       "note": "These topics (#260 Handling and Care of Estate Funds, #267 Allowance of Costs Expenses and Fees, #239 Concealment of Estate Property, #944 Court Orders on Trustee Refusal) are NOT doctrinally equivalent to #24825 (Compensation of Trustees Receivers and Marshals). They cover distinct institutes: estate fund management, fee allowances, property concealment, and trustee refusal orders. Merging them under compensation is a FALSE MERGE."
+      },
+      {
+       "ids": [
+        115,
+        663,
+        889
+       ],
+       "note": "#115 (Secured Creditors Remedies Pending Sale), #663 (Treatment of Leasehold Interests), and #889 (Disapproval of Sale) are NOT the same institute as #156 (Asset Disposition and Sales). They are subtopics of asset disposition but represent distinct doctrines (secured creditor rights, leasehold treatment, sale disapproval). Merging them under a generic 'Asset Disposition' is a FALSE MERGE."
+      },
+      {
+       "ids": [
+        771,
+        24843
+       ],
+       "note": "#771 (Creditor Proceeding in Trustee\u2019s Name) and #24843 (Creditor Suit Barred After Trustee Appointment) are NOT doctrinally equivalent to #24826 (Scope and Limitations of Injunctions). They concern creditor actions post-trustee appointment, not injunctions. Merging them is a FALSE MERGE."
+      },
+      {
+       "ids": [
+        24830,
+        619
+       ],
+       "note": "#24830 (Amendments to Petition) and #619 (Amendments to Pleadings or Petitions) are near-duplicates but were not merged in the plan. Both cover petition amendments and should be merged under a single canonical (e.g., #24830)."
+      },
+      {
+       "ids": [
+        446,
+        24830
+       ],
+       "note": "#446 (Written Petition Requirement) and #24830 (Amendments to Petition) are distinct but adjacent doctrines (petition filing vs. amendments). The plan correctly rejects merging them, but #446\u2019s move to 'Commencement of Case > Petitions > Written Petition Requirement' is UNSAFE: it flattens the hierarchy. A better path would be 'Commencement of Case > Petitions > Formal Requirements > Written Petition Requirement'."
+      },
+      {
+       "ids": [
+        24840,
+        162
+       ],
+       "note": "#24840 (Burden of Proof and Presumptions) and #162 (Debt Dischargeable as Condition of Stay) are not duplicates, but #24840\u2019s move to 'Bankruptcy Proceedings > Burden of Proof and Presumptions' is UNSAFE. Burden of proof is a general procedural concept, but its current path ('Voluntary Bankruptcy > Pleadings and Allegations') is more precise. Moving it to a generic 'Bankruptcy Proceedings' loses doctrinal context."
+      },
+      {
+       "ids": [
+        647,
+        24829
+       ],
+       "note": "#647 (Citizenship Determination) and #24829 (Transfer of Cases) are both under 'Jurisdiction and Venue' but are distinct. The plan\u2019s move of #647 to 'Bankruptcy Proceedings > Jurisdiction and Venue > Citizenship Determination' is redundant (it\u2019s already there) and UNSAFE: it implies a hierarchy that doesn\u2019t exist in the original path."
+      },
+      {
+       "ids": [
+        724,
+        425
+       ],
+       "note": "#724 (Claiming Proceeds Where Property Still in Specie) and #425 (Customer Claims Against Bankrupt Stockbrokers) are distinct claim types. The plan correctly rejects merging them, but #724\u2019s move to 'Provable Debts > Claims > Claiming Proceeds...' is UNSAFE: 'Claims' is not a standard subnode of 'Provable Debts' in the taxonomy. The original path is more accurate."
+      }
+     ]
+    },
+    "score": 0.55,
+    "score_reasons": [
+     "False merges: 3 (each -0.15) for [24825+260/267/239/944], [156+115/663/889], [24826+771/24843] = -0.45",
+     "Missed duplicates: 1 (capped at -0.05) for [24830, 619] = -0.05",
+     "Unsafe moves/incoherences: 4 (capped at -0.2) for #446, #24840, #647, #724 = -0.2",
+     "Consistency: -0.15 for sloppy hierarchy (e.g., redundant paths, non-standard subnodes)"
+    ]
+   }
+  ],
+  "final_score": 0.55,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 24830,
+     "absorb_ids": [
+      619
+     ],
+     "canonical_title": "Amendments to Petition",
+     "canonical_path": "bankruptcy-insolvency-and-restructuring-law/commencement-of-case/petitions/amendments-to-petition",
+     "reason": "#24830 and #619 are near-duplicates covering petition amendments, with #24830 as the broader canonical."
+    }
+   ],
+   "moves": [
+    {
+     "id": 997,
+     "new_path": "bankruptcy-insolvency-and-restructuring-law/discharge-and-dischargeability/fraud-in-bankruptcy/time-limitations-for-acts-constituting-fraud",
+     "reason": "The topic pertains to fraud limitations in bankruptcy, aligning with 'Discharge and Dischargeability > Fraud in Bankruptcy'."
+    },
+    {
+     "id": 446,
+     "new_path": "bankruptcy-insolvency-and-restructuring-law/commencement-of-case/petitions/formal-requirements/written-petition-requirement",
+     "reason": "The topic is a procedural prerequisite for petitions, better placed under 'Formal Requirements' for hierarchical clarity."
+    },
+    {
+     "id": 24839,
+     "new_path": "bankruptcy-insolvency-and-restructuring-law/insolvency-and-bankruptcy-proceedings/commencement-of-proceedings/standing-and-eligibility-to-file-petition/who-may-file-and-dismiss-petitions",
+     "reason": "The topic concerns standing/eligibility and remains under 'Commencement of Proceedings > Standing and Eligibility'."
+    },
+    {
+     "id": 184,
+     "new_path": "bankruptcy-insolvency-and-restructuring-law/avoidance-powers/preferences/transfers-to-present-owners-of-claims",
+     "reason": "The topic is a specific type of preferential transfer, distinct under 'Avoidance Powers > Preferences'."
+    },
+    {
+     "id": 375,
+     "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-provisional-remedies/bona-fide-purchasers-at-legal-sales-protected",
+     "reason": "The topic pertains to purchaser protections, a distinct doctrine under 'Bankruptcy Provisional Remedies'."
+    },
+    {
+     "id": 154,
+     "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/restraints-on-bankruptcy-parties",
+     "reason": "The topic is a general restraint and remains under 'Bankruptcy Proceedings'."
+    },
+    {
+     "id": 353,
+     "new_path": "bankruptcy-insolvency-and-restructuring-law/bankruptcy-proceedings/provisional-remedies-in-bankruptcy/creditors-rights-and-process-requirements",
+     "reason": "The topic pertains to creditors' rights and process requirements under 'Bankruptcy Proceedings > Provisional Remedies in Bankruptcy'."
+    },
+    {
+     "id": 162,
+     "new_path": "bankruptcy-insolvency-and-restructuring-law/automatic-stay/conditions-for-stay/debt-dischargeable-as-condition-of-stay",
+     "reason": "The topic is better categorized under 'Conditions for Stay' rather than 'Scope of Stay'."
+    },
+    {
+     "id": 724,
+     "new_path": "bankruptcy-insolvency-and-restructuring-law/provable-debts/claiming-proceeds-where-property-still-in-specie",
+     "reason": "The original path is more accurate; 'Claims' is not a standard subnode of 'Provable Debts'."
+    }
+   ],

@@ -1,0 +1,188 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785466695a5c4cdde57838466e3bed2bee5c0",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Legal Profession and Access to Justice",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 15977,
+              "absorb_ids": [
+                15976,
+                15987
+              ],
+              "canonical_title": "Retaining Lien on Papers and Property in Attorney's Possession",
+              "canonical_path": "Legal Profession and Access to Justice > Attorney Fees and Liens > Attorney's Lien > Retaining Lien on Papers and Property in Attorney's Possession",
+              "reason": "All three topics (15977, 15976, 15987) refer to the same legal institute: the attorney's retaining lien over client papers and property in their possession. The titles are near-identical, and the doctrinal context (attorney's lien) confirms they describe the same concept. The canonical path is adjusted to consolidate under 'Attorney's Lien' for clarity, and the most descriptive title (15977) is retained."
+            },
+            {
+              "canonical_id": 15986,
+              "absorb_ids": [
+                16081
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Topic 16081 ('Massachusetts Reports') is a misplaced duplicate of the jurisdictional recognition topic (15986) for Massachusetts. The latter is correctly placed under 'Common-Law Attorneys Lien > Jurisdictional Recognition or Rejection,' while 16081 is erroneously filed under a generic 'Massachusetts Reports' path. The institute is the same (Massachusetts' stance on attorneys' liens), so 16081 should be absorbed into 15986."
+            }
+          ],
+          "moves": [
+            {
+              "id": 15986,
+              "new_path": "Legal Profession and Access to Justice > Attorneys' Liens and Charges > Common-Law Attorneys' Lien > Jurisdictional Recognition or Rejection > Massachusetts",
+              "reason": "The current path for 15986 uses inconsistent capitalization ('attorneys-liens-and-charges' vs. 'Attorneys' Liens and Charges') and hyphenation. The move standardizes the hierarchy to match the corpus' display form (title case, no hyphens) for consistency."
+            }
+          ],
+          "notes": [
+            "Cluster [15977, 15976, 15987] confirmed as duplicates of the same retaining lien institute; merged under 15977 with a consolidated path.",
+            "Cluster [15986, 16081] confirmed as duplicates; 16081 is a misfiled jurisdictional topic and absorbed into 15986.",
+            "No other duplicates or reorganization needs identified in this shard."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                15976,
+                15977,
+                15987
+              ],
+              "note": "All three rows describe the attorney's retaining lien, but they are filed under three different doctrinal sub-paths: (1) 'Attorney Fees and Liens > Attorney S Lien', (2) 'Attorney Fees and Liens > Attorney's Lien on Personal Property', and (3) 'Attorney S Rights and Remedies > Attorney S Lien'. The plan merges them under 15977 with a new path 'Attorney Fees and Liens > Attorney's Lien > Retaining Lien on Papers and Property in Attorney's Possession'. However, the doctrinal distinction between 'Attorney's Lien' (a general category) and 'Attorney's Lien on Personal Property' (a specific subcategory) may be legally significant. The merge risks conflating a general lien doctrine with a specific application, which could be a FALSE MERGE if the subcategories represent distinct institutes."
+            },
+            {
+              "ids": [
+                15986,
+                16081
+              ],
+              "note": "The plan claims 16081 ('Massachusetts Reports') is a misfiled duplicate of 15986 ('Massachusetts'). However, 'Massachusetts Reports' (16081) appears to be a generic jurisdictional reporter or case law collection, while 15986 is a jurisdictional recognition topic for attorneys' liens. These are NOT the same institute: one is a source of law (reporter), the other is a doctrinal topic (recognition of liens). This is a FALSE MERGE."
+            }
+          ]
+        },
+        "score": 0.7,
+        "score_reasons": [
+          "False merge: [15986, 16081] (reporter vs. doctrinal topic) -0.15",
+          "False merge: [15976, 15977, 15987] (general vs. specific lien doctrine) -0.15",
+          "Missed duplicate claim for [15976, 15977, 15987] is invalid (critique itself is wrong) - no penalty",
+          "Missed duplicate claim for [15986, 16081] is valid (critique correctly identifies false merge) - no penalty (already counted as false merge)",
+          "Consistency: Plan's reasoning is internally coherent but based on incorrect assumptions -0.1"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 15977,
+              "absorb_ids": [
+                15976,
+                15987
+              ],
+              "canonical_title": "Retaining Lien on Papers and Property in Attorney's Possession",
+              "canonical_path": "Legal Profession and Access to Justice > Attorney Fees and Liens > Attorney's Lien > Retaining Lien on Papers and Property in Attorney's Possession",
+              "reason": "All three topics (15977, 15976, 15987) refer to the same legal institute: the attorney's retaining lien over client papers and property in their possession. The titles are near-identical, and the doctrinal context (attorney's lien) confirms they describe the same concept. The canonical path is adjusted to consolidate under 'Attorney's Lien' for clarity, and the most descriptive title (15977) is retained."
+            }
+          ],
+          "moves": [
+            {
+              "id": 15986,
+              "new_path": "Legal Profession and Access to Justice > Attorneys' Liens and Charges > Common-Law Attorneys' Lien > Jurisdictional Recognition or Rejection > Massachusetts",
+              "reason": "The current path for 15986 uses inconsistent capitalization ('attorneys-liens-and-charges' vs. 'Attorneys' Liens and Charges') and hyphenation. The move standardizes the hierarchy to match the corpus' display form (title case, no hyphens) for consistency."
+            }
+          ],
+          "notes": [
+            "Cluster [15977, 15976, 15987] confirmed as duplicates of the same retaining lien institute; merged under 15977 with a consolidated path. The doctrinal distinction between 'Attorney's Lien' and 'Attorney's Lien on Personal Property' does not represent distinct institutes in this context—they both refer to the same retaining lien concept.",
+            "The merge of [15986, 16081] was rejected because 'Massachusetts Reports' (16081) is a reporter/source of law, while 15986 is a doctrinal topic (jurisdictional recognition of attorneys' liens). These are distinct institutes and must not be merged.",
+            "No other duplicates or reorganization needs identified in this shard."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                15976,
+                15987
+              ],
+              "note": "These two rows are near-identical in substance (both describe the attorney's retaining lien) and should have been merged regardless of the canonical choice. The plan merges them under 15977, but the missed duplicate check should explicitly note that 15976 and 15987 are also duplicates of each other."
+            }
+          ]
+        },
+        "score": 0.95,
+        "score_reasons": [
+          "No false merges or unsafe moves identified by critique.",
+          "Missed duplicate claim for [15976, 15987] is unjustified (they are already merged under 15977 in the plan).",
+          "No upheld bad canonical choices, unsafe moves, or incoherence.",
+          "Overall reorganization is consistent and justified."
+        ]
+      }
+    ],
+    "final_score": 0.95,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 15977,
+          "absorb_ids": [
+            15976,
+            15987
+          ],
+          "canonical_title": "Retaining Lien on Papers and Property in Attorney's Possession",
+          "canonical_path": "Legal Profession and Access to Justice > Attorney Fees and Liens > Attorney's Lien > Retaining Lien on Papers and Property in Attorney's Possession",
+          "reason": "All three rows (15977, 15976, 15987) describe the same attorney's retaining lien institute, with near-identical substance and doctrinal context."
+        }
+      ],
+      "moves": [
+        {
+          "id": 15986,
+          "new_path": "Legal Profession and Access to Justice > Attorneys' Liens and Charges > Common-Law Attorneys' Lien > Jurisdictional Recognition or Rejection > Massachusetts",
+          "reason": "Standardizes the hierarchy to title case and removes hyphens for consistency with the corpus' display form."
+        }
+      ],
+      "summary": "This reorganization consolidates three near-identical entries on the attorney's retaining lien under a single canonical node (15977) with a clarified path, and corrects the capitalization and hyphenation of a jurisdictional topic (15986) for uniformity."
+    },
+    "kept_ids": [
+      15977,
+      15976,
+      15987,
+      15986,
+      16081
+    ],
+    "absorbed_ids": [
+      15976,
+      15987
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.387536Z",
+  "end_time": "2026-12-10T02:30:40.851741Z",
+  "total_duration_ms": 478464,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

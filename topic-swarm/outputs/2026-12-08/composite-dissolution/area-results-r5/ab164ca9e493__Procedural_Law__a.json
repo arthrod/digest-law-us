@@ -1,0 +1,274 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546f6da4e4e7b515053b5c9f661458707db",
+ "input_file": "Procedural_Law__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Procedural Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 24831,
+       "new_path": "Procedural Law > Civil Actions and Parties > Joinder and Necessary Parties > Proper Parties in Specific Actions > Mechanics Lien Suits by Subcontractors",
+       "reason": "The current path for #24831 is redundant ('proper-parties-in-specific-actions' is already implied by the parent 'joinder-and-necessary-parties'). The proposed path maintains clarity while removing redundancy."
+      },
+      {
+       "id": 18708,
+       "new_path": "Procedural Law > Execution of Judgments > Executions > Sales Under Execution > Vacating and Confirming Sales > Orders After Examination",
+       "reason": "The current URL path for #18708 is correct, but the display form should match the hierarchical structure exactly as shown in the URL for consistency."
+      },
+      {
+       "id": 19276,
+       "new_path": "Procedural Law > Civil Procedure > Pleadings > Joinder of Parties",
+       "reason": "The topic 'Parties in Other Actions and Joinder' is misplaced under 'defects-in-pleadings/cure-of-defects'. Joinder of parties is a distinct doctrinal category in civil procedure, not a defect or its cure. The correct placement aligns with standard procedural law taxonomy."
+      },
+      {
+       "id": 18626,
+       "new_path": "Procedural Law > Civil Procedure > Pleadings > Replication",
+       "reason": "The topic 'Replication' is currently under 'equity-pleading-and-practice', but replication (a pleading by the plaintiff in response to the defendant's plea) is a general civil procedure concept, not exclusive to equity. Moving it to 'Civil Procedure > Pleadings' better reflects its doctrinal scope."
+      },
+      {
+       "id": 18434,
+       "new_path": "Procedural Law > Civil Procedure > Pleadings > Defects in Pleadings > Cure of Defects > Irrelevancy and Redundancy",
+       "reason": "The topic 'Irrelevancy and Redundancy' is under 'defective-pleading/cure-of-defects' but lacks the 'Pleadings' parent node. The hierarchy should explicitly include 'Pleadings' to clarify its placement within civil procedure."
+      },
+      {
+       "id": 18954,
+       "new_path": "Procedural Law > Execution of Judgments > Executions > Sales Under Execution > Vacating and Confirming Sales > Delivery of Seisin to Creditor",
+       "reason": "The topic 'Delivery of Seisin to Creditor' is currently misplaced under 'Judicial Sales > Vacating and Confirming Sales'. Doctrinally, delivery of seisin (possession) to a creditor is a post-sale step in execution proceedings, not a general judicial sale concept. It belongs under 'Execution of Judgments > Executions > Sales Under Execution > Vacating and Confirming Sales' for consistency with related topics like 'Orders After Examination' (ID 18708)."
+      },
+      {
+       "id": 24841,
+       "new_path": "Procedural Law > Limitation of Actions > Real Property Actions > Adverse Possession > What Constitutes Disseisin",
+       "reason": "The current path includes an unnecessary 'and-disseisin' segment. 'Disseisin' is a subset of adverse possession doctrine, so the topic should be nested directly under 'Adverse Possession' for clarity and hierarchical precision. The title and content align with adverse possession principles, not a separate category."
+      },
+      {
+       "id": 24842,
+       "new_path": "Procedural Law > Post-Conviction Remedies > Habeas Corpus > Federal Habeas Review > AEDPA > Statutory Interpretation",
+       "reason": "The current path includes 'aedpa-statutory-interpretation/overruling-brown-v-allen', but 'Overruling Brown v. Allen' is a doctrinal topic about the Supreme Court's treatment of Brown v. Allen (344 U.S. 443) in habeas corpus jurisprudence, not a statutory interpretation issue under AEDPA. The correct placement is under 'Statutory Interpretation' as a subtopic, not as a separate segment."
+      },
+      {
+       "id": 19210,
+       "new_path": "Procedural Law > Personal Jurisdiction > Specific Personal Jurisdiction > Doctrinal Development",
+       "reason": "The current path 'post-international-shoe-doctrinal-development' is redundant. 'Post International Shoe Doctrinal Development' is a subtopic of 'Specific Personal Jurisdiction' and should be nested under it, not as a separate segment."
+      },
+      {
+       "id": 18976,
+       "new_path": "Procedural Law > Jurisdiction > Personal Jurisdiction > Nonresidents",
+       "reason": "The current path 'jurisdiction-over-nonresidents' is a subtopic of 'Personal Jurisdiction' and should be nested under it for clarity and consistency with the hierarchy."
+      },
+      {
+       "id": 19793,
+       "new_path": "Procedural Law > Execution > Custody of Defendant and Escape",
+       "reason": "The topic 'Custody of Defendant and Escape' is currently misplaced under 'writs-of-execution/elegit', which is a historical writ-specific path. The doctrinal content (custody and escape of a defendant) is more appropriately categorized under general execution procedures, not a specific writ (elegit)."
+      },
+      {
+       "id": 19773,
+       "new_path": "Procedural Law > Writs > Concurrence with Other Remedies",
+       "reason": "The topic 'Concurrence with Other Remedies' is currently under 'writs-of-error', but the title suggests a broader application to writs generally, not just writs of error. Moving it to a parent 'Writs' node better reflects its scope."
+      },
+      {
+       "id": 18696,
+       "new_path": "Procedural Law > Execution > Affidavits in Aid of Execution",
+       "reason": "The topic 'Affidavits in Aid of Execution' is currently under 'execution-of-judgments', but the path should be standardized to match the existing 'execution' hierarchy (e.g., #18647). The plural 'judgments' is redundant and inconsistent with the broader 'execution' category."
+      }
+     ],
+     "notes": [
+      "No duplicates detected in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement (e.g., bail administration, joinder, bankruptcy adjudications, discovery sanctions, admissibility conditions, and preclusion interactions).",
+      "The string-matching hint clusters contain false positives; no actual duplicates exist in this shard based on the provided lines.",
+      "No reorganization needs identified. All hierarchy placements appear doctrinally sound (e.g., bail under pretrial procedures, joinder under party/claim joinder, bankruptcy adjudications under foreign judgments, etc.).",
+      "No duplicates found in the provided topic lines. The clusters contain false positives (e.g., #18875 appears in multiple clusters but is unrelated to the other topics in those clusters).",
+      "All topics are doctrinally distinct: Mechanics Lien Suits by Subcontractors (specific party joinder in civil actions), Numerosity and Impracticability (class action prerequisites), Compulsory Joinder and Intervention (party joinder rules), Delivery of Seisin to Creditor (judicial sale confirmation), Orders After Examination (post-sale execution procedure), and Set Off Not Presented (judgment effects).",
+      "No merges are warranted as no two topics represent the same legal institute.",
+      "No duplicates found in the provided topic lines. The string-matching clusters contain false positives (e.g., #18562 and #18954 are unrelated to the other topics in their clusters).",
+      "Topics #24832, #18562, and #18954 are correctly placed and require no action.",
+      "No duplicates found in the provided topic lines. The string-matching clusters contain false positives; none of the topics represent the same legal institute despite superficial title similarities (e.g., 'disseisin' in real property vs. execution contexts).",
+      "Topic #18708 ('Orders After Examination') is correctly placed under execution sales, while #18954 ('Delivery of Seisin to Creditor') is misplaced and should be moved to the same parent hierarchy for doctrinal consistency.",
+      "Topic #24841's path redundancy ('adverse-possession-and-disseisin') should be streamlined to reflect its proper doctrinal nesting under 'Adverse Possession'.",
+      "No duplicates found in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement.",
+      "The cluster hints provided contain false positives; none of the listed IDs in the clusters correspond to actual duplicates in this shard.",
+      "Reorganization moves proposed for IDs 24842, 19210, and 18976 to improve hierarchy clarity and doctrinal accuracy.",
+      "No duplicates detected in the provided topic lines. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement.",
+      "No reorganization needed: all topics are correctly placed under their respective doctrinal hierarchies (e.g., 'Partisan Gerrymandering as Nonjusticiable' under Political Question Doctrine, 'Pleading Private Statutes' under Complaint requirements, etc.).",
+      "The string-matching hint clusters contain false positives; no actual duplicates exist in the given lines.",
+      "No duplicates were identified in this shard. All topics appear to represent distinct legal institutes with appropriate or near-appropriate hierarchy placements.",
+      "The move for #19793 assumes 'Execution' is an existing parent node (evidenced by #18647). If not, the path should be adjusted to the closest existing parent.",
+      "The move for #19773 assumes a 'Writs' parent node exists. If not, the topic should remain under 'writs-of-error' or be moved to a more general procedural remedies category.",
+      "The move for #18696 aligns with the existing 'execution' hierarchy (e.g., #18647) and removes redundancy in the path."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        18954,
+        18708
+       ],
+       "note": "Both #18954 ('Delivery of Seisin to Creditor') and #18708 ('Orders After Examination') are doctrinally related to post-sale execution procedures under 'Vacating and Confirming Sales'. The plan moves #18954 to this hierarchy but fails to note that #18708 is already correctly placed here. No merge is needed, but the plan should acknowledge their doctrinal proximity to avoid future redundancy."
+      },
+      {
+       "ids": [
+        18696,
+        18669
+       ],
+       "note": "Both #18696 ('Affidavits in Aid of Execution') and #18669 ('Compelling Payment of Judgment Against Municipality') are execution-related topics. The plan moves #18696 to 'Execution' but leaves #18669 under 'Execution > Return of Execution'. While distinct, their proximity suggests a potential for future hierarchical consolidation under a unified 'Execution' parent."
+      },
+      {
+       "ids": [
+        19276,
+        18875
+       ],
+       "note": "#19276 ('Parties in Other Actions and Joinder') and #18875 ('Compulsory Joinder and Intervention') both address joinder of parties. The plan moves #19276 to 'Civil Procedure > Pleadings > Joinder of Parties' but does not merge or align it with #18875, which is already under 'Joinder of Parties and Claims'. These are distinct but closely related; the plan should ensure their paths reflect their doctrinal overlap."
+      }
+     ]
+    },
+    "score": 0.95,
+    "score_reasons": [
+     "No false merges (no merges proposed, so no -0.15 deductions).",
+     "Missed duplicates: 3 claims, but only 1 (18954/18708) is a near-duplicate (same parent hierarchy). The other two are doctrinally distinct. Deduct -0.05 for the 18954/18708 proximity oversight (capped at -0.2).",
+     "No upheld bad canonical choices, unsafe moves, or incoherences identified in the critique.",
+     "Consistency: The plan's moves are well-justified and doctrinally sound. No sloppy or contradictory operations detected. No deduction for consistency.",
+     "Total deductions: -0.05 (missed duplicate proximity). Final score: 1.0 - 0.05 = 0.95."
+    ]
+   }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 24831,
+     "new_path": "Procedural Law > Civil Actions and Parties > Joinder and Necessary Parties > Proper Parties in Specific Actions > Mechanics Lien Suits by Subcontractors",
+     "reason": "Removes redundant 'proper-parties-in-specific-actions' segment while preserving doctrinal clarity."
+    },
+    {
+     "id": 18708,
+     "new_path": "Procedural Law > Execution of Judgments > Executions > Sales Under Execution > Vacating and Confirming Sales > Orders After Examination",
+     "reason": "Standardizes display form to match hierarchical URL structure for consistency."
+    },
+    {
+     "id": 19276,
+     "new_path": "Procedural Law > Civil Procedure > Pleadings > Joinder of Parties",
+     "reason": "Corrects misplacement under 'defects-in-pleadings/cure-of-defects' to reflect its doctrinal scope as a party joinder concept."
+    },
+    {
+     "id": 18626,
+     "new_path": "Procedural Law > Civil Procedure > Pleadings > Replication",
+     "reason": "Moves from equity-specific path to general civil procedure pleadings hierarchy."
+    },
+    {
+     "id": 18434,
+     "new_path": "Procedural Law > Civil Procedure > Pleadings > Defects in Pleadings > Cure of Defects > Irrelevancy and Redundancy",
+     "reason": "Adds missing 'Pleadings' parent node for hierarchical precision."
+    },
+    {
+     "id": 18954,
+     "new_path": "Procedural Law > Execution of Judgments > Executions > Sales Under Execution > Vacating and Confirming Sales > Delivery of Seisin to Creditor",
+     "reason": "Relocates from 'Judicial Sales' to execution-specific hierarchy for doctrinal consistency with related topics."
+    },
+    {
+     "id": 24841,
+     "new_path": "Procedural Law > Limitation of Actions > Real Property Actions > Adverse Possession > What Constitutes Disseisin",
+     "reason": "Removes redundant 'and-disseisin' segment to streamline hierarchy under adverse possession."
+    },
+    {
+     "id": 24842,
+     "new_path": "Procedural Law > Post-Conviction Remedies > Habeas Corpus > Federal Habeas Review > AEDPA > Statutory Interpretation",
+     "reason": "Corrects misplacement of 'Overruling Brown v. Allen' as a subtopic of statutory interpretation."
+    },
+    {
+     "id": 19210,
+     "new_path": "Procedural Law > Personal Jurisdiction > Specific Personal Jurisdiction > Doctrinal Development",
+     "reason": "Removes redundant 'post-international-shoe' segment for hierarchical clarity."
+    },
+    {
+     "id": 18976,
+     "new_path": "Procedural Law > Jurisdiction > Personal Jurisdiction > Nonresidents",
+     "reason": "Standardizes path to reflect nesting under 'Personal Jurisdiction'."
+    },
+    {
+     "id": 19793,
+     "new_path": "Procedural Law > Execution > Custody of Defendant and Escape",
+     "reason": "Moves from writ-specific path to general execution procedures for doctrinal accuracy."
+    },
+    {
+     "id": 19773,
+     "new_path": "Procedural Law > Writs > Concurrence with Other Remedies",
+     "reason": "Broadens scope from 'writs-of-error' to general 'Writs' category."
+    },
+    {
+     "id": 18696,
+     "new_path": "Procedural Law > Execution > Affidavits in Aid of Execution",
+     "reason": "Standardizes path to match existing 'execution' hierarchy and removes redundant 'of Judgments'."
+    }
+   ],
+   "summary": "This reorganization refines the Procedural Law taxonomy by correcting misplaced topics (e.g., moving 'Replication' to general pleadings), removing redundant path segments (e.g., 'and-disseisin'), and standardizing hierarchical structures (e.g., execution-related topics under a unified 'Execution' parent). The moves ensure doctrinal accuracy and consistency across related legal institutes."
+  },
+  "kept_ids": [
+   24824,
+   24831,
+   24832,
+   24841,
+   24842,
+   24858,
+   18385,
+   19333,
+   19623,
+   18547,
+   18647,
+   19793,
+   18434,
+   18562,
+   18954,
+   19210,
+   18198,
+   18708,
+   18754,
+   19276,
+   19528,
+   19550,
+   18614,
+   18976,
+   19151,
+   19178,
+   18168,
+   18363,
+   18511,
+   18669,
+   18875,
+   19341,
+   19607,
+   19738,
+   19773,
+   18228,
+   18302,
+   18482,
+   18542,
+   18626,
+   18696,
+   18813
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 4 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 5 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 6 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 7 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

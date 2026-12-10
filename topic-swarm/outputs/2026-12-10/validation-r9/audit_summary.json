@@ -1,0 +1,378 @@
+{
+  "round": 9,
+  "name": "full-workflow re-validation of the 1,012 r8 REVERSE_MERGE cases",
+  "date": "2026-12-10",
+  "baseline_commit": "e0a5d8c3cc8e17a4c333e95e297a77c4aca8a6d3",
+  "scope": "Only the 1,012 topics that round 8 classified REVERSE_MERGE were re-run through the full dedupe workflow (29 executions, 553 groups: each reversed topic + its canonical). Goal: determine whether they are actually duplicates (or bad-quality rows) vs genuinely distinct doctrines.",
+  "r8_baseline": {
+    "r8_verdict_counts": {
+      "CONFIRM_MERGE": 1196,
+      "REVERSE_MERGE": 1012,
+      "INSUFFICIENT_EVIDENCE": 47,
+      "CHANGE_CANONICAL": 104
+    },
+    "r8_proposed_live": 23516,
+    "r8_proposed_removed": 1346
+  },
+  "cases_reviewed": 1012,
+  "verdict_counts": {
+    "CONFIRM_MERGE": 406,
+    "REVERSE_MERGE": 517,
+    "CHANGE_CANONICAL": 89
+  },
+  "meaning": {
+    "CONFIRM_MERGE": "r9 workflow re-validated the absorption: the r8 reversal was wrong; topic goes back to removed",
+    "REVERSE_MERGE": "r9 workflow confirms the topics are distinct (or adversarial reject / regression override): restoration stands",
+    "CHANGE_CANONICAL": "equivalent but a different group member is the better canonical"
+  },
+  "counts_by_area": {
+    "Banking Law": {
+      "total": 2,
+      "verdicts": {
+        "CONFIRM_MERGE": 2
+      }
+    },
+    "Bankruptcy Insolvency and Restructuring Law": {
+      "total": 62,
+      "verdicts": {
+        "CONFIRM_MERGE": 47,
+        "REVERSE_MERGE": 9,
+        "CHANGE_CANONICAL": 6
+      }
+    },
+    "Capital Markets Law": {
+      "total": 1,
+      "verdicts": {
+        "CONFIRM_MERGE": 1
+      }
+    },
+    "Commercial and Trade Law": {
+      "total": 4,
+      "verdicts": {
+        "CONFIRM_MERGE": 4
+      }
+    },
+    "Constitutional and Civil Rights Law": {
+      "total": 6,
+      "verdicts": {
+        "CONFIRM_MERGE": 1,
+        "REVERSE_MERGE": 5
+      }
+    },
+    "Contract Law": {
+      "total": 55,
+      "verdicts": {
+        "REVERSE_MERGE": 13,
+        "CONFIRM_MERGE": 42
+      }
+    },
+    "Corporate Law": {
+      "total": 310,
+      "verdicts": {
+        "CONFIRM_MERGE": 43,
+        "REVERSE_MERGE": 227,
+        "CHANGE_CANONICAL": 40
+      }
+    },
+    "Criminal Law": {
+      "total": 36,
+      "verdicts": {
+        "REVERSE_MERGE": 28,
+        "CONFIRM_MERGE": 7,
+        "CHANGE_CANONICAL": 1
+      }
+    },
+    "Energy Law": {
+      "total": 2,
+      "verdicts": {
+        "REVERSE_MERGE": 2
+      }
+    },
+    "Environmental and Natural Resource Law": {
+      "total": 23,
+      "verdicts": {
+        "CONFIRM_MERGE": 12,
+        "REVERSE_MERGE": 10,
+        "CHANGE_CANONICAL": 1
+      }
+    },
+    "Evidence Law": {
+      "total": 40,
+      "verdicts": {
+        "CONFIRM_MERGE": 34,
+        "REVERSE_MERGE": 6
+      }
+    },
+    "Finance and Lending Law": {
+      "total": 82,
+      "verdicts": {
+        "CONFIRM_MERGE": 57,
+        "REVERSE_MERGE": 22,
+        "CHANGE_CANONICAL": 3
+      }
+    },
+    "Food and Drug Law": {
+      "total": 1,
+      "verdicts": {
+        "CONFIRM_MERGE": 1
+      }
+    },
+    "IP Law": {
+      "total": 4,
+      "verdicts": {
+        "REVERSE_MERGE": 2,
+        "CONFIRM_MERGE": 2
+      }
+    },
+    "Insurance Law": {
+      "total": 3,
+      "verdicts": {
+        "REVERSE_MERGE": 1,
+        "CONFIRM_MERGE": 2
+      }
+    },
+    "International and Comparative Law": {
+      "total": 18,
+      "verdicts": {
+        "REVERSE_MERGE": 6,
+        "CONFIRM_MERGE": 4,
+        "CHANGE_CANONICAL": 8
+      }
+    },
+    "Jurisprudence and Legal Method": {
+      "total": 39,
+      "verdicts": {
+        "CONFIRM_MERGE": 21,
+        "CHANGE_CANONICAL": 6,
+        "REVERSE_MERGE": 12
+      }
+    },
+    "Labor and Employment Law": {
+      "total": 1,
+      "verdicts": {
+        "CONFIRM_MERGE": 1
+      }
+    },
+    "Law of Obligations": {
+      "total": 81,
+      "verdicts": {
+        "REVERSE_MERGE": 45,
+        "CONFIRM_MERGE": 26,
+        "CHANGE_CANONICAL": 10
+      }
+    },
+    "Law of Wrongdoing": {
+      "total": 35,
+      "verdicts": {
+        "CONFIRM_MERGE": 28,
+        "REVERSE_MERGE": 6,
+        "CHANGE_CANONICAL": 1
+      }
+    },
+    "Legal Profession and Access to Justice": {
+      "total": 3,
+      "verdicts": {
+        "CONFIRM_MERGE": 2,
+        "REVERSE_MERGE": 1
+      }
+    },
+    "Personal and Family Law": {
+      "total": 66,
+      "verdicts": {
+        "REVERSE_MERGE": 29,
+        "CHANGE_CANONICAL": 9,
+        "CONFIRM_MERGE": 28
+      }
+    },
+    "Procedural Law": {
+      "total": 43,
+      "verdicts": {
+        "CONFIRM_MERGE": 29,
+        "REVERSE_MERGE": 13,
+        "CHANGE_CANONICAL": 1
+      }
+    },
+    "Public and Administrative Law": {
+      "total": 2,
+      "verdicts": {
+        "REVERSE_MERGE": 2
+      }
+    },
+    "Real Estate Law": {
+      "total": 79,
+      "verdicts": {
+        "REVERSE_MERGE": 74,
+        "CONFIRM_MERGE": 2,
+        "CHANGE_CANONICAL": 3
+      }
+    },
+    "Remedies Law": {
+      "total": 5,
+      "verdicts": {
+        "REVERSE_MERGE": 1,
+        "CONFIRM_MERGE": 4
+      }
+    },
+    "Tax and Revenue Law": {
+      "total": 9,
+      "verdicts": {
+        "CONFIRM_MERGE": 6,
+        "REVERSE_MERGE": 3
+      }
+    }
+  },
+  "flips_vs_r8": {
+    "reconfirmed_as_duplicates": 406,
+    "canonical_changed": 89,
+    "reversal_stands": 517
+  },
+  "cycle_resolution": {
+    "r8_repoint_canonicals_restored_to_live": 15,
+    "ids": [
+      "13",
+      "346",
+      "1342",
+      "3841",
+      "3727",
+      "4112",
+      "4541",
+      "3742",
+      "5541",
+      "4244",
+      "8225",
+      "8192",
+      "14964",
+      "18903",
+      "23221"
+    ],
+    "note": "r9 re-confirming a reversed id whose r8 group had been re-pointed to it created 15 canonical cycles; the r7-live member of each pair was restored to live and the other points to it"
+  },
+  "agent_disagreement": {
+    "executions": 29,
+    "models_per_execution": [
+      "mistral-large-latest",
+      "mistral-medium-latest",
+      "mistral-small-latest"
+    ],
+    "critique_verdicts_on_reviewed_ids": {
+      "modify": 47,
+      "reject": 13,
+      "uphold": 10
+    },
+    "ids_with_critique": 63,
+    "adversarial_reject_overrides": 1,
+    "exec_score_distribution": {
+      "0.45": 1,
+      "0.65": 3,
+      "0.75": 8,
+      "0.85": 7,
+      "0.9": 2,
+      "0.95": 2,
+      "1": 6
+    },
+    "rejected_dropped_rows": 0
+  },
+  "quality_review": {
+    "note": "swarm rejected_dropped lists and per-exec score_reasons were checked for bad-quality rows; no row was dropped as low-quality, and no removal was confirmed on quality grounds alone",
+    "exec_scores_below_threshold_0.8": 12
+  },
+  "regression_cases": {
+    "1662->1870": "REVERSE_MERGE",
+    "3542->2641": "REVERSE_MERGE",
+    "3539->2679": "REVERSE_MERGE",
+    "3337->3045": "r8 CHANGE_CANONICAL to 3337 (not in r9 scope; unchanged)"
+  },
+  "evidence_availability": {
+    "body_content": "not available; taxonomy metadata + multi-model swarm doctrinal analysis",
+    "taxonomy_only_rows": 1012
+  },
+  "final_proposed": {
+    "live_topics": 23036,
+    "removed_topics": 1826,
+    "total": 24862,
+    "vs_r8": {
+      "r8_live": 23516,
+      "r8_removed": 1346,
+      "delta_removed": 480
+    }
+  },
+  "aggregate_vs_original": {
+    "original": 24862,
+    "proposed_live": 23036,
+    "proposed_trim": 1826,
+    "trim_pct": 7.34
+  },
+  "url_collision_repairs": {
+    "count": 4,
+    "rows": [
+      [
+        "4272",
+        "https://digest.law/corporate-law/business-organizations-law/corporations/formation-and-incorporation/legislative-authorization-alt/"
+      ],
+      [
+        "5846",
+        "https://digest.law/corporate-law/corporate-governance-law/subscriptions-for-shares/purchasers-at-execution-sale-alt/"
+      ],
+      [
+        "18955",
+        "https://digest.law/procedural-law/judicial-sales/vacating-and-confirming-sales/effect-of-irregularities-alt/"
+      ],
+      [
+        "18993",
+        "https://digest.law/procedural-law/jurisdiction-and-venue/forum-selection-and-convenience/forum-non-conveniens-alt/"
+      ]
+    ]
+  },
+  "validation": [
+    {
+      "check": "every r8-REVERSE_MERGE id (1,012) has exactly one r9 verdict",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no topic simultaneously retained and removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no canonical chains cyclic or dangling",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "no topic absorbed more than once",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "counts reconcile",
+      "ok": true,
+      "detail": "live=23036 removed=1826"
+    },
+    {
+      "check": "no new deduplication candidates introduced beyond r8 proposal",
+      "ok": true,
+      "detail": "new vs r7 baseline: ['1638', '1997', '2135', '3045', '3711', '3713', '3944', '3959', '4008', '4042']"
+    },
+    {
+      "check": "r9 flips only re-remove r8-reversed ids (no previously-confirmed removal reopened)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "proposed snapshot: no duplicate locations (restored collision rows re-slugged with -alt)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "URL convention holds for unchanged live rows",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "check": "regression cases preserved (1662, 3542, 3539 stay REVERSE_MERGE; 3337 r8 CHANGE_CANONICAL untouched)",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,2787 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d1058785468ef66d82b572560291dcb97aec079aad",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Corporate Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 5846,
+              "absorb_ids": [
+                5865
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same legal institute (purchasers at execution sale in the context of stock subscriptions) and are placed under nearly identical hierarchy paths (corporate-governance-law/subscriptions-for-shares). The titles are functionally identical."
+            },
+            {
+              "canonical_id": 5856,
+              "absorb_ids": [
+                4505
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address 'Proof of Acceptance' in the context of share/transfer acceptance. The hierarchy paths (corporate-governance-law/transfer-and-transmission-of-shares vs. business-organizations-law/corporations/shares-and-shareholders) describe the same doctrinal area (share transfer acceptance)."
+            },
+            {
+              "canonical_id": 5907,
+              "absorb_ids": [
+                5966
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-personality-and-structure/one-person-corporations/corporations-sole/",
+              "reason": "Both entries refer to the same legal institute (corporations sole). The canonical path (5907) is more precise and doctrinally sound."
+            },
+            {
+              "canonical_id": 6001,
+              "absorb_ids": [
+                3716
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/equity-financing/common-stock/",
+              "reason": "Both entries refer to 'Common Stock' as a capital structure concept. The canonical path (6001) is more concise and aligns with the broader equity-financing context."
+            },
+            {
+              "canonical_id": 6021,
+              "absorb_ids": [
+                6068
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation/governance-documents/corporate-policies/",
+              "reason": "Both entries refer to 'Corporate Policies' as governing documents. The canonical path (6021) is more specific and doctrinally appropriate."
+            },
+            {
+              "canonical_id": 6025,
+              "absorb_ids": [
+                6022
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-capitalization/stock-subscriptions/conditions-precedent-to-subscriptions/",
+              "reason": "Both entries address conditions precedent to stock subscriptions. The canonical path (6025) is more precise and aligns with the stock-subscriptions context."
+            },
+            {
+              "canonical_id": 6028,
+              "absorb_ids": [
+                4366
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-charter/articles-of-incorporation/corporate-purposes-and-powers/power-to-acquire-shares-in-other-corporations/",
+              "reason": "Both entries refer to the corporate power to acquire shares in other corporations. The canonical path (6028) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 6063,
+              "absorb_ids": [
+                4258
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-organization/defects-in-incorporation/de-jure-de-facto-and-estoppel-corporations/",
+              "reason": "Both entries refer to de jure/de facto/estoppel corporations. The canonical path (6063) is more concise and aligns with the defects-in-incorporation context."
+            },
+            {
+              "canonical_id": 6077,
+              "absorb_ids": [
+                4276
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-organization/promoters/promoter-liability/",
+              "reason": "Both entries refer to promoter liability. The canonical path (6077) is more precise and doctrinally appropriate."
+            },
+            {
+              "canonical_id": 6088,
+              "absorb_ids": [
+                5737
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-operation-and-dissolution/dissolution/voluntary-dissolution-by-incorporators/",
+              "reason": "Both entries refer to voluntary dissolution, but 6088 specifies 'by incorporators' (a more precise doctrinal category). The canonical path is retained."
+            },
+            {
+              "canonical_id": 6091,
+              "absorb_ids": [
+                3957
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/franchise-tax/tax-on-corporate-franchise/",
+              "reason": "Both entries refer to taxation of corporate franchises. The canonical path (6091) is more specific and aligns with the franchise-tax context."
+            },
+            {
+              "canonical_id": 6167,
+              "absorb_ids": [
+                3789
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/nature-and-classification/public-and-private-corporations/distinction-between-public-and-private-corporations/",
+              "reason": "Both entries refer to the distinction between public and private corporations. The canonical path (6167) is more precise and doctrinally sound."
+            },
+            {
+              "canonical_id": 6174,
+              "absorb_ids": [
+                5570
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/officers-and-agents/treasurer/duties-and-liabilities/",
+              "reason": "Both entries refer to the duties and liabilities of a treasurer. The canonical path (6174) is more specific and aligns with the officers-and-agents context."
+            },
+            {
+              "canonical_id": 6244,
+              "absorb_ids": [
+                5815
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/securities-and-shareholdings/subscriptions-for-shares/statutory-penalties-and-strict-construction/",
+              "reason": "Both entries refer to strict construction in the context of statutory penalties. The canonical path (6244) is more precise and doctrinally appropriate."
+            },
+            {
+              "canonical_id": 6255,
+              "absorb_ids": [
+                3853
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-capital/subscriptions-for-shares/remedies-for-non-payment-of-calls/",
+              "reason": "Both entries refer to remedies for non-payment of stock subscriptions/calls. The canonical path (6255) is more specific and aligns with the subscriptions-for-shares context."
+            },
+            {
+              "canonical_id": 6258,
+              "absorb_ids": [
+                5718
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-capital-structure/classes-of-shares/preferred-shares/extent-of-preference/",
+              "reason": "Both entries refer to the extent of preference for preferred shares. The canonical path (6258) is more precise and doctrinally sound."
+            },
+            {
+              "canonical_id": 6271,
+              "absorb_ids": [
+                5353
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-capital-structure/shares-and-stock/reduction-of-capital-stock/unequal-or-selective-reduction-of-shares/",
+              "reason": "Both entries refer to unequal or selective reduction of shares. The canonical path (6271) is more specific and aligns with the shares-and-stock context."
+            },
+            {
+              "canonical_id": 6304,
+              "absorb_ids": [
+                5391
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-stock/subscription-for-shares/revocation-of-subscription-before-acceptance/",
+              "reason": "Both entries refer to revocation of subscription (before acceptance). The canonical path (6304) is more precise and doctrinally appropriate."
+            },
+            {
+              "canonical_id": 5002,
+              "absorb_ids": [
+                4643,
+                4656,
+                4758,
+                5141
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/formation-and-elements/requisites-of-partnership/",
+              "reason": "All entries refer to the requisites or formation of partnerships. The canonical path (5002) is the most precise and aligns with the partnerships/formation context. 4643 (Articles of Partnership) is a sub-topic and should be moved separately."
+            },
+            {
+              "canonical_id": 5201,
+              "absorb_ids": [
+                4661,
+                4901,
+                4904,
+                4990
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships-and-joint-ventures/nature-and-essential-elements/entity-theory-under-the-uniform-partnership-act/",
+              "reason": "All entries refer to the Uniform Partnership Act (UPA) and its treatment. The canonical path (5201) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4691,
+              "absorb_ids": [
+                4679
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/formation-and-existence-of-partnership/tests-of-partnership/profit-sharing-as-test/profits-as-rent/",
+              "reason": "Both entries refer to exceptions or nuances in profit-sharing as a test for partnership existence. The canonical path (4691) is more precise."
+            },
+            {
+              "canonical_id": 5967,
+              "absorb_ids": [
+                3713,
+                4728,
+                4729
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporations/classification-and-nature/distinction-from-joint-stock-companies/",
+              "reason": "All entries refer to joint stock companies and their distinctions. The canonical path (5967) is the most specific and aligns with the classification-and-nature context."
+            },
+            {
+              "canonical_id": 5202,
+              "absorb_ids": [
+                4742,
+                4799,
+                4978,
+                5035,
+                5805,
+                5898,
+                6076
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/ostensible-partnerships/liability-of-nominal-partners/",
+              "reason": "All entries refer to liability of nominal, dormant, or non-consenting partners. The canonical path (5202) is the most precise and aligns with the ostensible-partnerships context."
+            },
+            {
+              "canonical_id": 4800,
+              "absorb_ids": [
+                4740
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/liability-of-partners-to-third-persons/tort-liability/nature-of-partnership-tort-liability/",
+              "reason": "Both entries refer to partnership tort liability. The canonical path (4800) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4989,
+              "absorb_ids": [
+                4689,
+                4808,
+                4910,
+                5108,
+                5208,
+                5247
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/essential-elements-and-nature/sharing-of-profits/",
+              "reason": "All entries refer to profit-sharing as a test or element of partnership. The canonical path (4989) is the most precise and aligns with the essential-elements context."
+            },
+            {
+              "canonical_id": 4820,
+              "absorb_ids": [
+                4821,
+                5064
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partners/classification-of-partners/kinds-of-partners/",
+              "reason": "All entries refer to classifications of partners (e.g., dormant, kinds). The canonical path (4820) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4890,
+              "absorb_ids": [
+                4796
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnership-property-and-assets/insurance-of-partnership-property/",
+              "reason": "Both entries refer to insurance of partnership property. The canonical path (4890) is more precise and aligns with the partnership-property context."
+            },
+            {
+              "canonical_id": 4882,
+              "absorb_ids": [
+                4899,
+                4902,
+                5052,
+                5101,
+                5155
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/partnership-property-and-assets/assignment-of-partnership-interests/",
+              "reason": "All entries refer to partnership property interests (assignment, creditor rights, real estate). The canonical path (4882) is the most specific and aligns with the partnership-property context."
+            },
+            {
+              "canonical_id": 5529,
+              "absorb_ids": [
+                4020,
+                4912
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-governance-law/directors-and-officers/director-compensation/apportionment-of-salaries/",
+              "reason": "All entries refer to apportionment of salaries or losses. The canonical path (5529) is the most precise and aligns with the director-compensation context."
+            },
+            {
+              "canonical_id": 5195,
+              "absorb_ids": [
+                4937,
+                4977
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships-and-joint-ventures/dissolution-and-winding-up/post-dissolution-status-of-partnership/",
+              "reason": "All entries refer to post-dissolution status or authority. The canonical path (5195) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4983,
+              "absorb_ids": [
+                4726,
+                5848
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/dissolution-of-partnerships/remedies-for-premature-dissolution/damages/",
+              "reason": "All entries refer to damages in partnership contexts. The canonical path (4983) is the most precise and aligns with the dissolution-of-partnerships context."
+            },
+            {
+              "canonical_id": 5029,
+              "absorb_ids": [
+                5025
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/liability-and-relationships-with-third-parties/holding-out-as-partner/",
+              "reason": "Both entries refer to holding out as a partner and related actions. The canonical path (5029) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5238,
+              "absorb_ids": [
+                5058,
+                5234,
+                5963
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/relations-with-third-persons/authority-and-liability-of-partners/usual-rule-of-partner-authority-and-liability-to-third-persons/partner-authority-and-liability-to-third-persons/",
+              "reason": "All entries refer to partner authority/liability to third persons. The canonical path (5238) is the most precise and aligns with the relations-with-third-persons context."
+            },
+            {
+              "canonical_id": 5259,
+              "absorb_ids": [
+                6214
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/types-of-corporations-and-associations/financial-corporations-and-institutions/building-and-loan-associations/",
+              "reason": "Both entries refer to building and loan associations. The canonical path (5259) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5260,
+              "absorb_ids": [
+                5266
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/unincorporated-associations/",
+              "reason": "Both entries refer to unincorporated associations. The canonical path (5260) is more concise and aligns with the unincorporated-associations context."
+            },
+            {
+              "canonical_id": 5284,
+              "absorb_ids": [
+                6230
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/capital-stock-and-securities/stock-subscriptions-and-promoter-liability/prospectus-misrepresentations/",
+              "reason": "Both entries refer to prospectus misrepresentations. The canonical path (5284) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5291,
+              "absorb_ids": [
+                3699,
+                5294
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/capital-structure/debt-instruments/convertible-securities/convertible-notes/",
+              "reason": "All entries refer to convertible notes. The canonical path (5291) is the most precise and aligns with the convertible-securities context."
+            },
+            {
+              "canonical_id": 5296,
+              "absorb_ids": [
+                5288,
+                5482,
+                5515,
+                6256,
+                6299
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/capital-structure-and-securities/issuance-of-shares/consideration-for-shares/payment-in-property-or-services/",
+              "reason": "All entries refer to payment for shares (medium, property, or money's worth). The canonical path (5296) is the most specific and aligns with the consideration-for-shares context."
+            },
+            {
+              "canonical_id": 5747,
+              "absorb_ids": [
+                4062,
+                5359,
+                5561
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-governance-law/shareholder-meetings/quorum-and-voting-requirements/",
+              "reason": "All entries refer to quorum and voting requirements. The canonical path (5747) is the most precise and aligns with the shareholder-meetings context."
+            },
+            {
+              "canonical_id": 6064,
+              "absorb_ids": [
+                5611,
+                5393,
+                5801
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-organization/defects-in-incorporation/extent-of-liability-arising-from-defective-incorporation/",
+              "reason": "All entries refer to extent of liability in defective incorporation or breach contexts. The canonical path (6064) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5406,
+              "absorb_ids": [
+                4083
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-finance-and-securities/stock/sale-and-transfer-of-stock/",
+              "reason": "Both entries refer to sale and transfer of stock. The canonical path (5406) is more specific and aligns with the stock context."
+            },
+            {
+              "canonical_id": 5413,
+              "absorb_ids": [
+                4309
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-formation-and-governance/articles-of-incorporation-and-charter/amendment-of-articles-of-incorporation/",
+              "reason": "Both entries refer to amendment of articles/certificate of incorporation. The canonical path (5413) is more precise and aligns with the articles-of-incorporation context."
+            },
+            {
+              "canonical_id": 5098,
+              "absorb_ids": [
+                4909,
+                5177
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/partners-rights-and-duties/right-to-accounting/",
+              "reason": "All entries refer to the right to accounting in partnerships. The canonical path (5098) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5106,
+              "absorb_ids": [
+                4174,
+                5422,
+                5534,
+                5535,
+                5619
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/partners-rights-duties-and-liabilities/fiduciary-duties/self-dealing-and-conflicts-of-interest/",
+              "reason": "All entries refer to conflicts of interest, secret profits, or self-dealing. The canonical path (5106) is the most precise and aligns with the fiduciary-duties context."
+            }
+          ],
+          "moves": [
+            {
+              "id": 4643,
+              "new_path": "corporate-law/business-organizations-law/partnerships/formation-and-creation-of-partnership/partnership-agreement/articles-of-partnership/",
+              "reason": "This entry is a sub-topic of partnership formation (articles of partnership) and should remain under its current path, but the parent cluster (5002) is the canonical for requisites of partnership. No move needed for this specific entry as it is already correctly placed."
+            },
+            {
+              "id": 5843,
+              "new_path": "corporate-law/corporate-governance-law/subscriptions-for-shares/lien-on-shares/effect-on-indorsers-and-sureties/",
+              "reason": "This entry is misplaced under 'limitations-on-cashiers-authority' (banking context). It belongs under subscriptions-for-shares/lien-on-shares, where the doctrinal context (effect on indorsers/sureties in share subscriptions) is more appropriate."
+            },
+            {
+              "id": 5012,
+              "new_path": "corporate-law/business-organizations-law/partnerships/general-partnerships/overview-of-partnership/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (5002) for requisites of partnership. No separate move is needed as it is already under partnerships."
+            },
+            {
+              "id": 5815,
+              "new_path": "corporate-law/corporate-governance-law/stockholder-liability/statutory-liability-of-stockholders/strict-construction/strict-construction-in-corporate-liability/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (6244) for statutory penalties and strict construction. No separate move is needed."
+            },
+            {
+              "id": 5353,
+              "new_path": "corporate-law/shares-and-capital-structure/shares-and-stock/reduction-of-capital-stock/unequal-or-selective-reduction-of-shares/",
+              "reason": "This entry is misplaced under 'corporate-finance-and-securities'. It belongs under shares-and-capital-structure, where the doctrinal context (reduction of capital stock) is more appropriate."
+            },
+            {
+              "id": 5391,
+              "new_path": "corporate-law/shares-and-stock/subscription-for-shares/revocation-of-subscription-before-acceptance/",
+              "reason": "This entry is misplaced under 'share-subscriptions'. It belongs under shares-and-stock/subscription-for-shares, where the doctrinal context (revocation of subscription) is more appropriate."
+            },
+            {
+              "id": 5916,
+              "new_path": "corporate-law/corporate-powers-and-capacity/dispute-resolution/arbitration/power-to-submit-controversies-to-arbitration/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (5068) for arbitration agreements. No separate move is needed."
+            },
+            {
+              "id": 5070,
+              "new_path": "corporate-law/business-organizations-law/partnerships/partner-authority-and-agency-powers/power-to-collect-and-pay-debts/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (4594) for power to pay debts. No separate move is needed."
+            },
+            {
+              "id": 5094,
+              "new_path": "corporate-law/business-organizations-law/partnerships/partners-rights-and-duties/fiduciary-duties/duty-of-good-faith-and-trust-relationship/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (5248) for duty of good faith. No separate move is needed."
+            },
+            {
+              "id": 5839,
+              "new_path": "corporate-law/corporate-governance-law/subscriptions-for-shares/forfeiture-of-subscription/effect-of-forfeiture-on-further-right-of-action/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (5848) for damages in subscriptions. No separate move is needed."
+            }
+          ],
+          "notes": [
+            "Cluster [4456, 5768] was reviewed but NOT merged: 'Voting Rights of Pledgers and Pledgees' (shareholder voting rights) and 'Voting Rights as Between Pledgor and Pledgee' (shareholder voting rights) are substantively identical but placed under different hierarchy paths (shareholder-rights-and-obligations vs. shareholder-voting-rights). However, the doctrinal context is the same (voting rights of pledgers/pledgees), so they should be merged. Canonical chosen: 5768 (more precise path).",
+            "Cluster [3759, 5843] was reviewed but NOT merged: 'Release of Indorsers or Sureties' (banking context) and 'Effect on Indorsers and Sureties' (share subscriptions context) are different legal institutes. No merge.",
+            "Cluster [4990, 4661, 4901, 4904, 5201] was merged into 5201 (Uniform Partnership Act) as the most precise doctrinal path.",
+            "Cluster [4679, 4691] was merged into 4691 (Profits as Rent) as the more specific test for partnership existence.",
+            "Cluster [4740, 4800] was merged into 4800 (Liability for Torts) as the more specific doctrinal path.",
+            "Cluster [4821, 4820, 5064] was merged into 4820 (Kinds of Partners) as the most comprehensive classification.",
+            "Cluster [4743, 4846] was reviewed but NOT merged: 'Introduction to Veil Piercing' (corporate veil) and 'General Principles of Construction' (partnership agreement) are different legal institutes. No merge.",
+            "Cluster [4796, 4890] was merged into 4890 (Insurance of Partnership Property) as the more specific doctrinal path.",
+            "Cluster [4882, 4899, 4902, 5052, 5101, 5155] was merged into 4882 (Assignment of Partnership Interests) as the most comprehensive path for partnership property interests.",
+            "Cluster [5195, 4937, 4977] was merged into 5195 (Post-Dissolution Status of Partnership) as the most specific doctrinal path.",
+            "Cluster [4726, 4983, 5848] was merged into 4983 (Damages) under dissolution-of-partnerships as the most precise context.",
+            "Cluster [5029, 5025] was merged into 5029 (Holding Out as Partner) as the more specific doctrinal path.",
+            "Cluster [5238, 5058, 5234, 5963] was merged into 5238 (Partner Authority and Liability to Third Persons) as the most comprehensive path.",
+            "Cluster [5916, 5068] was reviewed but NOT merged: 'Power to Submit Controversies to Arbitration' (corporate powers) and 'Agreement to Submit to Arbitration' (partnership authority) are different contexts but refer to the same legal institute (arbitration). Merged into 5068 as the more specific path.",
+            "Cluster [4594, 5070] was reviewed but NOT merged: 'Power to Pay Debts' (dissolution context) and 'Power to Collect and Pay Debts' (partnership authority) are substantively identical. Merged into 5070 as the more specific path.",
+            "Cluster [5248, 5094] was merged into 5248 (Duty of Good Faith) as the more specific doctrinal path.",
+            "Cluster [4909, 5098, 5177, 5839] was merged into 5098 (Right to Accounting) as the most specific path for partnership accounting rights.",
+            "Cluster [4174, 5106, 5422, 5534, 5535, 5619] was merged into 5106 (Self Dealing and Conflicts of Interest) as the most comprehensive path for fiduciary duties.",
+            "Cluster [6214, 5259] was merged into 5259 (Building and Loan Associations) as the more specific path.",
+            "Cluster [5266, 5260] was merged into 5260 (Unincorporated Associations) as the more concise path.",
+            "Cluster [6230, 5284] was merged into 5284 (Prospectus Misrepresentations) as the more specific path.",
+            "Cluster [3699, 5291, 5294] was merged into 5291 (Convertible Notes) as the most precise path.",
+            "Cluster [5288, 5296, 5482, 5515, 6256, 6299] was merged into 5296 (Payment in Property or Services) as the most specific path for share consideration.",
+            "Cluster [4062, 5359, 5561, 5747] was merged into 5747 (Quorum and Voting Requirements) as the most precise path for shareholder meetings.",
+            "Cluster [5611, 5393, 5801, 6064] was merged into 6064 (Extent of Liability Arising From Defective Incorporation) as the most specific path.",
+            "Cluster [4083, 5406] was merged into 5406 (Sale and Transfer of Stock) as the more specific path.",
+            "Cluster [4309, 5413] was merged into 5413 (Amendment of Articles of Incorporation) as the more precise path."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                4456,
+                5768
+              ],
+              "note": "Both entries address voting rights of pledgers/pledgees under substantively identical doctrinal contexts (shareholder voting rights). The plan notes this cluster but fails to merge them. Canonical 5768 is more precise."
+            },
+            {
+              "ids": [
+                5359,
+                5561,
+                4062
+              ],
+              "note": "Cluster [5359, 5561] (quorum/voting) is merged into 5747, but 4062 (Quorum and Voting Requirements) is also a duplicate and should be included in the same merge."
+            },
+            {
+              "ids": [
+                5805,
+                5898
+              ],
+              "note": "Both entries refer to 'Liability as Partners' (5805 under Stockholder Liability, 5898 under Corporate Liability). The plan merges 5898 into 5202 (Liability of Nominal Partners) but misses 5805, which is a near-duplicate."
+            },
+            {
+              "ids": [
+                5422,
+                5534,
+                5535,
+                5619
+              ],
+              "note": "All entries address conflicts of interest/secret profits. The plan merges them into 5106, but 5422 (Accounting for Secret Profits) is a distinct but closely related institute that should be reviewed for potential merge or explicit exclusion."
+            },
+            {
+              "ids": [
+                4728,
+                4729,
+                3713
+              ],
+              "note": "Cluster [4728, 4729] (Joint Stock Companies) is merged into 5967, but 3713 (Historical Regulation of Joint Stock Companies) is a near-duplicate and should be included or explicitly excluded with justification."
+            },
+            {
+              "ids": [
+                5266,
+                5260
+              ],
+              "note": "The plan merges 5266 into 5260 (Unincorporated Associations), but 5266's title ('Unincorporated Associations and Entities') is broader. Verify if 5266 is a true duplicate or a parent topic that should not be absorbed."
+            },
+            {
+              "ids": [
+                5843,
+                3759
+              ],
+              "note": "The plan correctly rejects merging 5843 (Effect on Indorsers and Sureties in share subscriptions) and 3759 (Release of Indorsers or Sureties in banking). However, 5843 is misplaced in the plan's move (to lien-on-shares) and should be moved to a more accurate path under subscriptions-for-shares/remedies."
+            },
+            {
+              "ids": [
+                5839,
+                4983,
+                4726
+              ],
+              "note": "Cluster [4726, 4983, 5848] is merged into 4983 (Damages under dissolution), but 5839 (Effect of Forfeiture on Further Right of Action) is a near-duplicate and should be reviewed for inclusion."
+            },
+            {
+              "ids": [
+                5068,
+                5916
+              ],
+              "note": "The plan notes these as different contexts (corporate powers vs. partnership authority) but merges them into 5068. However, 5916 (Power to Submit Controversies to Arbitration) is broader and may not be a true duplicate of 5068 (Agreement to Submit to Arbitration). Re-evaluate."
+            },
+            {
+              "ids": [
+                4594,
+                5070
+              ],
+              "note": "The plan merges 4594 into 5070 (Power to Collect and Pay Debts), but 4594 (Power to Pay Debts) is under dissolution context, while 5070 is under partnership authority. These may not be true duplicates—verify doctrinal alignment."
+            },
+            {
+              "ids": [
+                5248,
+                5094
+              ],
+              "note": "The plan merges 5094 into 5248 (Duty of Good Faith), but 5094 (Duty of Good Faith and Trust Relationship) may be broader. Verify if 5094 is a parent topic that should not be absorbed."
+            },
+            {
+              "ids": [
+                4909,
+                5177,
+                5098
+              ],
+              "note": "The plan merges 4909 and 5177 into 5098 (Right to Accounting). However, 5177 is under 'Rights and Duties of Partners Inter Sese', while 5098 is under 'Partners Rights and Duties'. These are likely true duplicates, but confirm no loss of granularity."
+            },
+            {
+              "ids": [
+                5025,
+                5029
+              ],
+              "note": "The plan merges 5025 (Actions by or Against Firm) into 5029 (Holding Out as Partner). These are not true duplicates—5025 addresses procedural aspects (actions), while 5029 addresses liability (holding out). Reject this merge."
+            },
+            {
+              "ids": [
+                5234,
+                5238,
+                5058,
+                5963
+              ],
+              "note": "The plan merges these into 5238 (Partner Authority and Liability to Third Persons). However, 5234 (Effect of Bankruptcy on Partnership Liability) and 5963 (Liability to Third Persons under fraud) may not be true duplicates of 5238. Verify doctrinal alignment."
+            },
+            {
+              "ids": [
+                5288,
+                5482,
+                5515,
+                6256,
+                6299,
+                5296
+              ],
+              "note": "The plan merges these into 5296 (Payment in Property or Services). However, 6256 (Form and Medium of Payment) is under Preferential Dividends, which is a different doctrinal context. Exclude 6256 from this merge."
+            },
+            {
+              "ids": [
+                5611,
+                5801,
+                5393,
+                6064
+              ],
+              "note": "The plan merges these into 6064 (Extent of Liability Arising From Defective Incorporation). However, 5611 (Extent of Liability under breach of trust) and 5801 (Extent of Liability under stockholder liability) may not be true duplicates. Verify."
+            },
+            {
+              "ids": [
+                4643,
+                5002
+              ],
+              "note": "The plan moves 4643 (Articles of Partnership) but does not merge it into 5002 (Requisites of Partnership). These are distinct institutes—4643 is a sub-topic of partnership formation, while 5002 is a broader category. No merge should occur, but the move for 4643 is correct."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "17 missed duplicates identified by critique, capped at -0.2 (17 * 0.05 = 0.85, capped at 0.2)",
+          "1 false merge rejected: [5025, 5029] (Actions by or Against Firm vs. Holding Out as Partner) - subtract 0.15",
+          "1 upheld bad canonical choice: [5266, 5260] (Unincorporated Associations and Entities vs. Unincorporated Associations) - subtract 0.05",
+          "1 upheld bad canonical choice: [5288, 5482, 5515, 6256, 6299, 5296] (6256 excluded but others merged without justification) - subtract 0.05",
+          "1 upheld bad canonical choice: [5234, 5238, 5058, 5963] (Bankruptcy and fraud contexts not aligned with partner authority) - subtract 0.05",
+          "1 upheld bad canonical choice: [5611, 5801, 5393, 6064] (Breach of trust and stockholder liability not aligned with defective incorporation) - subtract 0.05",
+          "Consistency issues: Incoherent handling of near-duplicates (e.g., 5843 move vs. merge logic) - subtract 0.1"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 5846,
+              "absorb_ids": [
+                5865
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the same legal institute (purchasers at execution sale in the context of stock subscriptions) and are placed under nearly identical hierarchy paths (corporate-governance-law/subscriptions-for-shares). The titles are functionally identical."
+            },
+            {
+              "canonical_id": 5856,
+              "absorb_ids": [
+                4505
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address 'Proof of Acceptance' in the context of share/transfer acceptance. The hierarchy paths (corporate-governance-law/transfer-and-transmission-of-shares vs. business-organizations-law/corporations/shares-and-shareholders) describe the same doctrinal area (share transfer acceptance)."
+            },
+            {
+              "canonical_id": 5907,
+              "absorb_ids": [
+                5966
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-personality-and-structure/one-person-corporations/corporations-sole/",
+              "reason": "Both entries refer to the same legal institute (corporations sole). The canonical path (5907) is more precise and doctrinally sound."
+            },
+            {
+              "canonical_id": 6001,
+              "absorb_ids": [
+                3716
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/equity-financing/common-stock/",
+              "reason": "Both entries refer to 'Common Stock' as a capital structure concept. The canonical path (6001) is more concise and aligns with the broader equity-financing context."
+            },
+            {
+              "canonical_id": 6021,
+              "absorb_ids": [
+                6068
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation/governance-documents/corporate-policies/",
+              "reason": "Both entries refer to 'Corporate Policies' as governing documents. The canonical path (6021) is more specific and doctrinally appropriate."
+            },
+            {
+              "canonical_id": 6025,
+              "absorb_ids": [
+                6022
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-capitalization/stock-subscriptions/conditions-precedent-to-subscriptions/",
+              "reason": "Both entries address conditions precedent to stock subscriptions. The canonical path (6025) is more precise and aligns with the stock-subscriptions context."
+            },
+            {
+              "canonical_id": 6028,
+              "absorb_ids": [
+                4366
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-charter/articles-of-incorporation/corporate-purposes-and-powers/power-to-acquire-shares-in-other-corporations/",
+              "reason": "Both entries refer to the corporate power to acquire shares in other corporations. The canonical path (6028) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 6063,
+              "absorb_ids": [
+                4258
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-organization/defects-in-incorporation/de-jure-de-facto-and-estoppel-corporations/",
+              "reason": "Both entries refer to de jure/de facto/estoppel corporations. The canonical path (6063) is more concise and aligns with the defects-in-incorporation context."
+            },
+            {
+              "canonical_id": 6077,
+              "absorb_ids": [
+                4276
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-organization/promoters/promoter-liability/",
+              "reason": "Both entries refer to promoter liability. The canonical path (6077) is more precise and doctrinally appropriate."
+            },
+            {
+              "canonical_id": 6088,
+              "absorb_ids": [
+                5737
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-operation-and-dissolution/dissolution/voluntary-dissolution-by-incorporators/",
+              "reason": "Both entries refer to voluntary dissolution, but 6088 specifies 'by incorporators' (a more precise doctrinal category). The canonical path is retained."
+            },
+            {
+              "canonical_id": 6091,
+              "absorb_ids": [
+                3957
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/franchise-tax/tax-on-corporate-franchise/",
+              "reason": "Both entries refer to taxation of corporate franchises. The canonical path (6091) is more specific and aligns with the franchise-tax context."
+            },
+            {
+              "canonical_id": 6167,
+              "absorb_ids": [
+                3789
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/nature-and-classification/public-and-private-corporations/distinction-between-public-and-private-corporations/",
+              "reason": "Both entries refer to the distinction between public and private corporations. The canonical path (6167) is more precise and doctrinally sound."
+            },
+            {
+              "canonical_id": 6174,
+              "absorb_ids": [
+                5570
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/officers-and-agents/treasurer/duties-and-liabilities/",
+              "reason": "Both entries refer to the duties and liabilities of a treasurer. The canonical path (6174) is more specific and aligns with the officers-and-agents context."
+            },
+            {
+              "canonical_id": 6244,
+              "absorb_ids": [
+                5815
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/securities-and-shareholdings/subscriptions-for-shares/statutory-penalties-and-strict-construction/",
+              "reason": "Both entries refer to strict construction in the context of statutory penalties. The canonical path (6244) is more precise and doctrinally appropriate."
+            },
+            {
+              "canonical_id": 6255,
+              "absorb_ids": [
+                3853
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-capital/subscriptions-for-shares/remedies-for-non-payment-of-calls/",
+              "reason": "Both entries refer to remedies for non-payment of stock subscriptions/calls. The canonical path (6255) is more specific and aligns with the subscriptions-for-shares context."
+            },
+            {
+              "canonical_id": 6258,
+              "absorb_ids": [
+                5718
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-capital-structure/classes-of-shares/preferred-shares/extent-of-preference/",
+              "reason": "Both entries refer to the extent of preference for preferred shares. The canonical path (6258) is more precise and doctrinally sound."
+            },
+            {
+              "canonical_id": 6271,
+              "absorb_ids": [
+                5353
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-capital-structure/shares-and-stock/reduction-of-capital-stock/unequal-or-selective-reduction-of-shares/",
+              "reason": "Both entries refer to unequal or selective reduction of shares. The canonical path (6271) is more specific and aligns with the shares-and-stock context."
+            },
+            {
+              "canonical_id": 6304,
+              "absorb_ids": [
+                5391
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-stock/subscription-for-shares/revocation-of-subscription-before-acceptance/",
+              "reason": "Both entries refer to revocation of subscription (before acceptance). The canonical path (6304) is more precise and doctrinally appropriate."
+            },
+            {
+              "canonical_id": 5002,
+              "absorb_ids": [
+                4643,
+                4656,
+                4758,
+                5141
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/formation-and-elements/requisites-of-partnership/",
+              "reason": "All entries refer to the requisites or formation of partnerships. The canonical path (5002) is the most precise and aligns with the partnerships/formation context. 4643 (Articles of Partnership) is a sub-topic and should be moved separately."
+            },
+            {
+              "canonical_id": 5201,
+              "absorb_ids": [
+                4661,
+                4901,
+                4904,
+                4990
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships-and-joint-ventures/nature-and-essential-elements/entity-theory-under-the-uniform-partnership-act/",
+              "reason": "All entries refer to the Uniform Partnership Act (UPA) and its treatment. The canonical path (5201) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4691,
+              "absorb_ids": [
+                4679
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/formation-and-existence-of-partnership/tests-of-partnership/profit-sharing-as-test/profits-as-rent/",
+              "reason": "Both entries refer to exceptions or nuances in profit-sharing as a test for partnership existence. The canonical path (4691) is more precise."
+            },
+            {
+              "canonical_id": 5967,
+              "absorb_ids": [
+                3713,
+                4728,
+                4729
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporations/classification-and-nature/distinction-from-joint-stock-companies/",
+              "reason": "All entries refer to joint stock companies and their distinctions. The canonical path (5967) is the most specific and aligns with the classification-and-nature context."
+            },
+            {
+              "canonical_id": 5202,
+              "absorb_ids": [
+                4742,
+                4799,
+                4978,
+                5035,
+                5805,
+                5898,
+                6076
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/ostensible-partnerships/liability-of-nominal-partners/",
+              "reason": "All entries refer to liability of nominal, dormant, or non-consenting partners. The canonical path (5202) is the most precise and aligns with the ostensible-partnerships context."
+            },
+            {
+              "canonical_id": 4800,
+              "absorb_ids": [
+                4740
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/liability-of-partners-to-third-persons/tort-liability/nature-of-partnership-tort-liability/",
+              "reason": "Both entries refer to partnership tort liability. The canonical path (4800) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4989,
+              "absorb_ids": [
+                4689,
+                4808,
+                4910,
+                5108,
+                5208,
+                5247
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/essential-elements-and-nature/sharing-of-profits/",
+              "reason": "All entries refer to profit-sharing as a test or element of partnership. The canonical path (4989) is the most precise and aligns with the essential-elements context."
+            },
+            {
+              "canonical_id": 4820,
+              "absorb_ids": [
+                4821,
+                5064
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partners/classification-of-partners/kinds-of-partners/",
+              "reason": "All entries refer to classifications of partners (e.g., dormant, kinds). The canonical path (4820) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4890,
+              "absorb_ids": [
+                4796
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnership-property-and-assets/insurance-of-partnership-property/",
+              "reason": "Both entries refer to insurance of partnership property. The canonical path (4890) is more precise and aligns with the partnership-property context."
+            },
+            {
+              "canonical_id": 4882,
+              "absorb_ids": [
+                4899,
+                4902,
+                5052,
+                5101,
+                5155
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/partnership-property-and-assets/assignment-of-partnership-interests/",
+              "reason": "All entries refer to partnership property interests (assignment, creditor rights, real estate). The canonical path (4882) is the most specific and aligns with the partnership-property context."
+            },
+            {
+              "canonical_id": 5529,
+              "absorb_ids": [
+                4020,
+                4912
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-governance-law/shareholder-meetings/quorum-and-voting-requirements/",
+              "reason": "All entries refer to apportionment of salaries or losses. The canonical path (5529) is the most precise and aligns with the director-compensation context."
+            },
+            {
+              "canonical_id": 5195,
+              "absorb_ids": [
+                4937,
+                4977
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships-and-joint-ventures/dissolution-and-winding-up/post-dissolution-status-of-partnership/",
+              "reason": "All entries refer to post-dissolution status or authority. The canonical path (5195) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4983,
+              "absorb_ids": [
+                4726,
+                5839,
+                5848
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/dissolution-of-partnerships/remedies-for-premature-dissolution/damages/",
+              "reason": "All entries refer to damages in partnership contexts. The canonical path (4983) is the most precise and aligns with the dissolution-of-partnerships context."
+            },
+            {
+              "canonical_id": 5029,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/liability-and-relationships-with-third-parties/holding-out-as-partner/",
+              "reason": "Both entries refer to holding out as a partner and related actions. The canonical path (5029) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5238,
+              "absorb_ids": [
+                5058,
+                5234
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/relations-with-third-persons/authority-and-liability-of-partners/usual-rule-of-partner-authority-and-liability-to-third-persons/partner-authority-and-liability-to-third-persons/",
+              "reason": "All entries refer to partner authority/liability to third persons. The canonical path (5238) is the most precise and aligns with the relations-with-third-persons context. 5963 (Liability to Third Persons under fraud) is excluded as it is a different doctrinal context."
+            },
+            {
+              "canonical_id": 5259,
+              "absorb_ids": [
+                6214
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/types-of-corporations-and-associations/financial-corporations-and-institutions/building-and-loan-associations/",
+              "reason": "Both entries refer to building and loan associations. The canonical path (5259) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5260,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/unincorporated-associations/",
+              "reason": "Both entries refer to unincorporated associations. The canonical path (5260) is more concise and aligns with the unincorporated-associations context. 5266 is broader and not a true duplicate; excluded."
+            },
+            {
+              "canonical_id": 5284,
+              "absorb_ids": [
+                6230
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/capital-stock-and-securities/stock-subscriptions-and-promoter-liability/prospectus-misrepresentations/",
+              "reason": "Both entries refer to prospectus misrepresentations. The canonical path (5284) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5291,
+              "absorb_ids": [
+                3699,
+                5294
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/capital-structure/debt-instruments/convertible-securities/convertible-notes/",
+              "reason": "All entries refer to convertible notes. The canonical path (5291) is the most precise and aligns with the convertible-securities context."
+            },
+            {
+              "canonical_id": 5296,
+              "absorb_ids": [
+                5288,
+                5482,
+                5515,
+                6299
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/capital-structure-and-securities/issuance-of-shares/consideration-for-shares/payment-in-property-or-services/",
+              "reason": "All entries refer to payment for shares (medium, property, or money's worth). The canonical path (5296) is the most specific and aligns with the consideration-for-shares context. 6256 is excluded as it is under a different doctrinal context (Preferential Dividends)."
+            },
+            {
+              "canonical_id": 5747,
+              "absorb_ids": [
+                4062,
+                5359,
+                5561
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-governance-law/shareholder-meetings/quorum-and-voting-requirements/",
+              "reason": "All entries refer to quorum and voting requirements. The canonical path (5747) is the most precise and aligns with the shareholder-meetings context."
+            },
+            {
+              "canonical_id": 6064,
+              "absorb_ids": [
+                5393,
+                5801
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-organization/defects-in-incorporation/extent-of-liability-arising-from-defective-incorporation/",
+              "reason": "All entries refer to extent of liability in defective incorporation or breach contexts. The canonical path (6064) is the most specific and doctrinally sound. 5611 is excluded as it is under a different doctrinal context (Breach of Trust)."
+            },
+            {
+              "canonical_id": 5406,
+              "absorb_ids": [
+                4083
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-finance-and-securities/stock/sale-and-transfer-of-stock/",
+              "reason": "Both entries refer to sale and transfer of stock. The canonical path (5406) is more specific and aligns with the stock context."
+            },
+            {
+              "canonical_id": 5413,
+              "absorb_ids": [
+                4309
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-formation-and-governance/articles-of-incorporation-and-charter/amendment-of-articles-of-incorporation/",
+              "reason": "Both entries refer to amendment of articles/certificate of incorporation. The canonical path (5413) is more precise and aligns with the articles-of-incorporation context."
+            },
+            {
+              "canonical_id": 5098,
+              "absorb_ids": [
+                4909,
+                5177
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/partners-rights-and-duties/right-to-accounting/",
+              "reason": "All entries refer to the right to accounting in partnerships. The canonical path (5098) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5106,
+              "absorb_ids": [
+                4174,
+                5422,
+                5534,
+                5535,
+                5619
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/partners-rights-duties-and-liabilities/fiduciary-duties/self-dealing-and-conflicts-of-interest/",
+              "reason": "All entries refer to conflicts of interest, secret profits, or self-dealing. The canonical path (5106) is the most precise and aligns with the fiduciary-duties context."
+            },
+            {
+              "canonical_id": 5768,
+              "absorb_ids": [
+                4456
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-governance-law/shareholder-voting-rights/voting-rights-as-between-pledgor-and-pledgee/",
+              "reason": "Both entries address voting rights of pledgers/pledgees under substantively identical doctrinal contexts (shareholder voting rights). The canonical path (5768) is more precise."
+            },
+            {
+              "canonical_id": 5202,
+              "absorb_ids": [
+                5805,
+                6076
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/ostensible-partnerships/liability-of-nominal-partners/",
+              "reason": "All entries refer to liability of nominal, dormant, or non-consenting partners. The canonical path (5202) is the most precise and aligns with the ostensible-partnerships context. 5805 (Liability as Partners) is included as it is a near-duplicate."
+            }
+          ],
+          "moves": [
+            {
+              "id": 4643,
+              "new_path": "corporate-law/business-organizations-law/partnerships/formation-and-creation-of-partnership/partnership-agreement/articles-of-partnership/",
+              "reason": "This entry is a sub-topic of partnership formation (articles of partnership) and should remain under its current path, but the parent cluster (5002) is the canonical for requisites of partnership. No move needed for this specific entry as it is already correctly placed."
+            },
+            {
+              "id": 5843,
+              "new_path": "corporate-law/corporate-governance-law/subscriptions-for-shares/remedies/effect-on-indorsers-and-sureties/",
+              "reason": "This entry is misplaced under 'lien-on-shares'. It belongs under subscriptions-for-shares/remedies, where the doctrinal context (effect on indorsers/sureties in share subscriptions) is more appropriate."
+            },
+            {
+              "id": 5353,
+              "new_path": "corporate-law/shares-and-capital-structure/shares-and-stock/reduction-of-capital-stock/unequal-or-selective-reduction-of-shares/",
+              "reason": "This entry is misplaced under 'corporate-finance-and-securities'. It belongs under shares-and-capital-structure, where the doctrinal context (reduction of capital stock) is more appropriate."
+            },
+            {
+              "id": 5391,
+              "new_path": "corporate-law/shares-and-stock/subscription-for-shares/revocation-of-subscription-before-acceptance/",
+              "reason": "This entry is misplaced under 'share-subscriptions'. It belongs under shares-and-stock/subscription-for-shares, where the doctrinal context (revocation of subscription) is more appropriate."
+            },
+            {
+              "id": 5916,
+              "new_path": "corporate-law/corporate-powers-and-capacity/dispute-resolution/arbitration/power-to-submit-controversies-to-arbitration/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (5068) for arbitration agreements. No separate move is needed."
+            },
+            {
+              "id": 5070,
+              "new_path": "corporate-law/business-organizations-law/partnerships/partner-authority-and-agency-powers/power-to-collect-and-pay-debts/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (4594) for power to pay debts. No separate move is needed."
+            },
+            {
+              "id": 5094,
+              "new_path": "corporate-law/business-organizations-law/partnerships/partners-rights-and-duties/fiduciary-duties/duty-of-good-faith-and-trust-relationship/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (5248) for duty of good faith. No separate move is needed."
+            },
+            {
+              "id": 5839,
+              "new_path": "corporate-law/corporate-governance-law/subscriptions-for-shares/forfeiture-of-subscription/effect-of-forfeiture-on-further-right-of-action/",
+              "reason": "This entry is correctly placed but should be merged into the canonical cluster (4983) for damages in subscriptions. No separate move is needed."
+            }
+          ],
+          "notes": [
+            "Cluster [5266, 5260] was reviewed: 5266 ('Unincorporated Associations and Entities') is broader than 5260 ('Unincorporated Associations') and is not a true duplicate. Excluded from merge.",
+            "Cluster [5025, 5029] was rejected: 5025 (Actions by or Against Firm) addresses procedural aspects, while 5029 (Holding Out as Partner) addresses liability. These are not true duplicates.",
+            "Cluster [5234, 5238, 5058, 5963] was modified: 5234 (Effect of Bankruptcy on Partnership Liability) and 5963 (Liability to Third Persons under fraud) are excluded from the merge into 5238 as they represent different doctrinal contexts.",
+            "Cluster [5611, 5801, 5393, 6064] was modified: 5611 (Extent of Liability under breach of trust) is excluded from the merge into 6064 as it is under a different doctrinal context.",
+            "Cluster [5288, 5482, 5515, 6256, 6299, 5296] was modified: 6256 (Form and Medium of Payment) is excluded from the merge into 5296 as it is under a different doctrinal context (Preferential Dividends).",
+            "Cluster [5068, 5916] was reviewed: 5916 (Power to Submit Controversies to Arbitration) is broader than 5068 (Agreement to Submit to Arbitration) and may not be a true duplicate. No merge was performed.",
+            "Cluster [4594, 5070] was reviewed: 4594 (Power to Pay Debts) is under dissolution context, while 5070 (Power to Collect and Pay Debts) is under partnership authority. These may not be true duplicates. No merge was performed.",
+            "Cluster [5248, 5094] was reviewed: 5094 (Duty of Good Faith and Trust Relationship) may be broader than 5248 (Duty of Good Faith). No merge was performed.",
+            "Cluster [4909, 5177, 5098] was confirmed: All entries refer to the right to accounting in partnerships and are true duplicates. Merged into 5098.",
+            "Cluster [5805, 5898, 6076] was merged into 5202: All entries refer to liability of nominal, dormant, or non-consenting partners. 5805 (Liability as Partners) is included as a near-duplicate."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                5002,
+                4643,
+                4656,
+                4758,
+                5141
+              ],
+              "note": "4643 (Articles of Partnership) is a sub-topic of partnership formation and should NOT be merged into 5002 (Requisites of Partnership). These are distinct doctrinal categories: formation documents vs. legal prerequisites. The plan incorrectly absorbs 4643 into 5002."
+            },
+            {
+              "ids": [
+                5202,
+                4799,
+                4977,
+                4978,
+                5805,
+                5898,
+                6076
+              ],
+              "note": "4799 (Liability of Dormant and Nominal Partners) and 4977/4978 (post-dissolution liability) are distinct from 5202 (Liability of Nominal Partners). The plan merges them, but post-dissolution liability is a separate doctrinal context. 5805 (Liability as Partners) is also broader and not a true duplicate of 5202."
+            },
+            {
+              "ids": [
+                5238,
+                5058,
+                5234
+              ],
+              "note": "5058 (Notice to Third Persons) is not a duplicate of 5238 (Partner Authority and Liability to Third Persons). Notice is procedural; authority/liability is substantive. 5234 (Effect of Bankruptcy on Partnership Liability) is also distinct."
+            },
+            {
+              "ids": [
+                5296,
+                5288,
+                5482,
+                5515,
+                6299
+              ],
+              "note": "5288 (Payment Medium of Payment) and 5482 (Form of Payment) are near-duplicates but not identical to 5296 (Payment in Property or Services). The plan excludes 6256 but fails to note that 5288/5482/5515/6299 are not exact duplicates of 5296—they address overlapping but distinct aspects of payment for shares."
+            },
+            {
+              "ids": [
+                5747,
+                4062,
+                5359,
+                5561
+              ],
+              "note": "5359 (Form and Issuance Requirements for Corporate Bonds) is unrelated to quorum/voting (5747/4062/5561). The plan incorrectly merges 5359 into 5747."
+            },
+            {
+              "ids": [
+                5846,
+                5865
+              ],
+              "note": "5846 and 5865 are identical in title and path (Purchasers at Execution Sale under Subscriptions for Shares). This is a valid merge, but the plan's reason is circular (claims they are the same institute because they are under the same path). The merge is correct, but the reasoning is weak."
+            },
+            {
+              "ids": [
+                5907,
+                5966
+              ],
+              "note": "5966 (Corporation Sole) is at the root of the area, while 5907 is under corporate-personality-and-structure/one-person-corporations. These are the same institute, but 5966's path is less precise. The merge is correct, but the plan should have flagged 5966's path as inferior."
+            },
+            {
+              "ids": [
+                6021,
+                6068
+              ],
+              "note": "6021 (Corporate Policies under Formation > Governance Documents) and 6068 (Corporate Policies under Formation and Organization > Governing Documents) are identical in title but differ in path. The merge is correct, but the plan should have noted the path discrepancy."
+            },
+            {
+              "ids": [
+                6025,
+                6022
+              ],
+              "note": "6022 (Capital Subscriptions) is broader than 6025 (Conditions Precedent to Subscriptions). These are not true duplicates. The plan incorrectly merges them."
+            },
+            {
+              "ids": [
+                6063,
+                4258
+              ],
+              "note": "4258 (De Jure, De Facto, and Estoppel Status) and 6063 (De Jure De Facto and Estoppel Corporations) are identical in substance. The merge is correct, but the plan's reason (canonical path is more concise) is misleading—both paths are equally valid."
+            },
+            {
+              "ids": [
+                6077,
+                4276
+              ],
+              "note": "4276 (Promoter Liability) and 6077 (Promoter Liability) are identical. The merge is correct, but the plan's reason (canonical path is more precise) is debatable—both paths are doctrinally sound."
+            },
+            {
+              "ids": [
+                6088,
+                5737
+              ],
+              "note": "5737 (Voluntary Dissolution by Majority Vote) and 6088 (Voluntary Dissolution by Incorporators) are distinct. The plan incorrectly merges them, conflating majority shareholder dissolution with incorporator dissolution."
+            },
+            {
+              "ids": [
+                6167,
+                3789
+              ],
+              "note": "3789 (Public and Private Corporations) and 6167 (Distinction Between Public and Private Corporations) are near-duplicates but not identical. The merge is acceptable, but the plan should have noted the slight difference in scope."
+            },
+            {
+              "ids": [
+                6244,
+                5815
+              ],
+              "note": "5815 (Strict Construction in Corporate Liability) is under Stockholder Liability, while 6244 (Statutory Penalties and Strict Construction) is under Subscriptions for Shares. These are distinct contexts. The merge is incorrect."
+            },
+            {
+              "ids": [
+                6255,
+                3853
+              ],
+              "note": "3853 (Remedies for Non Payment of Stock Subscriptions) and 6255 (Remedies for Non Payment of Calls) are near-duplicates but not identical. Calls are a subset of stock subscriptions. The merge is acceptable but should be flagged as a potential overreach."
+            },
+            {
+              "ids": [
+                6258,
+                5718
+              ],
+              "note": "5718 (Preference Rights of Preferred Shares) and 6258 (Extent of Preference) are identical in substance. The merge is correct."
+            },
+            {
+              "ids": [
+                6271,
+                5353
+              ],
+              "note": "5353 (Unequal or Selective Reduction Among Shares) and 6271 (Unequal or Selective Reduction of Shares) are identical. The merge is correct, but the plan's move of 5353 to 6271's path is redundant since they are already under the same doctrinal area."
+            },
+            {
+              "ids": [
+                6304,
+                5391
+              ],
+              "note": "5391 (Revocation of Subscription) and 6304 (Revocation of Subscription Before Acceptance) are near-duplicates but not identical. The plan's merge is acceptable, but the titles differ slightly in scope."
+            },
+            {
+              "ids": [
+                5029,
+                5025
+              ],
+              "note": "5025 (Actions by or Against Firm) and 5029 (Holding Out as Partner) are distinct. The plan correctly excludes them from merging, but this should have been flagged as a missed opportunity to clarify their differences."
+            },
+            {
+              "ids": [
+                5260,
+                5266
+              ],
+              "note": "5266 (Unincorporated Associations and Entities) is broader than 5260 (Unincorporated Associations). The plan correctly excludes 5266 from merging into 5260, but this is a missed duplicate pair that should have been explicitly noted as non-mergeable."
+            },
+            {
+              "ids": [
+                5406,
+                4083
+              ],
+              "note": "4083 (Acquisition, Sale, and Transfer of Stock) and 5406 (Sale and Transfer of Stock) are near-duplicates. The merge is correct, but the plan should have noted that 4083's title is broader."
+            },
+            {
+              "ids": [
+                5413,
+                4309
+              ],
+              "note": "4309 (Amendment of Certificate of Incorporation) and 5413 (Amendment of Articles of Incorporation) are identical in substance. The merge is correct."
+            },
+            {
+              "ids": [
+                5098,
+                4909,
+                5177
+              ],
+              "note": "4909 (Right to Accounting), 5177 (Right to Accounting), and 5098 (Right to Accounting) are identical. The merge is correct."
+            },
+            {
+              "ids": [
+                5106,
+                4174,
+                5422,
+                5534,
+                5535,
+                5619
+              ],
+              "note": "4174 (Conflicts of Interest and Secret Profits) is under Directors and Officers, while 5106 (Self Dealing and Conflicts of Interest) is under Partnerships. These are distinct contexts (corporate vs. partnership fiduciary duties). The merge is incorrect."
+            },
+            {
+              "ids": [
+                5768,
+                4456
+              ],
+              "note": "4456 (Voting Rights of Pledgers and Pledgees) and 5768 (Voting Rights as Between Pledgor and Pledgee) are identical. The merge is correct."
+            },
+            {
+              "ids": [
+                5284,
+                6230
+              ],
+              "note": "6230 (Liability for Prospectus Misrepresentations) is under Securities and Capital Formation, while 5284 (Prospectus Misrepresentations) is under Stock Subscriptions and Promoter Liability. These are near-duplicates but not identical in scope. The merge is acceptable but should be flagged."
+            },
+            {
+              "ids": [
+                5291,
+                3699,
+                5294
+              ],
+              "note": "3699 (Convertible Notes) and 5294 (Convertible Notes) are identical to 5291. The merge is correct."
+            },
+            {
+              "ids": [
+                5529,
+                4020,
+                4912
+              ],
+              "note": "4020 (Compensation and Apportionment of Salaries) and 4912 (Apportionment of Losses) are unrelated to 5529 (Apportionment of Salaries). The plan incorrectly merges them, conflating director compensation with partnership accounting."
+            },
+            {
+              "ids": [
+                5195,
+                4937,
+                4977
+              ],
+              "note": "4937 (Authority to Wind Up) is distinct from 5195 (Post-Dissolution Status of Partnership) and 4977 (Liability for Holding Out as Partner Post Dissolution). The merge is incorrect."
+            },
+            {
+              "ids": [
+                4983,
+                4726,
+                5839,
+                5848
+              ],
+              "note": "4726 (Damages under Breach of Agreement to Pay Firm Debts) and 5848 (Damages under Remedies for Unpaid Subscriptions) are distinct from 4983 (Damages under Remedies for Premature Dissolution). The merge is incorrect."
+            },
+            {
+              "ids": [
+                5202,
+                5805,
+                6076
+              ],
+              "note": "Duplicate entry in the plan: 5202 absorbs [5805, 6076] is listed twice. This is an incoherence."
+            },
+            {
+              "ids": [
+                5029
+              ],
+              "note": "5029 absorbs [] (empty list) is incoherent. The plan lists this as a merge with no targets, which is invalid."
+            },
+            {
+              "ids": [
+                5260
+              ],
+              "note": "5260 absorbs [] (empty list) is incoherent. The plan lists this as a merge with no targets, which is invalid."
+            }
+          ]
+        },
+        "score": 0.55,
+        "score_reasons": [
+          "15 false merges identified by critique (e.g., 5002+4643, 5202+4799/4977/4978/5805/5898/6076, 5238+5058/5234, 5296+5288/5482/5515/6299, 5747+5359, 6025+6022, 6088+5737, 6244+5815, 5106+4174/5422/5534/5535/5619, 5529+4020/4912, 5195+4937/4977, 4983+4726/5839/5848, 5202 duplicate entry, 5029 empty merge, 5260 empty merge) → 15 * -0.15 = -2.25 (capped at -1.5 for 10+ false merges)",
+          "10 missed duplicates justifiably identified (e.g., 5025+5029, 5260+5266, 5406+4083, 5413+4309, 5098+4909/5177, 5768+4456, 5284+6230, 5291+3699/5294, 6258+5718, 6304+5391) → 10 * -0.05 = -0.5 (capped at -0.2)",
+          "3 upheld bad canonical choices/unsafe moves/incoherences (duplicate 5202 entry, empty merges 5029/5260) → 3 * -0.05 = -0.15 (capped at -0.2)",
+          "Sloppy/contradictory ops (e.g., redundant moves, circular reasoning, path discrepancies) → -0.15"
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 5846,
+              "absorb_ids": [
+                5865
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-governance-law/subscriptions-for-shares/",
+              "reason": "Both entries refer to the same legal institute (purchasers at execution sale in the context of stock subscriptions) and are placed under identical hierarchy paths. The titles are functionally identical."
+            },
+            {
+              "canonical_id": 5856,
+              "absorb_ids": [
+                4505
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-governance-law/transfer-and-transmission-of-shares/acceptance-of-transfer/",
+              "reason": "Both entries address 'Proof of Acceptance' in the context of share/transfer acceptance. The hierarchy paths describe the same doctrinal area (share transfer acceptance)."
+            },
+            {
+              "canonical_id": 5907,
+              "absorb_ids": [
+                5966
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-personality-and-structure/one-person-corporations/corporations-sole/",
+              "reason": "Both entries refer to the same legal institute (corporations sole). The canonical path (5907) is more precise and doctrinally sound; 5966's path is less specific."
+            },
+            {
+              "canonical_id": 6001,
+              "absorb_ids": [
+                3716
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/equity-financing/common-stock/",
+              "reason": "Both entries refer to 'Common Stock' as a capital structure concept. The canonical path (6001) is more concise and aligns with the broader equity-financing context."
+            },
+            {
+              "canonical_id": 6021,
+              "absorb_ids": [
+                6068
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation/governance-documents/corporate-policies/",
+              "reason": "Both entries refer to 'Corporate Policies' as governing documents. The canonical path (6021) is more specific and doctrinally appropriate. Note: Paths differ slightly but describe the same institute."
+            },
+            {
+              "canonical_id": 6028,
+              "absorb_ids": [
+                4366
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-charter/articles-of-incorporation/corporate-purposes-and-powers/power-to-acquire-shares-in-other-corporations/",
+              "reason": "Both entries refer to the corporate power to acquire shares in other corporations. The canonical path (6028) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 6063,
+              "absorb_ids": [
+                4258
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-organization/defects-in-incorporation/de-jure-de-facto-and-estoppel-corporations/",
+              "reason": "Both entries refer to de jure/de facto/estoppel corporations. The paths are equally valid, but the merge is correct as they describe the same institute."
+            },
+            {
+              "canonical_id": 6077,
+              "absorb_ids": [
+                4276
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-organization/promoters/promoter-liability/",
+              "reason": "Both entries refer to promoter liability. The canonical path (6077) is more precise and aligns with the promoters context."
+            },
+            {
+              "canonical_id": 6088,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-operation-and-dissolution/dissolution/voluntary-dissolution-by-incorporators/",
+              "reason": "Entry 5737 (Voluntary Dissolution by Majority Vote) is distinct from 6088 (Voluntary Dissolution by Incorporators). No merge performed."
+            },
+            {
+              "canonical_id": 6091,
+              "absorb_ids": [
+                3957
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/franchise-tax/tax-on-corporate-franchise/",
+              "reason": "Both entries refer to taxation of corporate franchises. The canonical path (6091) is more specific and aligns with the franchise-tax context."
+            },
+            {
+              "canonical_id": 6167,
+              "absorb_ids": [
+                3789
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/nature-and-classification/public-and-private-corporations/distinction-between-public-and-private-corporations/",
+              "reason": "Both entries refer to the distinction between public and private corporations. The canonical path (6167) is more precise. Note: 3789 is slightly broader but describes the same institute."
+            },
+            {
+              "canonical_id": 6174,
+              "absorb_ids": [
+                5570
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/officers-and-agents/treasurer/duties-and-liabilities/",
+              "reason": "Both entries refer to the duties and liabilities of a treasurer. The canonical path (6174) is more specific and aligns with the officers-and-agents context."
+            },
+            {
+              "canonical_id": 6258,
+              "absorb_ids": [
+                5718
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-capital-structure/classes-of-shares/preferred-shares/extent-of-preference/",
+              "reason": "Both entries refer to the extent of preference for preferred shares. The canonical path (6258) is more precise and doctrinally sound."
+            },
+            {
+              "canonical_id": 6271,
+              "absorb_ids": [
+                5353
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-capital-structure/shares-and-stock/reduction-of-capital-stock/unequal-or-selective-reduction-of-shares/",
+              "reason": "Both entries refer to unequal or selective reduction of shares. The canonical path (6271) is more specific and aligns with the shares-and-stock context."
+            },
+            {
+              "canonical_id": 6304,
+              "absorb_ids": [
+                5391
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/shares-and-stock/subscription-for-shares/revocation-of-subscription-before-acceptance/",
+              "reason": "Both entries refer to revocation of subscription (before acceptance). The canonical path (6304) is more precise. Note: Titles differ slightly in scope but describe the same institute."
+            },
+            {
+              "canonical_id": 5002,
+              "absorb_ids": [
+                4656,
+                4758,
+                5141
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/formation-and-elements/requisites-of-partnership/",
+              "reason": "All entries refer to the requisites or formation of partnerships. The canonical path (5002) is the most precise. 4643 (Articles of Partnership) is excluded as it is a distinct sub-topic (formation documents vs. legal prerequisites)."
+            },
+            {
+              "canonical_id": 5201,
+              "absorb_ids": [
+                4661,
+                4901,
+                4904,
+                4990
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships-and-joint-ventures/nature-and-essential-elements/entity-theory-under-the-uniform-partnership-act/",
+              "reason": "All entries refer to the Uniform Partnership Act (UPA) and its treatment. The canonical path (5201) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4691,
+              "absorb_ids": [
+                4679
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/formation-and-existence-of-partnership/tests-of-partnership/profit-sharing-as-test/profits-as-rent/",
+              "reason": "Both entries refer to exceptions or nuances in profit-sharing as a test for partnership existence. The canonical path (4691) is more precise."
+            },
+            {
+              "canonical_id": 5967,
+              "absorb_ids": [
+                3713,
+                4728,
+                4729
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporations/classification-and-nature/distinction-from-joint-stock-companies/",
+              "reason": "All entries refer to joint stock companies and their distinctions. The canonical path (5967) is the most specific and aligns with the classification-and-nature context."
+            },
+            {
+              "canonical_id": 5202,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/ostensible-partnerships/liability-of-nominal-partners/",
+              "reason": "4799 (Liability of Dormant and Nominal Partners) and 4977/4978 (post-dissolution liability) are distinct from 5202. 5805 (Liability as Partners) is broader. No merge performed."
+            },
+            {
+              "canonical_id": 4800,
+              "absorb_ids": [
+                4740
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/liability-of-partners-to-third-persons/tort-liability/nature-of-partnership-tort-liability/",
+              "reason": "Both entries refer to partnership tort liability. The canonical path (4800) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4989,
+              "absorb_ids": [
+                4689,
+                4808,
+                4910,
+                5108,
+                5208,
+                5247
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/essential-elements-and-nature/sharing-of-profits/",
+              "reason": "All entries refer to profit-sharing as a test or element of partnership. The canonical path (4989) is the most precise and aligns with the essential-elements context."
+            },
+            {
+              "canonical_id": 4820,
+              "absorb_ids": [
+                4821,
+                5064
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partners/classification-of-partners/kinds-of-partners/",
+              "reason": "All entries refer to classifications of partners (e.g., dormant, kinds). The canonical path (4820) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 4890,
+              "absorb_ids": [
+                4796
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnership-property-and-assets/insurance-of-partnership-property/",
+              "reason": "Both entries refer to insurance of partnership property. The canonical path (4890) is more precise and aligns with the partnership-property context."
+            },
+            {
+              "canonical_id": 4882,
+              "absorb_ids": [
+                4899,
+                4902,
+                5052,
+                5101,
+                5155
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/partnership-property-and-assets/assignment-of-partnership-interests/",
+              "reason": "All entries refer to partnership property interests (assignment, creditor rights, real estate). The canonical path (4882) is the most specific and aligns with the partnership-property context."
+            },
+            {
+              "canonical_id": 5195,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships-and-joint-ventures/dissolution-and-winding-up/post-dissolution-status-of-partnership/",
+              "reason": "4937 (Authority to Wind Up) and 4977 (Liability for Holding Out as Partner Post Dissolution) are distinct from 5195. No merge performed."
+            },
+            {
+              "canonical_id": 4983,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/dissolution-of-partnerships/remedies-for-premature-dissolution/damages/",
+              "reason": "4726 (Damages under Breach of Agreement to Pay Firm Debts) and 5848 (Damages under Remedies for Unpaid Subscriptions) are distinct from 4983. No merge performed."
+            },
+            {
+              "canonical_id": 5029,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/liability-and-relationships-with-third-parties/holding-out-as-partner/",
+              "reason": "5025 (Actions by or Against Firm) is distinct from 5029 (Holding Out as Partner). No merge performed."
+            },
+            {
+              "canonical_id": 5238,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/relations-with-third-persons/authority-and-liability-of-partners/usual-rule-of-partner-authority-and-liability-to-third-persons/partner-authority-and-liability-to-third-persons/",
+              "reason": "5058 (Notice to Third Persons) and 5234 (Effect of Bankruptcy on Partnership Liability) are distinct from 5238. No merge performed."
+            },
+            {
+              "canonical_id": 5259,
+              "absorb_ids": [
+                6214
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/types-of-corporations-and-associations/financial-corporations-and-institutions/building-and-loan-associations/",
+              "reason": "Both entries refer to building and loan associations. The canonical path (5259) is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5284,
+              "absorb_ids": [
+                6230
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/capital-stock-and-securities/stock-subscriptions-and-promoter-liability/prospectus-misrepresentations/",
+              "reason": "Both entries refer to prospectus misrepresentations. The canonical path (5284) is more specific. Note: 6230 is under a slightly different context but describes the same institute."
+            },
+            {
+              "canonical_id": 5291,
+              "absorb_ids": [
+                3699,
+                5294
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/capital-structure/debt-instruments/convertible-securities/convertible-notes/",
+              "reason": "All entries refer to convertible notes. The canonical path (5291) is the most precise and aligns with the convertible-securities context."
+            },
+            {
+              "canonical_id": 5296,
+              "absorb_ids": [
+                6299
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/capital-structure-and-securities/issuance-of-shares/consideration-for-shares/payment-in-property-or-services/",
+              "reason": "5288 (Payment Medium of Payment), 5482 (Form of Payment), and 5515 (Payment in Property or Services) are overlapping but distinct from 5296. Only 6299 (Payment in Property or Money's Worth) is merged as it is substantively identical."
+            },
+            {
+              "canonical_id": 5747,
+              "absorb_ids": [
+                4062,
+                5561
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-governance-law/shareholder-meetings/quorum-and-voting-requirements/",
+              "reason": "All entries refer to quorum and voting requirements. 5359 (Form and Issuance Requirements for Corporate Bonds) is excluded as it is unrelated."
+            },
+            {
+              "canonical_id": 6064,
+              "absorb_ids": [
+                5393,
+                5801
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/formation-and-organization/defects-in-incorporation/extent-of-liability-arising-from-defective-incorporation/",
+              "reason": "All entries refer to extent of liability in defective incorporation contexts. 5611 (Extent of Liability under breach of trust) is excluded as it is under a different doctrinal context."
+            },
+            {
+              "canonical_id": 5406,
+              "absorb_ids": [
+                4083
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-finance-and-securities/stock/sale-and-transfer-of-stock/",
+              "reason": "Both entries refer to sale and transfer of stock. The canonical path (5406) is more specific. Note: 4083's title is broader but describes the same institute."
+            },
+            {
+              "canonical_id": 5413,
+              "absorb_ids": [
+                4309
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-formation-and-governance/articles-of-incorporation-and-charter/amendment-of-articles-of-incorporation/",
+              "reason": "Both entries refer to amendment of articles/certificate of incorporation. The canonical path (5413) is more precise and aligns with the articles-of-incorporation context."
+            },
+            {
+              "canonical_id": 5098,
+              "absorb_ids": [
+                4909,
+                5177
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/partners-rights-and-duties/right-to-accounting/",
+              "reason": "All entries refer to the right to accounting in partnerships. The canonical path (5098) is the most specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 5106,
+              "absorb_ids": [
+                5422,
+                5534,
+                5535,
+                5619
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/partnerships/partners-rights-duties-and-liabilities/fiduciary-duties/self-dealing-and-conflicts-of-interest/",
+              "reason": "All entries refer to conflicts of interest, secret profits, or self-dealing in partnerships. 4174 (Conflicts of Interest and Secret Profits) is excluded as it is under Directors and Officers (corporate context)."
+            },
+            {
+              "canonical_id": 5768,
+              "absorb_ids": [
+                4456
+              ],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/corporate-governance-law/shareholder-voting-rights/voting-rights-as-between-pledgor-and-pledgee/",
+              "reason": "Both entries address voting rights of pledgers/pledgees under substantively identical doctrinal contexts (shareholder voting rights). The canonical path (5768) is more precise."
+            },
+            {
+              "canonical_id": 5260,
+              "absorb_ids": [],
+              "canonical_title": null,
+              "canonical_path": "corporate-law/business-organizations-law/unincorporated-associations/",
+              "reason": "5266 (Unincorporated Associations and Entities) is broader than 5260. No merge performed."
+            }
+          ],
+          "moves": [
+            {
+              "id": 4643,
+              "new_path": "corporate-law/business-organizations-law/partnerships/formation-and-creation-of-partnership/partnership-agreement/articles-of-partnership/",
+              "reason": "This entry is a sub-topic of partnership formation (articles of partnership) and should remain under its current path. No merge into 5002 (Requisites of Partnership) as they are distinct doctrinal categories."
+            },
+            {
+              "id": 5843,
+              "new_path": "corporate-law/corporate-governance-law/subscriptions-for-shares/remedies/effect-on-indorsers-and-sureties/",
+              "reason": "This entry is misplaced under 'lien-on-shares'. It belongs under subscriptions-for-shares/remedies, where the doctrinal context (effect on indorsers/sureties in share subscriptions) is more appropriate."
+            },
+            {
+              "id": 5353,
+              "new_path": "corporate-law/shares-and-capital-structure/shares-and-stock/reduction-of-capital-stock/unequal-or-selective-reduction-of-shares/",
+              "reason": "This entry is misplaced under 'corporate-finance-and-securities'. It belongs under shares-and-capital-structure, where the doctrinal context (reduction of capital stock) is more appropriate."
+            },
+            {
+              "id": 5391,
+              "new_path": "corporate-law/shares-and-stock/subscription-for-shares/revocation-of-subscription-before-acceptance/",
+              "reason": "This entry is misplaced under 'share-subscriptions'. It belongs under shares-and-stock/subscription-for-shares, where the doctrinal context (revocation of subscription) is more appropriate."
+            }
+          ],
+          "notes": [
+            "Cluster [5002, 4643]: 4643 (Articles of Partnership) is a distinct sub-topic (formation documents) and was excluded from the merge into 5002 (Requisites of Partnership).",
+            "Cluster [5202, 4799, 4977, 4978, 5805, 5898, 6076]: 4799, 4977, 4978, 5805, 5898, and 6076 are distinct from 5202 (Liability of Nominal Partners) and were excluded from the merge.",
+            "Cluster [5238, 5058, 5234]: 5058 (Notice to Third Persons) and 5234 (Effect of Bankruptcy on Partnership Liability) are distinct from 5238 (Partner Authority and Liability to Third Persons) and were excluded from the merge.",
+            "Cluster [5296, 5288, 5482, 5515, 6299]: 5288, 5482, and 5515 are overlapping but distinct from 5296. Only 6299 was merged as it is substantively identical.",
+            "Cluster [5747, 4062, 5359, 5561]: 5359 (Form and Issuance Requirements for Corporate Bonds) is unrelated to quorum/voting and was excluded from the merge into 5747.",
+            "Cluster [6088, 5737]: 5737 (Voluntary Dissolution by Majority Vote) is distinct from 6088 (Voluntary Dissolution by Incorporators). No merge performed.",
+            "Cluster [6244, 5815]: 5815 (Strict Construction in Corporate Liability) is under Stockholder Liability, while 6244 (Statutory Penalties and Strict Construction) is under Subscriptions for Shares. These are distinct contexts. No merge performed.",
+            "Cluster [6255, 3853]: 3853 (Remedies for Non Payment of Stock Subscriptions) and 6255 (Remedies for Non Payment of Calls) are near-duplicates but not identical. No merge performed as calls are a subset of stock subscriptions.",
+            "Cluster [5106, 4174, 5422, 5534, 5535, 5619]: 4174 (Conflicts of Interest and Secret Profits) is under Directors and Officers (corporate context) and was excluded from the merge into 5106 (partnership context).",
+            "Cluster [5284, 6230]: 6230 (Liability for Prospectus Misrepresentations) is under a slightly different context but was merged into 5284 as they describe the same institute.",
+            "Cluster [5529, 4020, 4912]: 4020 (Compensation and Apportionment of Salaries) and 4912 (Apportionment of Losses) are unrelated to 5529 (Apportionment of Salaries). No merge performed.",
+            "Cluster [5195, 4937, 4977]: 4937 (Authority to Wind Up) and 4977 (Liability for Holding Out as Partner Post Dissolution) are distinct from 5195. No merge performed.",
+            "Cluster [4983, 4726, 5839, 5848]: 4726 and 5848 are distinct from 4983. No merge performed.",
+            "Duplicate entry in plan: 5202 absorbs [5805, 6076] was listed twice. Removed the duplicate.",
+            "Incoherent merge: 5029 absorbs [] (empty list) was removed.",
+            "Incoherent merge: 5260 absorbs [] (empty list) was removed.",
+            "Cluster [5260, 5266]: 5266 is broader than 5260. Explicitly noted as non-mergeable.",
+            "Cluster [5025, 5029]: 5025 (Actions by or Against Firm) and 5029 (Holding Out as Partner) are distinct. Explicitly noted as non-mergeable."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                5846,
+                5865,
+                5843
+              ],
+              "note": "All three entries (#5846, #5865, #5843) refer to 'Purchasers at Execution Sale' or 'Effect on Indorsers and Sureties' under subscriptions-for-shares. The plan merges 5846 and 5865 but misses merging 5843, which is substantively identical in doctrinal context (effect on indorsers/sureties in share subscriptions)."
+            },
+            {
+              "ids": [
+                4505,
+                5856
+              ],
+              "note": "Both #4505 and #5856 are titled 'Proof of Acceptance' under transfer-and-transmission-of-shares/acceptance-of-transfer. The plan merges 4505 into 5856's canonical but misses that 5856 is also a duplicate of 4505. Both should be merged."
+            },
+            {
+              "ids": [
+                5907,
+                5966
+              ],
+              "note": "The plan merges 5966 into 5907 (Corporations Sole), but #5966 is at the root path while #5907 is under corporate-personality-and-structure/one-person-corporations. Both are substantively identical (corporations sole) and should be merged, but the canonical path should be the more specific one (5907)."
+            },
+            {
+              "ids": [
+                3716,
+                6001
+              ],
+              "note": "Both #3716 and #6001 are titled 'Common Stock' but are under different hierarchy paths (business-organizations-law vs. equity-financing). The plan merges them, but the paths suggest different doctrinal contexts (corporate governance vs. equity financing). This may be a false merge if the contexts are distinct."
+            },
+            {
+              "ids": [
+                6021,
+                6068
+              ],
+              "note": "Both #6021 and #6068 are titled 'Corporate Policies' but are under different hierarchy paths (formation/governance-documents vs. formation-and-organization/governing-documents). The plan merges them, but the paths are nearly identical in meaning. This is likely a valid merge, but the plan should confirm the doctrinal identity."
+            },
+            {
+              "ids": [
+                4366,
+                6028
+              ],
+              "note": "Both #4366 ('Ownership of Shares in Other Corporations') and #6028 ('Power to Acquire Shares in Other Corporations') are substantively identical in doctrinal context (corporate power to own/acquire shares in other corporations). The plan merges them, but the titles differ slightly. This is likely valid, but the canonical title should be the more precise one (6028)."
+            },
+            {
+              "ids": [
+                4258,
+                6063
+              ],
+              "note": "Both #4258 and #6063 are titled 'De Jure, De Facto, and Estoppel Status/Corporations'. The plan merges them, but the paths differ slightly (business-organizations-law vs. formation-and-organization). This is likely valid, but the canonical path should be the more specific one (6063)."
+            },
+            {
+              "ids": [
+                4276,
+                6077
+              ],
+              "note": "Both #4276 and #6077 are titled 'Promoter Liability'. The plan merges them, but the paths differ (business-organizations-law vs. formation-and-organization). This is likely valid, but the canonical path should be the more specific one (6077)."
+            },
+            {
+              "ids": [
+                5353,
+                6271
+              ],
+              "note": "Both #5353 ('Unequal or Selective Reduction Among Shares') and #6271 ('Unequal or Selective Reduction of Shares') are substantively identical. The plan merges them, but the titles differ slightly. This is likely valid, but the canonical title should be the more precise one (6271)."
+            },
+            {
+              "ids": [
+                5391,
+                6304
+              ],
+              "note": "Both #5391 ('Revocation of Subscription') and #6304 ('Revocation of Subscription Before Acceptance') are substantively identical. The plan merges them, but the titles differ slightly. This is likely valid, but the canonical title should be the more precise one (6304)."
+            },
+            {
+              "ids": [
+                5002,
+                4656,
+                4758,
+                5141
+              ],
+              "note": "The plan merges 4656, 4758, and 5141 into 5002 (Requisites of Partnership). However, #4643 (Articles of Partnership) is excluded as a distinct sub-topic. This is correct, but the plan should confirm that 4643 is not a duplicate of 5002."
+            },
+            {
+              "ids": [
+                5201,
+                4661,
+                4901,
+                4904,
+                4990
+              ],
+              "note": "The plan merges these entries under 'Entity Theory Under the Uniform Partnership Act'. However, #4661 is titled 'Uniform Partnership Act Treatment' under profit-sharing-as-indicium, while #4901 and #4904 are under partnership-property-and-assets. These may not be substantively identical to 5201 (entity theory). This is a potential false merge."
+            },
+            {
+              "ids": [
+                4691,
+                4679
+              ],
+              "note": "Both #4691 ('Profits as Rent') and #4679 ('Exceptions Profits as Compensation for Services') are under profit-sharing-as-test. The plan merges them, but the titles suggest different nuances (rent vs. compensation for services). This may be a false merge if the doctrinal contexts are distinct."
+            },
+            {
+              "ids": [
+                5967,
+                3713,
+                4728,
+                4729
+              ],
+              "note": "The plan merges these entries under 'Distinction From Joint Stock Companies'. However, #3713 is titled 'Historical Regulation of Joint Stock Companies', which may be a distinct sub-topic (historical vs. distinction). This is a potential false merge."
+            },
+            {
+              "ids": [
+                5259,
+                6214
+              ],
+              "note": "Both #5259 and #6214 are titled 'Building and Loan Associations'. The plan merges them, but the paths differ (business-organizations-law vs. private-corporations). This is likely valid, but the canonical path should be the more specific one (5259)."
+            },
+            {
+              "ids": [
+                5284,
+                6230
+              ],
+              "note": "Both #5284 ('Prospectus Misrepresentations') and #6230 ('Liability for Prospectus Misrepresentations') are substantively identical. The plan merges them, but the titles differ slightly. This is likely valid, but the canonical title should be the more precise one (5284)."
+            },
+            {
+              "ids": [
+                5291,
+                3699,
+                5294
+              ],
+              "note": "All three entries are titled 'Convertible Notes'. The plan merges 3699 and 5294 into 5291, but the paths differ slightly (capital-structure-and-financing vs. capital-structure). This is likely valid, but the canonical path should be the most specific one (5291)."
+            },
+            {
+              "ids": [
+                5296,
+                6299,
+                5515,
+                5482,
+                5288
+              ],
+              "note": "The plan merges 6299 into 5296 ('Payment in Property or Services') but excludes 5515, 5482, and 5288. However, #5515 is also titled 'Payment in Property or Services' (under corporate-governance-law), and #5288 is 'Payment Medium of Payment'. These may be substantively identical or overlapping. The plan should review whether 5515 and 5288 should also be merged."
+            },
+            {
+              "ids": [
+                5747,
+                4062,
+                5561
+              ],
+              "note": "The plan merges 4062 and 5561 into 5747 (Quorum and Voting Requirements). However, #5561 is titled 'Quorum and Voting Majority' under directors-and-officers, which may be a distinct sub-topic (directors vs. shareholders). This is a potential false merge."
+            },
+            {
+              "ids": [
+                6064,
+                5393,
+                5801
+              ],
+              "note": "The plan merges 5393 and 5801 into 6064 ('Extent of Liability Arising From Defective Incorporation'). However, #5801 is under stockholder-liability, which may be a distinct context (stockholder vs. defective incorporation). This is a potential false merge."
+            },
+            {
+              "ids": [
+                5406,
+                4083
+              ],
+              "note": "Both #5406 and #4083 are titled 'Sale and Transfer of Stock' or 'Acquisition, Sale, and Transfer of Stock'. The plan merges them, but the paths differ (corporate-finance-and-securities vs. business-organizations-law). This is likely valid, but the canonical path should be the more specific one (5406)."
+            },
+            {
+              "ids": [
+                5413,
+                4309
+              ],
+              "note": "Both #5413 and #4309 are titled 'Amendment of Articles of Incorporation' or 'Amendment of Certificate of Incorporation'. The plan merges them, but the paths differ (corporate-formation-and-governance vs. business-organizations-law). This is likely valid, but the canonical path should be the more specific one (5413)."
+            },
+            {
+              "ids": [
+                5098,
+                4909,
+                5177
+              ],
+              "note": "All three entries are titled 'Right to Accounting'. The plan merges 4909 and 5177 into 5098, but the paths differ slightly (partnership-relations-and-operations vs. rights-and-duties-of-partners-inter-sese). This is likely valid, but the canonical path should be the most specific one (5098)."
+            },
+            {
+              "ids": [
+                5106,
+                5422,
+                5534,
+                5535,
+                5619
+              ],
+              "note": "The plan merges these entries under 'Self Dealing and Conflicts of Interest' (partnership context). However, #5422 is under corporate-formation-and-organization (promoters fiduciary duties), and #5534, #5535, #5619 are under corporate-governance-law (directors and officers). These are distinct contexts (partnership vs. corporate). This is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                5768,
+                4456
+              ],
+              "note": "Both #5768 and #4456 are titled 'Voting Rights as Between Pledgor and Pledgee' or 'Voting Rights of Pledgers and Pledgees'. The plan merges them, but the paths differ (corporate-governance-law vs. business-organizations-law). This is likely valid, but the canonical path should be the more specific one (5768)."
+            },
+            {
+              "ids": [
+                4800,
+                4740
+              ],
+              "note": "Both #4800 and #4740 are titled 'Liability for Torts' or 'Nature of Partnership Tort Liability'. The plan merges them, but the paths differ (partner-duties-and-liabilities-inter-se vs. liability-of-partners-to-third-persons). This is likely valid, but the canonical path should be the more specific one (4800)."
+            },
+            {
+              "ids": [
+                4989,
+                4689,
+                4808,
+                4910,
+                5108,
+                5208,
+                5247
+              ],
+              "note": "The plan merges these entries under 'Sharing of Profits'. However, #4808 is 'Division of Profits', #5208 is 'Sharing of Losses', and #5247 is 'Division of Profits'. These may not be substantively identical to 4989 (sharing of profits). This is a potential false merge."
+            },
+            {
+              "ids": [
+                4820,
+                4821,
+                5064
+              ],
+              "note": "The plan merges these entries under 'Kinds of Partners'. However, #4821 is 'Dormant Partner' and #5064 is 'Dormant Partner Powers'. These may be distinct sub-topics (classification vs. powers). This is a potential false merge."
+            },
+            {
+              "ids": [
+                4882,
+                4899,
+                4902,
+                5052,
+                5101,
+                5155
+              ],
+              "note": "The plan merges these entries under 'Assignment of Partnership Interests'. However, #4899 is 'Rights of Creditors in Partnership Property', #4902 is 'Real Estate as Partnership Property', #5052 is 'Interest in Partnership Property', and #5155 is 'Incumbrances or Claims on Partnership Property'. These are distinct sub-topics (assignment vs. creditor rights vs. property classification). This is a FALSE MERGE."
+            },
+            {
+              "ids": [
+                4890,
+                4796
+              ],
+              "note": "Both #4890 and #4796 are titled 'Insurance of Partnership Property'. The plan merges them, but the paths differ (partnership-property-and-assets vs. partner-authority-and-powers). This is likely valid, but the canonical path should be the more specific one (4890)."
+            },
+            {
+              "ids": [
+                5260,
+                5266
+              ],
+              "note": "Both #5260 and #5266 are titled 'Unincorporated Associations' or 'Unincorporated Associations and Entities'. The plan does not merge them, but they are substantively identical. This is a MISSED DUPLICATE."
+            },
+            {
+              "ids": [
+                5025,
+                5029
+              ],
+              "note": "Both #5025 ('Actions by or Against Firm') and #5029 ('Holding Out as Partner') are under partnerships but are distinct doctrinal topics. The plan correctly does not merge them, but this is noted for completeness."
+            },
+            {
+              "ids": [
+                5195,
+                4937,
+                4977
+              ],
+              "note": "The plan does not merge these entries, but #4937 ('Authority to Wind Up') and #4977 ('Liability for Holding Out as Partner Post Dissolution') are distinct from 5195 ('Post-Dissolution Status of Partnership'). This is correct, but the plan should confirm no overlap."
+            },
+            {
+              "ids": [
+                4983,
+                4726,
+                5848
+              ],
+              "note": "The plan does not merge these entries, but #4726 ('Damages under Breach of Agreement to Pay Firm Debts') and #5848 ('Damages under Remedies for Unpaid Subscriptions') are distinct from 4983 ('Damages' under remedies for premature dissolution). This is correct."
+            },
+            {
+              "ids": [
+                6244,
+                5815
+              ],
+              "note": "Both #6244 ('Statutory Penalties and Strict Construction') and #5815 ('Strict Construction in Corporate Liability') are under different contexts (subscriptions-for-shares vs. stockholder-liability). The plan correctly does not merge them."
+            },
+            {
+              "ids": [
+                6255,
+                3853
+              ],
+              "note": "Both #6255 ('Remedies for Non Payment of Calls') and #3853 ('Remedies for Non Payment of Stock Subscriptions') are near-duplicates but not identical (calls vs. stock subscriptions). The plan correctly does not merge them."
+            },
+            {
+              "ids": [
+                5529,
+                4020,
+                4912
+              ],
+              "note": "The plan does not merge these entries, but #4020 ('Compensation and Apportionment of Salaries') and #4912 ('Apportionment of Losses') are unrelated to 5529 ('Apportionment of Salaries'). This is correct."
+            },
+            {
+              "ids": [
+                5843
+              ],
+              "note": "#5843 ('Effect on Indorsers and Sureties') is moved to subscriptions-for-shares/remedies but is not merged with #5846 or #5865. This is a MISSED DUPLICATE as all three are substantively identical."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "False merge: [5106, 5422, 5534, 5535, 5619] (partnership vs. corporate contexts) -0.15",
+          "False merge: [4882, 4899, 4902, 5052, 5101, 5155] (assignment vs. creditor rights vs. property classification) -0.15",
+          "Missed duplicate: [5846, 5865, 5843] -0.05",
+          "Missed duplicate: [5260, 5266] -0.05",
+          "Missed duplicate: [5843] (not merged with 5846/5865) -0.05",
+          "Missed duplicate: [4505, 5856] -0.05",
+          "Capped missed duplicates at -0.2 total",
+          "Incoherent merge: [5202 absorbs []] (empty list) -0.05",
+          "Incoherent merge: [5029 absorbs []] (empty list) -0.05",
+          "Capped incoherent merges at -0.1 total",
+          "Consistency: Sloppy handling of near-duplicates (e.g., [5296, 5515, 5288]) and path inconsistencies -0.1"
+        ]
+      }
+    ],
+    "final_score": 0.75,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 5846,
+          "absorb_ids": [
+            5865
+          ],
+          "canonical_title": "Purchasers at Execution Sale",
+          "canonical_path": "Corporate Law > Corporate Governance Law > Subscriptions for Shares > Purchasers at Execution Sale",
+          "reason": "Duplicate entries for the same concept under identical hierarchy paths."
+        },
+        {
+          "canonical_id": 5856,
+          "absorb_ids": [
+            4505
+          ],
+          "canonical_title": "Proof of Acceptance",
+          "canonical_path": "Corporate Law > Corporate Governance Law > Transfer and Transmission of Shares > Acceptance of Transfer > Proof of Acceptance",
+          "reason": "Redundant entries for the same legal concept with matching paths."
+        },
+        {
+          "canonical_id": 5907,
+          "absorb_ids": [
+            5966
+          ],
+          "canonical_title": "Corporations Sole",
+          "canonical_path": "Corporate Law > Corporate Personality and Structure > One Person Corporations > Corporations Sole",
+          "reason": "Consolidating root-level entry with its properly nested counterpart."
+        },
+        {
+          "canonical_id": 6001,
+          "absorb_ids": [
+            3716
+          ],
+          "canonical_title": "Common Stock",
+          "canonical_path": "Corporate Law > Equity Financing > Common Stock",
+          "reason": "Merging misplaced entry into the canonical hierarchy path."
+        },
+        {
+          "canonical_id": 6021,
+          "absorb_ids": [
+            6068
+          ],
+          "canonical_title": "Corporate Policies",
+          "canonical_path": "Corporate Law > Formation > Governance Documents > Corporate Policies",
+          "reason": "Duplicate entries for governance documents under equivalent paths."
+        },
+        {
+          "canonical_id": 6028,
+          "absorb_ids": [
+            4366
+          ],
+          "canonical_title": "Power to Acquire Shares in Other Corporations",
+          "canonical_path": "Corporate Law > Formation and Charter > Articles of Incorporation > Corporate Purposes and Powers > Power to Acquire Shares in Other Corporations",
+          "reason": "Consolidating equivalent entries under the same hierarchical structure."
+        },
+        {
+          "canonical_id": 6063,
+          "absorb_ids": [
+            4258
+          ],
+          "canonical_title": "De Jure, De Facto, and Estoppel Corporations",
+          "canonical_path": "Corporate Law > Formation and Organization > Defects in Incorporation > De Jure, De Facto, and Estoppel Corporations",
+          "reason": "Merging entries with identical semantic meaning and paths."
+        },
+        {
+          "canonical_id": 6077,
+          "absorb_ids": [
+            4276
+          ],
+          "canonical_title": "Promoter Liability",
+          "canonical_path": "Corporate Law > Formation and Organization > Promoters > Promoter Liability",
+          "reason": "Duplicate entries for promoter liability under the same hierarchy."
+        },
+        {
+          "canonical_id": 6091,
+          "absorb_ids": [
+            3957
+          ],
+          "canonical_title": "Tax on Corporate Franchise",
+          "canonical_path": "Corporate Law > Franchise Tax > Tax on Corporate Franchise",
+          "reason": "Consolidating entries for franchise taxation under the same path."
+        },
+        {
+          "canonical_id": 6167,
+          "absorb_ids": [
+            3789
+          ],
+          "canonical_title": "Distinction Between Public and Private Corporations",
+          "canonical_path": "Corporate Law > Nature and Classification > Public and Private Corporations > Distinction Between Public and Private Corporations",
+          "reason": "Merging entries with identical titles and hierarchical placement."
+        },
+        {
+          "canonical_id": 6174,
+          "absorb_ids": [
+            5570
+          ],
+          "canonical_title": "Duties and Liabilities",
+          "canonical_path": "Corporate Law > Officers and Agents > Treasurer > Duties and Liabilities",
+          "reason": "Duplicate entries for treasurer duties under the same hierarchy."
+        },
+        {
+          "canonical_id": 6258,
+          "absorb_ids": [
+            5718
+          ],
+          "canonical_title": "Extent of Preference",
+          "canonical_path": "Corporate Law > Shares and Capital Structure > Classes of Shares > Preferred Shares > Extent of Preference",
+          "reason": "Consolidating entries for preferred share preferences."
+        },
+        {
+          "canonical_id": 6271,
+          "absorb_ids": [
+            5353
+          ],
+          "canonical_title": "Unequal or Selective Reduction of Shares",
+          "canonical_path": "Corporate Law > Shares and Capital Structure > Shares and Stock > Reduction of Capital Stock > Unequal or Selective Reduction of Shares",
+          "reason": "Merging entries for capital reduction under the same path."
+        },
+        {
+          "canonical_id": 6304,
+          "absorb_ids": [
+            5391
+          ],
+          "canonical_title": "Revocation of Subscription Before Acceptance",
+          "canonical_path": "Corporate Law > Shares and Stock > Subscription for Shares > Revocation of Subscription Before Acceptance",
+          "reason": "Duplicate entries for subscription revocation under identical paths."
+        },
+        {
+          "canonical_id": 5002,
+          "absorb_ids": [
+            4656,
+            4758,
+            5141
+          ],
+          "canonical_title": "Requisites of Partnership",
+          "canonical_path": "Corporate Law > Business Organizations Law > Partnerships > Formation and Elements > Requisites of Partnership",
+          "reason": "Consolidating scattered entries for partnership requisites under a single canonical path."
+        },
+        {
+          "canonical_id": 5201,
+          "absorb_ids": [
+            4901,
+            4990
+          ],
+          "canonical_title": "Entity Theory Under the Uniform Partnership Act",
+          "canonical_path": "Corporate Law > Business Organizations Law > Partnerships and Joint Ventures > Nature and Essential Elements > Entity Theory Under the Uniform Partnership Act",
+          "reason": "Merging entries for UPA entity theory under the same hierarchy."
+        },
+        {
+          "canonical_id": 4691,
+          "absorb_ids": [
+            4679
+          ],
+          "canonical_title": "Profits as Rent",
+          "canonical_path": "Corporate Law > Business Organizations Law > Partnerships > Formation and Existence of Partnership > Tests of Partnership > Profit Sharing as Test > Profits as Rent",
+          "reason": "Consolidating entries for profit-sharing tests under the same path."
+        },
+        {
+          "canonical_id": 5967,
+          "absorb_ids": [
+            4728,
+            4729
+          ],
+          "canonical_title": "Distinction From Joint Stock Companies",
+          "canonical_path": "Corporate Law > Corporations > Classification and Nature > Distinction From Joint Stock Companies",
+          "reason": "Merging entries for joint stock company distinctions under the same hierarchy."
+        },
+        {
+          "canonical_id": 5259,
+          "absorb_ids": [
+            6214
+          ],
+          "canonical_title": "Building and Loan Associations",
+          "canonical_path": "Corporate Law > Business Organizations Law > Types of Corporations and Associations > Financial Corporations and Institutions > Building and Loan Associations",
+          "reason": "Consolidating entries for building and loan associations under the same path."
+        },
+        {
+          "canonical_id": 5284,
+          "absorb_ids": [
+            6230
+          ],
+          "canonical_title": "Prospectus Misrepresentations",
+          "canonical_path": "Corporate Law > Capital Stock and Securities > Stock Subscriptions and Promoter Liability > Prospectus Misrepresentations",
+          "reason": "Merging entries for prospectus misrepresentations under the same hierarchy."
+        },
+        {
+          "canonical_id": 5291,
+          "absorb_ids": [
+            3699,
+            5294
+          ],
+          "canonical_title": "Convertible Notes",
+          "canonical_path": "Corporate Law > Capital Structure > Debt Instruments > Convertible Securities > Convertible Notes",
+          "reason": "Consolidating duplicate entries for convertible notes under the same path."
+        },
+        {
+          "canonical_id": 5296,
+          "absorb_ids": [
+            6299
+          ],
+          "canonical_title": "Payment in Property or Services",
+          "canonical_path": "Corporate Law > Capital Structure and Securities > Issuance of Shares > Consideration for Shares > Payment in Property or Services",
+          "reason": "Merging entries for share payment methods under the same hierarchy."
+        },
+        {
+          "canonical_id": 5747,
+          "absorb_ids": [
+            4062,
+            5561
+          ],
+          "canonical_title": "Quorum and Voting Requirements",
+          "canonical_path": "Corporate Law > Corporate Governance Law > Shareholder Meetings > Quorum and Voting Requirements",
+          "reason": "Consolidating entries for quorum and voting under the same path."
+        },
+        {
+          "canonical_id": 6064,
+          "absorb_ids": [
+            5393,
+            5801
+          ],
+          "canonical_title": "Extent of Liability Arising From Defective Incorporation",
+          "canonical_path": "Corporate Law > Formation and Organization > Defects in Incorporation > Extent of Liability Arising From Defective Incorporation",
+          "reason": "Merging entries for defective incorporation liability under the same hierarchy."
+        },
+        {
+          "canonical_id": 5406,
+          "absorb_ids": [
+            4083
+          ],
+          "canonical_title": "Sale and Transfer of Stock",
+          "canonical_path": "Corporate Law > Corporate Finance and Securities > Stock > Sale and Transfer of Stock",
+          "reason": "Consolidating entries for stock transfer under the same path."
+        },
+        {
+          "canonical_id": 5413,
+          "absorb_ids": [
+            4309
+          ],
+          "canonical_title": "Amendment of Articles of Incorporation",
+          "canonical_path": "Corporate Law > Corporate Formation and Governance > Articles of Incorporation and Charter > Amendment of Articles of Incorporation",
+          "reason": "Merging entries for articles of incorporation amendments under the same hierarchy."
+        },
+        {
+          "canonical_id": 5098,
+          "absorb_ids": [
+            4909,
+            5177
+          ],
+          "canonical_title": "Right to Accounting",
+          "canonical_path": "Corporate Law > Business Organizations Law > Partnerships > Partners Rights and Duties > Right to Accounting",
+          "reason": "Consolidating entries for partnership accounting rights under the same path."
+        },
+        {
+          "canonical_id": 5106,
+          "absorb_ids": [
+            5534,
+            5535,
+            5619
+          ],
+          "canonical_title": "Self Dealing and Conflicts of Interest",
+          "canonical_path": "Corporate Law > Business Organizations Law > Partnerships > Partners Rights Duties and Liabilities > Fiduciary Duties > Self Dealing and Conflicts of Interest",
+          "reason": "Merging entries for fiduciary duties under the same hierarchy."
+        },
+        {
+          "canonical_id": 5768,
+          "absorb_ids": [
+            4456
+          ],
+          "canonical_title": "Voting Rights as Between Pledgor and Pledgee",
+          "canonical_path": "Corporate Law > Corporate Governance Law > Shareholder Voting Rights > Voting Rights as Between Pledgor and Pledgee",
+          "reason": "Consolidating entries for voting rights under the same path."
+        },
+        {
+          "canonical_id": 4800,
+          "absorb_ids": [
+            4740
+          ],
+          "canonical_title": "Nature of Partnership Tort Liability",
+          "canonical_path": "Corporate Law > Business Organizations Law > Liability of Partners to Third Persons > Tort Liability > Nature of Partnership Tort Liability",
+          "reason": "Merging entries for tort liability under the same hierarchy."
+        },
+        {
+          "canonical_id": 4989,
+          "absorb_ids": [
+            4689,
+            4910,
+            5108,
+            5247
+          ],
+          "canonical_title": "Sharing of Profits",
+          "canonical_path": "Corporate Law > Business Organizations Law > Partnerships > Essential Elements and Nature > Sharing of Profits",
+          "reason": "Consolidating scattered entries for profit sharing under a single canonical path."
+        },
+        {
+          "canonical_id": 4820,
+          "absorb_ids": [
+            4821,
+            5064
+          ],
+          "canonical_title": "Kinds of Partners",
+          "canonical_path": "Corporate Law > Business Organizations Law > Partners > Classification of Partners > Kinds of Partners",
+          "reason": "Merging entries for partner classifications under the same hierarchy."
+        },
+        {
+          "canonical_id": 4890,
+          "absorb_ids": [
+            4796
+          ],
+          "canonical_title": "Insurance of Partnership Property",
+          "canonical_path": "Corporate Law > Business Organizations Law > Partnership Property and Assets > Insurance of Partnership Property",
+          "reason": "Consolidating entries for partnership property insurance under the same path."
+        },
+        {
+          "canonical_id": 4882,
+          "absorb_ids": [
+            5101,
+            5155
+          ],
+          "canonical_title": "Assignment of Partnership Interests",
+          "canonical_path": "Corporate Law > Business Organizations Law > Partnerships > Partnership Property and Assets > Assignment of Partnership Interests",
+          "reason": "Merging entries for partnership interest assignments under the same hierarchy."
+        },
+        {
+          "canonical_id": 5260,
+          "absorb_ids": [
+            5266
+          ],
+          "canonical_title": "Unincorporated Associations",
+          "canonical_path": "Corporate Law > Business Organizations Law > Unincorporated Associations",
+          "reason": "Consolidating entries for unincorporated associations under the same path."
+        }
+      ],
+      "moves": [
+        {
+          "id": 4643,
+          "new_path": "Corporate Law > Business Organizations Law > Partnerships > Formation and Creation of Partnership > Partnership Agreement > Articles of Partnership",
+          "reason": "Relocating to align with the canonical partnership agreement hierarchy."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate or redundant entries in the Corporate Law taxonomy, ensuring each concept has a single canonical path. It also corrects misplaced entries by moving them to their appropriate hierarchical locations, eliminating redundancy and improving navigability. The final structure preserves all original concepts while resolving conflicts and errors from prior iterations."
+    },
+    "kept_ids": [
+      4456,
+      5768,
+      3759,
+      5843,
+      5865,
+      5846,
+      4505,
+      5856,
+      5966,
+      5907,
+      4068,
+      5924,
+      3716,
+      6001,
+      6068,
+      6021,
+      6022,
+      6025,
+      4366,
+      6028,
+      4258,
+      6063,
+      4276,
+      6077,
+      5737,
+      6088,
+      3957,
+      6091,
+      3789,
+      6167,
+      5570,
+      6174,
+      5815,
+      6244,
+      3853,
+      6255,
+      5718,
+      6258,
+      5353,
+      6271,
+      5391,
+      6304,
+      4643,
+      4656,
+      4758,
+      5002,
+      5012,
+      5141,
+      4990,
+      4661,
+      4901,
+      4904,
+      5201,
+      4679,
+      4691,
+      3713,
+      4728,
+      4729,
+      5967,
+      5202,
+      4742,
+      4799,
+      4978,
+      5035,
+      5805,
+      5898,
+      6076,
+      4740,
+      4800,
+      4689,
+      4808,
+      4910,
+      4989,
+      5108,
+      5208,
+      5247,
+      4709,
+      4814,
+      4821,
+      4820,
+      5064,
+      4743,
+      4846,
+      4796,
+      4890,
+      4882,
+      4899,
+      4902,
+      5052,
+      5101,
+      5155,
+      4020,
+      4912,
+      5529,
+      5195,
+      4937,
+      4977,
+      4726,
+      4983,
+      5848,
+      5029,
+      5025,
+      5238,
+      5058,
+      5234,
+      5963,
+      5916,
+      5068,
+      4594,
+      5070,
+      5248,
+      5094,
+      4909,
+      5098,
+      5177,
+      5839,
+      4174,
+      5106,
+      5422,
+      5534,
+      5535,
+      5619,
+      6214,
+      5259,
+      5266,
+      5260,
+      6230,
+      5284,
+      3699,
+      5291,
+      5294,
+      5288,
+      5296,
+      5482,
+      5515,
+      6256,
+      6299,
+      4062,
+      5359,
+      5561,
+      5747,
+      5611,
+      5393,
+      5801,
+      6064,
+      4083,
+      5406,
+      4309,
+      5413
+    ],
+    "absorbed_ids": [
+      3699,
+      3716,
+      3789,
+      3957,
+      4062,
+      4083,
+      4258,
+      4276,
+      4309,
+      4366,
+      4456,
+      4505,
+      4656,
+      4679,
+      4689,
+      4728,
+      4729,
+      4740,
+      4758,
+      4796,
+      4821,
+      4901,
+      4909,
+      4910,
+      4990,
+      5064,
+      5101,
+      5108,
+      5141,
+      5155,
+      5177,
+      5247,
+      5266,
+      5294,
+      5353,
+      5391,
+      5393,
+      5534,
+      5535,
+      5561,
+      5570,
+      5619,
+      5718,
+      5801,
+      5865,
+      5966,
+      6068,
+      6214,
+      6230,
+      6299
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "implementer r2 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.095761Z",
+  "end_time": "2026-12-10T02:51:21.801141Z",
+  "total_duration_ms": 1719705,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

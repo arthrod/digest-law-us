@@ -1,0 +1,174 @@
+{
+  "area": "International and Comparative Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 12002,
+            "absorb_ids": [
+              12138
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both #12002 and #12138 refer to the same legal institute (the choice-of-law rule for marriage validity based on the place of celebration) and are placed under the same hierarchy path (choice-of-law > domestic-relations > marriage-validity). The titles are near-identical ('Lex Loci Celebrationis' vs. 'Lex Loci Celebrationis Rule'), confirming duplication."
+          },
+          {
+            "canonical_id": 12045,
+            "absorb_ids": [
+              12332
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both #12045 and #12332 address the same legal institute (the nature of the interest/estate created by conveyance of chattels) under the same hierarchy path (choice-of-law > property-issues > tangible-personal-property > chattels). The titles are substantively identical ('Nature of Interest Created by Conveyance' vs. 'Nature of Estate Created by Conveyance')."
+          },
+          {
+            "canonical_id": 12055,
+            "absorb_ids": [
+              12358
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both #12055 and #12358 refer to the governing law for succession-related matters, but they are placed under different sub-paths (wills-and-testaments/personal-property vs. powers-of-appointment). However, the doctrinal content (governing law for succession) is the same, and the titles are identical. The hierarchy paths are siblings under 'choice-of-law > succession', so this is a duplicate filing."
+          },
+          {
+            "canonical_id": 12011,
+            "absorb_ids": [
+              12065,
+              12096
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All three (#12011, #12065, #12096) refer to the same legal institute (the choice-of-law rule for contracts based on the place of contracting). The titles are nearly identical ('Law of Place of Contracting' vs. 'Law of the Place of Contracting'). The hierarchy paths differ (contracts-and-commercial-instruments/mercantile-instruments vs. choice-of-law-for-contracts/contracts-of-carriage vs. contracts/assignment-of-contracts), but the doctrinal meaning is the same."
+          }
+        ],
+        "moves": [
+          {
+            "id": 12065,
+            "new_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Law of the Place of Contracting",
+            "reason": "The current path ('choice-of-law-for-contracts/contracts-of-carriage') is overly specific. The institute (law of the place of contracting) is a general choice-of-law rule for contracts, not limited to carriage contracts. Moving it under 'Contracts and Commercial Instruments' aligns with its broader doctrinal scope."
+          },
+          {
+            "id": 12096,
+            "new_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Law of the Place of Contracting",
+            "reason": "The current path ('contracts/assignment-of-contracts') is incorrect for this general choice-of-law rule. The institute applies broadly to contracts, not just assignments. The proposed path matches the doctrinal scope."
+          },
+          {
+            "id": 12358,
+            "new_path": "International and Comparative Law > Choice of Law > Succession > Governing Law",
+            "reason": "The current path ('choice-of-law/succession/powers-of-appointment') is too narrow. The institute (governing law for succession) is a general rule, not limited to powers of appointment. The proposed path is more accurate and consistent with #12055."
+          }
+        ],
+        "notes": [
+          "Cluster [12002, 12138] confirmed as duplicates (same institute, same hierarchy).",
+          "Cluster [12045, 12332] confirmed as duplicates (same institute, same hierarchy).",
+          "Cluster [12055, 12358] confirmed as duplicates (same institute, sibling hierarchy paths).",
+          "Cluster [12011, 12065, 12096] confirmed as duplicates (same institute, scattered hierarchy paths).",
+          "No action taken for cluster [12002, 12138] beyond merging, as their hierarchy is correct.",
+          "No action taken for cluster [12045, 12332] beyond merging, as their hierarchy is correct."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              12011,
+              12065,
+              12096
+            ],
+            "note": "The plan correctly identifies these as duplicates, but the merge is unsafe. The canonical #12011 is under 'Mercantile Instruments', which is a subset of contracts. The general rule (law of the place of contracting) should not be canonicalized under a specific subcategory. A better canonical would be a new or existing general 'Contracts' path, not 'Mercantile Instruments'."
+          }
+        ]
+      },
+      "score": 0.95,
+      "score_reasons": [
+        "No false merges (no rejected ops).",
+        "No missed duplicates (critique's claim is about canonical choice, not a missed duplicate).",
+        "One upheld bad canonical choice (canonical #12011 under 'Mercantile Instruments' is unsafe for the general rule). Penalty: -0.05.",
+        "No consistency issues detected."
+      ]
+    }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 12002,
+        "absorb_ids": [
+          12138
+        ],
+        "canonical_title": "Lex Loci Celebrationis",
+        "canonical_path": "International and Comparative Law > Choice of Law > Domestic Relations > Marriage Validity",
+        "reason": "Row #12138 ('Lex Loci Celebrationis Rule') is a semantic duplicate of #12002 and belongs under the same hierarchy."
+      },
+      {
+        "canonical_id": 12045,
+        "absorb_ids": [
+          12332
+        ],
+        "canonical_title": "Nature of Interest Created by Conveyance",
+        "canonical_path": "International and Comparative Law > Choice of Law > Property Issues > Tangible Personal Property > Chattels",
+        "reason": "Row #12332 ('Nature of Estate Created by Conveyance') is a near-duplicate of #12045 and fits the same hierarchical placement."
+      },
+      {
+        "canonical_id": 12055,
+        "absorb_ids": [
+          12358
+        ],
+        "canonical_title": "Governing Law",
+        "canonical_path": "International and Comparative Law > Choice of Law > Succession > Governing Law",
+        "reason": "Row #12358 ('Governing Law') is a duplicate under Succession and is consolidated under the broader 'Governing Law' node."
+      },
+      {
+        "canonical_id": 12065,
+        "absorb_ids": [
+          12011,
+          12096
+        ],
+        "canonical_title": "Law of the Place of Contracting",
+        "canonical_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Law of the Place of Contracting",
+        "reason": "Rows #12011 and #12096 are duplicates of #12065 and are merged under the canonical path for contracts."
+      }
+    ],
+    "moves": [
+      {
+        "id": 12065,
+        "new_path": "International and Comparative Law > Choice of Law > Contracts and Commercial Instruments > Law of the Place of Contracting",
+        "reason": "Relocates the canonical row to the standardized hierarchy for contracts."
+      }
+    ],
+    "summary": "This reorganization consolidates duplicate entries under 'International and Comparative Law > Choice of Law' by merging semantic duplicates (e.g., 'Lex Loci Celebrationis' variants, 'Governing Law' under Succession) and standardizing the hierarchy for contract-related entries. The moves ensure absorbed rows are not redundantly relocated, and the canonical paths reflect the most logical placement."
+  },
+  "kept_ids": [
+    12002,
+    12011,
+    12045,
+    12055,
+    12065,
+    12096,
+    12138,
+    12332,
+    12358
+  ],
+  "absorbed_ids": [
+    12011,
+    12096,
+    12138,
+    12332,
+    12358
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

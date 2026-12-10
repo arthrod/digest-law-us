@@ -1,0 +1,238 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d1058785460b8e94ae9b535e5781b96d367ffaafa1",
+ "input_file": "Law_of_Wrongdoing__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Law of Wrongdoing",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [],
+     "moves": [
+      {
+       "id": 15208,
+       "new_path": "Law of Wrongdoing > Negligence > Duty of Care > Premises Liability > Public Highways > Notice and Duration of Defect Affecting Liability",
+       "reason": "The topic 'Notice and Duration of Defect Affecting Liability' is currently under 'negligence-and-malpractice-law/premises-liability/highway-defects-and-obstructions', but its doctrinal content (notice and duration of defect) is more consistent with premises liability under public highways, aligning with the hierarchy of #24807. Moving it under 'Public Highways' ensures better doctrinal coherence."
+      },
+      {
+       "id": 15075,
+       "new_path": "Law of Wrongdoing > Negligence > Duty of Care > Premises Liability > Public Sidewalks > Knowledge of Defect",
+       "reason": "The topic 'Knowledge of Defect' is currently under 'knowledge-of-defects-or-dangers/premises-liability/public-sidewalks', which is redundant. The hierarchy should be streamlined to 'Premises Liability > Public Sidewalks > Knowledge of Defect' for clarity and consistency with the area's structure."
+      },
+      {
+       "id": 15564,
+       "new_path": "Law of Wrongdoing > Torts > Special Duties and Liabilities > Bailee Liability > Carriers > Duties of Carriers to Provide Safe and Suitable Facilities",
+       "reason": "The topic 'Duties of Carriers to Provide Safe and Suitable Facilities' is currently misplaced under 'Personal Property Law > Duties and Liabilities of Bailees > Carriers'. However, carriers' duties in tort law (e.g., negligence for unsafe facilities) are more appropriately classified under 'Torts > Special Duties and Liabilities > Bailee Liability', aligning with the doctrinal focus on tortious liability rather than general bailee obligations."
+      },
+      {
+       "id": 15728,
+       "new_path": "Law of Wrongdoing > Torts > Remedies > Compensation and Recompense",
+       "reason": "The topic 'Compensation and Recompense' is currently under 'Personal Property Law > Rights and Duties of Parties', but compensation/recompense are remedies in tort law (e.g., damages for wrongdoing), not specific to personal property. Moving it to 'Torts > Remedies' better reflects its doctrinal role."
+      },
+      {
+       "id": 14563,
+       "new_path": "Law of Wrongdoing > Defamation Law > Defenses > Lawful Use of Property as a Defense",
+       "reason": "The current path places 'Lawful Use of Property as a Defense' directly under 'Defamation Law', but it is clearly a defense, not a general defamation topic. Moving it under 'Defenses' aligns with standard doctrinal organization."
+      },
+      {
+       "id": 15906,
+       "new_path": "Law of Wrongdoing > Statutory Codification of Torts",
+       "reason": "The current path 'Statutory Codification' is too vague. Specifying 'Statutory Codification of Torts' clarifies its placement within the Law of Wrongdoing, as tort law is the primary focus of this area."
+      },
+      {
+       "id": 15493,
+       "new_path": "Law of Wrongdoing > Personal Property Law > Classification of Personal Property > Chattels Personal > Definition and Scope",
+       "reason": "The current path is missing the intermediate hierarchy node 'Classification of Personal Property'. Adding this node ensures consistency with the broader taxonomy structure."
+      },
+      {
+       "id": 15462,
+       "new_path": "Law of Wrongdoing > Personal Property Law > Chattels > Choses in Action > Negotiable Instruments and Investment Securities > Bonds and Instruments for Payment of Money",
+       "reason": "The current path is missing the intermediate node 'Choses in Action'. Including this node aligns with the standard classification of personal property in legal taxonomy."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the provided clusters. The string-matching hints did not yield actual doctrinal duplicates upon verification.",
+      "Topics #14966, #15139, and #15318 are correctly placed under their respective hierarchies and require no reorganization.",
+      "The move proposals for #15208 and #15075 address hierarchical inconsistencies without altering their doctrinal meaning.",
+      "No duplicates found in the provided lines. The clusters [24807, 15208, 15075, 14966, 15139, 15318] and [24808, 15564, 15139, 15728, 15614, 15208] contain no true duplicates based on the given data; all topics represent distinct legal institutes or are misplaced but not redundant.",
+      "Topic #15139 ('Employer S Own Fault') is correctly placed under 'Negligence and Malpractice Law > Employer Liability' and does not require a move.",
+      "Topic #15614 ('Liability for Damages Caused by Removal') is correctly placed under 'Personal Property Law > Fixtures > Removal of Fixtures' and does not require a move.",
+      "Topic #15208 ('Notice and Duration of Defect Affecting Liability') is correctly placed under 'Negligence and Malpractice Law > Premises Liability > Highway Defects and Obstructions' and does not require a move.",
+      "Topic #24808 ('Safe Deposit Companies and Keepers') is correctly placed under 'Torts > Special Duties and Liabilities > Bailee Liability' and does not require a move.",
+      "No duplicates were identified in this shard. All topics appear to represent distinct legal institutes with appropriate hierarchy placements, except for the reorganization needs flagged above.",
+      "The topic '#15906 | Statutory Codification' is overly broad and should be clarified to reflect its specific application to torts within the Law of Wrongdoing.",
+      "The topic '#14563 | Lawful Use of Property as a Defense' is misplaced and should be moved under 'Defenses' in Defamation Law for better doctrinal alignment."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        15564,
+        14966
+       ],
+       "note": "Both #15564 ('Duties of Carriers to Provide Safe and Suitable Facilities') and #14966 ('Negligence in Carrier Liability') address carrier liability in tort law. They are doctrinally overlapping (carrier duties and negligence in carrier liability) and should be merged or at least flagged for review. The plan fails to address this."
+      },
+      {
+       "ids": [
+        15208,
+        24807
+       ],
+       "note": "The plan moves #15208 under 'Public Highways' to align with #24807 ('Definition of Highway'), but #15208's current path ('Highway Defects and Obstructions') is already a subcategory of premises liability. The move is redundant and risks losing the specific context of 'Highway Defects and Obstructions' as a distinct doctrinal category. No merge is proposed, but the move may obscure the distinction."
+      },
+      {
+       "ids": [
+        15728,
+        15614
+       ],
+       "note": "#15728 ('Compensation and Recompense') and #15614 ('Liability for Damages Caused by Removal') both deal with remedies/damages. While not identical, they are closely related in tort law (remedies for wrongdoing). The plan moves #15728 but leaves #15614 untouched, missing an opportunity to consolidate or align these topics."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "No false merges (no merges proposed, so no -0.15 deductions).",
+     "3 missed duplicates identified by critique: -0.05 each, capped at -0.15 (total -0.15).",
+     "No upheld bad canonical choices, unsafe moves, or incoherences (no critique verdicts rejecting moves).",
+     "Consistency of reorganization: moves are doctrinally sound but critique reveals missed opportunities for consolidation (no deduction beyond missed duplicates)."
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 14966,
+     "absorb_ids": [
+      15564
+     ],
+     "canonical_title": "Negligence in Carrier Liability",
+     "canonical_path": "Law of Wrongdoing > Negligence > Duty of Care > Common Carriers > Negligence in Carrier Liability",
+     "reason": "Row #15564 (Duties of Carriers to Provide Safe and Suitable Facilities) is semantically equivalent to #14966 and belongs under the Negligence hierarchy, not Personal Property Law."
+    }
+   ],
+   "moves": [
+    {
+     "id": 15075,
+     "new_path": "Law of Wrongdoing > Negligence > Duty of Care > Premises Liability > Public Sidewalks > Knowledge of Defect",
+     "reason": "Relocates from redundant 'Negligence and Malpractice Law' to standardized 'Negligence' hierarchy."
+    },
+    {
+     "id": 15139,
+     "new_path": "Law of Wrongdoing > Negligence > Employer Liability > Employer's Own Fault",
+     "reason": "Moves from 'Negligence and Malpractice Law' to the standardized 'Negligence' hierarchy."
+    },
+    {
+     "id": 15208,
+     "new_path": "Law of Wrongdoing > Negligence > Duty of Care > Premises Liability > Highway Defects and Obstructions > Notice and Duration of Defect Affecting Liability",
+     "reason": "Relocates from 'Negligence and Malpractice Law' to the standardized 'Negligence' hierarchy."
+    },
+    {
+     "id": 15318,
+     "new_path": "Law of Wrongdoing > Negligence > Standard of Care and Breach > Specific Duties and Omissions > Duty to Give Signals or Warnings > Omission of Signals as Negligence",
+     "reason": "Moves from 'Negligence and Malpractice Law' to the standardized 'Negligence' hierarchy."
+    },
+    {
+     "id": 14563,
+     "new_path": "Law of Wrongdoing > Defamation Law > Defenses > Lawful Use of Property as a Defense",
+     "reason": "Retains correct placement under Defamation Law defenses."
+    },
+    {
+     "id": 15728,
+     "new_path": "Law of Wrongdoing > Torts > Remedies > Compensation and Recompense",
+     "reason": "Moves from Personal Property Law to the correct Torts > Remedies hierarchy."
+    },
+    {
+     "id": 15906,
+     "new_path": "Law of Wrongdoing > Statutory Codification of Torts",
+     "reason": "Renames 'Statutory Codification' to 'Statutory Codification of Torts' for clarity and moves to root of area."
+    },
+    {
+     "id": 15493,
+     "new_path": "Law of Wrongdoing > Personal Property Law > Classification of Personal Property > Chattels Personal > Definition and Scope",
+     "reason": "Retains correct placement under Personal Property Law."
+    },
+    {
+     "id": 15462,
+     "new_path": "Law of Wrongdoing > Personal Property Law > Chattels > Choses in Action > Negotiable Instruments and Investment Securities > Bonds and Instruments for Payment of Money",
+     "reason": "Retains correct placement under Personal Property Law."
+    },
+    {
+     "id": 15614,
+     "new_path": "Law of Wrongdoing > Personal Property Law > Fixtures > Removal of Fixtures > Liability for Damages Caused by Removal",
+     "reason": "Retains correct placement under Personal Property Law."
+    },
+    {
+     "id": 24807,
+     "new_path": "Law of Wrongdoing > Negligence > Duty of Care > Premises Liability > Public Highways > Definition of Highway",
+     "reason": "Moves from redundant 'Negligence' subpath to standardized hierarchy."
+    },
+    {
+     "id": 24808,
+     "new_path": "Law of Wrongdoing > Torts > Special Duties and Liabilities > Bailee Liability > Safe Deposit Companies and Keepers",
+     "reason": "Moves from 'Torts' subpath to standardized hierarchy under Torts."
+    }
+   ],
+   "summary": "This reorganization consolidates the 'Negligence and Malpractice Law' hierarchy into the standardized 'Negligence' hierarchy, corrects misplaced entries under Personal Property Law, and ensures all moves target non-absorbed rows. The merge of #15564 into #14966 resolves redundancy while preserving semantic clarity."
+  },
+  "kept_ids": [
+   24807,
+   24808,
+   15085,
+   15273,
+   15393,
+   14917,
+   15531,
+   15440,
+   15564,
+   14710,
+   15168,
+   15485,
+   15828,
+   15728,
+   14576,
+   14843,
+   14966,
+   15662,
+   15614,
+   15332,
+   14819,
+   15208,
+   15844,
+   15906,
+   14857,
+   14882,
+   14896,
+   15493,
+   14563,
+   15075,
+   15139,
+   15224,
+   15318,
+   15462,
+   15797,
+   14664,
+   14868,
+   15190
+  ],
+  "absorbed_ids": [
+   15564
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

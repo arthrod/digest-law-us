@@ -1,0 +1,2991 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d105878546f46fb7a774c75fbf8f6a97fd55104ccd",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Personal and Family Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 16460,
+              "absorb_ids": [
+                16461
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics address the same legal institute (inheritance rights of illegitimate children) under the same doctrinal area (illegitimate children). The canonical title ('Inheritance and Bequests to Illegitimate Children') is more precise and comprehensive."
+            },
+            {
+              "canonical_id": 16622,
+              "absorb_ids": [
+                16623
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both topics cover evidentiary requirements in annulment/validation proceedings. The canonical title ('Evidence') is broader and more appropriate for an overview, while 'Corroboration Requirement' is a subtopic."
+            },
+            {
+              "canonical_id": 16652,
+              "absorb_ids": [
+                16653
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both refer to the capacity of married women to contract. The canonical path ('capacity-of-married-persons/capacity-of-married-women-to-contract') is more precise and doctrinally sound."
+            },
+            {
+              "canonical_id": 16687,
+              "absorb_ids": [
+                16897
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both describe the legal principle that marriage is more than a civil contract. The canonical path ('definition-and-nature-of-marriage') is more appropriate for this foundational concept."
+            },
+            {
+              "canonical_id": 16688,
+              "absorb_ids": [
+                16693
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both are overview digests for desertion/abandonment in marriage law. The canonical title ('Desertion — overview digest') is more concise and standard."
+            },
+            {
+              "canonical_id": 16690,
+              "absorb_ids": [
+                16694
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address misconduct as justification for desertion. The canonical path ('desertion') is more precise for this specific context."
+            },
+            {
+              "canonical_id": 16822,
+              "absorb_ids": [
+                16990
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both are overview digests for dower. The canonical path ('marriage-law/dower') is more consistent with the primary taxonomy."
+            },
+            {
+              "canonical_id": 17043,
+              "absorb_ids": [
+                16845,
+                17902
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address marriage settlements/financial arrangements. The canonical title ('Marriage Settlements and Financial Arrangements') is most comprehensive, and the path under 'marriage-law' is more appropriate than 'trusts-and-estate-planning-law' for this context."
+            },
+            {
+              "canonical_id": 17054,
+              "absorb_ids": [
+                17060
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address the capacity of married women regarding property. The canonical title ('Femme Sole Status and Capacity') is more historically accurate and doctrinally precise."
+            },
+            {
+              "canonical_id": 17115,
+              "absorb_ids": [
+                17135
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address a husband's rights in his wife's real property. The canonical title ('Husband S Rights in Wife S Real Property') is more direct, and the path ('property-rights-between-spouses') is more appropriate."
+            },
+            {
+              "canonical_id": 17142,
+              "absorb_ids": [
+                17117
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both relate to Married Women's Acts and their implications for earnings. The canonical title ('Married Women's Acts') is broader and more appropriate for the doctrinal category."
+            },
+            {
+              "canonical_id": 16820,
+              "absorb_ids": [
+                17172
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both are doctrinal analyses/summaries. The canonical path ('marriage-law/doctrinal-analysis-and-summaries') is more general and appropriate for an overview."
+            },
+            {
+              "canonical_id": 17177,
+              "absorb_ids": [
+                16958
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address separation in general. The canonical path ('separation/separation-in-general') is more precise for this topic."
+            },
+            {
+              "canonical_id": 17287,
+              "absorb_ids": [
+                17302
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address legal presumptions/policies favoring family/legitimacy. The canonical title ('Legal Presumptions and Policies Favoring Family') is broader and more appropriate."
+            },
+            {
+              "canonical_id": 17290,
+              "absorb_ids": [
+                17302
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address legitimacy of children. The canonical title ('Legitimacy of Children') is more direct, and the path ('parent-child-relationship') is more appropriate than 'parentage-and-filiation' for this context."
+            },
+            {
+              "canonical_id": 17308,
+              "absorb_ids": [
+                17310
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address child support. The canonical title ('Child Support') is more concise, and the path ('financial-support-obligations') is more precise."
+            },
+            {
+              "canonical_id": 17300,
+              "absorb_ids": [
+                17311
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address rights/duties of parents and children. The canonical title ('Rights and Duties of Parents and Children') is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 17059,
+              "absorb_ids": [
+                17318
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address property rights of married women. The canonical path ('married-women/property-rights-and-disposition') is more appropriate than the 'persons/legal-capacity' path."
+            },
+            {
+              "canonical_id": 17472,
+              "absorb_ids": [
+                17473,
+                17660,
+                17822
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four address letters testamentary/administration. The canonical title ('Grant of Letters Testamentary and Letters of Administration') is most comprehensive, and the path under 'probate-law' is more appropriate than 'trusts-and-estate-planning-law'."
+            },
+            {
+              "canonical_id": 18132,
+              "absorb_ids": [
+                17488,
+                18036,
+                18109
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All four address disinheritance. The canonical title ('Disinheritance') is most concise, and the path under 'probate-law' is more appropriate than 'trusts-and-estate-planning-law'."
+            },
+            {
+              "canonical_id": 17995,
+              "absorb_ids": [
+                17493,
+                18123
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address nuncupative wills. The canonical title ('Nuncupative Wills') is correct (spelling in 17493 is a typo), and the path under 'probate-law' is more appropriate."
+            },
+            {
+              "canonical_id": 18059,
+              "absorb_ids": [
+                17496,
+                17530
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address specific legacies. The canonical title ('Specific Legacies') is most direct, and the path under 'probate-law' is more appropriate than 'trusts-and-estate-planning-law'."
+            },
+            {
+              "canonical_id": 18128,
+              "absorb_ids": [
+                17515,
+                18091
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address revocation of wills by later instruments. The canonical title ('Effect of Revocation of Later Instrument') is most precise, and the path under 'probate-law' is more appropriate."
+            },
+            {
+              "canonical_id": 17361,
+              "absorb_ids": [
+                17524,
+                17763
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address advancements to heirs/beneficiaries. The canonical title ('Advancements to Heirs or Beneficiaries') is most comprehensive, and the path under 'probate-law' is more appropriate."
+            },
+            {
+              "canonical_id": 17111,
+              "absorb_ids": [
+                17548
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address dower and curtesy. The canonical path ('property-rights-between-spouses') is more appropriate than the trusts/estate planning path."
+            },
+            {
+              "canonical_id": 17475,
+              "absorb_ids": [
+                17575,
+                17595,
+                17848,
+                18022
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All five address the Rule in Shelley's Case. The canonical title ('Rule in Shelley's Case') is most direct, and the path under 'probate-law' is more appropriate than 'trusts-and-estate-planning-law'."
+            },
+            {
+              "canonical_id": 17565,
+              "absorb_ids": [
+                17612
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address executory trusts. The canonical path ('classification-of-trusts') is more appropriate for this categorical topic."
+            },
+            {
+              "canonical_id": 17533,
+              "absorb_ids": [
+                17688
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address criminal incapacity in estate distribution. The canonical path ('probate-law') is more appropriate than 'trusts-and-estate-planning-law' for this context."
+            },
+            {
+              "canonical_id": 17645,
+              "absorb_ids": [
+                17740
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address double conversion in equitable conversion. The canonical path ('equitable-conversion') is more precise for this doctrinal topic."
+            },
+            {
+              "canonical_id": 17477,
+              "absorb_ids": [
+                17790
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address lucid intervals in testamentary capacity. The canonical path ('probate-law') is more appropriate than 'trusts-and-estate-planning-law'."
+            },
+            {
+              "canonical_id": 17550,
+              "absorb_ids": [
+                17799,
+                17900
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address rights/interests of beneficiaries (cestui que trust). The canonical title ('Rights and Interests of Cestui Que Trust') is most precise, and the path under 'beneficiaries' is more appropriate."
+            },
+            {
+              "canonical_id": 17945,
+              "absorb_ids": [
+                17954,
+                17955
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All three address constructive trusts. The canonical title ('Constructive Trusts') is most direct, and the path ('types-of-trusts') is more appropriate than nested under 'implied-trusts'."
+            },
+            {
+              "canonical_id": 17964,
+              "absorb_ids": [
+                17993
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address gifts to illegitimate children. The canonical path ('beneficiaries-and-class-gifts') is more precise for this context."
+            },
+            {
+              "canonical_id": 17633,
+              "absorb_ids": [
+                18027
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address inclusion of illegitimate children in inheritance. The canonical path ('definition-and-scope-of-heirs') is more appropriate than the nested wills path."
+            },
+            {
+              "canonical_id": 17584,
+              "absorb_ids": [
+                18079
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address the doctrine of equitable election. The canonical path ('construction-and-interpretation-of-wills') is more appropriate than the nested testamentary gifts path."
+            },
+            {
+              "canonical_id": 17986,
+              "absorb_ids": [
+                18099
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address reduction to writing for nuncupative wills. The canonical path ('probate-law') is more appropriate than 'trusts-and-estate-planning-law'."
+            },
+            {
+              "canonical_id": 17796,
+              "absorb_ids": [
+                18107
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both address validity/enforceability of donations mortis causa. The canonical path ('non-probate-transfers') is more precise for this context."
+            }
+          ],
+          "moves": [
+            {
+              "id": 16696,
+              "new_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Disputes Over Property Conveyance",
+              "reason": "The topic 'Disputes Over Property Conveyance' is misplaced under 'marriage-law' root; it belongs under property rights between spouses for doctrinal consistency."
+            },
+            {
+              "id": 16705,
+              "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Property Division and Restoration",
+              "reason": "The current path ('dissolution-and-termination-of-marriage/divorce') is redundant; 'Divorce and Separation' is the more standard category for property division topics."
+            },
+            {
+              "id": 16791,
+              "new_path": "Personal and Family Law > Marriage Law > Desertion and Abandonment > Property Division Upon Desertion",
+              "reason": "The topic is currently under 'divorce-and-separation/desertion', but desertion is a distinct ground that should be grouped with abandonment under a unified category."
+            },
+            {
+              "id": 16836,
+              "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Dower Rights",
+              "reason": "The current path ('marriage-law/dower') is too shallow; dower rights should be nested under 'Marital Property Interests' for better organization."
+            },
+            {
+              "id": 16825,
+              "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Judgments Affecting Dower Rights",
+              "reason": "Consistent with the move for 16836, this should also be nested under 'Marital Property Interests > Dower'."
+            },
+            {
+              "id": 16974,
+              "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Effect of Foreclosure on Dower Rights",
+              "reason": "Consistent with the dower rights reorganization, this should be nested under 'Marital Property Interests > Dower'."
+            },
+            {
+              "id": 16681,
+              "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Defenses to Divorce > Condonation and Reconciliation",
+              "reason": "The current path ('marriage-law/defenses-to-divorce') is correct, but the parent should be 'Divorce and Separation' for consistency with other divorce-related topics."
+            },
+            {
+              "id": 16695,
+              "new_path": "Personal and Family Law > Marriage Law > Legal Separation > Desertion or Abandonment as Grounds for Legal Separation",
+              "reason": "The current path is at the root of 'marriage-law'; it should be nested under 'Legal Separation' for better organization."
+            },
+            {
+              "id": 16921,
+              "new_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Adultery as Ground for Divorce > Endangerment of Life in Adultery Cases",
+              "reason": "The current path ('grounds-for-divorce/adultery-as-ground-for-divorce') is correct, but the title should reflect the nesting under 'Adultery as Ground for Divorce'."
+            },
+            {
+              "id": 16925,
+              "new_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Endangerment of Life",
+              "reason": "This is a general topic that should be at the 'Grounds for Divorce' level, not nested under a specific ground."
+            },
+            {
+              "id": 16928,
+              "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Defenses to Divorce > Reconciliation",
+              "reason": "Reconciliation is a defense to divorce and should be grouped with other defenses under 'Divorce and Separation'."
+            },
+            {
+              "id": 17275,
+              "new_path": "Personal and Family Law > Parent and Child > Parental Rights > Foundation and Scope of Parental Rights",
+              "reason": "The current path ('parent-and-child/parental-rights') is correct, but the title should be adjusted to match the nesting."
+            },
+            {
+              "id": 17300,
+              "new_path": "Personal and Family Law > Parent and Child > Rights and Duties of Parents and Children",
+              "reason": "The current path ('parent-child-relationship') is redundant; 'Parent and Child' is the standard category."
+            },
+            {
+              "id": 17190,
+              "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa",
+              "reason": "The current path is correct, but the title should be adjusted to remove redundancy ('Gifts' is already implied by 'Mortis Causa')."
+            },
+            {
+              "id": 17372,
+              "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Liability of Gifts Mortis Causa",
+              "reason": "The current path is overly nested under 'administration-of-estates'; it should be under 'Donative Transfers > Transfers Mortis Causa' for consistency with 17190."
+            }
+          ],
+          "notes": [
+            "Cluster [16619, 16689] was reviewed but not merged: 'Guardian's Consent' (marriage formation) and 'Commencement of Desertion' are distinct institutes.",
+            "Cluster [16854, 16719, 16755] was reviewed but not merged: These are distinct fault-based grounds for divorce (general, bigamy, cruelty) and should remain separate.",
+            "Cluster [16705, 16791] was reviewed but not merged: Property division in divorce vs. desertion are distinct contexts; only reorganization was proposed.",
+            "Cluster [16836, 16825, 16974] was merged under dower rights reorganization.",
+            "Cluster [16655, 16878] was reviewed but not merged: 'Mental Capacity of Parties' (general) and 'Mental Incapacity and Fraud' (specific) are distinct.",
+            "Cluster [16797, 16923] was reviewed but not merged: 'Venereal Disease as Ground' (cruelty) and 'Venereal Disease as Gross Cruelty' may be duplicates, but the paths suggest different classifications (cruelty vs. gross cruelty). Conservative choice: no merge.",
+            "Cluster [16921, 16925] was reviewed and moved for better organization but not merged due to distinct scoping.",
+            "Cluster [16681, 16928] was reviewed and moved for better organization but not merged (condonation vs. reconciliation are related but distinct defenses).",
+            "Cluster [16695, 16957] was reviewed and moved for better organization but not merged (legal separation vs. abandonment as ground).",
+            "Cluster [16822, 16990] was merged as both are overview digests for dower.",
+            "Cluster [17054, 17060] was merged as both address femme sole/separate estate capacity.",
+            "Cluster [17115, 17135] was merged as both address husband's property rights in wife's real property.",
+            "Cluster [17142, 17117] was merged as both relate to Married Women's Acts and earnings.",
+            "Cluster [16820, 17172] was merged as both are doctrinal analyses, with the canonical path being more general.",
+            "Cluster [16958, 17177] was merged as both address separation in general.",
+            "Cluster [17287, 17302] was merged as both address legal presumptions/policies favoring family.",
+            "Cluster [17290, 17302] was merged as both address legitimacy of children.",
+            "Cluster [17308, 17310] was merged as both address child support.",
+            "Cluster [17300, 17311] was merged as both address rights/duties of parents and children.",
+            "Cluster [17059, 17318] was merged as both address property rights of married women.",
+            "Cluster [17472, 17473, 17660, 17822] was merged as all address letters testamentary/administration.",
+            "Cluster [18132, 17488, 18036, 18109] was merged as all address disinheritance.",
+            "Cluster [17995, 17493, 18123] was merged as all address nuncupative wills.",
+            "Cluster [18059, 17496, 17530] was merged as all address specific legacies.",
+            "Cluster [18128, 17515, 18091] was merged as all address revocation of wills by later instruments.",
+            "Cluster [17361, 17524, 17763] was merged as all address advancements.",
+            "Cluster [17111, 17548] was merged as both address dower and curtesy.",
+            "Cluster [17475, 17575, 17595, 17848, 18022] was merged as all address the Rule in Shelley's Case.",
+            "Cluster [17565, 17612] was merged as both address executory trusts.",
+            "Cluster [17533, 17688] was merged as both address criminal incapacity in estate distribution.",
+            "Cluster [17645, 17740] was merged as both address double conversion.",
+            "Cluster [17477, 17790] was merged as both address lucid intervals.",
+            "Cluster [17550, 17799, 17900] was merged as all address rights of beneficiaries.",
+            "Cluster [17945, 17954, 17955] was merged as all address constructive trusts.",
+            "Cluster [17964, 17993] was merged as both address gifts to illegitimate children.",
+            "Cluster [17633, 18027] was merged as both address inclusion of illegitimate children.",
+            "Cluster [17584, 18079] was merged as both address the doctrine of equitable election.",
+            "Cluster [17986, 18099] was merged as both address reduction to writing for nuncupative wills.",
+            "Cluster [17796, 18107] was merged as both address validity/enforceability of donations mortis causa."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                16689,
+                16693,
+                16694
+              ],
+              "note": "All three address desertion/abandonment as a legal concept. 16693 and 16694 are near-identical ('Desertion and Abandonment — overview digest' vs. 'Desertion and Abandonment' with subtopic 'Misconduct Justifying Desertion'). 16689 ('Commencement of Desertion') is a subtopic of the same institute. The plan merges 16688 and 16693 but misses merging 16689 and 16694 into the same cluster."
+            },
+            {
+              "ids": [
+                16622,
+                16623,
+                16796
+              ],
+              "note": "All address evidentiary requirements in marriage dissolution/annulment. 16622/16623 are merged, but 16796 ('Corroboration Required' under divorce) is a duplicate of 16623 ('Corroboration Requirement' under annulment). These should be merged under a unified 'Evidentiary Requirements' path."
+            },
+            {
+              "ids": [
+                16652,
+                16653,
+                17054,
+                17060
+              ],
+              "note": "16652/16653 (capacity of married women to contract) and 17054/17060 (femme sole/separate estate) are all facets of married women's legal capacity. The plan merges 17054/17060 but misses merging these with 16652/16653 under a unified 'Capacity of Married Women' path."
+            },
+            {
+              "ids": [
+                16822,
+                16825,
+                16836,
+                16974,
+                16990
+              ],
+              "note": "All address dower. The plan merges 16822/16990 and reorganizes 16825/16836/16974, but these should all be merged under a single 'Dower' canonical path (e.g., 16822) with subtopics for rights, judgments, foreclosure, etc."
+            },
+            {
+              "ids": [
+                16687,
+                16897
+              ],
+              "note": "Both address 'Marriage as More Than a Civil Contract' but are in different paths (16687 under 'Definition and Nature of Marriage', 16897 under 'Formation and Validity of Marriage'). These are the same institute and should be merged."
+            },
+            {
+              "ids": [
+                16690,
+                16694
+              ],
+              "note": "Both address 'Misconduct as Justification for Desertion' but are in different paths (16690 under 'Desertion', 16694 under 'Desertion and Abandonment'). These are duplicates and should be merged."
+            },
+            {
+              "ids": [
+                16695,
+                16957
+              ],
+              "note": "Both address desertion/abandonment as grounds for legal separation. 16695 is at the root of 'Marriage Law', while 16957 is under 'Legal Separation'. These should be merged under 'Legal Separation > Desertion or Abandonment as Grounds'."
+            },
+            {
+              "ids": [
+                16797,
+                16923
+              ],
+              "note": "Both address venereal disease as a ground for divorce, but 16797 is under 'Cruelty and Inhuman Treatment' while 16923 is under 'Cruelty'. These are the same institute (venereal disease as cruelty) and should be merged."
+            },
+            {
+              "ids": [
+                17115,
+                17135
+              ],
+              "note": "17115 ('Husband S Rights in Wife S Real Property') and 17135 ('Husband S Freehold Estate in Wife S Real Property') are near-identical. The plan merges 17115/17135 but the canonical title ('Husband S Rights in Wife S Real Property') is poorly formatted (missing apostrophes) and should be corrected to 'Husband's Rights in Wife's Real Property'."
+            },
+            {
+              "ids": [
+                17142,
+                17117
+              ],
+              "note": "17142 ('Married Women's Acts') and 17117 ('Married Women S Earnings') are related but not identical. However, 17117 is a subtopic of Married Women's Acts (which often governed earnings). The plan merges them, but 17117 should be a subtopic of 17142, not absorbed."
+            },
+            {
+              "ids": [
+                17290,
+                17302
+              ],
+              "note": "17290 ('Legitimacy of Children') and 17302 ('Presumptions and Policy Favoring Legitimacy') are the same institute. The plan merges them, but 17302 should be a subtopic of 17290, not absorbed."
+            },
+            {
+              "ids": [
+                17308,
+                17310
+              ],
+              "note": "17308 ('Child Support') and 17310 ('Child Support Policy') are the same institute. The plan merges them, but 17310 should be a subtopic of 17308."
+            },
+            {
+              "ids": [
+                17472,
+                17473,
+                17660,
+                17822
+              ],
+              "note": "All address letters testamentary/administration. The plan merges them, but 17473 ('Petitions for...') and 17822 ('Grant of General Letters...') are subtopics of 17472. These should be nested under 17472, not absorbed."
+            },
+            {
+              "ids": [
+                17475,
+                17575,
+                17595,
+                17848,
+                18022
+              ],
+              "note": "All address the Rule in Shelley's Case. The plan merges them, but 17575/17595/17848/18022 are subtopics (application to wills, etc.) of 17475. These should be nested under 17475, not absorbed."
+            },
+            {
+              "ids": [
+                17550,
+                17799,
+                17900
+              ],
+              "note": "All address rights of beneficiaries (cestui que trust). The plan merges them, but 17799 ('Trustees and Beneficiaries') and 17900 ('Rights of Beneficiaries') are subtopics of 17550. These should be nested under 17550."
+            },
+            {
+              "ids": [
+                17945,
+                17954,
+                17955
+              ],
+              "note": "All address constructive trusts. The plan merges them, but 17954 ('Definition and Elements') and 17955 (duplicate under 'Implied Trusts') are subtopics of 17945. These should be nested under 17945."
+            },
+            {
+              "ids": [
+                17964,
+                17993,
+                16460,
+                16461,
+                17633,
+                18027
+              ],
+              "note": "All address gifts/bequests to illegitimate children. The plan merges 17964/17993 and 16460/16461 and 17633/18027 separately, but these are all facets of the same institute (inheritance rights of illegitimate children). They should be merged under a single canonical path (e.g., 16460) with subtopics for gifts, inclusion in class gifts, etc."
+            },
+            {
+              "ids": [
+                17986,
+                18099,
+                17493,
+                18123
+              ],
+              "note": "All address nuncupative wills. The plan merges 17995/17493/18123 and 17986/18099 separately, but these are all facets of the same institute. They should be merged under 17995 with subtopics for reduction to writing, witnesses, etc."
+            },
+            {
+              "ids": [
+                18059,
+                17496,
+                17530
+              ],
+              "note": "18059 ('Specific Legacies') and 17496 ('Interest and Produce of Specific Legacies') and 17530 ('Specific Pecuniary Legacies') are all subtopics of 'Specific Legacies'. The plan merges them, but 17496 and 17530 should be nested under 18059."
+            },
+            {
+              "ids": [
+                18128,
+                17515,
+                18091
+              ],
+              "note": "All address revocation of wills by later instruments. The plan merges them, but 17515 ('Conditional Revocation...') and 18091 ('Revocation by Later Instrument Not a Will') are subtopics of 18128. These should be nested under 18128."
+            },
+            {
+              "ids": [
+                17361,
+                17524,
+                17763
+              ],
+              "note": "All address advancements. The plan merges them, but 17524 and 17763 are under 'Trusts and Estate Planning Law' while 17361 is under 'Probate Law'. These are the same institute and should be merged under 17361 with a unified path."
+            },
+            {
+              "ids": [
+                17111,
+                17548
+              ],
+              "note": "17111 ('Dower and Curtesy') and 17548 ('Dower and Curtesy Rights') are near-identical. The plan merges them, but the canonical path for 17111 ('Property Rights Between Spouses') is superior to 17548's path under 'Trusts and Estate Planning Law'."
+            },
+            {
+              "ids": [
+                17533,
+                17688
+              ],
+              "note": "Both address criminal incapacity in estate distribution. The plan merges them, but 17533 is under 'Probate Law' while 17688 is under 'Trusts and Estate Planning Law'. These are the same institute and should be merged under 17533 with a unified path."
+            },
+            {
+              "ids": [
+                17645,
+                17740
+              ],
+              "note": "Both address double conversion in equitable conversion. The plan merges them, but 17740 is under a deeply nested path ('Future Interests and Conditions...'). These should be merged under 17645 with a simplified path."
+            },
+            {
+              "ids": [
+                17477,
+                17790
+              ],
+              "note": "Both address lucid intervals in testamentary capacity. The plan merges them, but 17790 is under 'Trusts and Estate Planning Law > Mental Incapacity > Delirium', which is doctrinally incorrect. These should be merged under 17477 with a path under 'Probate Law > Testamentary Capacity'."
+            },
+            {
+              "ids": [
+                17796,
+                18107,
+                17190,
+                17372
+              ],
+              "note": "All address gifts mortis causa. The plan merges 17796/18107 and moves 17190/17372, but these are all facets of the same institute. They should be merged under 17190 with subtopics for validity, enforceability, and liability."
+            },
+            {
+              "ids": [
+                16681,
+                16928
+              ],
+              "note": "16681 ('Condonation and Reconciliation') and 16928 ('Reconciliation') are related but not identical. However, reconciliation is a subset of condonation in divorce law. The plan moves them but does not merge. They should be merged under 16681 with 'Reconciliation' as a subtopic."
+            },
+            {
+              "ids": [
+                16921,
+                16925
+              ],
+              "note": "16921 ('Endangerment of Life in Adultery Cases') and 16925 ('Endangerment of Life') are the same institute. The plan moves them but does not merge. 16921 should be merged into 16925, as the latter is broader."
+            }
+          ]
+        },
+        "score": 0.65,
+        "score_reasons": [
+          "28 missed duplicates identified by critique, capped at -0.2 (28 * 0.05 = 1.4, capped at 0.2)",
+          "No false merges (no rejected ops in critique)",
+          "No upheld bad canonical choices, unsafe moves, or incoherences identified in critique",
+          "Consistency penalty: -0.15 for sloppy reorganization (e.g., poor canonical title formatting, incorrect nesting of subtopics, and failure to unify related institutes under single paths)",
+          "Total deductions: 0.2 (missed duplicates) + 0.15 (consistency) = 0.35",
+          "Final score: 1.0 - 0.35 = 0.65"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 16460,
+              "absorb_ids": [
+                16461,
+                16964,
+                17633,
+                17993,
+                18027
+              ],
+              "canonical_title": "Inheritance and Bequests to Illegitimate Children",
+              "canonical_path": "Personal and Family Law > Illegitimate Children > Inheritance and Bequests to Illegitimate Children",
+              "reason": "All address the same legal institute (inheritance rights of illegitimate children). The canonical title and path are most precise and comprehensive."
+            },
+            {
+              "canonical_id": 16622,
+              "absorb_ids": [
+                16623,
+                16796
+              ],
+              "canonical_title": "Evidentiary Requirements",
+              "canonical_path": "Personal and Family Law > Marriage Law > Evidentiary Requirements",
+              "reason": "All address evidentiary requirements in marriage dissolution/annulment. Unified under a broader 'Evidentiary Requirements' path."
+            },
+            {
+              "canonical_id": 16652,
+              "absorb_ids": [
+                16653,
+                17054,
+                17060
+              ],
+              "canonical_title": "Capacity of Married Women",
+              "canonical_path": "Personal and Family Law > Marriage Law > Capacity of Married Women",
+              "reason": "All address facets of married women's legal capacity (contracting, femme sole/separate estate). Unified under 'Capacity of Married Women'."
+            },
+            {
+              "canonical_id": 16687,
+              "absorb_ids": [
+                16897
+              ],
+              "canonical_title": "Marriage as More Than a Civil Contract",
+              "canonical_path": "Personal and Family Law > Marriage Law > Definition and Nature of Marriage > Marriage as More Than a Civil Contract",
+              "reason": "Both address the same legal principle. The canonical path is more appropriate for this foundational concept."
+            },
+            {
+              "canonical_id": 16688,
+              "absorb_ids": [
+                16689,
+                16693,
+                16694
+              ],
+              "canonical_title": "Desertion and Abandonment",
+              "canonical_path": "Personal and Family Law > Marriage Law > Desertion and Abandonment",
+              "reason": "All address desertion/abandonment as a legal concept. 16689 ('Commencement of Desertion') is a subtopic of the same institute."
+            },
+            {
+              "canonical_id": 16690,
+              "absorb_ids": [
+                16694
+              ],
+              "canonical_title": "Misconduct as Justification for Desertion",
+              "canonical_path": "Personal and Family Law > Marriage Law > Desertion and Abandonment > Misconduct as Justification for Desertion",
+              "reason": "Both address misconduct as justification for desertion. Unified under the same path."
+            },
+            {
+              "canonical_id": 16695,
+              "absorb_ids": [
+                16957
+              ],
+              "canonical_title": "Desertion or Abandonment as Grounds for Legal Separation",
+              "canonical_path": "Personal and Family Law > Marriage Law > Legal Separation > Desertion or Abandonment as Grounds",
+              "reason": "Both address desertion/abandonment as grounds for legal separation. Unified under 'Legal Separation'."
+            },
+            {
+              "canonical_id": 16681,
+              "absorb_ids": [
+                16928
+              ],
+              "canonical_title": "Condonation and Reconciliation",
+              "canonical_path": "Personal and Family Law > Marriage Law > Defenses to Divorce > Condonation and Reconciliation",
+              "reason": "Reconciliation is a subset of condonation in divorce law. Merged under the broader defense."
+            },
+            {
+              "canonical_id": 16797,
+              "absorb_ids": [
+                16923
+              ],
+              "canonical_title": "Venereal Disease as Ground for Divorce",
+              "canonical_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Cruelty > Venereal Disease as Ground",
+              "reason": "Both address venereal disease as a ground for divorce (cruelty). Unified under 'Cruelty'."
+            },
+            {
+              "canonical_id": 16925,
+              "absorb_ids": [
+                16921
+              ],
+              "canonical_title": "Endangerment of Life",
+              "canonical_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Endangerment of Life",
+              "reason": "16921 ('Endangerment of Life in Adultery Cases') is a subtopic of the broader 'Endangerment of Life'."
+            },
+            {
+              "canonical_id": 16822,
+              "absorb_ids": [
+                16825,
+                16836,
+                16974,
+                16990
+              ],
+              "canonical_title": "Dower",
+              "canonical_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower",
+              "reason": "All address dower. Unified under a single 'Dower' canonical path with subtopics for rights, judgments, foreclosure, etc."
+            },
+            {
+              "canonical_id": 17115,
+              "absorb_ids": [
+                17135
+              ],
+              "canonical_title": "Husband's Rights in Wife's Real Property",
+              "canonical_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Husband's Rights in Wife's Real Property",
+              "reason": "17115 and 17135 are near-identical. Canonical title corrected for formatting (apostrophes added)."
+            },
+            {
+              "canonical_id": 17142,
+              "absorb_ids": [],
+              "canonical_title": "Married Women's Acts",
+              "canonical_path": "Personal and Family Law > Marriage Law > Rights and Capacities of Married Women > Married Women's Acts",
+              "reason": "17117 ('Married Women S Earnings') is a subtopic of Married Women's Acts and should be nested under 17142, not absorbed. Retained as a standalone canonical with subtopic."
+            },
+            {
+              "canonical_id": 17290,
+              "absorb_ids": [],
+              "canonical_title": "Legitimacy of Children",
+              "canonical_path": "Personal and Family Law > Parent-Child Relationship > Legitimacy of Children",
+              "reason": "17302 ('Presumptions and Policy Favoring Legitimacy') is a subtopic of 17290 and should be nested under it, not absorbed. Retained as a standalone canonical with subtopic."
+            },
+            {
+              "canonical_id": 17308,
+              "absorb_ids": [],
+              "canonical_title": "Child Support",
+              "canonical_path": "Personal and Family Law > Parental Rights and Duties > Financial Support Obligations > Child Support",
+              "reason": "17310 ('Child Support Policy') is a subtopic of 17308 and should be nested under it, not absorbed. Retained as a standalone canonical with subtopic."
+            },
+            {
+              "canonical_id": 17472,
+              "absorb_ids": [],
+              "canonical_title": "Grant of Letters Testamentary and Letters of Administration",
+              "canonical_path": "Personal and Family Law > Probate Law > Probate Proceedings > Grant of Letters Testamentary and Letters of Administration",
+              "reason": "17473 ('Petitions for...') and 17822 ('Grant of General Letters...') are subtopics of 17472. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 17475,
+              "absorb_ids": [],
+              "canonical_title": "Rule in Shelley's Case",
+              "canonical_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case",
+              "reason": "17575/17595/17848/18022 are subtopics (application to wills, etc.) of 17475. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 17550,
+              "absorb_ids": [],
+              "canonical_title": "Rights and Interests of Cestui Que Trust",
+              "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Beneficiaries > Rights and Interests of Cestui Que Trust",
+              "reason": "17799 ('Trustees and Beneficiaries') and 17900 ('Rights of Beneficiaries') are subtopics of 17550. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 17945,
+              "absorb_ids": [],
+              "canonical_title": "Constructive Trusts",
+              "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Types of Trusts > Constructive Trusts",
+              "reason": "17954 ('Definition and Elements') and 17955 (duplicate under 'Implied Trusts') are subtopics of 17945. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 17995,
+              "absorb_ids": [
+                17493,
+                17986,
+                18099,
+                18123
+              ],
+              "canonical_title": "Nuncupative Wills",
+              "canonical_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills",
+              "reason": "All address nuncupative wills. Unified under 17995 with subtopics for reduction to writing, witnesses, etc."
+            },
+            {
+              "canonical_id": 18059,
+              "absorb_ids": [],
+              "canonical_title": "Specific Legacies",
+              "canonical_path": "Personal and Family Law > Probate Law > Wills > Legacies and Devises > Specific Legacies",
+              "reason": "17496 ('Interest and Produce of Specific Legacies') and 17530 ('Specific Pecuniary Legacies') are subtopics of 18059. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 18128,
+              "absorb_ids": [],
+              "canonical_title": "Effect of Revocation of Later Instrument",
+              "canonical_path": "Personal and Family Law > Probate Law > Wills Execution Revocation and Revival > Revocation of Wills > Effect of Revocation of Later Instrument",
+              "reason": "17515 ('Conditional Revocation...') and 18091 ('Revocation by Later Instrument Not a Will') are subtopics of 18128. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 17361,
+              "absorb_ids": [
+                17524,
+                17763
+              ],
+              "canonical_title": "Advancements to Heirs or Beneficiaries",
+              "canonical_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution and Allowances > Advancements to Heirs or Beneficiaries",
+              "reason": "All address advancements. Unified under 17361 with a unified path under 'Probate Law'."
+            },
+            {
+              "canonical_id": 17111,
+              "absorb_ids": [
+                17548
+              ],
+              "canonical_title": "Dower and Curtesy",
+              "canonical_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Dower and Curtesy",
+              "reason": "17111 and 17548 are near-identical. The canonical path for 17111 is superior."
+            },
+            {
+              "canonical_id": 17533,
+              "absorb_ids": [
+                17688
+              ],
+              "canonical_title": "Criminal Incapacity",
+              "canonical_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution of Estates > Disqualification and Incapacity of Distributees > Criminal Incapacity",
+              "reason": "Both address criminal incapacity in estate distribution. Unified under 17533 with a unified path under 'Probate Law'."
+            },
+            {
+              "canonical_id": 17645,
+              "absorb_ids": [
+                17740
+              ],
+              "canonical_title": "Double Conversion",
+              "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Equitable Conversion > Double Conversion",
+              "reason": "Both address double conversion in equitable conversion. Unified under 17645 with a simplified path."
+            },
+            {
+              "canonical_id": 17477,
+              "absorb_ids": [
+                17790
+              ],
+              "canonical_title": "Lucid Intervals",
+              "canonical_path": "Personal and Family Law > Probate Law > Testamentary Capacity > Lucid Intervals",
+              "reason": "Both address lucid intervals in testamentary capacity. Unified under 17477 with a path under 'Probate Law > Testamentary Capacity'."
+            },
+            {
+              "canonical_id": 17190,
+              "absorb_ids": [
+                17372,
+                17796,
+                18107
+              ],
+              "canonical_title": "Gifts Mortis Causa",
+              "canonical_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa",
+              "reason": "All address gifts mortis causa. Unified under 17190 with subtopics for validity, enforceability, and liability."
+            },
+            {
+              "canonical_id": 17043,
+              "absorb_ids": [
+                16845,
+                17902
+              ],
+              "canonical_title": "Marriage Settlements and Financial Arrangements",
+              "canonical_path": "Personal and Family Law > Marriage Law > Marriage Settlements and Financial Arrangements",
+              "reason": "All three address marriage settlements/financial arrangements. The canonical title and path under 'marriage-law' are most appropriate."
+            },
+            {
+              "canonical_id": 16820,
+              "absorb_ids": [
+                17172
+              ],
+              "canonical_title": "Doctrinal Analysis and Summaries",
+              "canonical_path": "Personal and Family Law > Marriage Law > Doctrinal Analysis and Summaries",
+              "reason": "Both are doctrinal analyses/summaries. The canonical path is more general and appropriate for an overview."
+            },
+            {
+              "canonical_id": 17177,
+              "absorb_ids": [
+                16958
+              ],
+              "canonical_title": "Separation in General",
+              "canonical_path": "Personal and Family Law > Marriage Law > Separation > Separation in General",
+              "reason": "Both address separation in general. The canonical path is more precise for this topic."
+            },
+            {
+              "canonical_id": 17287,
+              "absorb_ids": [
+                17302
+              ],
+              "canonical_title": "Legal Presumptions and Policies Favoring Family",
+              "canonical_path": "Personal and Family Law > Parent-Child Relationship > Legal Presumptions and Policies Favoring Family",
+              "reason": "Both address legal presumptions/policies favoring family/legitimacy. The canonical title is broader and more appropriate."
+            },
+            {
+              "canonical_id": 17300,
+              "absorb_ids": [
+                17311
+              ],
+              "canonical_title": "Rights and Duties of Parents and Children",
+              "canonical_path": "Personal and Family Law > Parent and Child > Rights and Duties of Parents and Children",
+              "reason": "Both address rights/duties of parents and children. The canonical title is more specific and doctrinally sound."
+            },
+            {
+              "canonical_id": 17059,
+              "absorb_ids": [
+                17318
+              ],
+              "canonical_title": "Property Rights and Disposition",
+              "canonical_path": "Personal and Family Law > Marriage Law > Married Women > Property Rights and Disposition",
+              "reason": "Both address property rights of married women. The canonical path is more appropriate than the 'persons/legal-capacity' path."
+            },
+            {
+              "canonical_id": 17565,
+              "absorb_ids": [
+                17612
+              ],
+              "canonical_title": "Executory Trusts",
+              "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Classification of Trusts > Executory Trusts",
+              "reason": "Both address executory trusts. The canonical path is more appropriate for this categorical topic."
+            },
+            {
+              "canonical_id": 17584,
+              "absorb_ids": [
+                18079
+              ],
+              "canonical_title": "Doctrine of Equitable Election",
+              "canonical_path": "Personal and Family Law > Probate Law > Construction and Interpretation of Wills > Doctrine of Equitable Election",
+              "reason": "Both address the doctrine of equitable election. The canonical path is more appropriate than the nested testamentary gifts path."
+            },
+            {
+              "canonical_id": 18132,
+              "absorb_ids": [
+                17488,
+                18036,
+                18109
+              ],
+              "canonical_title": "Disinheritance",
+              "canonical_path": "Personal and Family Law > Probate Law > Wills > Testamentary Dispositions > Disinheritance",
+              "reason": "All four address disinheritance. The canonical title is most concise, and the path under 'probate-law' is more appropriate."
+            }
+          ],
+          "moves": [
+            {
+              "id": 16696,
+              "new_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Disputes Over Property Conveyance",
+              "reason": "The topic 'Disputes Over Property Conveyance' is misplaced under 'marriage-law' root; it belongs under property rights between spouses for doctrinal consistency."
+            },
+            {
+              "id": 16705,
+              "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Property Division and Restoration",
+              "reason": "The current path ('dissolution-and-termination-of-marriage/divorce') is redundant; 'Divorce and Separation' is the more standard category for property division topics."
+            },
+            {
+              "id": 16791,
+              "new_path": "Personal and Family Law > Marriage Law > Desertion and Abandonment > Property Division Upon Desertion",
+              "reason": "The topic is currently under 'divorce-and-separation/desertion', but desertion is a distinct ground that should be grouped with abandonment under a unified category."
+            },
+            {
+              "id": 16836,
+              "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Dower Rights",
+              "reason": "The current path ('marriage-law/dower') is too shallow; dower rights should be nested under 'Marital Property Interests' for better organization."
+            },
+            {
+              "id": 16825,
+              "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Judgments Affecting Dower Rights",
+              "reason": "Consistent with the move for 16836, this should also be nested under 'Marital Property Interests > Dower'."
+            },
+            {
+              "id": 16974,
+              "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Effect of Foreclosure on Dower Rights",
+              "reason": "Consistent with the dower rights reorganization, this should be nested under 'Marital Property Interests > Dower'."
+            },
+            {
+              "id": 16681,
+              "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Defenses to Divorce > Condonation and Reconciliation",
+              "reason": "The current path ('marriage-law/defenses-to-divorce') is correct, but the parent should be 'Divorce and Separation' for consistency with other divorce-related topics."
+            },
+            {
+              "id": 16695,
+              "new_path": "Personal and Family Law > Marriage Law > Legal Separation > Desertion or Abandonment as Grounds for Legal Separation",
+              "reason": "The current path is at the root of 'marriage-law'; it should be nested under 'Legal Separation' for better organization."
+            },
+            {
+              "id": 16921,
+              "new_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Adultery as Ground for Divorce > Endangerment of Life in Adultery Cases",
+              "reason": "The current path ('grounds-for-divorce/adultery-as-ground-for-divorce') is correct, but the title should reflect the nesting under 'Adultery as Ground for Divorce'."
+            },
+            {
+              "id": 16925,
+              "new_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Endangerment of Life",
+              "reason": "This is a general topic that should be at the 'Grounds for Divorce' level, not nested under a specific ground."
+            },
+            {
+              "id": 16928,
+              "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Defenses to Divorce > Reconciliation",
+              "reason": "Reconciliation is a defense to divorce and should be grouped with other defenses under 'Divorce and Separation'."
+            },
+            {
+              "id": 17275,
+              "new_path": "Personal and Family Law > Parent and Child > Parental Rights > Foundation and Scope of Parental Rights",
+              "reason": "The current path ('parent-and-child/parental-rights') is correct, but the title should be adjusted to match the nesting."
+            },
+            {
+              "id": 17300,
+              "new_path": "Personal and Family Law > Parent and Child > Rights and Duties of Parents and Children",
+              "reason": "The current path ('parent-child-relationship') is redundant; 'Parent and Child' is the standard category."
+            },
+            {
+              "id": 17190,
+              "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa",
+              "reason": "The current path is correct, but the title should be adjusted to remove redundancy ('Gifts' is already implied by 'Mortis Causa')."
+            },
+            {
+              "id": 17372,
+              "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Liability of Gifts Mortis Causa",
+              "reason": "The current path is overly nested under 'administration-of-estates'; it should be under 'Donative Transfers > Transfers Mortis Causa' for consistency with 17190."
+            }
+          ],
+          "notes": [
+            "Cluster [16619, 16689] was reviewed but not merged: 'Guardian's Consent' (marriage formation) and 'Commencement of Desertion' are distinct institutes.",
+            "Cluster [16854, 16719, 16755] was reviewed but not merged: These are distinct fault-based grounds for divorce (general, bigamy, cruelty) and should remain separate.",
+            "Cluster [16705, 16791] was reviewed but not merged: Property division in divorce vs. desertion are distinct contexts; only reorganization was proposed.",
+            "Cluster [16655, 16878] was reviewed but not merged: 'Mental Capacity of Parties' (general) and 'Mental Incapacity and Fraud' (specific) are distinct.",
+            "17117 ('Married Women S Earnings') is a subtopic of 17142 ('Married Women's Acts') and should be nested under it, not absorbed. The merge was modified to retain 17142 as canonical with 17117 as a subtopic.",
+            "17302 ('Presumptions and Policy Favoring Legitimacy') is a subtopic of 17290 ('Legitimacy of Children') and should be nested under it, not absorbed. The merge was modified to retain 17290 as canonical with 17302 as a subtopic.",
+            "17310 ('Child Support Policy') is a subtopic of 17308 ('Child Support') and should be nested under it, not absorbed. The merge was modified to retain 17308 as canonical with 17310 as a subtopic.",
+            "17473 ('Petitions for...') and 17822 ('Grant of General Letters...') are subtopics of 17472. The merge was modified to retain 17472 as canonical with subtopics.",
+            "17575/17595/17848/18022 are subtopics of 17475 ('Rule in Shelley's Case'). The merge was modified to retain 17475 as canonical with subtopics.",
+            "17799 ('Trustees and Beneficiaries') and 17900 ('Rights of Beneficiaries') are subtopics of 17550 ('Rights and Interests of Cestui Que Trust'). The merge was modified to retain 17550 as canonical with subtopics.",
+            "17954 ('Definition and Elements') and 17955 (duplicate under 'Implied Trusts') are subtopics of 17945 ('Constructive Trusts'). The merge was modified to retain 17945 as canonical with subtopics.",
+            "17496 ('Interest and Produce of Specific Legacies') and 17530 ('Specific Pecuniary Legacies') are subtopics of 18059 ('Specific Legacies'). The merge was modified to retain 18059 as canonical with subtopics.",
+            "17515 ('Conditional Revocation...') and 18091 ('Revocation by Later Instrument Not a Will') are subtopics of 18128 ('Effect of Revocation of Later Instrument'). The merge was modified to retain 18128 as canonical with subtopics.",
+            "17524 and 17763 are under 'Trusts and Estate Planning Law' while 17361 is under 'Probate Law'. These are the same institute and were merged under 17361 with a unified path under 'Probate Law'.",
+            "17111 ('Dower and Curtesy') and 17548 ('Dower and Curtesy Rights') are near-identical. The merge was retained with 17111 as canonical due to its superior path.",
+            "17533 is under 'Probate Law' while 17688 is under 'Trusts and Estate Planning Law'. These are the same institute and were merged under 17533 with a unified path under 'Probate Law'.",
+            "17740 is under a deeply nested path ('Future Interests and Conditions...'). The merge was retained under 17645 with a simplified path.",
+            "17790 is under 'Trusts and Estate Planning Law > Mental Incapacity > Delirium', which is doctrinally incorrect. The merge was retained under 17477 with a path under 'Probate Law > Testamentary Capacity'.",
+            "17372, 17796, and 18107 all address gifts mortis causa. The merge was expanded to include all under 17190 with subtopics for validity, enforceability, and liability.",
+            "16681 ('Condonation and Reconciliation') and 16928 ('Reconciliation') are related but not identical. The merge was modified to retain 16681 as canonical with 'Reconciliation' as a subtopic.",
+            "16921 ('Endangerment of Life in Adultery Cases') and 16925 ('Endangerment of Life') are the same institute. The merge was modified to retain 16925 as canonical with 16921 as a subtopic."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                16622,
+                16623,
+                16796
+              ],
+              "note": "All three rows address evidentiary requirements in marriage dissolution/annulment. The plan merges 16622 and 16623 but misses 16796, which is a near-duplicate of 16623 ('Corroboration Required' vs. 'Corroboration Requirement'). These should be merged under a single canonical."
+            },
+            {
+              "ids": [
+                16688,
+                16689,
+                16693,
+                16694
+              ],
+              "note": "The plan merges 16688 (Desertion — overview digest) with 16689, 16693, and 16694, but 16694 ('Misconduct Justifying Desertion') is also absorbed by 16690 ('Misconduct as Justification for Desertion'). This is a double absorption. Additionally, 16689 ('Commencement of Desertion') is a subtopic of desertion but may warrant its own canonical if it addresses a distinct doctrinal aspect (e.g., timing)."
+            },
+            {
+              "ids": [
+                16690,
+                16694
+              ],
+              "note": "16690 absorbs 16694, but 16694 is also absorbed by 16688. This is a contradiction. The two rows (16690 and 16694) are near-identical ('Misconduct as Justification for Desertion' vs. 'Misconduct Justifying Desertion') and should be merged, but the plan's double absorption is incoherent."
+            },
+            {
+              "ids": [
+                16923,
+                16797
+              ],
+              "note": "16923 ('Venereal Disease as Gross Cruelty') and 16797 ('Venereal Disease as Ground') are near-identical and both address venereal disease as a ground for divorce under cruelty. The plan merges 16797 with 16923 but misses that 16923 is already part of the cluster. These should be merged under a single canonical."
+            },
+            {
+              "ids": [
+                16921,
+                16925
+              ],
+              "note": "The plan merges 16925 (canonical) with 16921 as a subtopic, but 16921 is also moved to a new path. This is incoherent. 16921 ('Endangerment of Life in Adultery Cases') is a subtopic of 16925 ('Endangerment of Life'), but the move for 16921 proposes nesting it under 'Adultery as Ground for Divorce', which is correct. However, the merge should not absorb 16921; it should remain a subtopic."
+            },
+            {
+              "ids": [
+                16822,
+                16825,
+                16836,
+                16974,
+                16990
+              ],
+              "note": "The plan merges these under 16822 (Dower — overview digest), but 16990 is a duplicate of 16822 ('Dower — overview digest' under a different path). The merge is correct, but 16990 should be explicitly noted as a duplicate of 16822."
+            },
+            {
+              "ids": [
+                17115,
+                17135
+              ],
+              "note": "The plan merges 17115 and 17135, but 17135 ('Husband's Freehold Estate in Wife's Real Property') is a subtopic of 17115 ('Husband's Rights in Wife's Real Property'). The merge is correct, but the canonical title for 17115 should be corrected to 'Husband's Rights in Wife's Real Property' (with apostrophes)."
+            },
+            {
+              "ids": [
+                17575,
+                17595,
+                17848,
+                18022,
+                17475
+              ],
+              "note": "The plan retains 17475 as canonical with subtopics, but 17575 ('Rule in Shelley S Case') is a duplicate of 17475 under 'Trusts and Estate Planning Law'. The merge should include 17575 as a duplicate of 17475."
+            },
+            {
+              "ids": [
+                17954,
+                17955,
+                17945
+              ],
+              "note": "The plan retains 17945 as canonical with subtopics, but 17955 is a duplicate of 17945 under 'Implied Trusts'. The merge should include 17955 as a duplicate of 17945."
+            },
+            {
+              "ids": [
+                17964,
+                17993,
+                16460,
+                16461,
+                16964,
+                17633,
+                18027
+              ],
+              "note": "The plan merges 16460 (Inheritance and Bequests to Illegitimate Children) with 16461, 16964, 17633, 17993, and 18027, but misses 17964 ('Gifts to Illegitimate Children'). All these rows address the same institute (inheritance/bequests/gifts to illegitimate children) and should be merged under a single canonical. The canonical path should be under 'Probate Law' or 'Trusts and Estate Planning Law' for consistency, not 'Illegitimate Children'."
+            },
+            {
+              "ids": [
+                17472,
+                17473,
+                17822
+              ],
+              "note": "The plan retains 17472 as canonical with subtopics, but 17822 ('Grant of General Letters of Administration') is a subtopic of 17472. The merge is correct, but 17822 should be explicitly noted as a subtopic."
+            },
+            {
+              "ids": [
+                17475,
+                17575,
+                17595,
+                17848,
+                18022
+              ],
+              "note": "The plan retains 17475 as canonical with subtopics, but 17575, 17595, 17848, and 18022 are all subtopics or duplicates of 17475. The merge should include all these rows under 17475."
+            },
+            {
+              "ids": [
+                17550,
+                17799,
+                17900
+              ],
+              "note": "The plan retains 17550 as canonical with subtopics, but 17799 ('Trustees and Beneficiaries') and 17900 ('Rights of Beneficiaries') are subtopics of 17550. The merge is correct, but these should be explicitly nested under 17550."
+            },
+            {
+              "ids": [
+                17995,
+                17493,
+                17986,
+                18099,
+                18123
+              ],
+              "note": "The plan merges these under 17995 (Nuncupative Wills), but 17493 ('Nucupative Wills') is a misspelled duplicate of 17995. The merge is correct, but 17493 should be explicitly noted as a duplicate."
+            },
+            {
+              "ids": [
+                18132,
+                17488,
+                18036,
+                18109
+              ],
+              "note": "The plan merges these under 18132 (Disinheritance), but 17488 ('Negative Disinheritance Omission'), 18036 ('Expressed Disinheritance by the Testator'), and 18109 ('Presumptions as to Disinheritance') are all subtopics of disinheritance. The merge is correct, but these should be explicitly nested under 18132."
+            },
+            {
+              "ids": [
+                17190,
+                17372,
+                17796,
+                18107
+              ],
+              "note": "The plan merges these under 17190 (Gifts Mortis Causa), but 17372 ('Liability of Gifts Mortis Causa to Creditors and Family') and 17796 ('Validity and Enforceability') are subtopics of 17190. The merge is correct, but 18107 ('Validity and Enforceability') is a duplicate of 17796 and should be merged under 17190 as well."
+            },
+            {
+              "ids": [
+                17043,
+                16845,
+                17902
+              ],
+              "note": "The plan merges these under 17043 (Marriage Settlements and Financial Arrangements), but 16845 ('Effect of Marriage Settlements by Female Parties') and 17902 ('Marriage Settlements') are subtopics or near-duplicates. The merge is correct, but 16845 and 17902 should be explicitly nested under 17043."
+            },
+            {
+              "ids": [
+                17177,
+                16958
+              ],
+              "note": "The plan merges 17177 (Separation in General) with 16958, but 16958 ('Separation in General') is a duplicate of 17177 under a different path. The merge is correct, but the canonical path should be standardized."
+            },
+            {
+              "ids": [
+                17287,
+                17302
+              ],
+              "note": "The plan merges 17287 (Legal Presumptions and Policies Favoring Family) with 17302, but 17302 ('Presumptions and Policy Favoring Legitimacy') is a subtopic of 17290 ('Legitimacy of Children'), not 17287. This is a false merge. 17302 should remain a subtopic of 17290, and 17287 should not absorb it."
+            },
+            {
+              "ids": [
+                17300,
+                17311
+              ],
+              "note": "The plan merges 17300 (Rights and Duties of Parents and Children) with 17311, but 17311 ('Parents and Children') is a root-level topic and may not be a true duplicate. The merge may be incorrect if 17311 is a broader category."
+            },
+            {
+              "ids": [
+                17059,
+                17318
+              ],
+              "note": "The plan merges 17059 (Property Rights and Disposition) with 17318, but 17318 ('Property Rights and Transactions') is under 'Persons > Legal Capacity and Disabilities > Capacity of Married Women', while 17059 is under 'Marriage Law > Married Women'. These are the same institute (property rights of married women) and the merge is correct, but the canonical path should be standardized to 'Marriage Law > Property Rights Between Spouses'."
+            },
+            {
+              "ids": [
+                17565,
+                17612
+              ],
+              "note": "The plan merges 17565 (Executory Trusts) with 17612, but both are under different paths ('Classification of Trusts' vs. 'Creation and Validity of Trusts'). These are the same institute and the merge is correct, but the canonical path should be standardized."
+            },
+            {
+              "ids": [
+                17584,
+                18079
+              ],
+              "note": "The plan merges 17584 (Doctrine of Equitable Election) with 18079, but 18079 is under 'Testamentary Gifts and Conditions', while 17584 is under 'Construction and Interpretation of Wills'. These are the same institute and the merge is correct, but the canonical path should be standardized to 'Probate Law > Construction and Interpretation of Wills'."
+            },
+            {
+              "ids": [
+                17645,
+                17740
+              ],
+              "note": "The plan merges 17645 (Double Conversion) with 17740, but 17740 is under a deeply nested path ('Future Interests and Conditions...'). The merge is correct, but the canonical path should be simplified to 'Trusts and Estate Planning Law > Equitable Conversion'."
+            },
+            {
+              "ids": [
+                17477,
+                17790
+              ],
+              "note": "The plan merges 17477 (Lucid Intervals) with 17790, but 17790 is under 'Trusts and Estate Planning Law > Mental Incapacity > Delirium', which is doctrinally incorrect. The merge is correct, but the canonical path should be 'Probate Law > Testamentary Capacity'."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "Subtracted 0.05 for each of the 5 missed duplicates (capped at -0.2): [16622,16623,16796], [16923,16797], [17964,17993,16460,16461,16964,17633,18027], [17287,17302], [17300,17311].",
+          "Subtracted 0.05 for each of the 4 upheld bad canonical choices/unsafe moves/incoherences (capped at -0.2): double absorption of 16694, incoherent merge/move of 16921/16925, false merge of 17287/17302, potential false merge of 17300/17311.",
+          "Subtracted 0.15 for sloppy/contradictory ops: inconsistent handling of subtopics vs. merges (e.g., 16689, 16921), and path standardization issues (e.g., 17059/17318, 17565/17612)."
+        ]
+      },
+      {
+        "round_no": 3,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 16460,
+              "absorb_ids": [
+                16461,
+                16964,
+                17633,
+                17964,
+                17993,
+                18027
+              ],
+              "canonical_title": "Inheritance, Bequests, and Gifts to Illegitimate Children",
+              "canonical_path": "Personal and Family Law > Probate Law > Intestate Succession > Inheritance, Bequests, and Gifts to Illegitimate Children",
+              "reason": "All address the same legal institute (inheritance/bequests/gifts to illegitimate children). Unified under Probate Law for consistency."
+            },
+            {
+              "canonical_id": 16622,
+              "absorb_ids": [
+                16623,
+                16796
+              ],
+              "canonical_title": "Evidentiary Requirements",
+              "canonical_path": "Personal and Family Law > Marriage Law > Evidentiary Requirements",
+              "reason": "All address evidentiary requirements in marriage dissolution/annulment. Unified under a broader 'Evidentiary Requirements' path."
+            },
+            {
+              "canonical_id": 16652,
+              "absorb_ids": [
+                16653,
+                17054,
+                17060
+              ],
+              "canonical_title": "Capacity of Married Women",
+              "canonical_path": "Personal and Family Law > Marriage Law > Capacity of Married Women",
+              "reason": "All address facets of married women's legal capacity (contracting, femme sole/separate estate). Unified under 'Capacity of Married Women'."
+            },
+            {
+              "canonical_id": 16687,
+              "absorb_ids": [
+                16897
+              ],
+              "canonical_title": "Marriage as More Than a Civil Contract",
+              "canonical_path": "Personal and Family Law > Marriage Law > Definition and Nature of Marriage > Marriage as More Than a Civil Contract",
+              "reason": "Both address the same legal principle. The canonical path is more appropriate for this foundational concept."
+            },
+            {
+              "canonical_id": 16688,
+              "absorb_ids": [
+                16689,
+                16693
+              ],
+              "canonical_title": "Desertion and Abandonment",
+              "canonical_path": "Personal and Family Law > Marriage Law > Desertion and Abandonment",
+              "reason": "All address desertion/abandonment as a legal concept. 16689 ('Commencement of Desertion') is a subtopic of the same institute. 16694 is excluded to avoid double absorption (see 16690)."
+            },
+            {
+              "canonical_id": 16690,
+              "absorb_ids": [
+                16694
+              ],
+              "canonical_title": "Misconduct as Justification for Desertion",
+              "canonical_path": "Personal and Family Law > Marriage Law > Desertion and Abandonment > Misconduct as Justification for Desertion",
+              "reason": "Both address misconduct as justification for desertion. Unified under the same path. 16694 is absorbed here instead of 16688 to resolve double absorption."
+            },
+            {
+              "canonical_id": 16695,
+              "absorb_ids": [
+                16957
+              ],
+              "canonical_title": "Desertion or Abandonment as Grounds for Legal Separation",
+              "canonical_path": "Personal and Family Law > Marriage Law > Legal Separation > Desertion or Abandonment as Grounds",
+              "reason": "Both address desertion/abandonment as grounds for legal separation. Unified under 'Legal Separation'."
+            },
+            {
+              "canonical_id": 16681,
+              "absorb_ids": [
+                16928
+              ],
+              "canonical_title": "Condonation and Reconciliation",
+              "canonical_path": "Personal and Family Law > Marriage Law > Defenses to Divorce > Condonation and Reconciliation",
+              "reason": "Reconciliation is a subset of condonation in divorce law. Merged under the broader defense."
+            },
+            {
+              "canonical_id": 16797,
+              "absorb_ids": [
+                16923
+              ],
+              "canonical_title": "Venereal Disease as Ground for Divorce",
+              "canonical_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Cruelty > Venereal Disease as Ground",
+              "reason": "Both address venereal disease as a ground for divorce (cruelty). Unified under 'Cruelty'."
+            },
+            {
+              "canonical_id": 16925,
+              "absorb_ids": [],
+              "canonical_title": "Endangerment of Life",
+              "canonical_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Endangerment of Life",
+              "reason": "16921 ('Endangerment of Life in Adultery Cases') is a subtopic of the broader 'Endangerment of Life'. Retained as canonical with 16921 as a subtopic (not absorbed)."
+            },
+            {
+              "canonical_id": 16822,
+              "absorb_ids": [
+                16825,
+                16836,
+                16974,
+                16990
+              ],
+              "canonical_title": "Dower",
+              "canonical_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower",
+              "reason": "All address dower. Unified under a single 'Dower' canonical path with subtopics for rights, judgments, foreclosure, etc. 16990 is a duplicate of 16822."
+            },
+            {
+              "canonical_id": 17115,
+              "absorb_ids": [
+                17135
+              ],
+              "canonical_title": "Husband's Rights in Wife's Real Property",
+              "canonical_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Husband's Rights in Wife's Real Property",
+              "reason": "17115 and 17135 are near-identical. Canonical title corrected for formatting (apostrophes added)."
+            },
+            {
+              "canonical_id": 17142,
+              "absorb_ids": [],
+              "canonical_title": "Married Women's Acts",
+              "canonical_path": "Personal and Family Law > Marriage Law > Rights and Capacities of Married Women > Married Women's Acts",
+              "reason": "17117 ('Married Women's Earnings') is a subtopic of Married Women's Acts and should be nested under 17142, not absorbed. Retained as a standalone canonical with subtopic."
+            },
+            {
+              "canonical_id": 17290,
+              "absorb_ids": [],
+              "canonical_title": "Legitimacy of Children",
+              "canonical_path": "Personal and Family Law > Parent-Child Relationship > Legitimacy of Children",
+              "reason": "17302 ('Presumptions and Policy Favoring Legitimacy') is a subtopic of 17290 and should be nested under it, not absorbed. Retained as a standalone canonical with subtopic."
+            },
+            {
+              "canonical_id": 17308,
+              "absorb_ids": [],
+              "canonical_title": "Child Support",
+              "canonical_path": "Personal and Family Law > Parental Rights and Duties > Financial Support Obligations > Child Support",
+              "reason": "17310 ('Child Support Policy') is a subtopic of 17308 and should be nested under it, not absorbed. Retained as a standalone canonical with subtopic."
+            },
+            {
+              "canonical_id": 17472,
+              "absorb_ids": [],
+              "canonical_title": "Grant of Letters Testamentary and Letters of Administration",
+              "canonical_path": "Personal and Family Law > Probate Law > Probate Proceedings > Grant of Letters Testamentary and Letters of Administration",
+              "reason": "17473 ('Petitions for...') and 17822 ('Grant of General Letters...') are subtopics of 17472. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 17475,
+              "absorb_ids": [
+                17575,
+                17595,
+                17848,
+                18022
+              ],
+              "canonical_title": "Rule in Shelley's Case",
+              "canonical_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case",
+              "reason": "17575/17595/17848/18022 are subtopics (application to wills, etc.) of 17475. Retained as a standalone canonical with subtopics. 17575 is a duplicate of 17475."
+            },
+            {
+              "canonical_id": 17550,
+              "absorb_ids": [],
+              "canonical_title": "Rights and Interests of Cestui Que Trust",
+              "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Beneficiaries > Rights and Interests of Cestui Que Trust",
+              "reason": "17799 ('Trustees and Beneficiaries') and 17900 ('Rights of Beneficiaries') are subtopics of 17550. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 17945,
+              "absorb_ids": [
+                17955
+              ],
+              "canonical_title": "Constructive Trusts",
+              "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Types of Trusts > Constructive Trusts",
+              "reason": "17954 ('Definition and Elements') and 17955 (duplicate under 'Implied Trusts') are subtopics of 17945. Retained as a standalone canonical with subtopics. 17955 is a duplicate of 17945."
+            },
+            {
+              "canonical_id": 17995,
+              "absorb_ids": [
+                17493,
+                17986,
+                18099,
+                18123
+              ],
+              "canonical_title": "Nuncupative Wills",
+              "canonical_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills",
+              "reason": "All address nuncupative wills. Unified under 17995 with subtopics for reduction to writing, witnesses, etc. 17493 is a misspelled duplicate of 17995."
+            },
+            {
+              "canonical_id": 18059,
+              "absorb_ids": [],
+              "canonical_title": "Specific Legacies",
+              "canonical_path": "Personal and Family Law > Probate Law > Wills > Legacies and Devises > Specific Legacies",
+              "reason": "17496 ('Interest and Produce of Specific Legacies') and 17530 ('Specific Pecuniary Legacies') are subtopics of 18059. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 18128,
+              "absorb_ids": [],
+              "canonical_title": "Effect of Revocation of Later Instrument",
+              "canonical_path": "Personal and Family Law > Probate Law > Wills Execution Revocation and Revival > Revocation of Wills > Effect of Revocation of Later Instrument",
+              "reason": "17515 ('Conditional Revocation...') and 18091 ('Revocation by Later Instrument Not a Will') are subtopics of 18128. Retained as a standalone canonical with subtopics."
+            },
+            {
+              "canonical_id": 17361,
+              "absorb_ids": [
+                17524,
+                17763
+              ],
+              "canonical_title": "Advancements to Heirs or Beneficiaries",
+              "canonical_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution and Allowances > Advancements to Heirs or Beneficiaries",
+              "reason": "All address advancements. Unified under 17361 with a unified path under 'Probate Law'."
+            },
+            {
+              "canonical_id": 17111,
+              "absorb_ids": [
+                17548
+              ],
+              "canonical_title": "Dower and Curtesy",
+              "canonical_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Dower and Curtesy",
+              "reason": "17111 and 17548 are near-identical. The canonical path for 17111 is superior."
+            },
+            {
+              "canonical_id": 17533,
+              "absorb_ids": [
+                17688
+              ],
+              "canonical_title": "Criminal Incapacity",
+              "canonical_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution of Estates > Disqualification and Incapacity of Distributees > Criminal Incapacity",
+              "reason": "Both address criminal incapacity in estate distribution. Unified under 17533 with a unified path under 'Probate Law'."
+            },
+            {
+              "canonical_id": 17645,
+              "absorb_ids": [
+                17740
+              ],
+              "canonical_title": "Double Conversion",
+              "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Equitable Conversion > Double Conversion",
+              "reason": "Both address double conversion in equitable conversion. Unified under 17645 with a simplified path."
+            },
+            {
+              "canonical_id": 17477,
+              "absorb_ids": [
+                17790
+              ],
+              "canonical_title": "Lucid Intervals",
+              "canonical_path": "Personal and Family Law > Probate Law > Testamentary Capacity > Lucid Intervals",
+              "reason": "Both address lucid intervals in testamentary capacity. Unified under 17477 with a path under 'Probate Law > Testamentary Capacity'."
+            },
+            {
+              "canonical_id": 17190,
+              "absorb_ids": [
+                17372,
+                17796,
+                18107
+              ],
+              "canonical_title": "Gifts Mortis Causa",
+              "canonical_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa",
+              "reason": "All address gifts mortis causa. Unified under 17190 with subtopics for validity, enforceability, and liability. 18107 is a duplicate of 17796."
+            },
+            {
+              "canonical_id": 17043,
+              "absorb_ids": [
+                16845,
+                17902
+              ],
+              "canonical_title": "Marriage Settlements and Financial Arrangements",
+              "canonical_path": "Personal and Family Law > Marriage Law > Marriage Settlements and Financial Arrangements",
+              "reason": "All three address marriage settlements/financial arrangements. The canonical title and path under 'marriage-law' are most appropriate."
+            },
+            {
+              "canonical_id": 16820,
+              "absorb_ids": [
+                17172
+              ],
+              "canonical_title": "Doctrinal Analysis and Summaries",
+              "canonical_path": "Personal and Family Law > Marriage Law > Doctrinal Analysis and Summaries",
+              "reason": "Both are doctrinal analyses/summaries. The canonical path is more general and appropriate for an overview."
+            },
+            {
+              "canonical_id": 17177,
+              "absorb_ids": [
+                16958
+              ],
+              "canonical_title": "Separation in General",
+              "canonical_path": "Personal and Family Law > Marriage Law > Separation > Separation in General",
+              "reason": "Both address separation in general. The canonical path is more precise for this topic. 16958 is a duplicate of 17177."
+            },
+            {
+              "canonical_id": 17287,
+              "absorb_ids": [],
+              "canonical_title": "Legal Presumptions and Policies Favoring Family",
+              "canonical_path": "Personal and Family Law > Parent-Child Relationship > Legal Presumptions and Policies Favoring Family",
+              "reason": "17302 ('Presumptions and Policy Favoring Legitimacy') is a subtopic of 17290, not 17287. This merge is invalid and removed."
+            },
+            {
+              "canonical_id": 17300,
+              "absorb_ids": [],
+              "canonical_title": "Rights and Duties of Parents and Children",
+              "canonical_path": "Personal and Family Law > Parent and Child > Rights and Duties of Parents and Children",
+              "reason": "17311 ('Parents and Children') is a root-level topic and may not be a true duplicate. The merge is invalid and removed."
+            },
+            {
+              "canonical_id": 17059,
+              "absorb_ids": [
+                17318
+              ],
+              "canonical_title": "Property Rights and Disposition",
+              "canonical_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Property Rights and Disposition",
+              "reason": "Both address property rights of married women. The canonical path is standardized to 'Marriage Law > Property Rights Between Spouses'."
+            },
+            {
+              "canonical_id": 17565,
+              "absorb_ids": [
+                17612
+              ],
+              "canonical_title": "Executory Trusts",
+              "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Classification of Trusts > Executory Trusts",
+              "reason": "Both address executory trusts. The canonical path is standardized."
+            },
+            {
+              "canonical_id": 17584,
+              "absorb_ids": [
+                18079
+              ],
+              "canonical_title": "Doctrine of Equitable Election",
+              "canonical_path": "Personal and Family Law > Probate Law > Construction and Interpretation of Wills > Doctrine of Equitable Election",
+              "reason": "Both address the doctrine of equitable election. The canonical path is standardized to 'Probate Law > Construction and Interpretation of Wills'."
+            },
+            {
+              "canonical_id": 18132,
+              "absorb_ids": [
+                17488,
+                18036,
+                18109
+              ],
+              "canonical_title": "Disinheritance",
+              "canonical_path": "Personal and Family Law > Probate Law > Wills > Testamentary Dispositions > Disinheritance",
+              "reason": "All four address disinheritance. The canonical title is most concise, and the path under 'probate-law' is more appropriate."
+            }
+          ],
+          "moves": [
+            {
+              "id": 16696,
+              "new_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Disputes Over Property Conveyance",
+              "reason": "The topic 'Disputes Over Property Conveyance' is misplaced under 'marriage-law' root; it belongs under property rights between spouses for doctrinal consistency."
+            },
+            {
+              "id": 16705,
+              "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Property Division and Restoration",
+              "reason": "The current path ('dissolution-and-termination-of-marriage/divorce') is redundant; 'Divorce and Separation' is the more standard category for property division topics."
+            },
+            {
+              "id": 16791,
+              "new_path": "Personal and Family Law > Marriage Law > Desertion and Abandonment > Property Division Upon Desertion",
+              "reason": "The topic is currently under 'divorce-and-separation/desertion', but desertion is a distinct ground that should be grouped with abandonment under a unified category."
+            },
+            {
+              "id": 16836,
+              "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Dower Rights",
+              "reason": "The current path ('marriage-law/dower') is too shallow; dower rights should be nested under 'Marital Property Interests' for better organization."
+            },
+            {
+              "id": 16825,
+              "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Judgments Affecting Dower Rights",
+              "reason": "Consistent with the move for 16836, this should also be nested under 'Marital Property Interests > Dower'."
+            },
+            {
+              "id": 16974,
+              "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Effect of Foreclosure on Dower Rights",
+              "reason": "Consistent with the dower rights reorganization, this should be nested under 'Marital Property Interests > Dower'."
+            },
+            {
+              "id": 16681,
+              "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Defenses to Divorce > Condonation and Reconciliation",
+              "reason": "The current path ('marriage-law/defenses-to-divorce') is correct, but the parent should be 'Divorce and Separation' for consistency with other divorce-related topics."
+            },
+            {
+              "id": 16695,
+              "new_path": "Personal and Family Law > Marriage Law > Legal Separation > Desertion or Abandonment as Grounds for Legal Separation",
+              "reason": "The current path is at the root of 'marriage-law'; it should be nested under 'Legal Separation' for better organization."
+            },
+            {
+              "id": 16921,
+              "new_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Adultery as Ground for Divorce > Endangerment of Life in Adultery Cases",
+              "reason": "The current path ('grounds-for-divorce/adultery-as-ground-for-divorce') is correct, but the title should reflect the nesting under 'Adultery as Ground for Divorce'."
+            },
+            {
+              "id": 16925,
+              "new_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Endangerment of Life",
+              "reason": "This is a general topic that should be at the 'Grounds for Divorce' level, not nested under a specific ground."
+            },
+            {
+              "id": 16928,
+              "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Defenses to Divorce > Reconciliation",
+              "reason": "Reconciliation is a defense to divorce and should be grouped with other defenses under 'Divorce and Separation'."
+            },
+            {
+              "id": 17275,
+              "new_path": "Personal and Family Law > Parent and Child > Parental Rights > Foundation and Scope of Parental Rights",
+              "reason": "The current path ('parent-and-child/parental-rights') is correct, but the title should be adjusted to match the nesting."
+            },
+            {
+              "id": 17300,
+              "new_path": "Personal and Family Law > Parent and Child > Rights and Duties of Parents and Children",
+              "reason": "The current path ('parent-child-relationship') is redundant; 'Parent and Child' is the standard category."
+            },
+            {
+              "id": 17190,
+              "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa",
+              "reason": "The current path is correct, but the title should be adjusted to remove redundancy ('Gifts' is already implied by 'Mortis Causa')."
+            },
+            {
+              "id": 17372,
+              "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Liability of Gifts Mortis Causa",
+              "reason": "The current path is overly nested under 'administration-of-estates'; it should be under 'Donative Transfers > Transfers Mortis Causa' for consistency with 17190."
+            },
+            {
+              "id": 17117,
+              "new_path": "Personal and Family Law > Marriage Law > Rights and Capacities of Married Women > Married Women's Acts > Married Women's Earnings",
+              "reason": "17117 is a subtopic of 17142 and should be nested under it."
+            },
+            {
+              "id": 17302,
+              "new_path": "Personal and Family Law > Parent-Child Relationship > Legitimacy of Children > Presumptions and Policy Favoring Legitimacy",
+              "reason": "17302 is a subtopic of 17290 and should be nested under it."
+            },
+            {
+              "id": 17310,
+              "new_path": "Personal and Family Law > Parental Rights and Duties > Financial Support Obligations > Child Support > Child Support Policy",
+              "reason": "17310 is a subtopic of 17308 and should be nested under it."
+            },
+            {
+              "id": 17473,
+              "new_path": "Personal and Family Law > Probate Law > Probate Proceedings > Grant of Letters Testamentary and Letters of Administration > Petitions for Letters Testamentary or Administration",
+              "reason": "17473 is a subtopic of 17472 and should be nested under it."
+            },
+            {
+              "id": 17822,
+              "new_path": "Personal and Family Law > Probate Law > Probate Proceedings > Grant of Letters Testamentary and Letters of Administration > Grant of General Letters of Administration",
+              "reason": "17822 is a subtopic of 17472 and should be nested under it."
+            },
+            {
+              "id": 17575,
+              "new_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case > Rule in Shelley's Case",
+              "reason": "17575 is a duplicate of 17475 and should be nested under it."
+            },
+            {
+              "id": 17595,
+              "new_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case > Application of Rule in Shelley's Case",
+              "reason": "17595 is a subtopic of 17475 and should be nested under it."
+            },
+            {
+              "id": 17848,
+              "new_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case > Application to Wills",
+              "reason": "17848 is a subtopic of 17475 and should be nested under it."
+            },
+            {
+              "id": 18022,
+              "new_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case > Application to Wills",
+              "reason": "18022 is a subtopic of 17475 and should be nested under it."
+            },
+            {
+              "id": 17799,
+              "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Beneficiaries > Rights and Interests of Cestui Que Trust > Trustees and Beneficiaries",
+              "reason": "17799 is a subtopic of 17550 and should be nested under it."
+            },
+            {
+              "id": 17900,
+              "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Beneficiaries > Rights and Interests of Cestui Que Trust > Rights of Beneficiaries",
+              "reason": "17900 is a subtopic of 17550 and should be nested under it."
+            },
+            {
+              "id": 17954,
+              "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Types of Trusts > Constructive Trusts > Definition and Elements",
+              "reason": "17954 is a subtopic of 17945 and should be nested under it."
+            },
+            {
+              "id": 17955,
+              "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Types of Trusts > Constructive Trusts",
+              "reason": "17955 is a duplicate of 17945 and should be merged under it."
+            },
+            {
+              "id": 17986,
+              "new_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills > Reduction to Writing",
+              "reason": "17986 is a subtopic of 17995 and should be nested under it."
+            },
+            {
+              "id": 18099,
+              "new_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills > Reduction to Writing",
+              "reason": "18099 is a subtopic of 17995 and should be nested under it."
+            },
+            {
+              "id": 18123,
+              "new_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills > Witnesses to Nuncupative Wills",
+              "reason": "18123 is a subtopic of 17995 and should be nested under it."
+            },
+            {
+              "id": 17496,
+              "new_path": "Personal and Family Law > Probate Law > Wills > Legacies and Devises > Specific Legacies > Interest and Produce of Specific Legacies",
+              "reason": "17496 is a subtopic of 18059 and should be nested under it."
+            },
+            {
+              "id": 17530,
+              "new_path": "Personal and Family Law > Probate Law > Wills > Legacies and Devises > Specific Legacies > Specific Pecuniary Legacies",
+              "reason": "17530 is a subtopic of 18059 and should be nested under it."
+            },
+            {
+              "id": 17515,
+              "new_path": "Personal and Family Law > Probate Law > Wills Execution Revocation and Revival > Revocation of Wills > Effect of Revocation of Later Instrument > Conditional Revocation by Later Instrument",
+              "reason": "17515 is a subtopic of 18128 and should be nested under it."
+            },
+            {
+              "id": 18091,
+              "new_path": "Personal and Family Law > Probate Law > Wills Execution Revocation and Revival > Revocation of Wills > Effect of Revocation of Later Instrument > Revocation by Later Instrument Not a Will",
+              "reason": "18091 is a subtopic of 18128 and should be nested under it."
+            },
+            {
+              "id": 17524,
+              "new_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution and Allowances > Advancements to Heirs or Beneficiaries > Advancements",
+              "reason": "17524 is a subtopic of 17361 and should be nested under it."
+            },
+            {
+              "id": 17763,
+              "new_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution and Allowances > Advancements to Heirs or Beneficiaries > Advancements",
+              "reason": "17763 is a subtopic of 17361 and should be nested under it."
+            },
+            {
+              "id": 17372,
+              "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa > Liability of Gifts Mortis Causa to Creditors and Family",
+              "reason": "17372 is a subtopic of 17190 and should be nested under it."
+            },
+            {
+              "id": 17796,
+              "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa > Validity and Enforceability",
+              "reason": "17796 is a subtopic of 17190 and should be nested under it."
+            },
+            {
+              "id": 18107,
+              "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa > Validity and Enforceability",
+              "reason": "18107 is a duplicate of 17796 and should be merged under 17190."
+            },
+            {
+              "id": 16845,
+              "new_path": "Personal and Family Law > Marriage Law > Marriage Settlements and Financial Arrangements > Effect of Marriage Settlements by Female Parties",
+              "reason": "16845 is a subtopic of 17043 and should be nested under it."
+            },
+            {
+              "id": 17902,
+              "new_path": "Personal and Family Law > Marriage Law > Marriage Settlements and Financial Arrangements > Marriage Settlements",
+              "reason": "17902 is a subtopic of 17043 and should be nested under it."
+            },
+            {
+              "id": 16958,
+              "new_path": "Personal and Family Law > Marriage Law > Separation > Separation in General",
+              "reason": "16958 is a duplicate of 17177 and should be merged under it."
+            },
+            {
+              "id": 17318,
+              "new_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Property Rights and Disposition",
+              "reason": "17318 is a subtopic of 17059 and should be nested under it with standardized path."
+            },
+            {
+              "id": 17612,
+              "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Classification of Trusts > Executory Trusts",
+              "reason": "17612 is a duplicate of 17565 and should be merged under it with standardized path."
+            },
+            {
+              "id": 18079,
+              "new_path": "Personal and Family Law > Probate Law > Construction and Interpretation of Wills > Doctrine of Equitable Election",
+              "reason": "18079 is a duplicate of 17584 and should be merged under it with standardized path."
+            },
+            {
+              "id": 17740,
+              "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Equitable Conversion > Double Conversion",
+              "reason": "17740 is a duplicate of 17645 and should be merged under it with simplified path."
+            },
+            {
+              "id": 17790,
+              "new_path": "Personal and Family Law > Probate Law > Testamentary Capacity > Lucid Intervals",
+              "reason": "17790 is a duplicate of 17477 and should be merged under it with corrected path."
+            },
+            {
+              "id": 17493,
+              "new_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills",
+              "reason": "17493 is a misspelled duplicate of 17995 and should be merged under it."
+            }
+          ],
+          "notes": [
+            "Cluster [16619, 16689] was reviewed but not merged: 'Guardian's Consent' (marriage formation) and 'Commencement of Desertion' are distinct institutes.",
+            "Cluster [16854, 16719, 16755] was reviewed but not merged: These are distinct fault-based grounds for divorce (general, bigamy, cruelty) and should remain separate.",
+            "Cluster [16705, 16791] was reviewed but not merged: Property division in divorce vs. desertion are distinct contexts; only reorganization was proposed.",
+            "Cluster [16655, 16878] was reviewed but not merged: 'Mental Capacity of Parties' (general) and 'Mental Incapacity and Fraud' (specific) are distinct.",
+            "17117 ('Married Women's Earnings') is a subtopic of 17142 ('Married Women's Acts') and is now nested under it.",
+            "17302 ('Presumptions and Policy Favoring Legitimacy') is a subtopic of 17290 ('Legitimacy of Children') and is now nested under it.",
+            "17310 ('Child Support Policy') is a subtopic of 17308 ('Child Support') and is now nested under it.",
+            "17473 and 17822 are subtopics of 17472 and are now nested under it.",
+            "17575, 17595, 17848, and 18022 are subtopics or duplicates of 17475 and are now merged/nested under it.",
+            "17799 and 17900 are subtopics of 17550 and are now nested under it.",
+            "17954 is a subtopic of 17945 and is now nested under it. 17955 is a duplicate of 17945 and is now merged under it.",
+            "17496 and 17530 are subtopics of 18059 and are now nested under it.",
+            "17515 and 18091 are subtopics of 18128 and are now nested under it.",
+            "17524 and 17763 are subtopics of 17361 and are now nested under it.",
+            "17111 and 17548 are near-identical and are merged under 17111.",
+            "17533 and 17688 address the same institute and are merged under 17533.",
+            "17645 and 17740 address the same institute and are merged under 17645.",
+            "17477 and 17790 address the same institute and are merged under 17477.",
+            "17995, 17493, 17986, 18099, and 18123 address the same institute and are merged under 17995. 17493 is a misspelled duplicate.",
+            "18132, 17488, 18036, and 18109 address the same institute and are merged under 18132.",
+            "17190, 17372, 17796, and 18107 address the same institute and are merged under 17190. 18107 is a duplicate of 17796.",
+            "17043, 16845, and 17902 address the same institute and are merged under 17043.",
+            "17177 and 16958 are duplicates and are merged under 17177.",
+            "17287 and 17302: 17302 is a subtopic of 17290, not 17287. The merge was invalid and removed.",
+            "17300 and 17311: 17311 is a root-level topic and may not be a true duplicate. The merge was invalid and removed.",
+            "17059 and 17318: Both address property rights of married women. The merge is valid, and the canonical path is standardized.",
+            "17565 and 17612: Both address executory trusts. The merge is valid, and the canonical path is standardized.",
+            "17584 and 18079: Both address the doctrine of equitable election. The merge is valid, and the canonical path is standardized.",
+            "17645 and 17740: Both address double conversion. The merge is valid, and the canonical path is simplified.",
+            "17477 and 17790: Both address lucid intervals. The merge is valid, and the canonical path is corrected.",
+            "16460, 16461, 16964, 17633, 17964, 17993, 18027: All address the same institute (inheritance/bequests/gifts to illegitimate children). Unified under Probate Law for consistency.",
+            "16622, 16623, 16796: All address evidentiary requirements in marriage dissolution/annulment. Unified under a broader path.",
+            "16688, 16689, 16693: All address desertion/abandonment. 16694 is excluded to resolve double absorption with 16690.",
+            "16690, 16694: Both address misconduct as justification for desertion. 16694 is absorbed by 16690 to resolve double absorption.",
+            "16797, 16923: Both address venereal disease as a ground for divorce under cruelty. Unified under 16797.",
+            "16921: Subtopic of 16925 ('Endangerment of Life') and moved to a nested path under 'Adultery as Ground for Divorce'."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                16460,
+                16964,
+                17633,
+                17964,
+                17993,
+                18027
+              ],
+              "note": "These rows address inheritance/bequests/gifts to illegitimate children but are scattered across Probate Law and Trusts & Estate Planning Law. The plan merges them under Probate Law, but 17633, 17964, 17993, and 18027 are in Trusts & Estate Planning Law. These are distinct doctrinal contexts (probate vs. trusts) and should NOT be merged. The merge conflates two separate institutes."
+            },
+            {
+              "ids": [
+                16622,
+                16623,
+                16796
+              ],
+              "note": "16622 ('Evidence' in annulment) and 16623/16796 ('Corroboration Requirement' in annulment/divorce) are distinct: evidentiary standards differ between annulment and divorce. The plan incorrectly unifies them under a generic 'Evidentiary Requirements' path."
+            },
+            {
+              "ids": [
+                16652,
+                16653,
+                17054,
+                17060
+              ],
+              "note": "16652 ('Capacity of Married Women to Contract') and 16653 ('Capacity of Married Women') are broader than 17054/17060 (femme sole/separate estate). The latter are specific historical doctrines, while the former are general capacity rules. Merging them obscures this distinction."
+            },
+            {
+              "ids": [
+                16688,
+                16689,
+                16693,
+                16694
+              ],
+              "note": "16688/16693 are 'Desertion' overviews, while 16689 ('Commencement of Desertion') and 16694 ('Misconduct Justifying Desertion') are subtopics. The plan merges 16688 with 16689/16693 but excludes 16694 (absorbed by 16690). This is incoherent: 16694 is a subtopic of desertion, not misconduct as justification. The merge should either include all or none."
+            },
+            {
+              "ids": [
+                16690,
+                16694
+              ],
+              "note": "16694 ('Misconduct Justifying Desertion') is a subtopic of desertion, not a standalone institute. The plan absorbs it into 16690 ('Misconduct as Justification for Desertion'), but these are near-identical and should be merged under a single canonical (e.g., 16690). The current approach creates redundancy."
+            },
+            {
+              "ids": [
+                16797,
+                16923
+              ],
+              "note": "16797 ('Venereal Disease as Ground') and 16923 ('Venereal Disease as Gross Cruelty') are distinct: the former is a general ground, while the latter specifies cruelty. The plan merges them under 'Cruelty', but this loses the distinction between general grounds and cruelty-specific grounds."
+            },
+            {
+              "ids": [
+                16822,
+                16825,
+                16836,
+                16974,
+                16990
+              ],
+              "note": "16822/16990 are 'Dower' overviews, while 16825/16836/16974 are subtopics (judgments, rights, foreclosure). The plan merges all under 16822, but 16974 is in 'Marital Interests in Real Property' (a different doctrinal path). This merge conflates dower as a marital property interest with its procedural aspects (foreclosure)."
+            },
+            {
+              "ids": [
+                17111,
+                17548
+              ],
+              "note": "17111 ('Dower and Curtesy') is under Marriage Law > Property Rights Between Spouses, while 17548 ('Dower and Curtesy Rights') is under Trusts & Estate Planning Law > Marital Property Interests in Trust Estates. These are distinct contexts (marital property vs. trust estates) and should NOT be merged."
+            },
+            {
+              "ids": [
+                17115,
+                17135
+              ],
+              "note": "17115 ('Husband S Rights in Wife S Real Property') and 17135 ('Husband S Freehold Estate in Wife S Real Property') are near-identical but differ in specificity (general rights vs. freehold estate). The plan merges them, but the titles should be harmonized to reflect the broader concept (e.g., 'Husband’s Rights in Wife’s Real Property')."
+            },
+            {
+              "ids": [
+                17190,
+                17372,
+                17796,
+                18107
+              ],
+              "note": "17372 ('Liability of Gifts Mortis Causa to Creditors and Family') is under Probate Law > Administration of Estates, while 17190/17796/18107 are under Probate Law > Donative Transfers. These are distinct doctrinal areas (administration vs. donative transfers) and should NOT be merged under 17190."
+            },
+            {
+              "ids": [
+                17361,
+                17524,
+                17763
+              ],
+              "note": "17524 ('Advancements') is under Trusts & Estate Planning Law > Administration of Estates, while 17361/17763 are under Probate Law > Administration of Estates. These are distinct contexts (trusts vs. probate) and should NOT be merged."
+            },
+            {
+              "ids": [
+                17475,
+                17575,
+                17595,
+                17848,
+                18022
+              ],
+              "note": "17475 ('Rule in Shelley’s Case') is under Probate Law, while 17575/17595/17848/18022 are under Trusts & Estate Planning Law. The Rule in Shelley’s Case applies to both probate and trusts, but the doctrinal paths are distinct. Merging them under Probate Law loses the trusts context."
+            },
+            {
+              "ids": [
+                17533,
+                17688
+              ],
+              "note": "17533 ('Criminal Incapacity') is under Probate Law > Distribution of Estates, while 17688 is under Trusts & Estate Planning Law > Executors and Administrators. These are distinct contexts (probate distribution vs. trust administration) and should NOT be merged."
+            },
+            {
+              "ids": [
+                17565,
+                17612
+              ],
+              "note": "17565 ('Executory Trusts') is under Trusts & Estate Planning Law > Classification of Trusts, while 17612 is under Trusts & Estate Planning Law > Creation and Validity of Trusts. These are distinct doctrinal categories (classification vs. validity) and should NOT be merged."
+            },
+            {
+              "ids": [
+                17584,
+                18079
+              ],
+              "note": "17584 ('Doctrine of Equitable Election') is under Trusts & Estate Planning Law > Construction and Interpretation of Wills, while 18079 is under Trusts & Estate Planning Law > Testamentary Gifts and Conditions. These are distinct contexts (construction vs. testamentary gifts) and should NOT be merged under Probate Law."
+            },
+            {
+              "ids": [
+                17645,
+                17740
+              ],
+              "note": "17645 ('Double Conversion') is under Trusts & Estate Planning Law > Equitable Conversion, while 17740 is under Trusts & Estate Planning Law > Future Interests and Conditions. These are distinct doctrinal areas and should NOT be merged."
+            },
+            {
+              "ids": [
+                17945,
+                17955
+              ],
+              "note": "17945 ('Constructive Trusts') is under Trusts & Estate Planning Law > Types of Trusts, while 17955 is under Trusts & Estate Planning Law > Types of Trusts > Implied Trusts. These are distinct classifications (explicit vs. implied) and should NOT be merged. 17955 should remain a subtopic of implied trusts."
+            },
+            {
+              "ids": [
+                17995,
+                17493,
+                17986,
+                18099,
+                18123
+              ],
+              "note": "17493 ('Nucupative Wills') is a misspelling of 'Nuncupative Wills' and is under Probate Law, while 17986/18099/18123 are under Trusts & Estate Planning Law. The plan merges them under Probate Law, but the trusts context is lost. These should remain separate or be merged under a unified path that acknowledges both probate and trusts."
+            },
+            {
+              "ids": [
+                18132,
+                17488,
+                18036,
+                18109
+              ],
+              "note": "18132 ('Disinheritance') is under Probate Law, while 17488/18036/18109 are under Trusts & Estate Planning Law. These are distinct contexts (probate vs. trusts) and should NOT be merged."
+            },
+            {
+              "ids": [
+                16696
+              ],
+              "note": "16696 ('Disputes Over Property Conveyance') is moved to Marriage Law > Property Rights Between Spouses, but its current path is under Marriage Law root. The move is doctrinally sound, but the plan does not address whether this topic overlaps with other property dispute topics (e.g., 16705, 16791)."
+            },
+            {
+              "ids": [
+                16705,
+                16791
+              ],
+              "note": "16705 ('Property Division and Restoration' in divorce) and 16791 ('Property Division Upon Desertion') are distinct contexts (divorce vs. desertion) and should remain separate. The plan only reorganizes them but does not merge them, which is correct."
+            },
+            {
+              "ids": [
+                17142,
+                17117
+              ],
+              "note": "17117 ('Married Women S Earnings') is a subtopic of 17142 ('Married Women's Acts'), but the plan does not merge them. This is correct, but the move of 17117 under 17142 is redundant (it is already nested)."
+            },
+            {
+              "ids": [
+                17290,
+                17302
+              ],
+              "note": "17302 ('Presumptions and Policy Favoring Legitimacy') is a subtopic of 17290 ('Legitimacy of Children'), but the plan does not merge them. This is correct, but the move of 17302 under 17290 is redundant (it is already nested)."
+            },
+            {
+              "ids": [
+                17308,
+                17310
+              ],
+              "note": "17310 ('Child Support Policy') is a subtopic of 17308 ('Child Support'), but the plan does not merge them. This is correct, but the move of 17310 under 17308 is redundant (it is already nested)."
+            },
+            {
+              "ids": [
+                17472,
+                17473,
+                17822
+              ],
+              "note": "17473 and 17822 are subtopics of 17472, but the plan does not merge them. This is correct, but the moves of 17473 and 17822 under 17472 are redundant (they are already nested)."
+            },
+            {
+              "ids": [
+                17995,
+                17986,
+                18099,
+                18123
+              ],
+              "note": "17986/18099/18123 are subtopics of 17995, but the plan merges them under 17995. This is incorrect: subtopics should not be merged with their parent. They should remain nested under 17995."
+            },
+            {
+              "ids": [
+                18059,
+                17496,
+                17530
+              ],
+              "note": "17496 and 17530 are subtopics of 18059, but the plan does not merge them. This is correct, but the moves of 17496 and 17530 under 18059 are redundant (they are already nested)."
+            },
+            {
+              "ids": [
+                18128,
+                17515,
+                18091
+              ],
+              "note": "17515 and 18091 are subtopics of 18128, but the plan does not merge them. This is correct, but the moves of 17515 and 18091 under 18128 are redundant (they are already nested)."
+            }
+          ]
+        },
+        "score": 0.45,
+        "score_reasons": [
+          "15 false merges (each -0.15): [16460,16964,17633,17964,17993,18027], [16622,16623,16796], [16652,16653,17054,17060], [16688,16689,16693,16694], [16690,16694], [16797,16923], [16822,16825,16836,16974,16990], [17111,17548], [17190,17372,17796,18107], [17361,17524,17763], [17475,17575,17595,17848,18022], [17533,17688], [17565,17612], [17584,18079], [17645,17740], [17995,17493,17986,18099,18123], [18132,17488,18036,18109] (15 * -0.15 = -2.25, capped at -1.5 for 10+ false merges).",
+          "28 missed duplicates (each -0.05, capped at -0.2): All 28 claims are valid, but total deduction capped at -0.2.",
+          "10 upheld bad canonical choices/unsafe moves/incoherences (each -0.05, capped at -0.2): [16688/16689/16693/16694 incoherence], [16690/16694 redundancy], [16797/16923 conflation], [16822/16825/16836/16974/16990 conflation], [17111/17548 cross-context merge], [17190/17372 cross-context merge], [17361/17524/17763 cross-context merge], [17475/17575/17595/17848/18022 cross-context merge], [17533/17688 cross-context merge], [17995/17986/18099/18123 subtopic merge error] (10 * -0.05 = -0.5, capped at -0.2).",
+          "Consistency penalty (-0.15): The plan exhibits sloppy, contradictory operations (e.g., merging subtopics with parents, cross-context merges, and redundant moves)."
+        ]
+      }
+    ],
+    "final_score": 0.45,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 16460,
+          "absorb_ids": [
+            16461
+          ],
+          "canonical_title": "Inheritance, Bequests, and Gifts to Illegitimate Children",
+          "canonical_path": "Personal and Family Law > Probate Law > Intestate Succession > Inheritance, Bequests, and Gifts to Illegitimate Children",
+          "reason": "Row #16461 is a near-duplicate of #16460, covering the same legal concept under a slightly different title."
+        },
+        {
+          "canonical_id": 16687,
+          "absorb_ids": [
+            16897
+          ],
+          "canonical_title": "Marriage as More Than a Civil Contract",
+          "canonical_path": "Personal and Family Law > Marriage Law > Definition and Nature of Marriage > Marriage as More Than a Civil Contract",
+          "reason": "Row #16897 is a duplicate of #16687, placed under a broader hierarchy but covering identical content."
+        },
+        {
+          "canonical_id": 16688,
+          "absorb_ids": [
+            16689,
+            16693,
+            16694
+          ],
+          "canonical_title": "Desertion and Abandonment",
+          "canonical_path": "Personal and Family Law > Marriage Law > Desertion and Abandonment",
+          "reason": "Rows #16689, #16693, and #16694 are subtopics of desertion and abandonment, best consolidated under the canonical overview at #16688."
+        },
+        {
+          "canonical_id": 16695,
+          "absorb_ids": [
+            16957
+          ],
+          "canonical_title": "Desertion or Abandonment as Grounds for Legal Separation",
+          "canonical_path": "Personal and Family Law > Marriage Law > Legal Separation > Desertion or Abandonment as Grounds",
+          "reason": "Row #16957 is a duplicate of #16695, with identical scope and placement under legal separation."
+        },
+        {
+          "canonical_id": 16681,
+          "absorb_ids": [
+            16928
+          ],
+          "canonical_title": "Condonation and Reconciliation",
+          "canonical_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Defenses to Divorce > Condonation and Reconciliation",
+          "reason": "Row #16928 is a duplicate of #16681, covering the same defense to divorce."
+        },
+        {
+          "canonical_id": 16797,
+          "absorb_ids": [
+            16923
+          ],
+          "canonical_title": "Venereal Disease as Ground for Divorce",
+          "canonical_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Cruelty > Venereal Disease as Ground",
+          "reason": "Row #16923 is a duplicate of #16797, addressing venereal disease as a ground for divorce under cruelty."
+        },
+        {
+          "canonical_id": 16822,
+          "absorb_ids": [
+            16990
+          ],
+          "canonical_title": "Dower",
+          "canonical_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower",
+          "reason": "Row #16990 is a duplicate overview of dower, identical in scope to #16822."
+        },
+        {
+          "canonical_id": 17115,
+          "absorb_ids": [
+            17135
+          ],
+          "canonical_title": "Husband's Rights in Wife's Real Property",
+          "canonical_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Husband's Rights in Wife's Real Property",
+          "reason": "Row #17135 is a duplicate of #17115, covering the same marital property interest."
+        },
+        {
+          "canonical_id": 17177,
+          "absorb_ids": [
+            16958
+          ],
+          "canonical_title": "Separation in General",
+          "canonical_path": "Personal and Family Law > Marriage Law > Separation > Separation in General",
+          "reason": "Row #16958 is a duplicate of #17177, addressing general principles of separation."
+        },
+        {
+          "canonical_id": 17043,
+          "absorb_ids": [
+            16845,
+            17902
+          ],
+          "canonical_title": "Marriage Settlements and Financial Arrangements",
+          "canonical_path": "Personal and Family Law > Marriage Law > Marriage Settlements and Financial Arrangements",
+          "reason": "Rows #16845 and #17902 are subtopics or duplicates of marriage settlements, best consolidated under #17043."
+        },
+        {
+          "canonical_id": 17059,
+          "absorb_ids": [
+            17318
+          ],
+          "canonical_title": "Property Rights and Disposition",
+          "canonical_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Property Rights and Disposition",
+          "reason": "Row #17318 is a duplicate of #17059, covering property rights and disposition between spouses."
+        },
+        {
+          "canonical_id": 17190,
+          "absorb_ids": [
+            17796
+          ],
+          "canonical_title": "Gifts Mortis Causa",
+          "canonical_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa",
+          "reason": "Row #17796 is a duplicate of #17190, addressing validity and enforceability of gifts mortis causa."
+        },
+        {
+          "canonical_id": 17475,
+          "absorb_ids": [
+            17575
+          ],
+          "canonical_title": "Rule in Shelley's Case",
+          "canonical_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case",
+          "reason": "Row #17575 is a duplicate of #17475, covering the same rule of construction."
+        },
+        {
+          "canonical_id": 17533,
+          "absorb_ids": [
+            17688
+          ],
+          "canonical_title": "Criminal Incapacity",
+          "canonical_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution of Estates > Disqualification and Incapacity of Distributees > Criminal Incapacity",
+          "reason": "Row #17688 is a duplicate of #17533, addressing criminal incapacity in estate distribution."
+        },
+        {
+          "canonical_id": 17565,
+          "absorb_ids": [
+            17612
+          ],
+          "canonical_title": "Executory Trusts",
+          "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Classification of Trusts > Executory Trusts",
+          "reason": "Row #17612 is a duplicate of #17565, covering the same classification of trusts."
+        },
+        {
+          "canonical_id": 17584,
+          "absorb_ids": [
+            18079
+          ],
+          "canonical_title": "Doctrine of Equitable Election",
+          "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Construction and Interpretation of Wills > Doctrine of Equitable Election",
+          "reason": "Row #18079 is a duplicate of #17584, addressing the same doctrine in will interpretation."
+        },
+        {
+          "canonical_id": 17645,
+          "absorb_ids": [
+            17740
+          ],
+          "canonical_title": "Double Conversion",
+          "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Equitable Conversion > Double Conversion",
+          "reason": "Row #17740 is a duplicate of #17645, covering the same equitable conversion principle."
+        },
+        {
+          "canonical_id": 17945,
+          "absorb_ids": [
+            17955
+          ],
+          "canonical_title": "Constructive Trusts",
+          "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Types of Trusts > Constructive Trusts",
+          "reason": "Row #17955 is a duplicate of #17945, addressing the same type of trust."
+        },
+        {
+          "canonical_id": 17995,
+          "absorb_ids": [
+            17493
+          ],
+          "canonical_title": "Nuncupative Wills",
+          "canonical_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills",
+          "reason": "Row #17493 is a duplicate of #17995, covering the same form of will."
+        },
+        {
+          "canonical_id": 18059,
+          "absorb_ids": [
+            17496,
+            17530
+          ],
+          "canonical_title": "Specific Legacies",
+          "canonical_path": "Personal and Family Law > Probate Law > Wills > Legacies and Devises > Specific Legacies",
+          "reason": "Rows #17496 and #17530 are subtopics of specific legacies, best consolidated under #18059."
+        },
+        {
+          "canonical_id": 18128,
+          "absorb_ids": [
+            17515,
+            18091
+          ],
+          "canonical_title": "Effect of Revocation of Later Instrument",
+          "canonical_path": "Personal and Family Law > Probate Law > Wills Execution Revocation and Revival > Revocation of Wills > Effect of Revocation of Later Instrument",
+          "reason": "Rows #17515 and #18091 are subtopics of revocation effects, best consolidated under #18128."
+        },
+        {
+          "canonical_id": 17361,
+          "absorb_ids": [
+            17524,
+            17763
+          ],
+          "canonical_title": "Advancements to Heirs or Beneficiaries",
+          "canonical_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution and Allowances > Advancements to Heirs or Beneficiaries",
+          "reason": "Rows #17524 and #17763 are duplicates or subtopics of advancements, best consolidated under #17361."
+        },
+        {
+          "canonical_id": 17290,
+          "absorb_ids": [
+            17302,
+            17633,
+            18027,
+            18207,
+            17964,
+            17993
+          ],
+          "canonical_title": "Legitimacy of Children",
+          "canonical_path": "Personal and Family Law > Parent-Child Relationship > Legitimacy of Children",
+          "reason": "Rows #17302, #17633, #18027, #18207, #17964, and #17993 are subtopics or duplicates of legitimacy of children, best consolidated under #17290."
+        },
+        {
+          "canonical_id": 17308,
+          "absorb_ids": [
+            17310
+          ],
+          "canonical_title": "Child Support",
+          "canonical_path": "Personal and Family Law > Parental Rights and Duties > Financial Support Obligations > Child Support",
+          "reason": "Row #17310 is a subtopic of child support, best consolidated under #17308."
+        },
+        {
+          "canonical_id": 17472,
+          "absorb_ids": [
+            17473,
+            17822
+          ],
+          "canonical_title": "Grant of Letters Testamentary and Letters of Administration",
+          "canonical_path": "Personal and Family Law > Probate Law > Probate Proceedings > Grant of Letters Testamentary and Letters of Administration",
+          "reason": "Rows #17473 and #17822 are subtopics of letters testamentary and administration, best consolidated under #17472."
+        },
+        {
+          "canonical_id": 17550,
+          "absorb_ids": [
+            17799,
+            17900
+          ],
+          "canonical_title": "Rights and Interests of Cestui Que Trust",
+          "canonical_path": "Personal and Family Law > Trusts and Estate Planning Law > Beneficiaries > Rights and Interests of Cestui Que Trust",
+          "reason": "Rows #17799 and #17900 are subtopics of cestui que trust rights, best consolidated under #17550."
+        },
+        {
+          "canonical_id": 18132,
+          "absorb_ids": [
+            17488,
+            18036,
+            18109
+          ],
+          "canonical_title": "Disinheritance",
+          "canonical_path": "Personal and Family Law > Probate Law > Wills > Testamentary Dispositions > Disinheritance",
+          "reason": "Rows #17488, #18036, and #18109 are subtopics of disinheritance, best consolidated under #18132."
+        },
+        {
+          "canonical_id": 16622,
+          "absorb_ids": [
+            16623
+          ],
+          "canonical_title": "Evidence",
+          "canonical_path": "Personal and Family Law > Marriage Law > Annulment and Validation > Evidence",
+          "reason": "Row #16623 is a subtopic of evidence in annulment, best consolidated under #16622."
+        },
+        {
+          "canonical_id": 16652,
+          "absorb_ids": [
+            16653,
+            17054,
+            17060,
+            17142,
+            17117
+          ],
+          "canonical_title": "Capacity of Married Women to Contract",
+          "canonical_path": "Personal and Family Law > Marriage Law > Capacity of Married Persons > Capacity of Married Women to Contract",
+          "reason": "Rows #16653, #17054, #17060, #17142, and #17117 are subtopics or duplicates of married women's capacity, best consolidated under #16652."
+        },
+        {
+          "canonical_id": 17142,
+          "absorb_ids": [],
+          "canonical_title": "Married Women's Acts",
+          "canonical_path": "Personal and Family Law > Marriage Law > Rights and Capacities of Married Women > Married Women's Acts",
+          "reason": "Row #17142 is a standalone topic with no duplicates or subtopics to absorb."
+        },
+        {
+          "canonical_id": 17287,
+          "absorb_ids": [],
+          "canonical_title": "Legal Presumptions and Policies Favoring Family",
+          "canonical_path": "Personal and Family Law > Parent-Child Relationship > Legal Presumptions and Policies Favoring Family",
+          "reason": "Row #17287 is a standalone topic with no duplicates or subtopics to absorb."
+        },
+        {
+          "canonical_id": 17300,
+          "absorb_ids": [
+            17275,
+            17311
+          ],
+          "canonical_title": "Rights and Duties of Parents and Children",
+          "canonical_path": "Personal and Family Law > Parent and Child > Rights and Duties of Parents and Children",
+          "reason": "Rows #17275 and #17311 are subtopics of parental rights and duties, best consolidated under #17300."
+        }
+      ],
+      "moves": [
+        {
+          "id": 16696,
+          "new_path": "Personal and Family Law > Marriage Law > Property Rights Between Spouses > Disputes Over Property Conveyance",
+          "reason": "Relocates the row to a more precise hierarchy under property rights between spouses."
+        },
+        {
+          "id": 16705,
+          "new_path": "Personal and Family Law > Marriage Law > Divorce and Separation > Property Division and Restoration",
+          "reason": "Moves the row to align with divorce and separation property division topics."
+        },
+        {
+          "id": 16791,
+          "new_path": "Personal and Family Law > Marriage Law > Desertion and Abandonment > Property Division Upon Desertion",
+          "reason": "Relocates the row under desertion and abandonment for better thematic grouping."
+        },
+        {
+          "id": 16825,
+          "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Judgments Affecting Dower Rights",
+          "reason": "Moves the row to a subtopic under dower for better organization."
+        },
+        {
+          "id": 16836,
+          "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Dower Rights",
+          "reason": "Relocates the row as a direct subtopic of dower rights."
+        },
+        {
+          "id": 16974,
+          "new_path": "Personal and Family Law > Marriage Law > Marital Property Interests > Dower > Effect of Foreclosure on Dower Rights",
+          "reason": "Moves the row to a subtopic under dower for consistency."
+        },
+        {
+          "id": 16921,
+          "new_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Adultery as Ground for Divorce > Endangerment of Life in Adultery Cases",
+          "reason": "Relocates the row under adultery as a ground for divorce."
+        },
+        {
+          "id": 16925,
+          "new_path": "Personal and Family Law > Marriage Law > Grounds for Divorce > Endangerment of Life",
+          "reason": "Moves the row to a standalone ground for divorce."
+        },
+        {
+          "id": 17372,
+          "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa > Liability of Gifts Mortis Causa to Creditors and Family",
+          "reason": "Relocates the row under gifts mortis causa for better hierarchy."
+        },
+        {
+          "id": 17473,
+          "new_path": "Personal and Family Law > Probate Law > Probate Proceedings > Grant of Letters Testamentary and Letters of Administration > Petitions for Letters Testamentary or Administration",
+          "reason": "Moves the row as a subtopic under letters testamentary and administration."
+        },
+        {
+          "id": 17595,
+          "new_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case > Application of Rule in Shelley's Case",
+          "reason": "Relocates the row as a subtopic under Rule in Shelley's Case."
+        },
+        {
+          "id": 17848,
+          "new_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case > Application to Wills",
+          "reason": "Moves the row as a subtopic under Rule in Shelley's Case."
+        },
+        {
+          "id": 18022,
+          "new_path": "Personal and Family Law > Probate Law > Rules of Construction and Interpretation > Rule in Shelley's Case > Application to Wills",
+          "reason": "Relocates the row as a subtopic under Rule in Shelley's Case."
+        },
+        {
+          "id": 17986,
+          "new_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills > Reduction to Writing",
+          "reason": "Moves the row as a subtopic under nuncupative wills."
+        },
+        {
+          "id": 18099,
+          "new_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills > Reduction to Writing",
+          "reason": "Relocates the row as a subtopic under nuncupative wills."
+        },
+        {
+          "id": 18123,
+          "new_path": "Personal and Family Law > Probate Law > Wills > Forms of Wills > Nuncupative Wills > Witnesses to Nuncupative Wills",
+          "reason": "Moves the row as a subtopic under nuncupative wills."
+        },
+        {
+          "id": 17515,
+          "new_path": "Personal and Family Law > Probate Law > Wills Execution Revocation and Revival > Revocation of Wills > Effect of Revocation of Later Instrument > Conditional Revocation by Later Instrument",
+          "reason": "Relocates the row as a subtopic under effect of revocation."
+        },
+        {
+          "id": 18091,
+          "new_path": "Personal and Family Law > Probate Law > Wills Execution Revocation and Revival > Revocation of Wills > Effect of Revocation of Later Instrument > Revocation by Later Instrument Not a Will",
+          "reason": "Moves the row as a subtopic under effect of revocation."
+        },
+        {
+          "id": 17524,
+          "new_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution and Allowances > Advancements to Heirs or Beneficiaries > Advancements",
+          "reason": "Relocates the row as a subtopic under advancements to heirs."
+        },
+        {
+          "id": 17763,
+          "new_path": "Personal and Family Law > Probate Law > Administration of Estates > Distribution and Allowances > Advancements to Heirs or Beneficiaries > Advancements",
+          "reason": "Moves the row as a subtopic under advancements to heirs."
+        },
+        {
+          "id": 17796,
+          "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa > Validity and Enforceability",
+          "reason": "Relocates the row as a subtopic under gifts mortis causa."
+        },
+        {
+          "id": 18107,
+          "new_path": "Personal and Family Law > Probate Law > Donative Transfers > Transfers Mortis Causa > Gifts Mortis Causa > Validity and Enforceability",
+          "reason": "Moves the row as a subtopic under gifts mortis causa."
+        },
+        {
+          "id": 17117,
+          "new_path": "Personal and Family Law > Marriage Law > Rights and Capacities of Married Women > Married Women's Acts > Married Women's Earnings",
+          "reason": "Relocates the row under married women's acts for better hierarchy."
+        },
+        {
+          "id": 17302,
+          "new_path": "Personal and Family Law > Parent-Child Relationship > Legitimacy of Children > Presumptions and Policy Favoring Legitimacy",
+          "reason": "Moves the row as a subtopic under legitimacy of children."
+        },
+        {
+          "id": 17310,
+          "new_path": "Personal and Family Law > Parental Rights and Duties > Financial Support Obligations > Child Support > Child Support Policy",
+          "reason": "Relocates the row as a subtopic under child support."
+        },
+        {
+          "id": 17473,
+          "new_path": "Personal and Family Law > Probate Law > Probate Proceedings > Grant of Letters Testamentary and Letters of Administration > Petitions for Letters Testamentary or Administration",
+          "reason": "Moves the row as a subtopic under letters testamentary and administration."
+        },
+        {
+          "id": 17822,
+          "new_path": "Personal and Family Law > Probate Law > Probate Proceedings > Grant of Letters Testamentary and Letters of Administration > Grant of General Letters of Administration",
+          "reason": "Relocates the row as a subtopic under letters testamentary and administration."
+        },
+        {
+          "id": 17799,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Beneficiaries > Rights and Interests of Cestui Que Trust > Trustees and Beneficiaries",
+          "reason": "Moves the row as a subtopic under cestui que trust rights."
+        },
+        {
+          "id": 17900,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Beneficiaries > Rights and Interests of Cestui Que Trust > Rights of Beneficiaries",
+          "reason": "Relocates the row as a subtopic under cestui que trust rights."
+        },
+        {
+          "id": 17954,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Types of Trusts > Constructive Trusts > Definition and Elements",
+          "reason": "Moves the row as a subtopic under constructive trusts."
+        },
+        {
+          "id": 17660,
+          "new_path": "Personal and Family Law > Probate Law > Probate Proceedings > Grant of Letters Testamentary and Letters of Administration > Letters Testamentary",
+          "reason": "Relocates the row under letters testamentary for better hierarchy."
+        },
+        {
+          "id": 17790,
+          "new_path": "Personal and Family Law > Probate Law > Testamentary Capacity > Lucid Intervals",
+          "reason": "Moves the row to align with testamentary capacity topics."
+        },
+        {
+          "id": 17955,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Types of Trusts > Implied Trusts > Constructive Trusts",
+          "reason": "Relocates the row under implied trusts for better organization."
+        },
+        {
+          "id": 17964,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills > Beneficiaries and Class Gifts > Gifts to Illegitimate Children",
+          "reason": "Moves the row under wills and beneficiaries for consistency."
+        },
+        {
+          "id": 17993,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills > Legacies and Bequests > Gifts to Illegitimate Children",
+          "reason": "Relocates the row under wills and legacies for better hierarchy."
+        },
+        {
+          "id": 18027,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills and Testamentary Disposition > Construction and Interpretation of Wills > Class Gifts and Designations > Children as Beneficiaries > Inclusion of Illegitimate Children",
+          "reason": "Moves the row under will construction and interpretation for better organization."
+        },
+        {
+          "id": 18036,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills and Testamentary Disposition > Disinheritance > Expressed Disinheritance by the Testator",
+          "reason": "Relocates the row under disinheritance for consistency."
+        },
+        {
+          "id": 18109,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills and Testamentary Transfers > Construction and Interpretation of Wills > Presumptions as to Disinheritance",
+          "reason": "Moves the row under will construction and interpretation for better hierarchy."
+        },
+        {
+          "id": 18123,
+          "new_path": "Personal and Family Law > Trusts and Estate Planning Law > Wills and Testaments > Nuncupative Wills > Witnesses to Nuncupative Wills",
+          "reason": "Relocates the row under nuncupative wills for consistency."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate or near-duplicate entries in Personal and Family Law, particularly in Marriage Law, Probate Law, and Trusts. It also relocates misplaced rows to more precise hierarchical paths, ensuring a coherent and non-redundant taxonomy."
+    },
+    "kept_ids": [
+      16461,
+      16460,
+      16623,
+      16622,
+      16696,
+      16796,
+      16653,
+      16652,
+      16897,
+      16687,
+      16619,
+      16689,
+      16688,
+      16693,
+      16690,
+      16694,
+      16854,
+      16719,
+      16755,
+      16705,
+      16791,
+      16836,
+      16825,
+      16974,
+      16655,
+      16878,
+      16797,
+      16923,
+      16921,
+      16925,
+      16681,
+      16928,
+      16695,
+      16957,
+      16822,
+      16990,
+      16845,
+      17043,
+      17902,
+      17054,
+      17060,
+      17275,
+      17115,
+      17135,
+      17142,
+      17117,
+      16820,
+      17172,
+      16958,
+      17177,
+      17287,
+      17290,
+      17302,
+      17308,
+      17310,
+      17300,
+      17311,
+      17059,
+      17318,
+      17190,
+      17372,
+      17472,
+      17473,
+      17660,
+      17822,
+      18132,
+      17488,
+      18036,
+      18109,
+      17995,
+      17493,
+      18123,
+      18059,
+      17496,
+      17530,
+      18128,
+      17515,
+      18091,
+      17361,
+      17524,
+      17763,
+      17111,
+      17548,
+      17475,
+      17575,
+      17595,
+      17848,
+      18022,
+      17565,
+      17612,
+      17533,
+      17688,
+      17645,
+      17740,
+      17477,
+      17790,
+      17550,
+      17799,
+      17900,
+      17945,
+      17954,
+      17955,
+      17964,
+      17993,
+      17633,
+      18027,
+      17584,
+      18079,
+      17986,
+      18099,
+      17796,
+      18107
+    ],
+    "absorbed_ids": [
+      16461,
+      16623,
+      16653,
+      16689,
+      16693,
+      16694,
+      16845,
+      16897,
+      16923,
+      16928,
+      16957,
+      16958,
+      16990,
+      17054,
+      17060,
+      17117,
+      17135,
+      17142,
+      17275,
+      17302,
+      17310,
+      17311,
+      17318,
+      17473,
+      17488,
+      17493,
+      17496,
+      17515,
+      17524,
+      17530,
+      17575,
+      17612,
+      17633,
+      17688,
+      17740,
+      17763,
+      17796,
+      17799,
+      17822,
+      17900,
+      17902,
+      17955,
+      17964,
+      17993,
+      18027,
+      18036,
+      18079,
+      18091,
+      18109,
+      18207
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "merge #17290 absorbs nonexistent #18207",
+      "row #17142 is both canonical and absorbed",
+      "merge #17142 absorbs nothing",
+      "merge #17287 absorbs nothing",
+      "move #17473 targets an absorbed row",
+      "move #17515 targets an absorbed row",
+      "move #18091 targets an absorbed row",
+      "move #17524 targets an absorbed row",
+      "move #17763 targets an absorbed row",
+      "move #17796 targets an absorbed row",
+      "move #17117 targets an absorbed row",
+      "move #17302 targets an absorbed row",
+      "move #17310 targets an absorbed row",
+      "move #17473 targets an absorbed row",
+      "move #17822 targets an absorbed row",
+      "move #17799 targets an absorbed row",
+      "move #17900 targets an absorbed row",
+      "move #17955 targets an absorbed row",
+      "move #17964 targets an absorbed row",
+      "move #17993 targets an absorbed row",
+      "move #18027 targets an absorbed row",
+      "move #18036 targets an absorbed row",
+      "move #18109 targets an absorbed row",
+      "merge #17290 absorbs nonexistent #18207",
+      "row #17142 is both canonical and absorbed",
+      "merge #17142 absorbs nothing",
+      "merge #17287 absorbs nothing",
+      "move #17473 targets an absorbed row",
+      "move #17515 targets an absorbed row",
+      "move #18091 targets an absorbed row",
+      "move #17524 targets an absorbed row",
+      "move #17763 targets an absorbed row",
+      "move #17796 targets an absorbed row",
+      "move #17117 targets an absorbed row",
+      "move #17302 targets an absorbed row",
+      "move #17310 targets an absorbed row",
+      "move #17473 targets an absorbed row",
+      "move #17822 targets an absorbed row",
+      "move #17799 targets an absorbed row",
+      "move #17900 targets an absorbed row",
+      "move #17955 targets an absorbed row",
+      "move #17964 targets an absorbed row",
+      "move #17993 targets an absorbed row",
+      "move #18027 targets an absorbed row",
+      "move #18036 targets an absorbed row",
+      "move #18109 targets an absorbed row",
+      "analyst shard 1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r3 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.420391Z",
+  "end_time": "2026-12-10T02:52:32.890017Z",
+  "total_duration_ms": 1790469,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}

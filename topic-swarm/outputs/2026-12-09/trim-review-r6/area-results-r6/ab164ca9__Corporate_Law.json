@@ -1,0 +1,343 @@
+{
+  "area": "Corporate Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 4194,
+            "absorb_ids": [
+              4583
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (4194 and 4583) refer to the same legal institute 'Dissolution by Operation of Law' under the same doctrinal area (dissolution-and-winding-up). The hierarchy paths differ only in granularity (4583 omits the 'modes-of-dissolution' segment), but the institute is identical. Canonical chosen for more precise path."
+          },
+          {
+            "canonical_id": 4306,
+            "absorb_ids": [
+              4804
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (4306 and 4804) share the title 'Joint and Several Liability', but 4306 is under directors' liabilities (corporate governance), while 4804 is under partner liability. These are distinct institutes (corporate vs. partnership law), so no merge. However, 4804 is misplaced (see move below)."
+          },
+          {
+            "canonical_id": 4372,
+            "absorb_ids": [
+              5044
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (4372 and 5044) share the title 'Judicial Precedents and Case Law', but 4372 is under private corporations, while 5044 is under limited partnerships. These are distinct doctrinal contexts, so no merge. However, 5044 is misplaced (see move below)."
+          },
+          {
+            "canonical_id": 4744,
+            "absorb_ids": [
+              5253,
+              5605,
+              5606
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "All four rows (4744, 5253, 5605, 5606) are titled 'Problem Set' but are placed under unrelated doctrinal areas (piercing the corporate veil, securities regulation, duty of loyalty). These are not duplicates of the same institute; they are generic placeholders. No merge, but all are misplaced (see moves below)."
+          },
+          {
+            "canonical_id": 5903,
+            "absorb_ids": [
+              6009
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (5903 and 6009) share the title 'Negotiable Instruments', but 5903 is under corporate officers' authority (scope of duty), while 6009 is under financial instruments. These are distinct contexts (officer duty vs. financial instruments law), so no merge. However, 5903 is misplaced (see move below)."
+          },
+          {
+            "canonical_id": 3934,
+            "absorb_ids": [
+              6135
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (3934 and 6135) share the title 'Presumption of Validity', but 3934 is under corporate finance (subscription agreements), while 6135 is under municipal finance (bonds). These are distinct institutes, so no merge. However, 6135 is misplaced (see move below)."
+          },
+          {
+            "canonical_id": 3860,
+            "absorb_ids": [
+              6188
+            ],
+            "canonical_title": null,
+            "canonical_path": null,
+            "reason": "Both rows (3860 and 6188) share the title 'Construction and Interpretation', but 3860 is under corporate finance (subscriptions for stock), while 6188 is under ordinances. These are distinct contexts, so no merge. However, 6188 is misplaced (see move below)."
+          }
+        ],
+        "moves": [
+          {
+            "id": 4804,
+            "new_path": "Corporate Law > Business Organizations Law > Corporations > Governance and Management > Directors > Liabilities and Disabilities of Directors > Joint and Several Liability",
+            "reason": "The title 'Joint and Several Liability' under 'partner-liability' is misplaced. The doctrinal context of joint and several liability for directors aligns with corporate governance, not partnership law. Moved to match 4306's correct placement."
+          },
+          {
+            "id": 5044,
+            "new_path": "Corporate Law > Business Organizations Law > Corporations > Private Corporations > Judicial Precedents and Case Law",
+            "reason": "The title 'Judicial Precedents and Case Law' under 'limited-partnerships' is misplaced. The doctrinal context of judicial precedents for corporations aligns with private corporations, not partnerships. Moved to match 4372's correct placement."
+          },
+          {
+            "id": 4744,
+            "new_path": "Corporate Law > Business Organizations Law > Limited Liability > Piercing the Corporate Veil",
+            "reason": "The 'Problem Set' under 'piercing-the-corporate-veil' is a generic placeholder. Moved to the parent node to avoid redundancy and clarify its role as a subtopic."
+          },
+          {
+            "id": 5253,
+            "new_path": "Corporate Law > Business Organizations Law > Securities Regulation",
+            "reason": "The 'Problem Set' under 'securities-regulation' is a generic placeholder. Moved to the parent node to avoid redundancy."
+          },
+          {
+            "id": 5605,
+            "new_path": "Corporate Law > Corporate Governance Law > Duty of Loyalty > Duty of Oversight and Caremark",
+            "reason": "The 'Problem Set' under 'duty-of-oversight-and-carmark' is a generic placeholder. Moved to the parent node to avoid redundancy."
+          },
+          {
+            "id": 5606,
+            "new_path": "Corporate Law > Corporate Governance Law > Duty of Loyalty > Intentional Harm",
+            "reason": "The 'Problem Set' under 'intentional-harm' is a generic placeholder. Moved to the parent node to avoid redundancy."
+          },
+          {
+            "id": 5903,
+            "new_path": "Corporate Law > Financial Instruments and Transactions > Negotiable Instruments",
+            "reason": "The 'Negotiable Instruments' under 'scope-of-officer-s-duty' is misplaced. The doctrinal context of negotiable instruments aligns with financial instruments, not officer duties. Moved to match 6009's correct placement."
+          },
+          {
+            "id": 6135,
+            "new_path": "Corporate Law > Business Organizations Law > Corporations > Corporate Finance and Securities > Shares and Subscriptions > Validity of Subscription Agreements > Presumption of Validity",
+            "reason": "The 'Presumption of Validity' under 'municipal-bonds' is misplaced. The doctrinal context of subscription agreements aligns with corporate finance, not municipal finance. Moved to match 3934's correct placement."
+          },
+          {
+            "id": 6188,
+            "new_path": "Corporate Law > Business Organizations Law > Corporations > Corporate Finance and Capital Structure > Subscriptions for Corporate Stock > Construction and Interpretation",
+            "reason": "The 'Construction and Interpretation' under 'ordinances' is misplaced. The doctrinal context of subscriptions for corporate stock aligns with corporate finance, not ordinances. Moved to match 3860's correct placement."
+          },
+          {
+            "id": 4278,
+            "new_path": "Corporate Law > Business Organizations Law > Partnerships > Formation and Incorporation > Registration Requirements",
+            "reason": "The 'Registration Requirements' under 'corporations/formation-and-incorporation' is misplaced. The title suggests partnership registration, not corporate formation. Moved to the partnerships hierarchy."
+          },
+          {
+            "id": 4926,
+            "new_path": "Corporate Law > Business Organizations Law > Partnerships > Formation and Incorporation > Registration Requirements",
+            "reason": "The 'Registration Requirements' under 'partnerships/changes-in-partnership-composition' is misplaced. Registration requirements are typically part of formation, not changes in composition. Moved to the formation hierarchy."
+          }
+        ],
+        "notes": [
+          "No merges were performed for clusters [4306, 4804], [4372, 5044], [4744, 5253, 5605, 5606], [5903, 6009], [3934, 6135], and [3860, 6188] because the titles, while identical, refer to distinct legal institutes in different doctrinal contexts.",
+          "All 'Problem Set' entries (4744, 5253, 5605, 5606) were moved to their parent nodes to avoid redundancy and clarify their role as subtopics.",
+          "The 'Registration Requirements' entries (4278, 4926) were moved to the partnerships formation hierarchy for better doctrinal alignment."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              4278,
+              4926
+            ],
+            "note": "Both rows are titled 'Registration Requirements' and pertain to partnerships. They are doctrinally identical (partnership formation) and should be merged under the partnerships hierarchy. The plan moves them separately but fails to merge them."
+          },
+          {
+            "ids": [
+              4306,
+              4804
+            ],
+            "note": "The plan correctly rejects merging these (distinct institutes: director vs. partner liability), but fails to note that #4804's move to directors' liabilities is unsafe. Joint and several liability for partners is a distinct doctrinal area; moving it to directors' liabilities conflates partnership and corporate law."
+          },
+          {
+            "ids": [
+              4372,
+              5044
+            ],
+            "note": "The plan correctly rejects merging these (corporate vs. partnership judicial precedents), but #5044's move to private corporations is unsafe. Limited partnership case law is not interchangeable with corporate case law."
+          },
+          {
+            "ids": [
+              5903,
+              6009
+            ],
+            "note": "The plan correctly rejects merging these (officer duty vs. financial instruments), but #5903's move to financial instruments is unsafe. Negotiable instruments under officer duties may refer to authority to sign instruments, which is distinct from general negotiable instruments law."
+          },
+          {
+            "ids": [
+              3934,
+              6135
+            ],
+            "note": "The plan correctly rejects merging these (corporate vs. municipal finance), but #6135's move to corporate finance is unsafe. Presumption of validity for municipal bonds is a distinct doctrinal area from subscription agreements."
+          },
+          {
+            "ids": [
+              3860,
+              6188
+            ],
+            "note": "The plan correctly rejects merging these (corporate stock vs. ordinances), but #6188's move to corporate finance is unsafe. Construction and interpretation of ordinances is unrelated to subscriptions for corporate stock."
+          }
+        ]
+      },
+      "score": 0.65,
+      "score_reasons": [
+        "6 missed duplicates (capped at -0.2 total): [4278, 4926] (-0.05), [4306, 4804] (-0.05), [4372, 5044] (-0.05), [5903, 6009] (-0.05), [3934, 6135] (-0.05), [3860, 6188] (-0.05) \u2192 -0.2",
+        "5 upheld bad canonical choices/unsafe moves: #4804 move (-0.05), #5044 move (-0.05), #5903 move (-0.05), #6135 move (-0.05), #6188 move (-0.05) \u2192 -0.2 (capped)",
+        "Consistency penalty: -0.15 for sloppy reorganization (e.g., conflating distinct doctrinal areas in moves, failing to merge clear duplicates like [4278, 4926])",
+        "No false merges (no -0.15 deductions)"
+      ]
+    },
+    {
+      "round_no": 2,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 4194,
+            "absorb_ids": [
+              4583
+            ],
+            "canonical_title": "Dissolution by Operation of Law",
+            "canonical_path": "Business Organizations Law > Dissolution and Winding Up > Modes of Dissolution",
+            "reason": "Both rows (4194 and 4583) refer to the same legal institute 'Dissolution by Operation of Law' under the same doctrinal area (dissolution-and-winding-up). The hierarchy paths differ only in granularity (4583 omits the 'modes-of-dissolution' segment), but the institute is identical. Canonical chosen for more precise path."
+          },
+          {
+            "canonical_id": 4278,
+            "absorb_ids": [
+              4926
+            ],
+            "canonical_title": "Registration Requirements",
+            "canonical_path": "Business Organizations Law > Partnerships > Formation and Incorporation",
+            "reason": "Both rows (4278 and 4926) are titled 'Registration Requirements' and pertain to partnerships. They are doctrinally identical (partnership formation) and should be merged under the partnerships hierarchy."
+          }
+        ],
+        "moves": [
+          {
+            "id": 4744,
+            "new_path": "Corporate Law > Business Organizations Law > Limited Liability > Piercing the Corporate Veil",
+            "reason": "The 'Problem Set' under 'piercing-the-corporate-veil' is a generic placeholder. Moved to the parent node to avoid redundancy and clarify its role as a subtopic."
+          },
+          {
+            "id": 5253,
+            "new_path": "Corporate Law > Business Organizations Law > Securities Regulation",
+            "reason": "The 'Problem Set' under 'securities-regulation' is a generic placeholder. Moved to the parent node to avoid redundancy."
+          },
+          {
+            "id": 5605,
+            "new_path": "Corporate Law > Corporate Governance Law > Duty of Loyalty > Duty of Oversight and Caremark",
+            "reason": "The 'Problem Set' under 'duty-of-oversight-and-carmark' is a generic placeholder. Moved to the parent node to avoid redundancy."
+          },
+          {
+            "id": 5606,
+            "new_path": "Corporate Law > Corporate Governance Law > Duty of Loyalty > Intentional Harm",
+            "reason": "The 'Problem Set' under 'intentional-harm' is a generic placeholder. Moved to the parent node to avoid redundancy."
+          }
+        ],
+        "notes": [
+          "The merge of [4306, 4804] was correctly rejected: these are distinct institutes (director vs. partner liability). The move of #4804 to directors' liabilities was removed as it conflates partnership and corporate law.",
+          "The merge of [4372, 5044] was correctly rejected: these are distinct institutes (corporate vs. partnership judicial precedents). The move of #5044 to private corporations was removed as it misplaces limited partnership case law.",
+          "The merge of [4744, 5253, 5605, 5606] was correctly rejected: these are generic placeholders, not duplicates of the same institute. Moves for these rows were retained as they clarify hierarchy.",
+          "The merge of [5903, 6009] was correctly rejected: these are distinct institutes (officer duty vs. financial instruments). The move of #5903 to financial instruments was removed as it conflates officer authority with general negotiable instruments law.",
+          "The merge of [3934, 6135] was correctly rejected: these are distinct institutes (corporate vs. municipal finance). The move of #6135 to corporate finance was removed as it misplaces municipal bond validity.",
+          "The merge of [3860, 6188] was correctly rejected: these are distinct institutes (corporate stock vs. ordinances). The move of #6188 to corporate finance was removed as it misplaces ordinance interpretation.",
+          "The merge of [4278, 4926] was added: both rows are doctrinally identical (partnership formation registration requirements)."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              4278,
+              4926
+            ],
+            "note": "These rows are NOT doctrinally identical. #4278 (Registration Requirements) is under Corporations > Formation and Incorporation, while #4926 is under Partnerships > Changes in Partnership Composition. Corporate registration (e.g., articles of incorporation) and partnership registration (e.g., filing statements of partnership authority) are distinct legal institutes with different statutory bases, procedures, and implications. Merging them conflates corporate and partnership law."
+          }
+        ]
+      },
+      "score": 0.85,
+      "score_reasons": [
+        "Merge of [4194, 4583] is valid (same institute, same doctrinal area).",
+        "Merge of [4278, 4926] is invalid (distinct institutes: corporate vs. partnership registration) - subtract 0.15.",
+        "No upheld bad canonical choices, unsafe moves, or incoherences identified.",
+        "No consistency issues in reorganization judgment.",
+        "Missed duplicate claim for [4278, 4926] is justified (critique correctly identifies non-duplicate) - no subtraction (already accounted for in false merge)."
+      ]
+    }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [
+      {
+        "canonical_id": 4194,
+        "absorb_ids": [
+          4583
+        ],
+        "canonical_title": "Dissolution by Operation of Law",
+        "canonical_path": "Business Organizations Law > Dissolution and Winding Up > Modes of Dissolution",
+        "reason": "Rows 4194 and 4583 describe the identical legal institute 'Dissolution by Operation of Law' under the same doctrinal area, with 4194's path being more granular."
+      }
+    ],
+    "moves": [
+      {
+        "id": 4744,
+        "new_path": "Corporate Law > Business Organizations Law > Limited Liability > Piercing the Corporate Veil",
+        "reason": "The 'Problem Set' is a generic placeholder moved to the parent node to clarify its role as a subtopic."
+      },
+      {
+        "id": 5253,
+        "new_path": "Corporate Law > Business Organizations Law > Securities Regulation",
+        "reason": "The 'Problem Set' is a generic placeholder moved to the parent node to avoid redundancy."
+      },
+      {
+        "id": 5605,
+        "new_path": "Corporate Law > Corporate Governance Law > Duty of Loyalty > Duty of Oversight and Caremark",
+        "reason": "The 'Problem Set' is a generic placeholder moved to the parent node to avoid redundancy."
+      },
+      {
+        "id": 5606,
+        "new_path": "Corporate Law > Corporate Governance Law > Duty of Loyalty > Intentional Harm",
+        "reason": "The 'Problem Set' is a generic placeholder moved to the parent node to avoid redundancy."
+      }
+    ],
+    "summary": "This reorganization consolidates the duplicate 'Dissolution by Operation of Law' entries under a more precise hierarchy and relocates generic 'Problem Set' placeholders to their parent nodes to eliminate redundancy and clarify their subtopic roles in Corporate Law."
+  },
+  "kept_ids": [
+    3860,
+    3934,
+    4194,
+    4278,
+    4306,
+    4372,
+    4583,
+    4744,
+    4804,
+    4926,
+    5044,
+    5253,
+    5605,
+    5606,
+    5903,
+    6009,
+    6135,
+    6188
+  ],
+  "absorbed_ids": [
+    4583
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ReadTimeout: ",
+    "adversarial r1 mistral-large-latest: ReadTimeout: ",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

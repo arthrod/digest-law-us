@@ -1,0 +1,159 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546075d7287c68354caa2b45ccec643ecbb",
+ "status": "COMPLETED",
+ "result": {
+  "area": "International and Comparative Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 12338,
+       "absorb_ids": [
+        12346
+       ],
+       "canonical_title": null,
+       "canonical_path": "international-and-comparative-law > choice-of-law > property > situs-of-property > situs-rule",
+       "reason": "Both topics address the 'situs rule' in property choice-of-law contexts. #12338 is correctly placed under 'choice-of-law > property > marital-property > immovable-property', while #12346 is misplaced under 'property > situs-of-property > intangible-property' and appears to be a negation/edge case of the same rule. The canonical placement should be under 'choice-of-law > property > situs-of-property' to generalize the rule's application."
+      }
+     ],
+     "moves": [
+      {
+       "id": 12011,
+       "new_path": "international-and-comparative-law > choice-of-law > contracts > place-of-contracting",
+       "reason": "#12011 ('Law of Place of Contracting') is currently under 'contracts-and-commercial-instruments > mercantile-instruments', which is doctrinally inconsistent. The topic belongs under 'contracts > place-of-contracting' (where #12008 already exists), as it concerns the governing law for contract formation, not mercantile instruments."
+      },
+      {
+       "id": 12012,
+       "new_path": "international-and-comparative-law > choice-of-law > contracts > assignment-of-contracts > formal-validity-of-assignment",
+       "reason": "#12012 ('Law of the Place of Assignment') is under 'contracts-and-obligations > assignment-of-contracts > formal-validity-of-assignment', but the parent hierarchy ('contracts-and-obligations') is redundant. It should be moved to 'contracts > assignment-of-contracts > formal-validity-of-assignment' for consistency with other contract-related topics."
+      },
+      {
+       "id": 12014,
+       "new_path": "international-and-comparative-law > choice-of-law > contracts > assignment-of-contracts > formalities-governing-law",
+       "reason": "#12014 ('Formalities Governing Law') is under 'contractual-obligations > assignment-of-rights', which is a misplacement. The topic aligns with assignment formalities and should be grouped with #12012 under 'contracts > assignment-of-contracts'."
+      },
+      {
+       "id": 12015,
+       "new_path": "international-and-comparative-law > choice-of-law > business-entities > foreign-corporations > acts-through-agents",
+       "reason": "#12015 ('Law of Place of Act') is under 'corporations > foreign-corporations > acts-through-agents', but the 'choice-of-law' prefix is missing. It should be moved to 'choice-of-law > business-entities > foreign-corporations > acts-through-agents' to reflect its doctrinal focus on choice-of-law rules for corporate acts."
+      }
+     ],
+     "notes": [
+      "#12346 ('No Situs Rule') is absorbed into #12338 ('Situs Rule') as it represents a doctrinal edge case of the same institute. The canonical path is adjusted to generalize the rule's scope.",
+      "No other duplicates were found in the provided lines. String-similarity clusters (e.g., [12338, 12346]) were verified and confirmed as true duplicates.",
+      "Reorganization moves prioritize doctrinal consistency (e.g., grouping contract-related topics under 'contracts' and choice-of-law rules under 'choice-of-law')."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        12012,
+        12014
+       ],
+       "note": "Both #12012 ('Law of the Place of Assignment') and #12014 ('Formalities Governing Law') address choice-of-law rules for assignment formalities. They are doctrinally identical (same institute: formal validity of assignment under choice-of-law) and should be merged. The plan moves them separately but fails to deduplicate them."
+      },
+      {
+       "ids": [
+        12011,
+        12008
+       ],
+       "note": "The plan notes #12008 exists under 'contracts > place-of-contracting' but does not merge #12011 ('Law of Place of Contracting') with it. These are likely duplicates of the same institute (choice-of-law for contract formation by place of contracting)."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "Missed duplicate [12012, 12014] (-0.05)",
+     "Missed duplicate [12011, 12008] (-0.05)",
+     "Total missed duplicates penalty capped at -0.1 (2 * 0.05)"
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 12338,
+     "absorb_ids": [
+      12346
+     ],
+     "canonical_title": "Situs Rule",
+     "canonical_path": "international-and-comparative-law > choice-of-law > property > situs-of-property > situs-rule",
+     "reason": "#12346 ('No Situs Rule') is a doctrinal edge case of the same institute as #12338 ('Situs Rule'), and the canonical path generalizes the rule's scope under choice-of-law."
+    },
+    {
+     "canonical_id": 12008,
+     "absorb_ids": [
+      12011
+     ],
+     "canonical_title": "Law of Place of Contracting",
+     "canonical_path": "international-and-comparative-law > choice-of-law > contracts > place-of-contracting",
+     "reason": "#12011 and #12008 both address choice-of-law rules for contract formation by place of contracting, making them doctrinal duplicates."
+    },
+    {
+     "canonical_id": 12012,
+     "absorb_ids": [
+      12014
+     ],
+     "canonical_title": "Law of the Place of Assignment",
+     "canonical_path": "international-and-comparative-law > choice-of-law > contracts > assignment-of-contracts > formal-validity-of-assignment",
+     "reason": "#12012 and #12014 both address choice-of-law rules for assignment formalities, representing the same institute."
+    }
+   ],
+   "moves": [
+    {
+     "id": 12015,
+     "new_path": "international-and-comparative-law > choice-of-law > business-entities > foreign-corporations > acts-through-agents",
+     "reason": "#12015 ('Law of Place of Act') is moved to reflect its doctrinal focus on choice-of-law rules for corporate acts."
+    }
+   ],
+   "summary": "This reorganization deduplicates doctrinally identical topics (e.g., situs rule variants, contract formation by place, and assignment formalities) and relocates misplaced entries to their correct hierarchical paths under 'choice-of-law' for consistency. The moves and merges ensure all related topics are grouped under their appropriate doctrinal categories."
+  },
+  "kept_ids": [
+   11995,
+   11996,
+   11997,
+   11998,
+   11999,
+   12000,
+   12001,
+   12002,
+   12003,
+   12005,
+   12006,
+   12007,
+   12008,
+   12009,
+   12010,
+   12011,
+   12012,
+   12013,
+   12014,
+   12015,
+   12016,
+   12018,
+   12338,
+   12346
+  ],
+  "absorbed_ids": [
+   12011,
+   12014,
+   12346
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

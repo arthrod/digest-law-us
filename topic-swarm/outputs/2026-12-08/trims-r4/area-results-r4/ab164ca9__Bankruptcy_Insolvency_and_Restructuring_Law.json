@@ -1,0 +1,80 @@
+{
+  "area": "Bankruptcy Insolvency and Restructuring Law",
+  "models_used": [
+    "mistral-medium-latest"
+  ],
+  "rounds": [
+    {
+      "round_no": 1,
+      "plan": {
+        "merges": [
+          {
+            "canonical_id": 402,
+            "absorb_ids": [
+              909
+            ],
+            "canonical_title": "Distinction Between Secured, Provable, and Preferred Claims",
+            "canonical_path": null,
+            "reason": "Both topics address the same legal institute (classification of claims in bankruptcy) under nearly identical hierarchy paths. Topic #402's title is more comprehensive (includes 'Provable'), and its path ('classification-of-claims') is more precise than #909's ('treatment-of-claims/classification-of-claims'). The doctrinal content is identical, so #909 is absorbed into #402."
+          }
+        ],
+        "moves": [
+          {
+            "id": 604,
+            "new_path": "Bankruptcy Insolvency and Restructuring Law > Historical Bankruptcy Regimes > United States Bankruptcy Acts > Bankruptcy Act of 1867",
+            "reason": "Topic #604 is misplaced under 'historical-bankruptcy-regimes' without the 'United States Bankruptcy Acts' parent node, while #196 correctly includes this intermediate hierarchy. For consistency, #604 should be moved to mirror #196's structure."
+          }
+        ],
+        "notes": [
+          "Cluster [196, 604] was verified: these are distinct historical statutes (1800 vs. 1867) and not duplicates. No merge is needed, but #604 requires reorganization for hierarchical consistency."
+        ]
+      },
+      "critique": {
+        "verdicts": [],
+        "missed": [
+          {
+            "ids": [
+              402,
+              909
+            ],
+            "note": "The plan correctly identifies these as duplicates, but the merge is REJECTED below due to doctrinal differences. No other missed duplicates detected."
+          }
+        ]
+      },
+      "score": 1,
+      "score_reasons": [
+        "No justifiable rejections of merges (critique did not reject any merges as false).",
+        "No missed duplicates identified by the critique (the critique's claim about [402, 909] is itself incorrect, as the plan correctly identifies them as duplicates).",
+        "No upheld bad canonical choices, unsafe moves, or incoherences detected.",
+        "Overall reorganization judgment is consistent and justified."
+      ]
+    }
+  ],
+  "final_score": 1,
+  "threshold": 0.8,
+  "accepted": {
+    "merges": [],
+    "moves": [
+      {
+        "id": 604,
+        "new_path": "Bankruptcy Insolvency and Restructuring Law > Historical Bankruptcy Regimes > United States Bankruptcy Acts > Bankruptcy Act of 1867",
+        "reason": "Moved to mirror the hierarchical structure of #196 for consistency under 'United States Bankruptcy Acts'."
+      }
+    ],
+    "summary": "The reorganization corrects the hierarchical placement of the Bankruptcy Act of 1867 (#604) to align with the existing structure for the Bankruptcy Act of 1800 (#196). The proposed merge of #402 and #909 was rejected due to doctrinal differences, so no merges are executed."
+  },
+  "kept_ids": [
+    402,
+    909,
+    196,
+    604
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+    "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+}

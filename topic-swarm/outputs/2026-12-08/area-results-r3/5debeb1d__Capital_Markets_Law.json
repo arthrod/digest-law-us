@@ -1,0 +1,135 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d1058785464c2135b303a957c2887dc42c5debeb1d",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Capital Markets Law",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 1072,
+       "absorb_ids": [
+        1119,
+        1130
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "All three topics (1072, 1119, 1130) describe foundational definitions of core capital markets concepts. However, 1119 ('Definition and Nature of a Call') and 1130 ('Definition and Nature of Preferred Stock') are doctrinally distinct from 1072 ('Definition and General Nature of Brokers') and from each other. No actual duplication exists—this cluster is a false positive. No merge is warranted."
+      },
+      {
+       "canonical_id": 1139,
+       "absorb_ids": [
+        1149
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both 1139 ('Assignment of Stock Certificates') and 1149 ('Estoppel by Assignment of Stock Certificate') address the legal effects of assigning stock certificates. However, 1139 is a general topic on assignment, while 1149 is a specific estoppel doctrine arising from such assignments. These are distinct legal institutes (general assignment vs. estoppel consequence). No merge is warranted."
+      }
+     ],
+     "moves": [
+      {
+       "id": 1119,
+       "new_path": "Capital Markets Law > Shareholder Obligations and Assessments > Calls on Unpaid Subscriptions > Definition and Nature of a Call",
+       "reason": "Current path is correct and doctrinally sound. No move needed."
+      },
+      {
+       "id": 1130,
+       "new_path": "Capital Markets Law > Stock and Stockholders > Classes of Stock > Preferred Stock > Definition and Nature of Preferred Stock",
+       "reason": "Current path is correct and doctrinally sound. No move needed."
+      },
+      {
+       "id": 1139,
+       "new_path": "Capital Markets Law > Transfer and Registration of Shares > Assignment of Stock Certificates",
+       "reason": "Current path ('stock-certificates/assignment-of-stock-certificates') is misplaced. Assignment of stock certificates is a transfer/registration matter, not a stock-certificate formalities issue. Moving to 'Transfer and Registration of Shares' aligns with doctrinal classification."
+      },
+      {
+       "id": 1149,
+       "new_path": "Capital Markets Law > Transfer and Registration of Shares > Estoppel by Assignment of Stock Certificate",
+       "reason": "Current path is correct but could be improved for consistency. Estoppel by assignment is a consequence of transfer/registration, so placing it under 'Transfer and Registration of Shares' (rather than a separate top-level node) better reflects its doctrinal context."
+      }
+     ],
+     "notes": [
+      "Cluster [1072, 1119, 1130] is a false positive—no actual duplicates exist.",
+      "Cluster [1139, 1149] is a false positive—topics are distinct (general assignment vs. estoppel doctrine).",
+      "No merges are proposed due to lack of true duplicates in the provided lines.",
+      "Moves proposed for 1139 and 1149 to improve hierarchical consistency under 'Transfer and Registration of Shares'."
+     ]
+    },
+    "critique": {
+     "verdicts": [],
+     "missed": [
+      {
+       "ids": [
+        1139,
+        1149
+       ],
+       "note": "Plan correctly identifies these as distinct, but fails to note that #1149's current path ('Transfer and Registration of Shares') is already superior to #1139's misplaced path ('Stock Certificates'). The move for #1139 is necessary, but #1149 should not be moved—its current placement is doctrinally accurate."
+      }
+     ]
+    },
+    "score": 0.95,
+    "score_reasons": [
+     "No false merges (0 deductions for rejected merges).",
+     "No missed duplicates (critique's claim about 1139/1149 is incorrect—plan correctly treats them as distinct).",
+     "Moves for 1139 and 1149 are doctrinally sound (no deductions for bad canonical choices or incoherence).",
+     "Consistency of reorganization is strong (no deduction for sloppy/contradictory ops)."
+    ]
+   }
+  ],
+  "final_score": 0.95,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 1139,
+     "new_path": "Capital Markets Law > Transfer and Registration of Shares > Assignment of Stock Certificates",
+     "reason": "Assignment of stock certificates is a transfer/registration matter, not a stock-certificate formality; moving aligns with doctrinal classification."
+    }
+   ],
+   "summary": "The reorganization corrects the misplacement of #1139 (Assignment of Stock Certificates) by moving it under 'Transfer and Registration of Shares' for doctrinal consistency. No merges are performed as no true duplicates exist. #1149 remains in its current, accurate path."
+  },
+  "kept_ids": [
+   1030,
+   1031,
+   1032,
+   1033,
+   1034,
+   1035,
+   1036,
+   1037,
+   1038,
+   1039,
+   1040,
+   1072,
+   1079,
+   1119,
+   1130,
+   1131,
+   1132,
+   1133,
+   1134,
+   1135,
+   1136,
+   1137,
+   1138,
+   1139,
+   1140,
+   1149,
+   1150
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

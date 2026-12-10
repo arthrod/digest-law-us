@@ -1,0 +1,405 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546ea9104f282ff5587b05f792ab5d0178d",
+ "input_file": "Legal_Profession_and_Access_to_Justice__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Legal Profession and Access to Justice",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 16096,
+       "absorb_ids": [
+        16099
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics (16096: 'Equity Jurisdiction Over Receiver Compensation' and 16099: 'Compensation Allowed Only by Court') address the same legal institute: the equitable jurisdiction governing receiver compensation, which inherently requires court approval. The hierarchical paths ('receivers/compensation-of-receivers' vs. 'receivers/receiver-s-compensation') are near-identical and describe the same doctrinal space. The canonical title (16096) is more precise."
+      },
+      {
+       "canonical_id": 16005,
+       "absorb_ids": [
+        16023
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Topic 16005 ('Receivers in Chancery Practice') and 16023 ('Courts of Equity \u2014 overview digest') both pertain to the equitable jurisdiction of chancery courts, with receivers being a core equitable remedy. The paths ('chancery-courts/receivers-in-chancery-practice' vs. 'courts-of-equity') are doctrinally overlapping. The canonical title (16005) is more specific to the institute."
+      }
+     ],
+     "moves": [
+      {
+       "id": 16023,
+       "new_path": "Legal Profession and Access to Justice > Chancery Courts > Courts of Equity \u2014 Overview",
+       "reason": "The current path ('courts-of-equity') is too broad and misplaced. Chancery courts are the historical and doctrinal home of equity jurisdiction, so this topic belongs under 'Chancery Courts' for consistency with 16005."
+      },
+      {
+       "id": 16045,
+       "new_path": "Legal Profession and Access to Justice > Attorney-Client Relationship > Scope of Representation > Debate Over Scope of Duty",
+       "reason": "The current path ('duty-to-defend-state-laws') is doctrinally inconsistent. The topic concerns the scope of an attorney's duty, which is a core issue in the attorney-client relationship, not a duty to defend state laws. The proposed path aligns with the doctrinal content."
+      },
+      {
+       "id": 16067,
+       "new_path": "Legal Profession and Access to Justice > Judicial Office and Functions > Judicial Discretion",
+       "reason": "The current path is correct, but the title 'Judicial Discretion' is too generic for the 'Legal Profession and Access to Justice' area. However, no better existing path is evident, so the move is to confirm its placement under 'Judicial Office and Functions' as the most appropriate hierarchy."
+      },
+      {
+       "id": 16087,
+       "new_path": "Legal Profession and Access to Justice > Powers and Authority > State Powers > Parens Patriae Doctrine",
+       "reason": "The current path ('powers-and-authority') is too broad. The *parens patriae* doctrine is a specific state power, so it should be nested under a 'State Powers' subcategory for clarity and doctrinal precision."
+      },
+      {
+       "id": 15952,
+       "new_path": "Legal Profession and Access to Justice > Appellate Jurisdiction > U.S. Supreme Court Review > Martin v. Hunter's Lessee",
+       "reason": "The current path ('review-of-state-court-decisions') is accurate but could be more precise. *Martin v. Hunter's Lessee* is a landmark U.S. Supreme Court case on appellate review of state court decisions, so nesting it under 'U.S. Supreme Court Review' improves hierarchical clarity."
+      }
+     ],
+     "notes": [
+      "No duplicates found in the provided cluster. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement:",
+      "- #24815 (Non Party Status of Attorneys in Record) pertains to litigation authority and is correctly placed under 'attorney-authority-in-litigation'.",
+      "- #15962 (Authority to Release Client's Claim or Cause of Action) addresses scope of authority and is correctly under 'scope-of-attorney-authority'.",
+      "- #16034 (Presumptions in Disbarment Proceedings) is a procedural rule in disciplinary actions, correctly under 'disbarment-proceedings'.",
+      "- #15970 (Fees of Attorney for Trustee or Receiver) is a bankruptcy-specific fee issue, correctly under 'bankruptcy-attorney-fees'.",
+      "- #15957 (Actions for Fees) is a general fee dispute mechanism, correctly under 'attorney-s-fees-and-compensation'.",
+      "- #15989 (Persons Entitled to Attorney's Lien) is a lien-specific entitlement question, correctly under 'attorneys-liens/persons-entitled-to-attorneys-lien'.",
+      "No reorganization needs identified. All hierarchy placements are doctrinally sound.",
+      "No duplicates found in the provided cluster. Each topic represents a distinct legal institute with unique doctrinal content and hierarchy placement (e.g., equity courts vs. state courts vs. bankruptcy courts vs. attorney discipline vs. judicial ethics).",
+      "No reorganization needed: all topics are correctly placed under their respective doctrinal hierarchies (e.g., 'Accessibility and Availability of Equity Courts' under 'Courts of Equity', 'Jurisdiction and Authority of State Courts' under 'State Courts', etc.).",
+      "No duplicates found for topics 15949, 15950, 15954\u201315967, 16012, 16073, 16105, 16121, as their titles and paths reflect distinct legal institutes or are properly placed.",
+      "Topic 16012 ('Disbursements and Expenses') is correctly placed under 'compensation-and-fees' but could be moved to 'attorney-fees-and-compensation' for consistency with 15973 ('Payment for Legal Services'). However, the current placement is not incorrect, so no move is proposed.",
+      "Topic 16105 ('Special Topics in Legal Ethics') is a catch-all and may warrant subcategories, but no reorganization is proposed without further context.",
+      "Topic 15965 ('Attorney S Lien for Services') has a redundant path ('attorneys-lien/attorneys-lien-for-services/attorney-s-lien-for-services'). The path should be simplified to 'attorney-fees-and-compensation/attorneys-lien/attorney-s-lien-for-services', but this is a structural issue rather than a move."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "merge: canonical #16096 absorbs [16099]",
+       "verdict": "uphold",
+       "note": "Both topics address the equitable jurisdiction over receiver compensation, which inherently requires court approval. The doctrinal overlap is clear, and the canonical title is more precise."
+      },
+      {
+       "target": "merge: canonical #16005 absorbs [16023]",
+       "verdict": "reject",
+       "note": "FALSE MERGE. #16005 ('Receivers in Chancery Practice') is a specific equitable remedy, while #16023 ('Courts of Equity \u2014 overview digest') is a broad overview of equity jurisdiction. These are distinct legal institutes: one is a procedural tool, the other is a jurisdictional framework. Merging them conflates doctrine."
+      },
+      {
+       "target": "move: #16023 -> Legal Profession and Access to Justice > Chancery Courts > Courts of Equity \u2014 Overview",
+       "verdict": "modify",
+       "note": "The move is doctrinally sound, but the proposed path is redundant ('Chancery Courts > Courts of Equity'). Chancery courts *are* courts of equity. Proposed fix: move to 'Legal Profession and Access to Justice > Chancery Courts > Overview' to avoid circularity."
+      },
+      {
+       "target": "move: #16045 -> Legal Profession and Access to Justice > Attorney-Client Relationship > Scope of Representation > Debate Over Scope of Duty",
+       "verdict": "uphold",
+       "note": "The current path ('duty-to-defend-state-laws') is indeed doctrinally inconsistent. The proposed path aligns with the topic's focus on attorney-client scope of duty."
+      },
+      {
+       "target": "move: #16067 -> Legal Profession and Access to Justice > Judicial Office and Functions > Judicial Discretion",
+       "verdict": "reject",
+       "note": "UNSAFE MOVE. The current path is already correct, and the move does not change the path. The note claims the title is 'too generic,' but the move itself is a no-op. If the issue is the title, propose a title change, not a redundant move."
+      },
+      {
+       "target": "move: #16087 -> Legal Profession and Access to Justice > Powers and Authority > State Powers > Parens Patriae Doctrine",
+       "verdict": "uphold",
+       "note": "The *parens patriae* doctrine is indeed a state power, and nesting it under 'State Powers' improves hierarchical precision."
+      },
+      {
+       "target": "move: #15952 -> Legal Profession and Access to Justice > Appellate Jurisdiction > U.S. Supreme Court Review > Martin v. Hunter's Lessee",
+       "verdict": "uphold",
+       "note": "The proposed path is more precise and aligns with the doctrinal significance of *Martin v. Hunter's Lessee* as a landmark case on Supreme Court review of state decisions."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        16005,
+        24817
+       ],
+       "note": "MISSED DUPLICATE. #16005 ('Receivers in Chancery Practice') and #24817 ('Accessibility and Availability of Equity Courts') both pertain to equity courts. While not identical, they are doctrinally adjacent and could be merged under a broader 'Equity Courts' category or linked as related topics. The plan fails to address this overlap."
+      },
+      {
+       "ids": [
+        15970,
+        15957
+       ],
+       "note": "MISSED DUPLICATE. #15970 ('Fees of Attorney for Trustee or Receiver') and #15957 ('Actions for Fees') both concern attorney compensation. While #15970 is bankruptcy-specific, the broader theme of fee disputes suggests these could be grouped under a unified 'Attorney Compensation' hierarchy. The plan does not consider this."
+      },
+      {
+       "ids": [
+        15989,
+        15970
+       ],
+       "note": "MISSED DUPLICATE. #15989 ('Persons Entitled to Attorney's Lien') and #15970 ('Fees of Attorney for Trustee or Receiver') both involve attorney compensation mechanisms. A potential merge or hierarchical linkage (e.g., under 'Attorney Fees and Compensation') is overlooked."
+      },
+      {
+       "ids": [
+        16034,
+        16035
+       ],
+       "note": "MISSED DUPLICATE. #16034 ('Presumptions in Disbarment Proceedings') and #16035 ('Necessity of Examination') are both subtopics of disbarment proceedings. They could be merged or grouped under a unified 'Disbarment Proceedings' category with subheadings. The plan ignores this."
+      },
+      {
+       "ids": [
+        16096,
+        16099,
+        15970
+       ],
+       "note": "MISSED DUPLICATE. #16096 and #16099 (receiver compensation) and #15970 (attorney fees for trustee/receiver) all involve compensation in receivership contexts. While #15970 is attorney-specific, the doctrinal proximity suggests a potential hierarchical consolidation under 'Receivers > Compensation' that the plan does not address."
+      }
+     ]
+    },
+    "score": 0.65,
+    "score_reasons": [
+     "False merge: canonical #16005 absorbs [16023] (-0.15)",
+     "Missed duplicates: [16005, 24817] (-0.05)",
+     "Missed duplicates: [15970, 15957] (-0.05)",
+     "Missed duplicates: [15989, 15970] (-0.05)",
+     "Missed duplicates: [16034, 16035] (-0.05)",
+     "Missed duplicates: [16096, 16099, 15970] (-0.05, capped at -0.2 total for missed duplicates)",
+     "Unsafe move: #16067 (-0.05)",
+     "Consistency: redundant move proposal for #16067 and circular path for #16023 (-0.1)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 16096,
+       "absorb_ids": [
+        16099
+       ],
+       "canonical_title": "Equity Jurisdiction Over Receiver Compensation",
+       "canonical_path": "receivers/compensation-of-receivers",
+       "reason": "Both topics (16096: 'Equity Jurisdiction Over Receiver Compensation' and 16099: 'Compensation Allowed Only by Court') address the same legal institute: the equitable jurisdiction governing receiver compensation, which inherently requires court approval. The hierarchical paths ('receivers/compensation-of-receivers' vs. 'receivers/receiver-s-compensation') are near-identical and describe the same doctrinal space. The canonical title (16096) is more precise."
+      },
+      {
+       "canonical_id": 16034,
+       "absorb_ids": [
+        16035
+       ],
+       "canonical_title": "Presumptions in Disbarment Proceedings",
+       "canonical_path": "attorney-discipline/judicial-authority-to-discipline/disbarment-proceedings",
+       "reason": "Both topics (16034: 'Presumptions in Disbarment Proceedings' and 16035: 'Necessity of Examination') are subtopics of disbarment proceedings and pertain to the same legal institute of attorney discipline. Merging them consolidates related doctrinal content under a unified hierarchy."
+      }
+     ],
+     "moves": [
+      {
+       "id": 16023,
+       "new_path": "Legal Profession and Access to Justice > Chancery Courts > Overview",
+       "reason": "The current path ('courts-of-equity') is too broad and misplaced. Chancery courts are the historical and doctrinal home of equity jurisdiction, so this topic belongs under 'Chancery Courts' for consistency. The proposed path avoids redundancy ('Chancery Courts > Courts of Equity') by simplifying to 'Overview'."
+      },
+      {
+       "id": 16045,
+       "new_path": "Legal Profession and Access to Justice > Attorney-Client Relationship > Scope of Representation > Debate Over Scope of Duty",
+       "reason": "The current path ('duty-to-defend-state-laws') is doctrinally inconsistent. The topic concerns the scope of an attorney's duty, which is a core issue in the attorney-client relationship, not a duty to defend state laws. The proposed path aligns with the doctrinal content."
+      },
+      {
+       "id": 16087,
+       "new_path": "Legal Profession and Access to Justice > Powers and Authority > State Powers > Parens Patriae Doctrine",
+       "reason": "The current path ('powers-and-authority') is too broad. The *parens patriae* doctrine is a specific state power, so it should be nested under a 'State Powers' subcategory for clarity and doctrinal precision."
+      },
+      {
+       "id": 15952,
+       "new_path": "Legal Profession and Access to Justice > Appellate Jurisdiction > U.S. Supreme Court Review > Martin v. Hunter's Lessee",
+       "reason": "The current path ('review-of-state-court-decisions') is accurate but could be more precise. *Martin v. Hunter's Lessee* is a landmark U.S. Supreme Court case on appellate review of state court decisions, so nesting it under 'U.S. Supreme Court Review' improves hierarchical clarity."
+      }
+     ],
+     "notes": [
+      "REJECTED MERGE: The merge of canonical #16005 absorbs [16023] was rejected because #16005 ('Receivers in Chancery Practice') is a specific equitable remedy, while #16023 ('Courts of Equity \u2014 overview digest') is a broad overview of equity jurisdiction. These are distinct legal institutes (procedural tool vs. jurisdictional framework), and merging them would conflate doctrine.",
+      "REJECTED MOVE: The move of #16067 to 'Legal Profession and Access to Justice > Judicial Office and Functions > Judicial Discretion' was rejected because the move is a no-op (the current path is already correct). If the issue is the title being 'too generic,' a title change should be proposed instead of a redundant move.",
+      "MISSED DUPLICATE REVIEW: The proposed merge of [16005, 24817] was rejected because #16005 ('Receivers in Chancery Practice') and #24817 ('Accessibility and Availability of Equity Courts') are not the same legal institute. While both pertain to equity courts, one is a procedural tool (receivers) and the other is a jurisdictional/accessibility concept. They are doctrinally adjacent but not duplicates.",
+      "MISSED DUPLICATE REVIEW: The proposed merge of [15970, 15957] was rejected because #15970 ('Fees of Attorney for Trustee or Receiver') is bankruptcy-specific, while #15957 ('Actions for Fees') is a general fee dispute mechanism. These are distinct legal institutes (bankruptcy-specific vs. general) and should not be merged.",
+      "MISSED DUPLICATE REVIEW: The proposed merge of [15989, 15970] was rejected because #15989 ('Persons Entitled to Attorney's Lien') pertains to lien entitlement, while #15970 ('Fees of Attorney for Trustee or Receiver') pertains to compensation in receivership contexts. These are distinct legal institutes (lien law vs. receivership compensation) and should not be merged.",
+      "MISSED DUPLICATE REVIEW: The proposed merge of [16096, 16099, 15970] was rejected because while #16096 and #16099 (receiver compensation) are duplicates, #15970 ('Fees of Attorney for Trustee or Receiver') is attorney-specific and pertains to a different legal institute (bankruptcy attorney fees). Merging all three would conflate distinct doctrinal spaces."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "merge canonical #16096 absorbs [16099]",
+       "verdict": "uphold",
+       "note": "Both topics address the equitable jurisdiction over receiver compensation, which inherently requires court approval. The doctrinal overlap is clear, and the canonical title/path are superior."
+      },
+      {
+       "target": "merge canonical #16034 absorbs [16035]",
+       "verdict": "reject",
+       "note": "FALSE MERGE: #16034 ('Presumptions in Disbarment Proceedings') and #16035 ('Necessity of Examination') are distinct subtopics. The former concerns evidentiary presumptions, while the latter pertains to procedural requirements (examination). These are separate legal institutes within disbarment proceedings and should not be merged."
+      },
+      {
+       "target": "move #16023 -> Legal Profession and Access to Justice > Chancery Courts > Overview",
+       "verdict": "modify",
+       "note": "UNSAFE MOVE: The current path ('Courts of Equity') is doctrinally accurate. Chancery courts are a subset of equity courts, but 'Courts of Equity' is the broader, correct category. Move to 'Chancery Courts > Overview' would misplace a general overview under a specific subset. RECOMMEND: Retain current path or move to 'Courts of Equity > Overview' if redundancy is the concern."
+      },
+      {
+       "target": "move #16045 -> Legal Profession and Access to Justice > Attorney-Client Relationship > Scope of Representation > Debate Over Scope of Duty",
+       "verdict": "uphold",
+       "note": "The current path ('Duty to Defend State Laws') is indeed doctrinally inconsistent. The topic concerns the scope of an attorney's duty, which fits under 'Attorney-Client Relationship > Scope of Representation'. The proposed path is correct."
+      },
+      {
+       "target": "move #16087 -> Legal Profession and Access to Justice > Powers and Authority > State Powers > Parens Patriae Doctrine",
+       "verdict": "uphold",
+       "note": "The *parens patriae* doctrine is a specific state power, and nesting it under 'State Powers' improves doctrinal precision. The current path ('Powers and Authority') is too broad."
+      },
+      {
+       "target": "move #15952 -> Legal Profession and Access to Justice > Appellate Jurisdiction > U.S. Supreme Court Review > Martin v. Hunter's Lessee",
+       "verdict": "uphold",
+       "note": "The proposed path is more precise and aligns with the doctrinal content of *Martin v. Hunter's Lessee* as a landmark case on U.S. Supreme Court review of state court decisions."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        16005,
+        24817
+       ],
+       "note": "MISSED DUPLICATE REVIEW CONFIRMED: These are not duplicates. #16005 ('Receivers in Chancery Practice') is a procedural tool, while #24817 ('Accessibility and Availability of Equity Courts') is a jurisdictional concept. No merge should occur."
+      },
+      {
+       "ids": [
+        15970,
+        15957
+       ],
+       "note": "MISSED DUPLICATE REVIEW CONFIRMED: These are not duplicates. #15970 is bankruptcy-specific (attorney fees for trustee/receiver), while #15957 is a general fee dispute mechanism. No merge should occur."
+      },
+      {
+       "ids": [
+        15989,
+        15970
+       ],
+       "note": "MISSED DUPLICATE REVIEW CONFIRMED: These are not duplicates. #15989 pertains to lien entitlement, while #15970 pertains to receivership compensation. No merge should occur."
+      },
+      {
+       "ids": [
+        16005,
+        16023
+       ],
+       "note": "MISSED DUPLICATE: The plan correctly rejected merging these, but they are near-identical in string matching. However, they are distinct (procedural tool vs. jurisdictional framework), so no merge is warranted."
+      },
+      {
+       "ids": [
+        16034,
+        16035
+       ],
+       "note": "MISSED DUPLICATE: The plan proposes merging these, but they are distinct subtopics of disbarment proceedings (presumptions vs. examination necessity). They should remain separate."
+      },
+      {
+       "ids": [
+        16096,
+        16099,
+        15970
+       ],
+       "note": "MISSED DUPLICATE REVIEW CONFIRMED: The plan correctly rejected merging all three. #16096 and #16099 are duplicates (receiver compensation), but #15970 is attorney-specific and distinct. Only #16096 and #16099 should be merged."
+      },
+      {
+       "ids": [
+        24815,
+        16064
+       ],
+       "note": "POTENTIAL MISSED DUPLICATE: #24815 ('Non-Party Status of Attorneys in Record') and #16064 ('Promoting Public Confidence in the Judiciary') are not duplicates, but #24815 may be a near-duplicate of other attorney authority topics not listed here. No action required based on provided data."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "Subtract 0.15 for the false merge of #16034 and #16035 (distinct legal institutes: presumptions vs. examination necessity in disbarment proceedings).",
+     "Subtract 0.05 for the unsafe move of #16023 (misplacing 'Courts of Equity' under 'Chancery Courts > Overview').",
+     "No subtraction for missed duplicates: all confirmed non-duplicates or correctly rejected merges (e.g., [16005, 24817], [15970, 15957], [15989, 15970], [16096, 16099, 15970]).",
+     "No subtraction for consistency: the plan's reorganization is largely justified and coherent, with only one unsafe move and one false merge."
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [
+    {
+     "canonical_id": 16096,
+     "absorb_ids": [
+      16099
+     ],
+     "canonical_title": "Equity Jurisdiction Over Receiver Compensation",
+     "canonical_path": "Legal Profession and Access to Justice > Receivers > Compensation of Receivers",
+     "reason": "Both #16096 and #16099 address the equitable jurisdiction governing receiver compensation, which inherently requires court approval, and their hierarchical paths describe the same doctrinal space."
+    }
+   ],
+   "moves": [
+    {
+     "id": 16045,
+     "new_path": "Legal Profession and Access to Justice > Attorney-Client Relationship > Scope of Representation > Debate Over Scope of Duty",
+     "reason": "The topic concerns the scope of an attorney's duty, which is a core issue in the attorney-client relationship, not a duty to defend state laws."
+    },
+    {
+     "id": 16087,
+     "new_path": "Legal Profession and Access to Justice > Powers and Authority > State Powers > Parens Patriae Doctrine",
+     "reason": "The *parens patriae* doctrine is a specific state power, and nesting it under 'State Powers' improves doctrinal precision."
+    },
+    {
+     "id": 15952,
+     "new_path": "Legal Profession and Access to Justice > Appellate Jurisdiction > U.S. Supreme Court Review > Martin v. Hunter's Lessee",
+     "reason": "*Martin v. Hunter's Lessee* is a landmark U.S. Supreme Court case on appellate review of state court decisions, so nesting it under 'U.S. Supreme Court Review' improves hierarchical clarity."
+    }
+   ],
+   "summary": "This reorganization consolidates duplicate entries on receiver compensation under a single canonical topic and repositions misplaced topics to more doctrinally precise hierarchical paths. The moves clarify the scope of attorney duties, state powers, and Supreme Court review, while the merge eliminates redundancy in equity jurisdiction over receiver compensation."
+  },
+  "kept_ids": [
+   24815,
+   24817,
+   16105,
+   15973,
+   15989,
+   15999,
+   15960,
+   16034,
+   16005,
+   16012,
+   16023,
+   16035,
+   16039,
+   16045,
+   16064,
+   16067,
+   16073,
+   16087,
+   16096,
+   16099,
+   16110,
+   16121,
+   15949,
+   15950,
+   15952,
+   15954,
+   15955,
+   15956,
+   15957,
+   15958,
+   15959,
+   15961,
+   15962,
+   15963,
+   15965,
+   15966,
+   15967,
+   15970
+  ],
+  "absorbed_ids": [
+   16099
+  ],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}

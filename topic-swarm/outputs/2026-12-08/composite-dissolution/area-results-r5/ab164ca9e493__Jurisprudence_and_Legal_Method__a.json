@@ -1,0 +1,762 @@
+{
+ "execution_id": "ab164ca9e49354318675c4d105878546fe9b74f126c053e0b7e50ce10159c9ac",
+ "input_file": "Jurisprudence_and_Legal_Method__a.json",
+ "status": "COMPLETED",
+ "result": {
+  "area": "Jurisprudence and Legal Method",
+  "models_used": [
+   "mistral-medium-latest"
+  ],
+  "rounds": [
+   {
+    "round_no": 1,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24818,
+       "absorb_ids": [
+        13149,
+        13062
+       ],
+       "canonical_title": "Cross References and Internal Citations",
+       "canonical_path": null,
+       "reason": "All three topics (24818, 13149, 13062) pertain to the same legal institute of cross-references in legal writing. #24818 is the broadest and most doctrinally sound placement under 'legal-authority-and-precedent', while #13149 and #13062 are narrower subcategories (earlier pages and named decisions) that are better absorbed into the canonical topic. The hierarchy paths confirm they belong to the same doctrinal area (cross-references)."
+      },
+      {
+       "canonical_id": 13040,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicates found for 'Case Citation'\u2014it is distinct from cross-references and other citation types."
+      },
+      {
+       "canonical_id": 13350,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicates found for 'Codes and Annotated Statutes'\u2014it is a distinct statutory law topic."
+      },
+      {
+       "canonical_id": 13012,
+       "absorb_ids": [],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "No duplicates found for 'United States Supreme Court Decisions'\u2014it is a distinct case authority topic."
+      },
+      {
+       "canonical_id": 13632,
+       "absorb_ids": [
+        13554,
+        13545
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "All three topics (Virginia Code, Nebraska Statutes, Texas Revised Civil Statutes) represent state statutory compilations. While their titles differ, they are all instances of the same legal institute (state statutory codes) and are misplaced under inconsistent hierarchy paths. The canonical path for state statutes should be under 'statutory-law/state-statutes/' for uniformity. #13632 (Virginia Code) is the best-placed and most representative title for this category."
+      },
+      {
+       "canonical_id": 13245,
+       "absorb_ids": [
+        13665
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics relate to principles governing retroactive statutes. #13245 (Precedential Effect of Judicial Construction) is misplaced under 'interpretation-of-statutes/retroactive-statutes/', while #13665 (General Disfavor Canon) is under 'temporal-principles/retroactive-statutes/presumption-against-retrospectivity/'. The canonical topic should be #13245, as it better captures the broader doctrinal principle, and #13665 can be absorbed as a sub-principle."
+      },
+      {
+       "canonical_id": 13140,
+       "absorb_ids": [
+        13249
+       ],
+       "canonical_title": null,
+       "canonical_path": null,
+       "reason": "Both topics relate to statutory interpretation. #13249 (Judicial and Jury Roles) is misplaced under 'interpretation-of-statutes/retroactive-statutes/', which is inconsistent with its content. It should be merged under the broader 'statutory-interpretation/construction-of-statutes/' path, with #13140 as the canonical topic."
+      }
+     ],
+     "moves": [
+      {
+       "id": 13528,
+       "new_path": "Probate and Estate Administration > Executors and Administrators > Compensation of Executors and Administrators",
+       "reason": "The topic 'Compensation of Executors and Administrators' is doctrinally part of probate/estate law, not jurisprudence or legal method. Its current placement under 'Jurisprudence and Legal Method' is incorrect. Moving it to a probate-specific hierarchy aligns with its legal substance."
+      },
+      {
+       "id": 13062,
+       "new_path": "Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations",
+       "reason": "The current path ('case-law-references') is misplaced. Cross-references to named decisions are a subset of cross-references, not a separate case-law category. Moving under the canonical cross-references topic aligns with doctrinal consistency."
+      },
+      {
+       "id": 13149,
+       "new_path": "Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations",
+       "reason": "The current path ('cross-references-and-internal-citations') is redundant. The topic is better placed under the broader canonical cross-references category for hierarchical clarity."
+      },
+      {
+       "id": 13395,
+       "new_path": "Family Law > Guardianship > Marriage of the Ward",
+       "reason": "The topic 'Marriage of the Ward' is misplaced under 'jurisprudence-and-legal-method/'. It belongs under Family Law, specifically in the context of guardianship, as it pertains to the legal capacity of a ward to marry."
+      },
+      {
+       "id": 13559,
+       "new_path": "Wills, Trusts, and Estates > Probate > Statutory Authority for Probate Powers",
+       "reason": "The topic 'Statutory Authority for Probate Powers' is misplaced under 'statutes-and-legislation/'. It belongs under Wills, Trusts, and Estates, as it pertains to probate law."
+      },
+      {
+       "id": 13525,
+       "new_path": "Wills, Trusts, and Estates > Trusts > Rights and Obligations Under Trust Law",
+       "reason": "The topic 'Rights and Obligations Under Trust Law' is misplaced under 'state-statutes/'. It belongs under Wills, Trusts, and Estates, specifically in the context of trust law."
+      },
+      {
+       "id": 13230,
+       "new_path": "Contracts > Statute of Frauds",
+       "reason": "The topic 'Statute of Frauds' is misplaced under 'historical-statutes/'. It belongs under Contracts, as the Statute of Frauds is a foundational principle in contract law."
+      },
+      {
+       "id": 13421,
+       "new_path": "Jurisprudence and Legal Method > Legal Rights and Duties > Implied Duties From Correlative Rights",
+       "reason": "The topic 'Implied Duties From Correlative Rights' is misplaced under 'presumptions-and-maxims/presumption-against-inconsistency/'. It should be moved to a more general path under Legal Rights and Duties."
+      },
+      {
+       "id": 13134,
+       "new_path": "Civil Procedure > Constitutions and Statutes > Role in Civil Procedure",
+       "reason": "The topic 'Role in Civil Procedure' is misplaced under 'constitutions-and-statutes/'. It should be moved to Civil Procedure for better doctrinal alignment."
+      },
+      {
+       "id": 13212,
+       "new_path": "Natural Resources Law > Public Land and Mineral Laws",
+       "reason": "The topic 'Public Land and Mineral Laws' is misplaced under 'federal-statutes/'. It belongs under Natural Resources Law, as it pertains to public land and mineral rights."
+      },
+      {
+       "id": 12966,
+       "new_path": "Bankruptcy Law > Jurisdiction and Powers > Protection and Detention of Bankrupts",
+       "reason": "The topic 'Protection and Detention of Bankrupts' is misplaced under 'jurisprudence-and-legal-method/bankruptcy-courts/'. It belongs under Bankruptcy Law for better doctrinal consistency."
+      }
+     ],
+     "notes": [
+      "Cluster [24817, 13292, 12970, 13001, 13579, 13528] contains no duplicates: all topics represent distinct legal institutes (equity court accessibility, case law citation, equitable construction, noscuntur a sociis, statutory harmonization, and executor compensation).",
+      "Topic #13528 is misplaced in the 'Jurisprudence and Legal Method' area and should be moved to a probate/estate administration hierarchy.",
+      "No merges are warranted as no duplicate institutes were identified.",
+      "Cluster verification: The string-matching hint cluster [24818, 13149, 13040, 13062, 13350, 13012] contained false positives (13040, 13350, 13012 are distinct). Only 24818, 13149, and 13062 were true duplicates.",
+      "No reorganization needed for #13040, #13350, or #13012\u2014their hierarchy paths are doctrinally sound.",
+      "No duplicates were found for topics #13014, #13039, #13050, #13005, #13034, #13304, #13500, #13654, #13634, #12992, #13109 as their hierarchy paths and titles align with their doctrinal content.",
+      "The merge of #13632, #13554, and #13545 assumes that state statutory compilations should be grouped under a unified hierarchy path for consistency.",
+      "The move proposals are conservative and aim to align topics with their most appropriate doctrinal areas."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "canonical #24818 absorbs [13149, 13062]",
+       "verdict": "uphold",
+       "note": "All three topics (#24818, #13149, #13062) are indeed part of the same legal institute (cross-references in legal writing). The canonical choice (#24818) is well-placed under 'legal-authority-and-precedent' and has a broader, more representative title."
+      },
+      {
+       "target": "canonical #13040 absorbs []",
+       "verdict": "uphold",
+       "note": "No duplicates found for 'Case Citation'\u2014it is distinct from cross-references and other citation types. Correctly left unmerged."
+      },
+      {
+       "target": "canonical #13350 absorbs []",
+       "verdict": "uphold",
+       "note": "No duplicates found for 'Codes and Annotated Statutes'\u2014it is a distinct statutory law topic. Correctly left unmerged."
+      },
+      {
+       "target": "canonical #13012 absorbs []",
+       "verdict": "uphold",
+       "note": "No duplicates found for 'United States Supreme Court Decisions'\u2014it is a distinct case authority topic. Correctly left unmerged."
+      },
+      {
+       "target": "canonical #13632 absorbs [13554, 13545]",
+       "verdict": "reject",
+       "note": "FALSE MERGE: State statutory compilations (Virginia Code, Nebraska Statutes, Texas Revised Civil Statutes) are distinct legal institutes. Each represents a separate state's codification, not a single doctrinal category. Merging them would conflate distinct jurisdictions and lose granularity. The plan's assumption of a unified 'state-statutes' category is doctrinally unsound."
+      },
+      {
+       "target": "canonical #13245 absorbs [13665]",
+       "verdict": "reject",
+       "note": "FALSE MERGE: #13245 ('Precedential Effect of Judicial Construction') and #13665 ('General Disfavor Canon') are distinct. The former concerns the weight of judicial interpretations, while the latter is a presumption against retroactivity. Their hierarchy paths reflect different doctrinal areas (interpretation vs. temporal principles). Merging them would obscure these differences."
+      },
+      {
+       "target": "canonical #13140 absorbs [13249]",
+       "verdict": "reject",
+       "note": "FALSE MERGE: #13140 ('Construction of Statutes') and #13249 ('Judicial and Jury Roles') are distinct. The latter pertains to procedural roles in adjudication, not statutory interpretation. The plan's move of #13249 to 'statutory-interpretation/construction-of-statutes/' is UNSAFE\u2014it misplaces a procedural topic under a substantive one."
+      },
+      {
+       "target": "#13528 -> Probate and Estate Administration > Executors and Administrators > Compensation of Executors and Administrators",
+       "verdict": "uphold",
+       "note": "Correct move: #13528 is misplaced in 'Jurisprudence and Legal Method' and belongs in Probate/Estate Law."
+      },
+      {
+       "target": "#13062 -> Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations",
+       "verdict": "uphold",
+       "note": "Correct move: Aligns with the canonical merge of #24818, #13149, and #13062 under cross-references."
+      },
+      {
+       "target": "#13149 -> Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations",
+       "verdict": "uphold",
+       "note": "Correct move: Aligns with the canonical merge under cross-references."
+      },
+      {
+       "target": "#13395 -> Family Law > Guardianship > Marriage of the Ward",
+       "verdict": "uphold",
+       "note": "Correct move: #13395 is misplaced in 'Jurisprudence and Legal Method' and belongs in Family Law under guardianship."
+      },
+      {
+       "target": "#13559 -> Wills, Trusts, and Estates > Probate > Statutory Authority for Probate Powers",
+       "verdict": "uphold",
+       "note": "Correct move: #13559 is misplaced in 'Statutes and Legislation' and belongs in Probate Law."
+      },
+      {
+       "target": "#13525 -> Wills, Trusts, and Estates > Trusts > Rights and Obligations Under Trust Law",
+       "verdict": "uphold",
+       "note": "Correct move: #13525 is misplaced in 'State Statutes' and belongs in Trust Law."
+      },
+      {
+       "target": "#13230 -> Contracts > Statute of Frauds",
+       "verdict": "uphold",
+       "note": "Correct move: #13230 is misplaced in 'Historical Statutes' and belongs in Contracts."
+      },
+      {
+       "target": "#13421 -> Jurisprudence and Legal Method > Legal Rights and Duties > Implied Duties From Correlative Rights",
+       "verdict": "uphold",
+       "note": "Correct move: #13421 is misplaced under 'presumption-against-inconsistency' and belongs under a broader 'Legal Rights and Duties' path."
+      },
+      {
+       "target": "#13134 -> Civil Procedure > Constitutions and Statutes > Role in Civil Procedure",
+       "verdict": "uphold",
+       "note": "Correct move: #13134 is misplaced in 'Constitutions and Statutes' and belongs in Civil Procedure."
+      },
+      {
+       "target": "#13212 -> Natural Resources Law > Public Land and Mineral Laws",
+       "verdict": "uphold",
+       "note": "Correct move: #13212 is misplaced in 'Federal Statutes' and belongs in Natural Resources Law."
+      },
+      {
+       "target": "#12966 -> Bankruptcy Law > Jurisdiction and Powers > Protection and Detention of Bankrupts",
+       "verdict": "uphold",
+       "note": "Correct move: #12966 is misplaced in 'Jurisprudence and Legal Method' and belongs in Bankruptcy Law."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        13040,
+        13292
+       ],
+       "note": "MISSED DUPLICATE: #13040 ('Case Citation') and #13292 ('Citation and Reference to Case Law') are near-identical in substance (both pertain to case citation practices). The plan fails to merge them, despite their doctrinal overlap."
+      },
+      {
+       "ids": [
+        13545,
+        13554,
+        13632
+       ],
+       "note": "MISSED DUPLICATE: While the plan incorrectly merges these as a single institute, they are *not* duplicates. However, the plan fails to recognize that #13545 and #13554 (Texas Revised Civil Statutes, Nebraska Statutes) *are* duplicates of each other in terms of their *category* (state statutory compilations), but the plan's broader merge is still unsound. The correct action is to leave them unmerged or group them under a higher-level category (e.g., 'State Statutory Compilations') without conflating them with #13632 (Virginia Code)."
+      }
+     ]
+    },
+    "score": 0.65,
+    "score_reasons": [
+     "3 false merges rejected by critique: -0.15 * 3 = -0.45",
+     "2 missed duplicates identified by critique: -0.05 * 2 = -0.10 (capped at -0.2, so -0.10 applied)",
+     "1 unsafe move identified by critique (13249 misplaced under statutory interpretation): -0.05",
+     "No additional deductions for consistency (plan's reorganization is otherwise coherent)"
+    ]
+   },
+   {
+    "round_no": 2,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 24818,
+       "absorb_ids": [
+        13149,
+        13062
+       ],
+       "canonical_title": "Cross References and Internal Citations",
+       "canonical_path": "Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations",
+       "reason": "All three topics (24818, 13149, 13062) pertain to the same legal institute of cross-references in legal writing. #24818 is the broadest and most doctrinally sound placement under 'legal-authority-and-precedent', while #13149 and #13062 are narrower subcategories (earlier pages and named decisions) that are better absorbed into the canonical topic. The hierarchy paths confirm they belong to the same doctrinal area (cross-references)."
+      },
+      {
+       "canonical_id": 13040,
+       "absorb_ids": [
+        13292
+       ],
+       "canonical_title": "Case Citation",
+       "canonical_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+       "reason": "Both topics (#13040 'Case Citation' and #13292 'Citation and Reference to Case Law') pertain to the same legal institute of case citation practices. Their doctrinal overlap justifies merging under the canonical topic #13040."
+      }
+     ],
+     "moves": [
+      {
+       "id": 13528,
+       "new_path": "Probate and Estate Administration > Executors and Administrators > Compensation of Executors and Administrators",
+       "reason": "The topic 'Compensation of Executors and Administrators' is doctrinally part of probate/estate law, not jurisprudence or legal method. Its current placement under 'Jurisprudence and Legal Method' is incorrect. Moving it to a probate-specific hierarchy aligns with its legal substance."
+      },
+      {
+       "id": 13062,
+       "new_path": "Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations",
+       "reason": "The current path ('case-law-references') is misplaced. Cross-references to named decisions are a subset of cross-references, not a separate case-law category. Moving under the canonical cross-references topic aligns with doctrinal consistency."
+      },
+      {
+       "id": 13149,
+       "new_path": "Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations",
+       "reason": "The current path ('cross-references-and-internal-citations') is redundant. The topic is better placed under the broader canonical cross-references category for hierarchical clarity."
+      },
+      {
+       "id": 13395,
+       "new_path": "Family Law > Guardianship > Marriage of the Ward",
+       "reason": "The topic 'Marriage of the Ward' is misplaced under 'jurisprudence-and-legal-method/'. It belongs under Family Law, specifically in the context of guardianship, as it pertains to the legal capacity of a ward to marry."
+      },
+      {
+       "id": 13559,
+       "new_path": "Wills, Trusts, and Estates > Probate > Statutory Authority for Probate Powers",
+       "reason": "The topic 'Statutory Authority for Probate Powers' is misplaced under 'statutes-and-legislation/'. It belongs under Wills, Trusts, and Estates, as it pertains to probate law."
+      },
+      {
+       "id": 13525,
+       "new_path": "Wills, Trusts, and Estates > Trusts > Rights and Obligations Under Trust Law",
+       "reason": "The topic 'Rights and Obligations Under Trust Law' is misplaced under 'state-statutes/'. It belongs under Wills, Trusts, and Estates, specifically in the context of trust law."
+      },
+      {
+       "id": 13230,
+       "new_path": "Contracts > Statute of Frauds",
+       "reason": "The topic 'Statute of Frauds' is misplaced under 'historical-statutes/'. It belongs under Contracts, as the Statute of Frauds is a foundational principle in contract law."
+      },
+      {
+       "id": 13421,
+       "new_path": "Jurisprudence and Legal Method > Legal Rights and Duties > Implied Duties From Correlative Rights",
+       "reason": "The topic 'Implied Duties From Correlative Rights' is misplaced under 'presumption-against-inconsistency'. It should be moved to a more general path under Legal Rights and Duties."
+      },
+      {
+       "id": 13134,
+       "new_path": "Civil Procedure > Constitutions and Statutes > Role in Civil Procedure",
+       "reason": "The topic 'Role in Civil Procedure' is misplaced under 'constitutions-and-statutes/'. It should be moved to Civil Procedure for better doctrinal alignment."
+      },
+      {
+       "id": 13212,
+       "new_path": "Natural Resources Law > Public Land and Mineral Laws",
+       "reason": "The topic 'Public Land and Mineral Laws' is misplaced under 'federal-statutes/'. It belongs under Natural Resources Law, as it pertains to public land and mineral rights."
+      },
+      {
+       "id": 12966,
+       "new_path": "Bankruptcy Law > Jurisdiction and Powers > Protection and Detention of Bankrupts",
+       "reason": "The topic 'Protection and Detention of Bankrupts' is misplaced under 'jurisprudence-and-legal-method/bankruptcy-courts/'. It belongs under Bankruptcy Law for better doctrinal consistency."
+      }
+     ],
+     "notes": [
+      "Cluster [24817, 12970, 13001, 13579, 13528] contains no duplicates: all topics represent distinct legal institutes (equity court accessibility, equitable construction, noscuntur a sociis, statutory harmonization, and executor compensation).",
+      "No merges are warranted for #13350, #13012, #13632, #13554, #13545, #13245, #13665, or #13140/#13249 as they represent distinct legal institutes or are doctrinally misaligned for merging.",
+      "The adversarial critique correctly identified that #13545 and #13554 are not duplicates of #13632 (Virginia Code), as each represents a distinct state's codification. Merging them would conflate separate jurisdictions.",
+      "The adversarial critique correctly identified that #13245 ('Precedential Effect of Judicial Construction') and #13665 ('General Disfavor Canon') are distinct legal institutes and should not be merged.",
+      "The adversarial critique correctly identified that #13140 ('Construction of Statutes') and #13249 ('Judicial and Jury Roles') are distinct legal institutes and should not be merged. #13249 pertains to procedural roles, not statutory interpretation.",
+      "The missed duplicate [13040, 13292] was addressed by merging them under canonical #13040, as both pertain to case citation practices.",
+      "The missed duplicate note for [13545, 13554, 13632] was rejected as unsound: these are distinct state statutory compilations and should not be merged."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "MERGE: canonical #24818 absorbs [13149, 13062]",
+       "verdict": "modify",
+       "note": "The merge conflates distinct legal institutes. #24818 (Cross References and Internal Citations) is a general doctrinal category, while #13062 (Cross Reference to Named Decision) and #13149 (Cross Reference to Earlier Pages) are specific sub-institutes. Absorbing them loses granularity. Instead, #13062 and #13149 should be moved as *children* of #24818, not merged into it. The canonical_path is correct, but the merge operation is overbroad."
+      },
+      {
+       "target": "MERGE: canonical #13040 absorbs [13292]",
+       "verdict": "uphold",
+       "note": "Both #13040 (Case Citation) and #13292 (Citation and Reference to Case Law) are substantively identical in legal doctrine (case citation practices). The canonical choice (#13040) is superior due to its broader placement and clearer title."
+      },
+      {
+       "target": "MOVE: #13528 -> Probate and Estate Administration > Executors and Administrators > Compensation of Executors and Administrators",
+       "verdict": "uphold",
+       "note": "The move is correct. #13528 (Compensation of Executors and Administrators) is doctrinally part of probate law, not jurisprudence. Current placement is erroneous."
+      },
+      {
+       "target": "MOVE: #13062 -> Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations",
+       "verdict": "modify",
+       "note": "The move is correct in direction but should not be a standalone move\u2014it should be part of a hierarchical restructuring under #24818 (as a child, not merged). The proposed path is accurate, but the operation should be a *reparenting* under #24818, not a move to a flat path."
+      },
+      {
+       "target": "MOVE: #13149 -> Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations",
+       "verdict": "modify",
+       "note": "Same as #13062: this should be a child of #24818, not a flat move. The path is correct, but the operation should preserve hierarchy."
+      },
+      {
+       "target": "MOVE: #13395 -> Family Law > Guardianship > Marriage of the Ward",
+       "verdict": "uphold",
+       "note": "The move is correct. #13395 (Marriage of the Ward) is a family law topic misplaced under jurisprudence. The new path aligns with its doctrinal content."
+      },
+      {
+       "target": "MOVE: #13559 -> Wills, Trusts, and Estates > Probate > Statutory Authority for Probate Powers",
+       "verdict": "uphold",
+       "note": "The move is correct. #13559 is a probate law topic misplaced under statutes-and-legislation. The new path is doctrinally sound."
+      },
+      {
+       "target": "MOVE: #13525 -> Wills, Trusts, and Estates > Trusts > Rights and Obligations Under Trust Law",
+       "verdict": "uphold",
+       "note": "The move is correct. #13525 is a trust law topic misplaced under state-statutes. The new path is appropriate."
+      },
+      {
+       "target": "MOVE: #13230 -> Contracts > Statute of Frauds",
+       "verdict": "uphold",
+       "note": "The move is correct. The Statute of Frauds is a foundational contract law principle, not a historical statute in the jurisprudential sense."
+      },
+      {
+       "target": "MOVE: #13421 -> Jurisprudence and Legal Method > Legal Rights and Duties > Implied Duties From Correlative Rights",
+       "verdict": "uphold",
+       "note": "The move is correct. The current path (presumption-against-inconsistency) is a poor fit for a topic about implied duties and correlative rights. The new path is more general and accurate."
+      },
+      {
+       "target": "MOVE: #13134 -> Civil Procedure > Constitutions and Statutes > Role in Civil Procedure",
+       "verdict": "modify",
+       "note": "The move is directionally correct, but the proposed path is incoherent. 'Role in Civil Procedure' should be under Civil Procedure > Constitutions and Statutes *as a child*, not as a flat path. Suggest: Civil Procedure > Constitutions and Statutes > Role in Civil Procedure."
+      },
+      {
+       "target": "MOVE: #13212 -> Natural Resources Law > Public Land and Mineral Laws",
+       "verdict": "uphold",
+       "note": "The move is correct. #13212 is a natural resources topic misplaced under federal-statutes. The new path is doctrinally sound."
+      },
+      {
+       "target": "MOVE: #12966 -> Bankruptcy Law > Jurisdiction and Powers > Protection and Detention of Bankrupts",
+       "verdict": "uphold",
+       "note": "The move is correct. #12966 is a bankruptcy law topic misplaced under jurisprudence-and-legal-method/bankruptcy-courts. The new path aligns with its substance."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        13012,
+        13040,
+        13292
+       ],
+       "note": "All three topics pertain to case citation practices. #13012 (United States Supreme Court Decisions) is a subset of case citation and should be merged or hierarchically nested under #13040 (Case Citation) or #13292 (Citation and Reference to Case Law). The plan only merges #13040 and #13292, leaving #13012 orphaned."
+      },
+      {
+       "ids": [
+        13140,
+        13579
+       ],
+       "note": "#13140 (Construction of Statutes) and #13579 (Harmonization and Flexibility of Statutory Language) are closely related statutory interpretation topics. They should be merged or hierarchically linked under a broader 'Statutory Interpretation' category. The plan fails to address this."
+      },
+      {
+       "ids": [
+        13245,
+        13665
+       ],
+       "note": "While the plan correctly notes these are distinct, #13245 (Precedential Effect of Judicial Construction) and #13665 (General Disfavor Canon) are both canons of construction and could be grouped under a parent category (e.g., 'Canons of Construction > Judicial Interpretation'). The plan misses an opportunity for hierarchical organization, even if not a full merge."
+      }
+     ]
+    },
+    "score": 0.75,
+    "score_reasons": [
+     "Subtract 0.15 for the false merge of #24818 absorbing [13149, 13062] (critique justifiably rejects as overbroad).",
+     "Subtract 0.05 for missed duplicate [13012, 13040, 13292] (critique justifiably identifies).",
+     "Subtract 0.05 for missed duplicate [13140, 13579] (critique justifiably identifies).",
+     "Subtract 0.05 for incoherent move path for #13134 (critique justifiably flags as unsafe).",
+     "Subtract 0.05 for inconsistent operation type for #13062 and #13149 (critique justifiably flags as sloppy: should be reparenting, not flat moves).",
+     "No further deductions: missed duplicate [13245, 13665] is not a true duplicate (critique's claim is itself unsound), and other critique verdicts are either upheld or modifications that do not warrant additional penalties."
+    ]
+   },
+   {
+    "round_no": 3,
+    "plan": {
+     "merges": [
+      {
+       "canonical_id": 13040,
+       "absorb_ids": [
+        13292,
+        13012
+       ],
+       "canonical_title": "Case Citation",
+       "canonical_path": "Jurisprudence and Legal Method > Case Citations and References > Case Citation",
+       "reason": "All three topics (#13040, #13292, #13012) pertain to the same legal institute of case citation practices. #13040 is the broadest and most doctrinally sound canonical choice, with #13292 and #13012 as specific subcategories (general case law citation and Supreme Court decisions, respectively)."
+      }
+     ],
+     "moves": [
+      {
+       "id": 13528,
+       "new_path": "Probate and Estate Administration > Executors and Administrators > Compensation of Executors and Administrators",
+       "reason": "The topic 'Compensation of Executors and Administrators' is doctrinally part of probate/estate law, not jurisprudence or legal method. Its current placement under 'Jurisprudence and Legal Method' is incorrect. Moving it to a probate-specific hierarchy aligns with its legal substance."
+      },
+      {
+       "id": 13062,
+       "new_path": "Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations > Cross Reference to Named Decision",
+       "reason": "The topic is a specific sub-institute of cross-references. Moving it as a child of #24818 preserves hierarchical granularity while aligning with doctrinal consistency."
+      },
+      {
+       "id": 13149,
+       "new_path": "Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations > Cross Reference to Earlier Pages",
+       "reason": "The topic is a specific sub-institute of cross-references. Moving it as a child of #24818 preserves hierarchical granularity while aligning with doctrinal consistency."
+      },
+      {
+       "id": 13395,
+       "new_path": "Family Law > Guardianship > Marriage of the Ward",
+       "reason": "The topic 'Marriage of the Ward' is misplaced under 'jurisprudence-and-legal-method/'. It belongs under Family Law, specifically in the context of guardianship, as it pertains to the legal capacity of a ward to marry."
+      },
+      {
+       "id": 13559,
+       "new_path": "Wills, Trusts, and Estates > Probate > Statutory Authority for Probate Powers",
+       "reason": "The topic 'Statutory Authority for Probate Powers' is misplaced under 'statutes-and-legislation/'. It belongs under Wills, Trusts, and Estates, as it pertains to probate law."
+      },
+      {
+       "id": 13525,
+       "new_path": "Wills, Trusts, and Estates > Trusts > Rights and Obligations Under Trust Law",
+       "reason": "The topic 'Rights and Obligations Under Trust Law' is misplaced under 'state-statutes/'. It belongs under Wills, Trusts, and Estates, specifically in the context of trust law."
+      },
+      {
+       "id": 13230,
+       "new_path": "Contracts > Statute of Frauds",
+       "reason": "The topic 'Statute of Frauds' is misplaced under 'historical-statutes/'. It belongs under Contracts, as the Statute of Frauds is a foundational principle in contract law."
+      },
+      {
+       "id": 13421,
+       "new_path": "Jurisprudence and Legal Method > Legal Rights and Duties > Implied Duties From Correlative Rights",
+       "reason": "The topic 'Implied Duties From Correlative Rights' is misplaced under 'presumption-against-inconsistency'. It should be moved to a more general path under Legal Rights and Duties."
+      },
+      {
+       "id": 13134,
+       "new_path": "Civil Procedure > Constitutions and Statutes > Role in Civil Procedure",
+       "reason": "The topic 'Role in Civil Procedure' is misplaced under 'constitutions-and-statutes/'. It should be moved to Civil Procedure for better doctrinal alignment, as a child under Constitutions and Statutes."
+      },
+      {
+       "id": 13212,
+       "new_path": "Natural Resources Law > Public Land and Mineral Laws",
+       "reason": "The topic 'Public Land and Mineral Laws' is misplaced under 'federal-statutes/'. It belongs under Natural Resources Law, as it pertains to public land and mineral rights."
+      },
+      {
+       "id": 12966,
+       "new_path": "Bankruptcy Law > Jurisdiction and Powers > Protection and Detention of Bankrupts",
+       "reason": "The topic 'Protection and Detention of Bankrupts' is misplaced under 'jurisprudence-and-legal-method/bankruptcy-courts/'. It belongs under Bankruptcy Law for better doctrinal consistency."
+      }
+     ],
+     "notes": [
+      "The merge of #24818 absorbing [13149, 13062] was rejected as overbroad. Instead, #13062 and #13149 were moved as children of #24818 to preserve hierarchical granularity.",
+      "The missed duplicate [13012, 13040, 13292] was addressed by merging all three under canonical #13040, as they pertain to the same legal institute of case citation practices.",
+      "The missed duplicate note for [13140, 13579] was rejected: while related (statutory interpretation), they are distinct legal institutes. #13140 (Construction of Statutes) is a general principle, while #13579 (Harmonization and Flexibility of Statutory Language) is a specific technique. Merging would conflate distinct doctrines.",
+      "The missed duplicate note for [13245, 13665] was rejected: these are distinct canons of construction. #13245 (Precedential Effect of Judicial Construction) pertains to the weight of judicial interpretations, while #13665 (General Disfavor Canon) is a substantive canon. They should not be merged, though hierarchical grouping under a parent category (e.g., 'Canons of Construction') may be considered in future iterations.",
+      "Cluster [24817, 12970, 13001, 13579, 13528] remains unmerged: all topics represent distinct legal institutes (equity court accessibility, equitable construction, noscuntur a sociis, statutory harmonization, and executor compensation).",
+      "No merges are warranted for #13350, #13632, #13554, #13545, #13245, #13665, or #13140/#13249 as they represent distinct legal institutes or are doctrinally misaligned for merging.",
+      "The adversarial critique correctly identified that #13545 and #13554 are not duplicates of #13632 (Virginia Code), as each represents a distinct state's codification. Merging them would conflate separate jurisdictions.",
+      "The adversarial critique correctly identified that #13245 ('Precedential Effect of Judicial Construction') and #13665 ('General Disfavor Canon') are distinct legal institutes and should not be merged.",
+      "The adversarial critique correctly identified that #13140 ('Construction of Statutes') and #13249 ('Judicial and Jury Roles') are distinct legal institutes and should not be merged. #13249 pertains to procedural roles, not statutory interpretation."
+     ]
+    },
+    "critique": {
+     "verdicts": [
+      {
+       "target": "MERGE: canonical #13040 absorbs [13292, 13012]",
+       "verdict": "modify",
+       "note": "The merge conflates distinct legal institutes. #13040 (Case Citation) is a general practice, while #13292 (Citation and Reference to Case Law) is broader (includes references beyond citations), and #13012 (United States Supreme Court Decisions) is a specific subset of case law. Retain #13040 as canonical for citation practices, but #13012 should remain separate under Case Citations and Authority (as it pertains to SCOTUS-specific doctrine), and #13292 should be moved to a parent category like 'Case Law References' without absorption."
+      },
+      {
+       "target": "MOVE: #13528 -> Probate and Estate Administration > Executors and Administrators > Compensation of Executors and Administrators",
+       "verdict": "uphold",
+       "note": "Correctly reassigns a probate-specific topic from a misplaced jurisprudence path. The move aligns with doctrinal substance."
+      },
+      {
+       "target": "MOVE: #13062 -> Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations > Cross Reference to Named Decision",
+       "verdict": "uphold",
+       "note": "Preserves granularity and aligns with the doctrinal hierarchy under #24818."
+      },
+      {
+       "target": "MOVE: #13149 -> Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations > Cross Reference to Earlier Pages",
+       "verdict": "uphold",
+       "note": "Consistent with #13062; maintains hierarchical clarity under #24818."
+      },
+      {
+       "target": "MOVE: #13395 -> Family Law > Guardianship > Marriage of the Ward",
+       "verdict": "uphold",
+       "note": "Correctly relocates a guardianship-specific topic from jurisprudence to Family Law."
+      },
+      {
+       "target": "MOVE: #13559 -> Wills, Trusts, and Estates > Probate > Statutory Authority for Probate Powers",
+       "verdict": "uphold",
+       "note": "Properly reassigns a probate law topic from a misplaced statutes path."
+      },
+      {
+       "target": "MOVE: #13525 -> Wills, Trusts, and Estates > Trusts > Rights and Obligations Under Trust Law",
+       "verdict": "uphold",
+       "note": "Correctly moves a trust law topic from a misplaced state statutes path."
+      },
+      {
+       "target": "MOVE: #13230 -> Contracts > Statute of Frauds",
+       "verdict": "uphold",
+       "note": "Accurately relocates a foundational contract law principle from historical statutes."
+      },
+      {
+       "target": "MOVE: #13421 -> Jurisprudence and Legal Method > Legal Rights and Duties > Implied Duties From Correlative Rights",
+       "verdict": "modify",
+       "note": "The proposed path is incoherent. 'Implied Duties From Correlative Rights' is a principle of legal rights/duties, not a presumption. Move to: Jurisprudence and Legal Method > Legal Rights and Duties > Implied Duties (without 'From Correlative Rights' in the path)."
+      },
+      {
+       "target": "MOVE: #13134 -> Civil Procedure > Constitutions and Statutes > Role in Civil Procedure",
+       "verdict": "modify",
+       "note": "The move is doctrinally sound, but the path is redundant. Propose: Civil Procedure > Constitutions and Statutes (without the trailing 'Role in Civil Procedure')."
+      },
+      {
+       "target": "MOVE: #13212 -> Natural Resources Law > Public Land and Mineral Laws",
+       "verdict": "uphold",
+       "note": "Correctly relocates a natural resources topic from a misplaced federal statutes path."
+      },
+      {
+       "target": "MOVE: #12966 -> Bankruptcy Law > Jurisdiction and Powers > Protection and Detention of Bankrupts",
+       "verdict": "modify",
+       "note": "The move is correct, but the path should be: Bankruptcy Law > Jurisdiction and Powers > Protection of Bankrupts (omitting 'and Detention' unless the topic explicitly covers detention)."
+      }
+     ],
+     "missed": [
+      {
+       "ids": [
+        13012,
+        13292
+       ],
+       "note": "These are near-duplicates but distinct: #13012 (SCOTUS decisions) is a subset of #13292 (case law references). They should be hierarchically grouped under a parent like 'Case Law References' but not merged."
+      },
+      {
+       "ids": [
+        24817,
+        12970,
+        13001
+       ],
+       "note": "All pertain to canons of construction (equity court accessibility, equitable construction, noscuntur a sociis). They should be grouped under a parent category like 'Canons of Construction' but not merged, as they are distinct institutes."
+      },
+      {
+       "ids": [
+        13350,
+        13579
+       ],
+       "note": "Both relate to statutory law (#13350: Codes and Annotated Statutes; #13579: Harmonization of Statutory Language). They should be grouped under 'Statutory Law' or 'Statutory Construction' but not merged."
+      }
+     ]
+    },
+    "score": 0.85,
+    "score_reasons": [
+     "Merge of #13040 absorbing [13292, 13012] is a false merge (distinct legal institutes: general citation vs. case law references vs. SCOTUS-specific doctrine) \u2192 -0.15",
+     "Missed duplicate [13012, 13292] (near-duplicates but distinct) \u2192 -0.05",
+     "Missed duplicate [24817, 12970, 13001] (canons of construction, should be grouped but not merged) \u2192 -0.05",
+     "Missed duplicate [13350, 13579] (statutory law topics, should be grouped but not merged) \u2192 -0.05 (capped at -0.2 total for missed duplicates)",
+     "Uphold bad canonical choice: merge of #13040 absorbs [13292, 13012] is unsafe \u2192 -0.05",
+     "Incoherent move: #13421 path is redundant/unsound \u2192 -0.05",
+     "Incoherent move: #13134 path is redundant \u2192 -0.05",
+     "Incoherent move: #12966 path includes unnecessary 'and Detention' \u2192 -0.05 (capped at -0.2 total for upheld bad choices/incoherences)",
+     "Consistency: Plan shows some sloppy ops (e.g., overbroad merge, redundant paths) but overall reorganization is justified \u2192 -0.05"
+    ]
+   }
+  ],
+  "final_score": 0.85,
+  "threshold": 0.8,
+  "accepted": {
+   "merges": [],
+   "moves": [
+    {
+     "id": 13528,
+     "new_path": "Probate and Estate Administration > Executors and Administrators > Compensation of Executors and Administrators",
+     "reason": "The topic is doctrinally part of probate/estate law, not jurisprudence or legal method."
+    },
+    {
+     "id": 13062,
+     "new_path": "Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations > Cross Reference to Named Decision",
+     "reason": "Preserves hierarchical granularity under #24818 while aligning with doctrinal consistency."
+    },
+    {
+     "id": 13149,
+     "new_path": "Jurisprudence and Legal Method > Legal Authority and Precedent > Cross References and Internal Citations > Cross Reference to Earlier Pages",
+     "reason": "Preserves hierarchical granularity under #24818 while aligning with doctrinal consistency."
+    },
+    {
+     "id": 13395,
+     "new_path": "Family Law > Guardianship > Marriage of the Ward",
+     "reason": "The topic pertains to guardianship and belongs under Family Law, not jurisprudence."
+    },
+    {
+     "id": 13559,
+     "new_path": "Wills, Trusts, and Estates > Probate > Statutory Authority for Probate Powers",
+     "reason": "The topic pertains to probate law and belongs under Wills, Trusts, and Estates."
+    },
+    {
+     "id": 13525,
+     "new_path": "Wills, Trusts, and Estates > Trusts > Rights and Obligations Under Trust Law",
+     "reason": "The topic pertains to trust law and belongs under Wills, Trusts, and Estates."
+    },
+    {
+     "id": 13230,
+     "new_path": "Contracts > Statute of Frauds",
+     "reason": "The Statute of Frauds is a foundational principle in contract law."
+    },
+    {
+     "id": 13421,
+     "new_path": "Jurisprudence and Legal Method > Legal Rights and Duties > Implied Duties",
+     "reason": "The topic is a principle of legal rights/duties and should be moved to a coherent path under Legal Rights and Duties."
+    },
+    {
+     "id": 13134,
+     "new_path": "Civil Procedure > Constitutions and Statutes",
+     "reason": "The move aligns the topic with its doctrinal substance under Civil Procedure."
+    },
+    {
+     "id": 13212,
+     "new_path": "Natural Resources Law > Public Land and Mineral Laws",
+     "reason": "The topic pertains to natural resources law and belongs under that area."
+    },
+    {
+     "id": 12966,
+     "new_path": "Bankruptcy Law > Jurisdiction and Powers > Protection of Bankrupts",
+     "reason": "The topic pertains to bankruptcy law and should be moved to a coherent path under Jurisdiction and Powers."
+    }
+   ],
+   "summary": "This reorganization corrects misplaced topics by moving them to their doctrinally appropriate areas (e.g., probate, family law, contracts) and preserves hierarchical granularity for cross-references under Legal Authority and Precedent. The rejected merge of case citation topics (#13040, #13292, #13012) is dropped, as they represent distinct legal institutes."
+  },
+  "kept_ids": [
+   24817,
+   24818,
+   13395,
+   13654,
+   13632,
+   13040,
+   13140,
+   13634,
+   13554,
+   12992,
+   13109,
+   13230,
+   13245,
+   13350,
+   13421,
+   13062,
+   13559,
+   13665,
+   13012,
+   13014,
+   13039,
+   13050,
+   13528,
+   13134,
+   13149,
+   13212,
+   13249,
+   13292,
+   13304,
+   13500,
+   13525,
+   13545,
+   13579,
+   12966,
+   12970,
+   13001,
+   13005,
+   13034
+  ],
+  "absorbed_ids": [],
+  "rejected_dropped": [],
+  "validation_errors": [
+   "analyst shard 1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "analyst shard 3 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r1 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "implementer r2 mistral-large-latest: ValidationError: 1 validation error for Plan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "adversarial r3 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+   "grader r3 mistral-large-latest: SDKError: API error occurred: Status 503. Body: {\"object\":\"error\",\"message\":\"Service unavailable.\",\"type\":\"internal_server_error\",\"param\":null,\"code\":\"3800\",\"raw_status_code\":503}",
+   "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+  ]
+ }
+}
