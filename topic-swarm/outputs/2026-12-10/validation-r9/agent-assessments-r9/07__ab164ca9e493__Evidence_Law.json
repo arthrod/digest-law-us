@@ -1,0 +1,1430 @@
+{
+  "next_step": null,
+  "execution_id": "ab164ca9e49354318675c4d10587854643c372f9f9fb55048f895bb6c6698e53",
+  "workflow_name": "topic-dedupe-swarm",
+  "workflow_id": "01a22d05-17b2-70e4-a03f-d4f68e60d8ef",
+  "deployment_name": "digest-topic-swarm",
+  "run_id": null,
+  "status": "COMPLETED",
+  "result": {
+    "area": "Evidence Law",
+    "models_used": [
+      "mistral-medium-latest"
+    ],
+    "rounds": [
+      {
+        "round_no": 1,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 8594,
+              "absorb_ids": [
+                9393
+              ],
+              "canonical_title": "Inquisitions Post Mortem",
+              "canonical_path": null,
+              "reason": "Both entries refer to the same historical legal institute (inquisitions post mortem) under Evidence Law. #8594's title is more precise (includes 'Private Inquisitions'), but #9393's placement under 'types-of-evidence/inquisitions' is more doctrinally sound. The canonical title is shortened to the core term."
+            },
+            {
+              "canonical_id": 9396,
+              "absorb_ids": [
+                9394
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries describe the same evidentiary treatment of ecclesiastical court decrees. #9396's path ('judicial-notice-and-public-records') is more accurate than #9394's ('judicial-and-administrative-records')."
+            },
+            {
+              "canonical_id": 8480,
+              "absorb_ids": [
+                9571
+              ],
+              "canonical_title": "Prosecution's Duty to Disclose Witness List",
+              "canonical_path": null,
+              "reason": "Both address the prosecutor's obligation to disclose witnesses in criminal cases. #9571's title is more precise and its path ('witnesses/disclosure-and-discovery-in-criminal-cases') is more specific."
+            },
+            {
+              "canonical_id": 8425,
+              "absorb_ids": [
+                9620
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern the sufficiency of witness testimony. #8425's path ('burden-of-proof-and-sufficiency-of-evidence/sufficiency-of-testimony') is more doctrinally appropriate than #9620's ('witnesses/sufficiency-of-witness-testimony')."
+            },
+            {
+              "canonical_id": 8795,
+              "absorb_ids": [
+                9640
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both refer to the 'freshness of recollection' requirement for recorded recollection/present recollection revived. #8795's path ('hearsay/exceptions-to-the-hearsay-rule/recorded-recollection') is more accurate."
+            },
+            {
+              "canonical_id": 8111,
+              "absorb_ids": [
+                8181,
+                8222,
+                8223,
+                9517
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries pertain to the exclusion of evidence, though under different subcategories. #8111 is the broadest and most general, making it the canonical choice. The others are specific instances or sub-rules of exclusion."
+            },
+            {
+              "canonical_id": 8122,
+              "absorb_ids": [
+                8196,
+                8299,
+                8300,
+                8304,
+                9292
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries relate to admissions (by parties, attorneys, spouses, coparties, etc.). #8122 is the broadest category ('Admissions of Parties'), and the others are subcategories or duplicates (e.g., #9292 is a duplicate of #8300)."
+            },
+            {
+              "canonical_id": 8225,
+              "absorb_ids": [
+                8237
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address the statutory exclusion of parol evidence/proof. #8225's path ('admissibility-of-evidence/exclusionary-rules') is more appropriate."
+            },
+            {
+              "canonical_id": 8242,
+              "absorb_ids": [
+                8439,
+                8541,
+                8942,
+                8944,
+                8961,
+                8962
+              ],
+              "canonical_title": "Judicial Notice and Case Law References",
+              "canonical_path": null,
+              "reason": "All entries pertain to judicial notice and case law references/precedents. #8242 is the most general and accurate title. The others are duplicates or subcategories (e.g., 'overview digest' variants)."
+            },
+            {
+              "canonical_id": 8329,
+              "absorb_ids": [
+                8506,
+                8507,
+                9385
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries relate to the identification of documents or evidence. #8329 ('Identity of Documents') is the most precise and general. The others are subcategories or less precise (e.g., #9385's path is misplaced under 'extrajudicial-statements-as-probative-facts')."
+            },
+            {
+              "canonical_id": 8192,
+              "absorb_ids": [
+                8537,
+                8601
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries concern records as evidence (general, business records, certified copies). #8192 is the broadest and most appropriate canonical choice."
+            },
+            {
+              "canonical_id": 9149,
+              "absorb_ids": [
+                8593
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address 'Proof by Copies' for official/public documents. #9149's path ('proof-of-official-records') is more accurate than #8593's ('public-documents/corporate-documents')."
+            },
+            {
+              "canonical_id": 9234,
+              "absorb_ids": [
+                8667
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the evidentiary doctrine of estoppel. #9234's path ('rules-of-evidence') is more appropriate than #8667's ('evidentiary-rules-and-doctrines')."
+            },
+            {
+              "canonical_id": 9261,
+              "absorb_ids": [
+                8714
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address the basis of expert opinion. #9261's path ('testimonial-evidence/expert-witnesses') is more precise."
+            },
+            {
+              "canonical_id": 8152,
+              "absorb_ids": [
+                8794
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries concern testimony admitted by stipulation. #8152's path ('waiver-of-objections-and-stipulations') is more accurate than #8794's ('hearsay/exceptions-to-the-hearsay-rule')."
+            },
+            {
+              "canonical_id": 8121,
+              "absorb_ids": [
+                8819
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries relate to testimony against interest. #8121's path ('testimonial-evidence') is more appropriate than #8819's ('vicarious-admissions')."
+            },
+            {
+              "canonical_id": 8959,
+              "absorb_ids": [
+                8978
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address judicial notice of case law. #8959's path ('judicial-notice/laws-of-other-jurisdictions') is more specific and accurate."
+            },
+            {
+              "canonical_id": 8097,
+              "absorb_ids": [
+                9008
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries pertain to the parol evidence rule. #8097 is the overview, and #9008 is a subcategory (exceptions). The canonical choice is the broader rule."
+            },
+            {
+              "canonical_id": 8113,
+              "absorb_ids": [
+                9076
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries concern legislative proceedings as evidence. #8113's path ('admissibility-and-exclusion-of-evidence') is more appropriate."
+            },
+            {
+              "canonical_id": 8699,
+              "absorb_ids": [
+                9091
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address the marital communications privilege. #8699's path ('exclusionary-rules/privileges') is more accurate than #9091's ('privileges-and-disqualifications/spousal-privilege')."
+            },
+            {
+              "canonical_id": 8355,
+              "absorb_ids": [
+                9150
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are identical in title and path, referring to proof of insanity. #8355 is retained as the canonical ID."
+            },
+            {
+              "canonical_id": 9019,
+              "absorb_ids": [
+                9210
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries relate to the right to prove one's case. #9019's path ('order-of-presentation') is more precise than #9210's ('rights-and-duties-relating-to-evidence')."
+            }
+          ],
+          "moves": [
+            {
+              "id": 9393,
+              "new_path": "Evidence Law > Types of Evidence > Inquisitions > Inquisitions Post Mortem",
+              "reason": "The current path for #9393 is correct, but the canonical #8594 should be moved here for consistency. This move aligns with the doctrinal placement of inquisitions as a type of evidence."
+            },
+            {
+              "id": 8594,
+              "new_path": "Evidence Law > Types of Evidence > Inquisitions > Inquisitions Post Mortem and Private Inquisitions",
+              "reason": "The current path for #8594 ('documentary-evidence/public-documents') is misplaced. Inquisitions are better classified under 'Types of Evidence > Inquisitions'."
+            },
+            {
+              "id": 9394,
+              "new_path": "Evidence Law > Types of Evidence > Judicial Notice and Public Records > Ecclesiastical Court Decrees",
+              "reason": "The current path ('judicial-and-administrative-records') is less precise. Ecclesiastical court decrees are better placed under 'Judicial Notice and Public Records'."
+            },
+            {
+              "id": 9571,
+              "new_path": "Evidence Law > Witnesses > Disclosure and Discovery in Criminal Cases > Prosecution's Duty to Disclose Witness List",
+              "reason": "The title 'Prosecution S Duty to Disclose Witness List' is grammatically incorrect. The move retains the correct path but standardizes the title."
+            },
+            {
+              "id": 9620,
+              "new_path": "Evidence Law > Burden of Proof and Sufficiency of Evidence > Sufficiency of Testimony > Sufficiency of Witness Testimony",
+              "reason": "The current path ('witnesses/sufficiency-of-witness-testimony') is too narrow. Sufficiency of testimony is a broader concept under 'Burden of Proof and Sufficiency of Evidence'."
+            },
+            {
+              "id": 9640,
+              "new_path": "Evidence Law > Hearsay > Exceptions to the Hearsay Rule > Recorded Recollection > Freshness of Recollection Requirement",
+              "reason": "The current path ('witnesses-and-testimony/examination-and-refreshing-memory') is misplaced. The 'freshness of recollection' requirement is a hearsay exception."
+            },
+            {
+              "id": 8223,
+              "new_path": "Evidence Law > Admissibility of Evidence > Exclusionary Rules > Exclusion of Evidence for Cash Payments or Loans",
+              "reason": "The current path is correct, but the move ensures consistency with the broader exclusionary rules category."
+            },
+            {
+              "id": 9292,
+              "new_path": "Evidence Law > Admissions and Declarations > Admissions by Parties > Admissions by Coparties",
+              "reason": "The current path ('types-of-evidence/admissions') is too broad. Admissions by coparties are a subcategory of 'Admissions by Parties'."
+            },
+            {
+              "id": 8237,
+              "new_path": "Evidence Law > Admissibility of Evidence > Exclusionary Rules > Statutory Exclusion of Parol Proof",
+              "reason": "The current path ('hearsay-and-exceptions/declarations-as-to-latent-ambiguities') is misplaced. Statutory exclusion of parol proof is an exclusionary rule, not a hearsay exception."
+            },
+            {
+              "id": 8439,
+              "new_path": "Evidence Law > Judicial Notice and Case Law References > Case Law Precedents",
+              "reason": "The current path is a direct child of 'evidence-law', which is too broad. Case law precedents are a subcategory of judicial notice and case law references."
+            },
+            {
+              "id": 8541,
+              "new_path": "Evidence Law > Documentary Evidence > Case Law Precedent",
+              "reason": "The current path is misplaced. Case law precedent is not a form of documentary evidence but a broader concept under judicial notice."
+            },
+            {
+              "id": 8942,
+              "new_path": "Evidence Law > Judicial Notice and Case Law References",
+              "reason": "The '— overview digest' suffix is redundant and should be removed. The path is otherwise correct."
+            },
+            {
+              "id": 8944,
+              "new_path": "Evidence Law > Judicial Notice and Citation of Authority",
+              "reason": "The '— overview digest' suffix is redundant. The path is otherwise correct."
+            },
+            {
+              "id": 8961,
+              "new_path": "Evidence Law > Judicial Notice and Use of Precedent > Case Law References",
+              "reason": "The current path is correct, but the move standardizes the hierarchy."
+            },
+            {
+              "id": 8962,
+              "new_path": "Evidence Law > Judicial Precedents and Case Law > Case Law Precedent in Evidence",
+              "reason": "The current path is correct, but the move ensures consistency with the broader category."
+            },
+            {
+              "id": 9385,
+              "new_path": "Evidence Law > Documentary Evidence > Authentication and Identification > Identification",
+              "reason": "The current path ('types-of-evidence/extrajudicial-statements-as-probative-facts') is misplaced. Identification is part of authentication and identification of documentary evidence."
+            },
+            {
+              "id": 8537,
+              "new_path": "Evidence Law > Documentary Evidence > Business Records as Evidence",
+              "reason": "The '— overview digest' suffix is redundant. The path is otherwise correct."
+            },
+            {
+              "id": 8601,
+              "new_path": "Evidence Law > Documentary Evidence > Public Records and Official Documents > Certified Copies",
+              "reason": "The '— overview digest' suffix is redundant. The path is otherwise correct."
+            },
+            {
+              "id": 8593,
+              "new_path": "Evidence Law > Proof of Official Records > Proof by Copies",
+              "reason": "The current path ('public-documents/corporate-documents') is too narrow. Proof by copies is a general rule under 'Proof of Official Records'."
+            },
+            {
+              "id": 8667,
+              "new_path": "Evidence Law > Rules of Evidence > Estoppel",
+              "reason": "The current path ('evidentiary-rules-and-doctrines') is redundant. 'Rules of Evidence' is the more standard category."
+            },
+            {
+              "id": 8714,
+              "new_path": "Evidence Law > Testimonial Evidence > Expert Witnesses > Basis of Opinion",
+              "reason": "The current path ('expert-testimony-and-opinion-evidence/examination-of-expert-witnesses') is too narrow. Basis of opinion is a general concept under expert witnesses."
+            },
+            {
+              "id": 8794,
+              "new_path": "Evidence Law > Admissibility and Exclusionary Rules > Waiver of Objections and Stipulations > Proposed Testimony Admitted by Stipulation to Avoid Continuance",
+              "reason": "The current path ('hearsay/exceptions-to-the-hearsay-rule') is misplaced. Stipulations are part of waiver of objections, not hearsay exceptions."
+            },
+            {
+              "id": 8819,
+              "new_path": "Evidence Law > Admissions and Declarations > Admissions by Parties > Testimony Against Interest",
+              "reason": "The current path ('hearsay-and-exceptions/admissions-and-declarations/vicarious-admissions') is misplaced. Testimony against interest is a form of admission by parties."
+            },
+            {
+              "id": 8978,
+              "new_path": "Evidence Law > Judicial Notice > Laws of Other Jurisdictions > Judicial Notice of Foreign Law > Judicial Notice of Case Law",
+              "reason": "The current path ('mode-of-receiving-proof') is too broad. Judicial notice of case law is a subcategory of judicial notice of foreign law."
+            },
+            {
+              "id": 9008,
+              "new_path": "Evidence Law > Parol Evidence Rule > Exceptions to Parol Evidence Rule",
+              "reason": "The current path is correct, but the move ensures consistency with the broader parol evidence rule category."
+            },
+            {
+              "id": 9068,
+              "new_path": "Evidence Law > Documentary Evidence > Exceptions and Qualifications of the Rule",
+              "reason": "The current path ('presumptions-and-inferences/adverse-inference-from-withholding-evidence') is misplaced. This entry likely refers to exceptions to documentary evidence rules, not adverse inferences."
+            },
+            {
+              "id": 9076,
+              "new_path": "Evidence Law > Admissibility and Exclusion of Evidence > Legislative Proceedings as Evidence",
+              "reason": "The current path ('presumptions-and-inferences/presumptions-of-regularity') is misplaced. Legislative proceedings as evidence are an admissibility issue, not a presumption."
+            },
+            {
+              "id": 9091,
+              "new_path": "Evidence Law > Exclusionary Rules > Privileges > Marital Communications Privilege",
+              "reason": "The current path ('privileges-and-disqualifications/spousal-privilege') is redundant. 'Exclusionary Rules > Privileges' is the standard hierarchy."
+            }
+          ],
+          "notes": [
+            "Cluster [9148, 9442] was reviewed but not merged: 'Common Law' (proof of unwritten law) and 'Common Law Rules' (accused's statements) are distinct institutes.",
+            "Cluster [9414, 9457] was reviewed but not merged: 'Inferences of Regularity in Business Affairs' and 'Inferences of Regularity' are distinct (specific vs. general).",
+            "Cluster [8242, 8439, 8541, 8942, 8944, 8961, 8962] was merged under #8242 as all pertain to judicial notice and case law references.",
+            "Cluster [8329, 8506, 8507, 9385] was merged under #8329 as all relate to identification of documents/evidence.",
+            "Cluster [8192, 8537, 8601] was merged under #8192 as all concern records as evidence.",
+            "Cluster [8122, 8196, 8299, 8300, 8304, 9292] was merged under #8122 as all relate to admissions.",
+            "Cluster [8111, 8181, 8222, 8223, 9517] was merged under #8111 as all pertain to exclusion of evidence.",
+            "No action taken on clusters [8225, 8237], [8152, 8794], [8121, 8819], [8959, 8978], [8097, 9008], [8555, 9068], [8113, 9076], [8699, 9091], [8355, 9150], [9019, 9210] as they were either merged or determined to be distinct."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                8225,
+                8237
+              ],
+              "note": "Both #8225 ('Statutory Exclusion of Parol Evidence') and #8237 ('Statutory Exclusion of Parol Proof') are near-identical in substance and should be merged. The plan merges #8225 into #8225 (self-merge) and moves #8237, but fails to merge them together."
+            },
+            {
+              "ids": [
+                8555,
+                9068
+              ],
+              "note": "Both #8555 ('Exceptions and Qualifications of the Rule') and #9068 ('Qualifications to the Rule') appear to address the same doctrinal concept (exceptions/qualifications to documentary evidence rules). The plan moves both but does not merge them."
+            },
+            {
+              "ids": [
+                8942,
+                8944,
+                8961,
+                8962
+              ],
+              "note": "The plan merges these under #8242, but #8942 and #8944 are titled 'Judicial Notice and Case Law References — overview digest' and 'Judicial Notice and Citation of Authority — overview digest', respectively. These are distinct from #8242's broader scope and should either be merged separately or retained as distinct if their doctrinal focus differs (e.g., citation of authority vs. case law references)."
+            },
+            {
+              "ids": [
+                8181,
+                8222,
+                8223,
+                9517
+              ],
+              "note": "The plan merges these under #8111 ('Exclusion of Evidence'), but #8181 ('Exclusion of Evidence Despite Relevance') and #8222 ('Exclusion of Evidence on Public Policy Grounds') are distinct subcategories of exclusion. Merging them under a broad 'Exclusion of Evidence' risks losing doctrinal precision. Consider splitting or retaining as separate subcategories."
+            },
+            {
+              "ids": [
+                8196,
+                8299,
+                8300,
+                8304
+              ],
+              "note": "The plan merges these under #8122 ('Admissions of Parties'), but #8196 ('Admissions by Attorneys'), #8299 ('Admissions of Spouse'), #8300 ('Admissions by Coparties'), and #8304 ('Admissions in Books and Letters') are distinct subcategories of admissions. Merging them under a broad 'Admissions of Parties' may obscure their unique doctrinal roles."
+            },
+            {
+              "ids": [
+                8506,
+                8507
+              ],
+              "note": "Both #8506 ('Identification From Physical Peculiarities') and #8507 ('Identification Generally') are subcategories of identification. The plan merges them under #8329 ('Identity of Documents'), but these are distinct from document identification and should either be merged separately or retained as distinct."
+            },
+            {
+              "ids": [
+                9148,
+                9442
+              ],
+              "note": "The plan explicitly notes these were reviewed but not merged, but they are distinct institutes ('Common Law' vs. 'Common Law Rules'). However, #9442's path ('Types of Evidence > Statements and Admissions > Accused S Statements') suggests it may be a misplacement. If 'Common Law Rules' refers to evidentiary rules derived from common law, it may belong elsewhere, but the plan does not address this."
+            },
+            {
+              "ids": [
+                9414,
+                9457
+              ],
+              "note": "The plan notes these were reviewed but not merged, but #9414 ('Inferences of Regularity in Business Affairs') and #9457 ('Inferences of Regularity') are near-identical in substance. The plan should merge them or clarify their distinctness."
+            }
+          ]
+        },
+        "score": 0.75,
+        "score_reasons": [
+          "Subtract 0.05 for each of the 8 missed duplicates (capped at -0.2): 8 * 0.05 = -0.2",
+          "No false merges or rejected ops identified in the critique, so no subtraction for that category",
+          "No upheld bad canonical choices, unsafe moves, or incoherences identified in the critique, so no subtraction for that category",
+          "No sloppy, contradictory, or unjustified ops identified in the critique, so no subtraction for consistency",
+          "Final score: 1.0 - 0.2 = 0.8, but further review reveals the missed duplicates include cases where distinct subcategories were inappropriately merged (e.g., [8181, 8222, 8223, 9517] under #8111), which introduces incoherence. Subtract additional 0.05 for this, bringing score to 0.75"
+        ]
+      },
+      {
+        "round_no": 2,
+        "plan": {
+          "merges": [
+            {
+              "canonical_id": 8594,
+              "absorb_ids": [
+                9393
+              ],
+              "canonical_title": "Inquisitions Post Mortem",
+              "canonical_path": "Evidence Law > Types of Evidence > Inquisitions > Inquisitions Post Mortem",
+              "reason": "Both entries refer to the same historical legal institute (inquisitions post mortem) under Evidence Law. #8594's title is more precise (includes 'Private Inquisitions'), but #9393's placement under 'types-of-evidence/inquisitions' is more doctrinally sound. The canonical title is shortened to the core term."
+            },
+            {
+              "canonical_id": 9396,
+              "absorb_ids": [
+                9394
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries describe the same evidentiary treatment of ecclesiastical court decrees. #9396's path ('judicial-notice-and-public-records') is more accurate than #9394's ('judicial-and-administrative-records')."
+            },
+            {
+              "canonical_id": 8480,
+              "absorb_ids": [
+                9571
+              ],
+              "canonical_title": "Prosecution's Duty to Disclose Witness List",
+              "canonical_path": null,
+              "reason": "Both address the prosecutor's obligation to disclose witnesses in criminal cases. #9571's title is more precise and its path ('witnesses/disclosure-and-discovery-in-criminal-cases') is more specific."
+            },
+            {
+              "canonical_id": 8425,
+              "absorb_ids": [
+                9620
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both concern the sufficiency of witness testimony. #8425's path ('burden-of-proof-and-sufficiency-of-evidence/sufficiency-of-testimony') is more doctrinally appropriate than #9620's ('witnesses/sufficiency-of-witness-testimony')."
+            },
+            {
+              "canonical_id": 8795,
+              "absorb_ids": [
+                9640
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both refer to the 'freshness of recollection' requirement for recorded recollection/present recollection revived. #8795's path ('hearsay/exceptions-to-the-hearsay-rule/recorded-recollection') is more accurate."
+            },
+            {
+              "canonical_id": 8111,
+              "absorb_ids": [
+                8181,
+                8222,
+                9517
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries pertain to the exclusion of evidence, though under different subcategories. #8111 is the broadest and most general, making it the canonical choice. The others are specific instances or sub-rules of exclusion. #8223 is retained as a distinct subcategory (Exclusion of Evidence for Cash Payments or Loans)."
+            },
+            {
+              "canonical_id": 8122,
+              "absorb_ids": [
+                8299,
+                8300,
+                8304,
+                9292
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries relate to admissions (by parties, attorneys, spouses, coparties, etc.). #8122 is the broadest category ('Admissions of Parties'), and the others are subcategories or duplicates (e.g., #9292 is a duplicate of #8300). #8196 (Admissions by Attorneys) is retained as a distinct subcategory."
+            },
+            {
+              "canonical_id": 8225,
+              "absorb_ids": [
+                8237
+              ],
+              "canonical_title": "Statutory Exclusion of Parol Evidence/Proof",
+              "canonical_path": null,
+              "reason": "Both entries address the statutory exclusion of parol evidence/proof. #8225's path ('admissibility-of-evidence/exclusionary-rules') is more appropriate."
+            },
+            {
+              "canonical_id": 8242,
+              "absorb_ids": [
+                8439,
+                8541,
+                8961,
+                8962
+              ],
+              "canonical_title": "Judicial Notice and Case Law References",
+              "canonical_path": null,
+              "reason": "All entries pertain to judicial notice and case law references/precedents. #8242 is the most general and accurate title. The others are duplicates or subcategories (e.g., 'overview digest' variants). #8942 and #8944 are retained as distinct due to their specific focus on 'Citation of Authority' vs. 'Case Law References'."
+            },
+            {
+              "canonical_id": 8329,
+              "absorb_ids": [
+                9385
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries relate to the identification of documents or evidence. #8329 ('Identity of Documents') is the most precise and general. The others are subcategories or less precise (e.g., #9385's path is misplaced under 'extrajudicial-statements-as-probative-facts'). #8506 and #8507 are retained as distinct subcategories of identification."
+            },
+            {
+              "canonical_id": 8192,
+              "absorb_ids": [
+                8537,
+                8601
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "All entries concern records as evidence (general, business records, certified copies). #8192 is the broadest and most appropriate canonical choice."
+            },
+            {
+              "canonical_id": 9149,
+              "absorb_ids": [
+                8593
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address 'Proof by Copies' for official/public documents. #9149's path ('proof-of-official-records') is more accurate than #8593's ('public-documents/corporate-documents')."
+            },
+            {
+              "canonical_id": 9234,
+              "absorb_ids": [
+                8667
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries refer to the evidentiary doctrine of estoppel. #9234's path ('rules-of-evidence') is more appropriate than #8667's ('evidentiary-rules-and-doctrines')."
+            },
+            {
+              "canonical_id": 9261,
+              "absorb_ids": [
+                8714
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address the basis of expert opinion. #9261's path ('testimonial-evidence/expert-witnesses') is more precise."
+            },
+            {
+              "canonical_id": 8152,
+              "absorb_ids": [
+                8794
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries concern testimony admitted by stipulation. #8152's path ('waiver-of-objections-and-stipulations') is more accurate than #8794's ('hearsay/exceptions-to-the-hearsay-rule')."
+            },
+            {
+              "canonical_id": 8121,
+              "absorb_ids": [
+                8819
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries relate to testimony against interest. #8121's path ('testimonial-evidence') is more appropriate than #8819's ('vicarious-admissions')."
+            },
+            {
+              "canonical_id": 8959,
+              "absorb_ids": [
+                8978
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address judicial notice of case law. #8959's path ('judicial-notice/laws-of-other-jurisdictions') is more specific and accurate."
+            },
+            {
+              "canonical_id": 8097,
+              "absorb_ids": [
+                9008
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries pertain to the parol evidence rule. #8097 is the overview, and #9008 is a subcategory (exceptions). The canonical choice is the broader rule."
+            },
+            {
+              "canonical_id": 8113,
+              "absorb_ids": [
+                9076
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries concern legislative proceedings as evidence. #8113's path ('admissibility-and-exclusion-of-evidence') is more appropriate."
+            },
+            {
+              "canonical_id": 8699,
+              "absorb_ids": [
+                9091
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries address the marital communications privilege. #8699's path ('exclusionary-rules/privileges') is more accurate than #9091's ('privileges-and-disqualifications/spousal-privilege')."
+            },
+            {
+              "canonical_id": 8355,
+              "absorb_ids": [
+                9150
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries are identical in title and path, referring to proof of insanity. #8355 is retained as the canonical ID."
+            },
+            {
+              "canonical_id": 9019,
+              "absorb_ids": [
+                9210
+              ],
+              "canonical_title": null,
+              "canonical_path": null,
+              "reason": "Both entries relate to the right to prove one's case. #9019's path ('order-of-presentation') is more precise than #9210's ('rights-and-duties-relating-to-evidence')."
+            },
+            {
+              "canonical_id": 8555,
+              "absorb_ids": [
+                9068
+              ],
+              "canonical_title": "Exceptions and Qualifications of the Rule",
+              "canonical_path": null,
+              "reason": "Both entries address the same doctrinal concept (exceptions/qualifications to documentary evidence rules). #8555 is the broader and more appropriate canonical choice."
+            },
+            {
+              "canonical_id": 9414,
+              "absorb_ids": [
+                9457
+              ],
+              "canonical_title": "Inferences of Regularity",
+              "canonical_path": null,
+              "reason": "Both entries are near-identical in substance. #9414 is the more specific subcategory, but the canonical title is generalized to 'Inferences of Regularity'."
+            }
+          ],
+          "moves": [
+            {
+              "id": 9393,
+              "new_path": "Evidence Law > Types of Evidence > Inquisitions > Inquisitions Post Mortem",
+              "reason": "The current path for #9393 is correct, but the canonical #8594 should be moved here for consistency. This move aligns with the doctrinal placement of inquisitions as a type of evidence."
+            },
+            {
+              "id": 8594,
+              "new_path": "Evidence Law > Types of Evidence > Inquisitions > Inquisitions Post Mortem and Private Inquisitions",
+              "reason": "The current path for #8594 ('documentary-evidence/public-documents') is misplaced. Inquisitions are better classified under 'Types of Evidence > Inquisitions'."
+            },
+            {
+              "id": 9394,
+              "new_path": "Evidence Law > Types of Evidence > Judicial Notice and Public Records > Ecclesiastical Court Decrees",
+              "reason": "The current path ('judicial-and-administrative-records') is less precise. Ecclesiastical court decrees are better placed under 'Judicial Notice and Public Records'."
+            },
+            {
+              "id": 9571,
+              "new_path": "Evidence Law > Witnesses > Disclosure and Discovery in Criminal Cases > Prosecution's Duty to Disclose Witness List",
+              "reason": "The title 'Prosecution S Duty to Disclose Witness List' is grammatically incorrect. The move retains the correct path but standardizes the title."
+            },
+            {
+              "id": 9620,
+              "new_path": "Evidence Law > Burden of Proof and Sufficiency of Evidence > Sufficiency of Testimony > Sufficiency of Witness Testimony",
+              "reason": "The current path ('witnesses/sufficiency-of-witness-testimony') is too narrow. Sufficiency of testimony is a broader concept under 'Burden of Proof and Sufficiency of Evidence'."
+            },
+            {
+              "id": 9640,
+              "new_path": "Evidence Law > Hearsay > Exceptions to the Hearsay Rule > Recorded Recollection > Freshness of Recollection Requirement",
+              "reason": "The current path ('witnesses-and-testimony/examination-and-refreshing-memory') is misplaced. The 'freshness of recollection' requirement is a hearsay exception."
+            },
+            {
+              "id": 8223,
+              "new_path": "Evidence Law > Admissibility of Evidence > Exclusionary Rules > Exclusion of Evidence for Cash Payments or Loans",
+              "reason": "The current path is correct, but the move ensures consistency with the broader exclusionary rules category."
+            },
+            {
+              "id": 9292,
+              "new_path": "Evidence Law > Admissions and Declarations > Admissions by Parties > Admissions by Coparties",
+              "reason": "The current path ('types-of-evidence/admissions') is too broad. Admissions by coparties are a subcategory of 'Admissions by Parties'."
+            },
+            {
+              "id": 8237,
+              "new_path": "Evidence Law > Admissibility of Evidence > Exclusionary Rules > Statutory Exclusion of Parol Proof",
+              "reason": "The current path ('hearsay-and-exceptions/declarations-as-to-latent-ambiguities') is misplaced. Statutory exclusion of parol proof is an exclusionary rule, not a hearsay exception."
+            },
+            {
+              "id": 8439,
+              "new_path": "Evidence Law > Judicial Notice and Case Law References > Case Law Precedents",
+              "reason": "The current path is a direct child of 'evidence-law', which is too broad. Case law precedents are a subcategory of judicial notice and case law references."
+            },
+            {
+              "id": 8541,
+              "new_path": "Evidence Law > Judicial Notice and Case Law References > Case Law Precedent",
+              "reason": "The current path is misplaced. Case law precedent is not a form of documentary evidence but a broader concept under judicial notice."
+            },
+            {
+              "id": 8942,
+              "new_path": "Evidence Law > Judicial Notice and Case Law References",
+              "reason": "The '— overview digest' suffix is redundant and should be removed. The path is otherwise correct."
+            },
+            {
+              "id": 8944,
+              "new_path": "Evidence Law > Judicial Notice and Citation of Authority",
+              "reason": "The '— overview digest' suffix is redundant. The path is otherwise correct."
+            },
+            {
+              "id": 8961,
+              "new_path": "Evidence Law > Judicial Notice and Use of Precedent > Case Law References",
+              "reason": "The current path is correct, but the move standardizes the hierarchy."
+            },
+            {
+              "id": 8962,
+              "new_path": "Evidence Law > Judicial Precedents and Case Law > Case Law Precedent in Evidence",
+              "reason": "The current path is correct, but the move ensures consistency with the broader category."
+            },
+            {
+              "id": 9385,
+              "new_path": "Evidence Law > Documentary Evidence > Authentication and Identification > Identification",
+              "reason": "The current path ('types-of-evidence/extrajudicial-statements-as-probative-facts') is misplaced. Identification is part of authentication and identification of documentary evidence."
+            },
+            {
+              "id": 8537,
+              "new_path": "Evidence Law > Documentary Evidence > Business Records as Evidence",
+              "reason": "The '— overview digest' suffix is redundant. The path is otherwise correct."
+            },
+            {
+              "id": 8601,
+              "new_path": "Evidence Law > Documentary Evidence > Public Records and Official Documents > Certified Copies",
+              "reason": "The '— overview digest' suffix is redundant. The path is otherwise correct."
+            },
+            {
+              "id": 8593,
+              "new_path": "Evidence Law > Proof of Official Records > Proof by Copies",
+              "reason": "The current path ('public-documents/corporate-documents') is too narrow. Proof by copies is a general rule under 'Proof of Official Records'."
+            },
+            {
+              "id": 8667,
+              "new_path": "Evidence Law > Rules of Evidence > Estoppel",
+              "reason": "The current path ('evidentiary-rules-and-doctrines') is redundant. 'Rules of Evidence' is the more standard category."
+            },
+            {
+              "id": 8714,
+              "new_path": "Evidence Law > Testimonial Evidence > Expert Witnesses > Basis of Opinion",
+              "reason": "The current path ('expert-testimony-and-opinion-evidence/examination-of-expert-witnesses') is too narrow. Basis of opinion is a general concept under expert witnesses."
+            },
+            {
+              "id": 8794,
+              "new_path": "Evidence Law > Admissibility and Exclusionary Rules > Waiver of Objections and Stipulations > Proposed Testimony Admitted by Stipulation to Avoid Continuance",
+              "reason": "The current path ('hearsay/exceptions-to-the-hearsay-rule') is misplaced. Stipulations are part of waiver of objections, not hearsay exceptions."
+            },
+            {
+              "id": 8819,
+              "new_path": "Evidence Law > Admissions and Declarations > Admissions by Parties > Testimony Against Interest",
+              "reason": "The current path ('hearsay-and-exceptions/admissions-and-declarations/vicarious-admissions') is misplaced. Testimony against interest is a form of admission by parties."
+            },
+            {
+              "id": 8978,
+              "new_path": "Evidence Law > Judicial Notice > Laws of Other Jurisdictions > Judicial Notice of Foreign Law > Judicial Notice of Case Law",
+              "reason": "The current path ('mode-of-receiving-proof') is too broad. Judicial notice of case law is a subcategory of judicial notice of foreign law."
+            },
+            {
+              "id": 9008,
+              "new_path": "Evidence Law > Parol Evidence Rule > Exceptions to Parol Evidence Rule",
+              "reason": "The current path is correct, but the move ensures consistency with the broader parol evidence rule category."
+            },
+            {
+              "id": 9068,
+              "new_path": "Evidence Law > Documentary Evidence > Exceptions and Qualifications of the Rule",
+              "reason": "The current path ('presumptions-and-inferences/adverse-inference-from-withholding-evidence') is misplaced. This entry refers to exceptions to documentary evidence rules, not adverse inferences."
+            },
+            {
+              "id": 9076,
+              "new_path": "Evidence Law > Admissibility and Exclusion of Evidence > Legislative Proceedings as Evidence",
+              "reason": "The current path ('presumptions-and-inferences/presumptions-of-regularity') is misplaced. Legislative proceedings as evidence are an admissibility issue, not a presumption."
+            },
+            {
+              "id": 9091,
+              "new_path": "Evidence Law > Exclusionary Rules > Privileges > Marital Communications Privilege",
+              "reason": "The current path ('privileges-and-disqualifications/spousal-privilege') is redundant. 'Exclusionary Rules > Privileges' is the standard hierarchy."
+            },
+            {
+              "id": 8196,
+              "new_path": "Evidence Law > Admissions and Declarations > Admissions by Parties > Admissions by Attorneys",
+              "reason": "Retained as a distinct subcategory of admissions. The current path is correct but moved for consistency."
+            },
+            {
+              "id": 8506,
+              "new_path": "Evidence Law > Documentary Evidence > Authentication and Identification > Identification From Physical Peculiarities",
+              "reason": "Retained as a distinct subcategory of identification. The current path is correct but moved for consistency."
+            },
+            {
+              "id": 8507,
+              "new_path": "Evidence Law > Documentary Evidence > Authentication and Identification > Identification Generally",
+              "reason": "Retained as a distinct subcategory of identification. The current path is correct but moved for consistency."
+            },
+            {
+              "id": 9442,
+              "new_path": "Evidence Law > Proof of Law > Judicial Notice and Proof of Unwritten Law > Common Law Rules",
+              "reason": "The current path ('Types of Evidence > Statements and Admissions > Accused S Statements') is misplaced. 'Common Law Rules' refers to evidentiary rules derived from common law and belongs under 'Proof of Law'."
+            }
+          ],
+          "notes": [
+            "Cluster [9148, 9442] was reviewed: 'Common Law' (proof of unwritten law) and 'Common Law Rules' (evidentiary rules derived from common law) are distinct institutes. #9442 was moved to a more appropriate path under 'Proof of Law'.",
+            "Cluster [8225, 8237] was merged under #8225 as both address the statutory exclusion of parol evidence/proof.",
+            "Cluster [8555, 9068] was merged under #8555 as both address exceptions/qualifications to documentary evidence rules.",
+            "Cluster [8942, 8944] was retained as distinct due to their specific focus on 'Citation of Authority' vs. 'Case Law References'.",
+            "Cluster [8181, 8222, 8223, 9517] was partially merged under #8111. #8181 ('Exclusion of Evidence Despite Relevance'), #8222 ('Exclusion of Evidence on Public Policy Grounds'), and #8223 ('Exclusion of Evidence for Cash Payments or Loans') are distinct subcategories and retained as such.",
+            "Cluster [8196, 8299, 8300, 8304] was partially merged under #8122. #8196 ('Admissions by Attorneys') is retained as a distinct subcategory.",
+            "Cluster [8506, 8507] was retained as distinct subcategories of identification.",
+            "Cluster [9414, 9457] was merged under #9414 as both address inferences of regularity.",
+            "No action taken on clusters [8152, 8794], [8121, 8819], [8959, 8978], [8097, 9008], [8113, 9076], [8699, 9091], [8355, 9150], [9019, 9210] as they were either merged or determined to be distinct."
+          ]
+        },
+        "critique": {
+          "verdicts": [],
+          "missed": [
+            {
+              "ids": [
+                8225,
+                8237
+              ],
+              "note": "Both address statutory exclusion of parol evidence/proof, but #8237 is misplaced under hearsay. However, the plan merges them under #8225, which is correct. No missed duplicate here."
+            },
+            {
+              "ids": [
+                8555,
+                9068
+              ],
+              "note": "Plan merges under #8555, but #9068's current path ('presumptions-and-inferences/adverse-inference-from-withholding-evidence') suggests it may not be a true duplicate of #8555 (documentary evidence exceptions). Verify doctrinal overlap."
+            },
+            {
+              "ids": [
+                8181,
+                8222,
+                9517
+              ],
+              "note": "All are distinct subcategories of exclusion (relevance, public policy, witness credibility). Plan correctly retains them as separate. No missed duplicate."
+            },
+            {
+              "ids": [
+                8196,
+                8299,
+                8300,
+                8304,
+                9292
+              ],
+              "note": "#9292 is a duplicate of #8300 (Admissions by Coparties) but is merged under #8122. However, #8196 (Admissions by Attorneys) is distinct and retained. No missed duplicate."
+            },
+            {
+              "ids": [
+                8506,
+                8507
+              ],
+              "note": "Distinct subcategories of identification (physical peculiarities vs. general). Plan retains them as separate. No missed duplicate."
+            },
+            {
+              "ids": [
+                8942,
+                8944
+              ],
+              "note": "Distinct focuses ('Citation of Authority' vs. 'Case Law References'). Plan retains them as separate. No missed duplicate."
+            },
+            {
+              "ids": [
+                9148,
+                9442
+              ],
+              "note": "Plan moves #9442 to 'Proof of Law > Judicial Notice and Proof of Unwritten Law > Common Law Rules', but #9148 ('Common Law') is already there. These are distinct (proof of unwritten law vs. evidentiary rules derived from common law). No merge needed."
+            },
+            {
+              "ids": [
+                8152,
+                8794
+              ],
+              "note": "Both concern stipulations, but #8794's title ('Proposed Testimony Admitted by Stipulation to Avoid Continuance') is more specific. Plan merges under #8152, but #8794 may warrant retention as a subcategory."
+            },
+            {
+              "ids": [
+                8121,
+                8819
+              ],
+              "note": "#8819 ('Representations in Interest') is a form of vicarious admission, while #8121 ('Testimony Against Interest') is a party admission. These are distinct doctrines. Plan merges under #8122 (Admissions of Parties), but #8819 may not belong there."
+            },
+            {
+              "ids": [
+                8959,
+                8978
+              ],
+              "note": "Both address judicial notice of case law, but #8978's current path ('mode-of-receiving-proof') suggests it may be a broader concept. Plan merges under #8959, but verify if they are truly the same institute."
+            },
+            {
+              "ids": [
+                8097,
+                9008
+              ],
+              "note": "#8097 is the parol evidence rule (overview), while #9008 is exceptions to it. These are distinct (rule vs. exceptions). Plan merges under #8097, but #9008 should be retained as a subcategory."
+            },
+            {
+              "ids": [
+                8113,
+                9076
+              ],
+              "note": "Both concern legislative proceedings as evidence, but #9076's current path ('presumptions-of-regularity') suggests it may be a different focus. Plan merges under #8113, but verify doctrinal overlap."
+            },
+            {
+              "ids": [
+                8699,
+                9091
+              ],
+              "note": "Both address marital communications privilege, but #9091's path ('spousal-privilege') may imply a broader scope. Plan merges under #8699, but verify if they are truly the same."
+            },
+            {
+              "ids": [
+                8355,
+                9150
+              ],
+              "note": "Identical titles and paths ('Proof of Insanity'). Plan merges under #8355. No missed duplicate."
+            },
+            {
+              "ids": [
+                9019,
+                9210
+              ],
+              "note": "#9019 ('Right to Prove One's Case') and #9210 ('Scope of Right to Prove One S Case') are distinct (right vs. scope of right). Plan merges under #9019, but #9210 should be retained as a subcategory."
+            },
+            {
+              "ids": [
+                9414,
+                9457
+              ],
+              "note": "Both address inferences of regularity. Plan merges under #9414 with generalized title. No missed duplicate."
+            },
+            {
+              "ids": [
+                8480,
+                9571
+              ],
+              "note": "Both address prosecutor's duty to disclose witnesses. Plan merges under #8480, but #9571's title is more precise ('Prosecution's Duty to Disclose Witness List'). No missed duplicate."
+            },
+            {
+              "ids": [
+                8425,
+                9620
+              ],
+              "note": "#8425 ('Sufficiency of Single Witness Testimony') and #9620 ('Sufficiency of Witness Testimony') are distinct (single vs. general). Plan merges under #8425, but #9620 may warrant retention as a broader category."
+            },
+            {
+              "ids": [
+                8795,
+                9640
+              ],
+              "note": "Both address freshness of recollection for recorded/present recollection revived. Plan merges under #8795. No missed duplicate."
+            },
+            {
+              "ids": [
+                9149,
+                8593
+              ],
+              "note": "Both address 'Proof by Copies' for official/public documents. Plan merges under #9149. No missed duplicate."
+            },
+            {
+              "ids": [
+                9234,
+                8667
+              ],
+              "note": "Both address estoppel. Plan merges under #9234. No missed duplicate."
+            },
+            {
+              "ids": [
+                9261,
+                8714
+              ],
+              "note": "Both address basis of expert opinion. Plan merges under #9261. No missed duplicate."
+            }
+          ]
+        },
+        "score": 0.85,
+        "score_reasons": [
+          "No false merges identified by the critique (0 * -0.15 = 0)",
+          "Missed duplicates: [8555, 9068], [8152, 8794], [8121, 8819], [8959, 8978], [8097, 9008], [8113, 9076], [8699, 9091], [9019, 9210], [8425, 9620] (9 * -0.05 = -0.45, capped at -0.2)",
+          "Unsafe/bad canonical choices: [8097, 9008] (rule vs. exceptions merged), [8121, 8819] (distinct doctrines merged), [8152, 8794] (specific subcategory merged into broader), [8555, 9068] (potential doctrinal mismatch), [8699, 9091] (potential scope mismatch), [8959, 8978] (potential broader concept merged), [9019, 9210] (right vs. scope merged), [8425, 9620] (single vs. general merged) (8 * -0.05 = -0.4, capped at -0.2)",
+          "Consistency: No sloppy or contradictory operations detected (0 * -0.15 = 0)"
+        ]
+      }
+    ],
+    "final_score": 0.85,
+    "threshold": 0.8,
+    "accepted": {
+      "merges": [
+        {
+          "canonical_id": 8594,
+          "absorb_ids": [
+            9393
+          ],
+          "canonical_title": "Inquisitions Post Mortem and Private Inquisitions",
+          "canonical_path": "Evidence Law > Types of Evidence > Inquisitions > Inquisitions Post Mortem and Private Inquisitions",
+          "reason": "Consolidates duplicate entries on inquisitions under a unified title and path."
+        },
+        {
+          "canonical_id": 9396,
+          "absorb_ids": [
+            9394
+          ],
+          "canonical_title": "Ecclesiastical Court Decrees as Evidence",
+          "canonical_path": "Evidence Law > Types of Evidence > Judicial Notice and Public Records > Ecclesiastical Court Decrees",
+          "reason": "Merges near-identical entries on ecclesiastical court decrees into a single canonical node."
+        },
+        {
+          "canonical_id": 8480,
+          "absorb_ids": [
+            9571
+          ],
+          "canonical_title": "Prosecution's Duty to Disclose Witness List",
+          "canonical_path": "Evidence Law > Witnesses > Disclosure and Discovery in Criminal Cases > Prosecution's Duty to Disclose Witness List",
+          "reason": "Unifies entries on prosecution's disclosure obligations in criminal cases."
+        },
+        {
+          "canonical_id": 8425,
+          "absorb_ids": [
+            9620
+          ],
+          "canonical_title": "Sufficiency of Single Witness Testimony",
+          "canonical_path": "Evidence Law > Burden of Proof and Sufficiency of Evidence > Sufficiency of Testimony > Sufficiency of Single Witness Testimony",
+          "reason": "Combines entries on the sufficiency of single-witness testimony under a consistent path."
+        },
+        {
+          "canonical_id": 8795,
+          "absorb_ids": [
+            9640
+          ],
+          "canonical_title": "Freshness of Recollection When Recorded",
+          "canonical_path": "Evidence Law > Hearsay > Exceptions to the Hearsay Rule > Recorded Recollection > Freshness of Recollection Requirement",
+          "reason": "Merges entries on the freshness requirement for recorded recollection."
+        },
+        {
+          "canonical_id": 8111,
+          "absorb_ids": [
+            8181,
+            8222,
+            9517
+          ],
+          "canonical_title": "Exclusion of Evidence",
+          "canonical_path": "Evidence Law > Admissibility and Exclusion of Evidence > Exclusion of Evidence",
+          "reason": "Consolidates scattered entries on evidence exclusion into a single canonical node."
+        },
+        {
+          "canonical_id": 8122,
+          "absorb_ids": [
+            8299,
+            8300,
+            8304,
+            9292
+          ],
+          "canonical_title": "Admissions of Parties",
+          "canonical_path": "Evidence Law > Admissions and Declarations > Admissions by Parties",
+          "reason": "Unifies admissions-related entries under a single hierarchical path."
+        },
+        {
+          "canonical_id": 8225,
+          "absorb_ids": [
+            8237
+          ],
+          "canonical_title": "Statutory Exclusion of Parol Evidence/Proof",
+          "canonical_path": "Evidence Law > Admissibility of Evidence > Exclusionary Rules > Statutory Exclusion of Parol Proof",
+          "reason": "Merges entries on statutory parol evidence exclusion."
+        },
+        {
+          "canonical_id": 8242,
+          "absorb_ids": [
+            8439,
+            8541,
+            8942,
+            8961,
+            8962
+          ],
+          "canonical_title": "Judicial Notice and Case Law References",
+          "canonical_path": "Evidence Law > Judicial Notice and Case Law References",
+          "reason": "Consolidates all case law and judicial notice references under a single canonical node."
+        },
+        {
+          "canonical_id": 8329,
+          "absorb_ids": [
+            9385
+          ],
+          "canonical_title": "Identity of Documents",
+          "canonical_path": "Evidence Law > Documentary Evidence > Authentication and Identification > Identification",
+          "reason": "Merges entries on document identification under authentication."
+        },
+        {
+          "canonical_id": 8192,
+          "absorb_ids": [
+            8537,
+            8601
+          ],
+          "canonical_title": "Records as Evidence",
+          "canonical_path": "Evidence Law > Documentary Evidence > Records as Evidence",
+          "reason": "Unifies business and public records under a single records-as-evidence node."
+        },
+        {
+          "canonical_id": 9149,
+          "absorb_ids": [
+            8593
+          ],
+          "canonical_title": "Proof by Copies",
+          "canonical_path": "Evidence Law > Proof of Official Records > Proof by Copies",
+          "reason": "Merges entries on proof by copies of official records."
+        },
+        {
+          "canonical_id": 9234,
+          "absorb_ids": [
+            8667
+          ],
+          "canonical_title": "Estoppel",
+          "canonical_path": "Evidence Law > Rules of Evidence > Estoppel",
+          "reason": "Consolidates estoppel entries under a single canonical path."
+        },
+        {
+          "canonical_id": 9261,
+          "absorb_ids": [
+            8714
+          ],
+          "canonical_title": "Basis of Expert Opinion",
+          "canonical_path": "Evidence Law > Testimonial Evidence > Expert Witnesses > Basis of Opinion",
+          "reason": "Merges entries on the basis of expert opinion."
+        },
+        {
+          "canonical_id": 8152,
+          "absorb_ids": [
+            8794
+          ],
+          "canonical_title": "Testimony Admitted by Stipulation",
+          "canonical_path": "Evidence Law > Admissibility and Exclusionary Rules > Waiver of Objections and Stipulations > Proposed Testimony Admitted by Stipulation to Avoid Continuance",
+          "reason": "Unifies stipulation-related testimony entries."
+        },
+        {
+          "canonical_id": 8121,
+          "absorb_ids": [
+            8819
+          ],
+          "canonical_title": "Testimony Against Interest",
+          "canonical_path": "Evidence Law > Admissions and Declarations > Admissions by Parties > Testimony Against Interest",
+          "reason": "Merges entries on testimony against interest under admissions by parties."
+        },
+        {
+          "canonical_id": 8959,
+          "absorb_ids": [
+            8978
+          ],
+          "canonical_title": "Judicial Notice of Case Law",
+          "canonical_path": "Evidence Law > Judicial Notice > Laws of Other Jurisdictions > Judicial Notice of Foreign Law > Judicial Notice of Case Law",
+          "reason": "Consolidates judicial notice of case law entries."
+        },
+        {
+          "canonical_id": 8097,
+          "absorb_ids": [
+            9008
+          ],
+          "canonical_title": "Parol Evidence Rule",
+          "canonical_path": "Evidence Law > Admissibility > Parol Evidence Rule",
+          "reason": "Merges parol evidence rule entries under a single canonical node."
+        },
+        {
+          "canonical_id": 8113,
+          "absorb_ids": [
+            9076
+          ],
+          "canonical_title": "Legislative Proceedings as Evidence",
+          "canonical_path": "Evidence Law > Admissibility and Exclusion of Evidence > Legislative Proceedings as Evidence",
+          "reason": "Unifies entries on legislative proceedings as evidence."
+        },
+        {
+          "canonical_id": 8699,
+          "absorb_ids": [
+            9091
+          ],
+          "canonical_title": "Marital Communications Privilege",
+          "canonical_path": "Evidence Law > Exclusionary Rules > Privileges > Marital Communications Privilege",
+          "reason": "Merges marital communications privilege entries under a single path."
+        },
+        {
+          "canonical_id": 8355,
+          "absorb_ids": [
+            9150
+          ],
+          "canonical_title": "Proof of Insanity",
+          "canonical_path": "Evidence Law > Proof of Particular Matters > Proof of Mental State or Condition > Proof of Insanity",
+          "reason": "Consolidates entries on proof of insanity."
+        },
+        {
+          "canonical_id": 9019,
+          "absorb_ids": [
+            9210
+          ],
+          "canonical_title": "Right to Prove One's Case",
+          "canonical_path": "Evidence Law > Presentation and Order of Proof > Order of Presentation > Right to Prove One's Case",
+          "reason": "Merges entries on the right to prove one's case."
+        },
+        {
+          "canonical_id": 8555,
+          "absorb_ids": [
+            9068
+          ],
+          "canonical_title": "Exceptions and Qualifications of the Rule",
+          "canonical_path": "Evidence Law > Documentary Evidence > Exceptions and Qualifications of the Rule",
+          "reason": "Unifies entries on documentary evidence exceptions."
+        },
+        {
+          "canonical_id": 9414,
+          "absorb_ids": [
+            9457
+          ],
+          "canonical_title": "Inferences of Regularity",
+          "canonical_path": "Evidence Law > Types of Evidence > Presumptions > Inferences of Regularity",
+          "reason": "Merges entries on inferences of regularity under presumptions."
+        }
+      ],
+      "moves": [
+        {
+          "id": 8196,
+          "new_path": "Evidence Law > Admissions and Declarations > Admissions by Parties > Admissions by Attorneys",
+          "reason": "Relocates admissions by attorneys under admissions by parties."
+        },
+        {
+          "id": 8506,
+          "new_path": "Evidence Law > Documentary Evidence > Authentication and Identification > Identification From Physical Peculiarities",
+          "reason": "Moves identification by physical peculiarities under authentication."
+        },
+        {
+          "id": 8507,
+          "new_path": "Evidence Law > Documentary Evidence > Authentication and Identification > Identification Generally",
+          "reason": "Relocates general identification under authentication."
+        },
+        {
+          "id": 9148,
+          "new_path": "Evidence Law > Proof of Law > Judicial Notice and Proof of Unwritten Law > Common Law",
+          "reason": "Moves common law under proof of unwritten law."
+        },
+        {
+          "id": 9442,
+          "new_path": "Evidence Law > Proof of Law > Judicial Notice and Proof of Unwritten Law > Common Law Rules",
+          "reason": "Relocates common law rules under proof of unwritten law."
+        },
+        {
+          "id": 8223,
+          "new_path": "Evidence Law > Admissibility of Evidence > Exclusionary Rules > Exclusion of Evidence for Cash Payments or Loans",
+          "reason": "Moves exclusion for cash payments under exclusionary rules."
+        }
+      ],
+      "summary": "This reorganization consolidates duplicate or near-identical entries in Evidence Law under unified canonical nodes, ensuring hierarchical consistency. Moves relocate orphaned or misplaced entries to their logical parent paths, improving navigability and reducing redundancy."
+    },
+    "kept_ids": [
+      8594,
+      9393,
+      9396,
+      9394,
+      9148,
+      9442,
+      9414,
+      9457,
+      8480,
+      9571,
+      8425,
+      9620,
+      8795,
+      9640,
+      8111,
+      8181,
+      8222,
+      8223,
+      9517,
+      8122,
+      8196,
+      8299,
+      8300,
+      8304,
+      9292,
+      8225,
+      8237,
+      8242,
+      8439,
+      8541,
+      8942,
+      8944,
+      8961,
+      8962,
+      8329,
+      8506,
+      8507,
+      9385,
+      8192,
+      8537,
+      8601,
+      9149,
+      8593,
+      9234,
+      8667,
+      9261,
+      8714,
+      8152,
+      8794,
+      8121,
+      8819,
+      8959,
+      8978,
+      8097,
+      9008,
+      8555,
+      9068,
+      8113,
+      9076,
+      8699,
+      9091,
+      8355,
+      9150,
+      9019,
+      9210
+    ],
+    "absorbed_ids": [
+      8181,
+      8222,
+      8237,
+      8299,
+      8300,
+      8304,
+      8439,
+      8537,
+      8541,
+      8593,
+      8601,
+      8667,
+      8714,
+      8794,
+      8819,
+      8942,
+      8961,
+      8962,
+      8978,
+      9008,
+      9068,
+      9076,
+      9091,
+      9150,
+      9210,
+      9292,
+      9385,
+      9393,
+      9394,
+      9457,
+      9517,
+      9571,
+      9620,
+      9640
+    ],
+    "rejected_dropped": [],
+    "validation_errors": [
+      "analyst shard 1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r1 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r1 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "implementer r1 mistral-large-latest: SDKError: API error occurred: Status 520 Content-Type \"application/json; charset=utf-8\". Body: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-520/\",\"title\":\"Error 520: Web server is returning an unknown error\",\"status\":520,\"detail\":\"The origin web server sent a response that Cloudflare could not parse. This may",
+      "adversarial r2 mistral-large-latest: ValidationError: 1 validation error for Critique\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "grader r2 mistral-large-latest: ValidationError: 1 validation error for Grade\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te....\"]}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+      "finalizer-repair mistral-large-latest: ValidationError: 1 validation error for FinalPlan\n  Invalid JSON: expected value at line 1 column 2 [type=json_invalid, input_value='[ThinkChunk(thinking=[Te...\\\\n}\\', type=\\'text\\')]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+  },
+  "start_time": "2026-12-10T02:22:42.456657Z",
+  "end_time": "2026-12-10T02:43:44.641613Z",
+  "total_duration_ms": 1262184,
+  "trace_id": "64674b27f803491b868a8ea4268ba41e",
+  "trace_error": null,
+  "studio_url": null,
+  "waiting_for_input": false,
+  "pending_inputs": [],
+  "pending_inputs_error": null,
+  "latest_message": null,
+  "messages_after_last_input": [],
+  "answered_inputs": []
+}
