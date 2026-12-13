@@ -5,6 +5,7 @@ import { defineConfig } from "astro/config";
 
 import { remarkFixHeadingMarkers } from "./src/lib/remark-fix-heading-markers";
 import { remarkStripFmEcho } from "./src/lib/remark-strip-fm-echo";
+import { isSourcePage } from "./src/lib/source-page";
 
 /**
  * previewMode: preview builds (PREVIEW_BUNDLES / PREVIEW_PATHS — see
@@ -100,7 +101,11 @@ export default defineConfig({
         : prerenderWorkers > 0 && { workers: prerenderWorkers },
   },
 
-  integrations: [sitemap()],
+  integrations: [
+    // Retained-source pages are noindex (SourceView, and X-Robots-Tag in
+    // worker/index.ts); a sitemap must not submit what it asks not to index.
+    sitemap({ filter: (page) => !isSourcePage(new URL(page).pathname) }),
+  ],
   markdown: {
     // Astro 7 defaults to the Sätteri processor and takes remark/rehype
     // plugins on the processor, not on `markdown` (the old keys still work
